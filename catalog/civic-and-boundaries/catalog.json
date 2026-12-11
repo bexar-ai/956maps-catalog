@@ -98,6 +98,12 @@
     },
     {
       "rel": "child",
+      "href": "./cameron-gazetteer/collection.json",
+      "type": "application/json",
+      "title": "Cameron County Cloud-Native Gazetteer & Address Index"
+    },
+    {
+      "rel": "child",
       "href": "./cameron-higher-education/collection.json",
       "type": "application/json",
       "title": "Higher Education & Technical Campuses (UTRGV, TSC, TSTC Harlingen, OLLU — Cameron County)"
@@ -337,5 +343,5 @@
       "title": "TEA Public & Charter School Campuses with 2025 A–F Ratings (Cameron County)"
     }
   ],
-  "updated": "2026-12-07T18:23:47Z"
+  "updated": "2026-12-11T15:53:59Z"
 }

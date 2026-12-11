@@ -1,0 +1,250 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://cholmes.github.io/stac-gazetteer/gazetteer/v1.0.0/schema.json"
+  ],
+  "id": "cameron-gazetteer",
+  "title": "Cameron County Cloud-Native Gazetteer & Address Index",
+  "description": "STAC Gazetteer v1.0.0 searchable index of Cameron County, Texas street addresses, street names, subdivisions, colonias, municipalities, ZIP codes, schools, parks, and civic landmarks compiled from authoritative county 9-1-1 address points, CAD parcels, and public municipal layers. Sorted byte-wise UTF-8 on `name_norm` in 2,048-row groups for zero-server browser prefix search over plain HTTP Range requests.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "gazetteer",
+    "geocoding",
+    "addresses",
+    "Cameron County",
+    "Brownsville",
+    "Harlingen",
+    "Starbase",
+    "South Padre Island",
+    "stac-gazetteer"
+  ],
+  "providers": [
+    {
+      "name": "Cameron County & Local Municipal GIS Agencies",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.cameroncountytx.gov/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-12-11T15:53:59Z",
+          "2026-12-11T15:53:59Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-11T15:53:59Z",
+  "gazetteer:levels": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "gazetteer:normalization": "nfd-strip-marks-lower/1",
+  "gazetteer:sort": [
+    "name_norm",
+    "level"
+  ],
+  "table:row_count": 234296,
+  "table:columns": [
+    {
+      "name": "name",
+      "type": "string",
+      "description": "Display name or formatted street address."
+    },
+    {
+      "name": "name_norm",
+      "type": "string",
+      "description": "Normalized sort key (nfd-strip-marks-lower/1), sorted byte-wise UTF-8 ascending."
+    },
+    {
+      "name": "level",
+      "type": "int32",
+      "description": "Gazetteer hierarchy level: 0=municipality/CDP, 1=ZIP/ISD/colonia/subdivision, 2=street/civic POI, 3=street address."
+    },
+    {
+      "name": "feature_id",
+      "type": "string",
+      "description": "Stable feature identifier from the source layer."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "WGS84 (EPSG:4326) bounding box struct {xmin, ymin, xmax, ymax} as float32."
+    },
+    {
+      "name": "country",
+      "type": "string",
+      "description": "ISO country code (US)."
+    },
+    {
+      "name": "parent_name",
+      "type": "string",
+      "description": "Parent municipality, ZIP, or county context for dropdown display."
+    },
+    {
+      "name": "source",
+      "type": "string",
+      "description": "Catalog collection ID supplying this gazetteer row."
+    },
+    {
+      "name": "class",
+      "type": "string",
+      "description": "Feature class (address, street, city, cdp, colonia, subdivision, school, park, zip, civic, landmark)."
+    },
+    {
+      "name": "alt_of",
+      "type": "string",
+      "description": "Primary feature_id when this row is an alternate name alias."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cameron-gazetteer.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County sorted gazetteer index (Parquet)",
+      "roles": [
+        "data",
+        "gazetteer-index"
+      ],
+      "file:size": 6823689,
+      "file:checksum": "1220930437a97a060be847caa86c620109c716808f9b4dedd1b6f1c571c6b9e1a4ec",
+      "table:row_count": 234296,
+      "table:columns": [
+        {
+          "name": "name",
+          "type": "string",
+          "description": "Display name or formatted street address."
+        },
+        {
+          "name": "name_norm",
+          "type": "string",
+          "description": "Normalized sort key (nfd-strip-marks-lower/1), sorted byte-wise UTF-8 ascending."
+        },
+        {
+          "name": "level",
+          "type": "int32",
+          "description": "Gazetteer hierarchy level: 0=municipality/CDP, 1=ZIP/ISD/colonia/subdivision, 2=street/civic POI, 3=street address."
+        },
+        {
+          "name": "feature_id",
+          "type": "string",
+          "description": "Stable feature identifier from the source layer."
+        },
+        {
+          "name": "bbox",
+          "type": "struct",
+          "description": "WGS84 (EPSG:4326) bounding box struct {xmin, ymin, xmax, ymax} as float32."
+        },
+        {
+          "name": "country",
+          "type": "string",
+          "description": "ISO country code (US)."
+        },
+        {
+          "name": "parent_name",
+          "type": "string",
+          "description": "Parent municipality, ZIP, or county context for dropdown display."
+        },
+        {
+          "name": "source",
+          "type": "string",
+          "description": "Catalog collection ID supplying this gazetteer row."
+        },
+        {
+          "name": "class",
+          "type": "string",
+          "description": "Feature class (address, street, city, cdp, colonia, subdivision, school, park, zip, civic, landmark)."
+        },
+        {
+          "name": "alt_of",
+          "type": "string",
+          "description": "Primary feature_id when this row is an alternate name alias."
+        }
+      ],
+      "gazetteer:feature_id_column": "feature_id",
+      "gazetteer:row_groups": 58,
+      "gazetteer:row_group_rows": 4096,
+      "gazetteer:footer_metadata_bytes": 51360
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Collection documentation"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Agent query guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Cameron County official portal"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/cameron-gazetteer/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps"
+    }
+  ]
+}

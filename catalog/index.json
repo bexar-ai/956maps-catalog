@@ -1,9 +1,9 @@
 {
   "id": "956maps",
   "title": "956maps — Cameron County Open Data",
-  "collection_count": 262,
-  "row_count": 1355443,
-  "updated": "2026-12-08T01:44:11Z",
+  "collection_count": 263,
+  "row_count": 1589739,
+  "updated": "2026-12-11T15:53:59Z",
   "subcatalogs": [
     {
       "id": "parcels-and-property",
@@ -7604,6 +7604,42 @@
       "data": "./civic-and-boundaries/cameron-etj/cameron-etj.parquet",
       "thumbnail": "./civic-and-boundaries/cameron-etj/cameron-etj.thumb.jpg",
       "updated": "2026-12-07T18:23:43Z"
+    },
+    {
+      "id": "cameron-gazetteer",
+      "href": "./civic-and-boundaries/cameron-gazetteer/collection.json",
+      "subcatalog": "civic-and-boundaries",
+      "subcatalog_title": "Civic & Boundaries",
+      "title": "Cameron County Cloud-Native Gazetteer & Address Index",
+      "lead": "STAC Gazetteer v1.0.0 searchable index of Cameron County, Texas street addresses, street names, subdivisions, colonias, municipalities, ZIP codes, schools, parks, and civic landmarks compiled from authoritative county.",
+      "description": "STAC Gazetteer v1.0.0 searchable index of Cameron County, Texas street addresses, street names, subdivisions, colonias, municipalities, ZIP codes, schools, parks, and civic landmarks compiled from authoritative county 9-1-1 address points, CAD parcels, and public municipal layers. Sorted byte-wise UTF-8 on name_norm in 2,048-row groups for zero-server browser prefix search over plain HTTP Range requests.",
+      "keywords": [
+        "gazetteer",
+        "geocoding",
+        "addresses",
+        "Cameron County",
+        "Brownsville",
+        "Harlingen",
+        "Starbase",
+        "South Padre Island",
+        "stac-gazetteer"
+      ],
+      "producer": "Cameron County & Local Municipal GIS Agencies",
+      "license": "CC0-1.0",
+      "spatial": false,
+      "format": "parquet",
+      "crs": null,
+      "rows": 234296,
+      "bytes": 6823689,
+      "bbox": [
+        -97.92,
+        25.82,
+        -97.1,
+        26.44
+      ],
+      "data": "./civic-and-boundaries/cameron-gazetteer/cameron-gazetteer.parquet",
+      "thumbnail": null,
+      "updated": "2026-12-11T15:53:59Z"
     },
     {
       "id": "cameron-higher-education",
