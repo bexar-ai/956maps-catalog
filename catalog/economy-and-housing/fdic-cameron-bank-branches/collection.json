@@ -1,0 +1,367 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "fdic-cameron-bank-branches",
+  "title": "FDIC Insured Retail Bank Branches (Cameron County)",
+  "description": "Active FDIC-insured commercial bank and savings institution branch locations in Cameron County, Texas, with institution certificate numbers, main-office flags, charter class, and street addresses. Mirrored from [Federal Deposit Insurance Corporation (FDIC)](https://banks.data.fdic.gov/docs/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/fdic-cameron-bank-branches/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "banking",
+    "economy",
+    "economy-and-housing",
+    "fdic",
+    "finance"
+  ],
+  "providers": [
+    {
+      "name": "Federal Deposit Insurance Corporation (FDIC)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://banks.data.fdic.gov/docs/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.823755,
+          25.903788,
+          -97.156247,
+          26.199581
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:48Z",
+  "table:columns": [
+    {
+      "name": "ZIP",
+      "type": "string",
+      "description": "Source attribute `ZIP` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CBSA_NO",
+      "type": "string",
+      "description": "Source attribute `CBSA_NO` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACQDATE",
+      "type": "string",
+      "description": "Source attribute `ACQDATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CBSA_METRO_NAME",
+      "type": "string",
+      "description": "Source attribute `CBSA_METRO_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BKCLASS",
+      "type": "string",
+      "description": "Source attribute `BKCLASS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FI_UNINUM",
+      "type": "integer",
+      "description": "Source attribute `FI_UNINUM` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double",
+      "description": "Source attribute `LONGITUDE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STNAME",
+      "type": "string",
+      "description": "Source attribute `STNAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MDI_STATUS_CODE",
+      "type": "string",
+      "description": "Source attribute `MDI_STATUS_CODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CSA",
+      "type": "string",
+      "description": "Source attribute `CSA` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTY",
+      "type": "string",
+      "description": "Source attribute `COUNTY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ADDRESS2",
+      "type": "string",
+      "description": "Source attribute `ADDRESS2` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MAINOFF",
+      "type": "integer",
+      "description": "Source attribute `MAINOFF` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OFFNAME",
+      "type": "string",
+      "description": "Source attribute `OFFNAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CBSA_METRO_FLG",
+      "type": "string",
+      "description": "Source attribute `CBSA_METRO_FLG` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CBSA_MICRO_FLG",
+      "type": "string",
+      "description": "Source attribute `CBSA_MICRO_FLG` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CSA_NO",
+      "type": "string",
+      "description": "Source attribute `CSA_NO` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CBSA_METRO",
+      "type": "string",
+      "description": "Source attribute `CBSA_METRO` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RUNDATE",
+      "type": "string",
+      "description": "Source attribute `RUNDATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UNINUM",
+      "type": "integer",
+      "description": "Source attribute `UNINUM` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SERVTYPE",
+      "type": "integer",
+      "description": "Source attribute `SERVTYPE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CSA_FLG",
+      "type": "string",
+      "description": "Source attribute `CSA_FLG` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STCNTY",
+      "type": "string",
+      "description": "Source attribute `STCNTY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SERVTYPE_DESC",
+      "type": "string",
+      "description": "Source attribute `SERVTYPE_DESC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CBSA",
+      "type": "string",
+      "description": "Source attribute `CBSA` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MDI_STATUS_DESC",
+      "type": "string",
+      "description": "Source attribute `MDI_STATUS_DESC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CBSA_DIV_FLG",
+      "type": "string",
+      "description": "Source attribute `CBSA_DIV_FLG` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CITY",
+      "type": "string",
+      "description": "Source attribute `CITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ADDRESS",
+      "type": "string",
+      "description": "Source attribute `ADDRESS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CERT",
+      "type": "string",
+      "description": "Source attribute `CERT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STALP",
+      "type": "string",
+      "description": "Source attribute `STALP` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double",
+      "description": "Source attribute `LATITUDE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OFFNUM",
+      "type": "integer",
+      "description": "Source attribute `OFFNUM` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ESTYMD",
+      "type": "string",
+      "description": "Source attribute `ESTYMD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ID",
+      "type": "string",
+      "description": "Source attribute `ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 73,
+  "assets": {
+    "data": {
+      "href": "./fdic-cameron-bank-branches.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "FDIC Insured Retail Bank Branches (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for FDIC Insured Retail Bank Branches (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 20412,
+      "file:checksum": "12206c784eaa4fb47ea55f24fd4e84861528e750372d4ea086886b7cd93dafeac7ca"
+    },
+    "visual": {
+      "href": "./fdic-cameron-bank-branches.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FDIC Insured Retail Bank Branches (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of FDIC Insured Retail Bank Branches (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 66126,
+      "file:checksum": "1220cc827b074cc91275f4c756a93ec3ebe06b8e4d82ad5aa4aec24b641e8cd285b6"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for FDIC Insured Retail Bank Branches (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 780,
+      "file:checksum": "1220549206c03c9a497f3dad1e2e81d0f0b7bc1b6cda849b63d8039ade7435d9221e"
+    },
+    "thumbnail": {
+      "href": "./fdic-cameron-bank-branches.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "FDIC Insured Retail Bank Branches (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for FDIC Insured Retail Bank Branches (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 30824,
+      "file:checksum": "122066118b80d7b1ec461050fea7a10b7da8d6ab5118f6ac67e3e662bc0452d38fd7"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "FDIC Insured Retail Bank Branches (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "FDIC Insured Retail Bank Branches (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://banks.data.fdic.gov/docs/",
+      "type": "text/html",
+      "title": "Upstream Federal Deposit Insurance Corporation (FDIC) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./fdic-cameron-bank-branches.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FDIC Insured Retail Bank Branches (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "fdic-cameron-bank-branches"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/fdic-cameron-bank-branches/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 73,
+  "proj:code": "EPSG:4326"
+}

@@ -1,0 +1,234 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "census-tiger-cameron-legislative",
+  "title": "US Congressional (119th), Texas Senate & Texas House Districts (Cameron County)",
+  "description": "Official US Census TIGERweb federal and state legislative district boundaries intersecting Cameron County, Texas, covering US Congressional District 34, Texas Senate District 27, and Texas House Districts 37 and 38. Mirrored from [US Census Bureau](https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_restmapservice.html) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/census-tiger-cameron-legislative/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "boundaries",
+    "census",
+    "civic-and-boundaries",
+    "congress",
+    "legislative",
+    "tx-house",
+    "tx-senate"
+  ],
+  "providers": [
+    {
+      "name": "US Census Bureau",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_restmapservice.html"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -98.586444,
+          25.837048,
+          -96.984281,
+          28.719648
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:45Z",
+  "table:columns": [
+    {
+      "name": "GEOID",
+      "type": "string",
+      "description": "Source attribute `GEOID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BASENAME",
+      "type": "string",
+      "description": "Source attribute `BASENAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE",
+      "type": "string",
+      "description": "Source attribute `STATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AREALAND",
+      "type": "integer",
+      "description": "Source attribute `AREALAND` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AREAWATER",
+      "type": "integer",
+      "description": "Source attribute `AREAWATER` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CENTLAT",
+      "type": "string",
+      "description": "Source attribute `CENTLAT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CENTLON",
+      "type": "string",
+      "description": "Source attribute `CENTLON` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "chamber",
+      "type": "string",
+      "description": "Legislative chamber (us_congress_119th, tx_senate, tx_house) (source field `chamber`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 5,
+  "assets": {
+    "data": {
+      "href": "./census-tiger-cameron-legislative.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "US Congressional (119th), Texas Senate & Texas House Districts (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for US Congressional (119th), Texas Senate & Texas House Districts (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 312194,
+      "file:checksum": "1220373a6845e0467c9367e852113b045dfc77a3fd71b40ac2cf2889dc73525454b8"
+    },
+    "visual": {
+      "href": "./census-tiger-cameron-legislative.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "US Congressional (119th), Texas Senate & Texas House Districts (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of US Congressional (119th), Texas Senate & Texas House Districts (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 923996,
+      "file:checksum": "122031b23829af3af8a9c65dc1b231ee22b17b48347565812143c617fab9fc671d8c"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for US Congressional (119th), Texas Senate & Texas House Districts (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 818,
+      "file:checksum": "122096939a27b42df963435d4defb0caa2cc6e62f7e56f4a3dbf6174826187c4c6d9"
+    },
+    "thumbnail": {
+      "href": "./census-tiger-cameron-legislative.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "US Congressional (119th), Texas Senate & Texas House Districts (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for US Congressional (119th), Texas Senate & Texas House Districts (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 27824,
+      "file:checksum": "1220c63aa43f93888d32d68bd144c1704a0b6b9e85a1f989c9d027d95bf74f27d800"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "US Congressional (119th), Texas Senate & Texas House Districts (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "US Congressional (119th), Texas Senate & Texas House Districts (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_restmapservice.html",
+      "type": "text/html",
+      "title": "Upstream US Census Bureau source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./census-tiger-cameron-legislative.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "US Congressional (119th), Texas Senate & Texas House Districts (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "census-tiger-cameron-legislative"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/census-tiger-cameron-legislative/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 5,
+  "proj:code": "EPSG:4326"
+}

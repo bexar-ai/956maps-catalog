@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "HUD Housing Choice Vouchers (Section 8) by Census Tract (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../hud-hcv-tracts-cameron.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "hud-hcv-tracts-cameron-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "hud-hcv-tracts-cameron",
+      "paint": {
+        "fill-color": "#6B46C1",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "hud-hcv-tracts-cameron-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "hud-hcv-tracts-cameron",
+      "paint": {
+        "line-color": "#322659",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

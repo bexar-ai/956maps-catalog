@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "Lower Rio Grande Valley Caracara Trails Network — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rgvmpo-caracara-trails.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "rgvmpo-caracara-trails-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "rgvmpo-caracara-trails",
+      "paint": {
+        "line-color": "#0369A1",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

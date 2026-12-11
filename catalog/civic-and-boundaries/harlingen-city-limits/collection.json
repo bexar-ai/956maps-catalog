@@ -1,0 +1,211 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "harlingen-city-limits",
+  "title": "City of Harlingen Official City Limits",
+  "description": "Official City of Harlingen corporate boundary polygon (August 2025 / updated Sept 2026). Mirrored from [City of Harlingen GIS](https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/City_Limits_August_2025/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/harlingen-city-limits/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Harlingen",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries"
+  ],
+  "providers": [
+    {
+      "name": "City of Harlingen GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/City_Limits_August_2025/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.795462,
+          26.057058,
+          -97.615322,
+          26.279229
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 1,
+  "table:row_count": 1,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CITY",
+      "type": "string",
+      "description": "Source attribute `CITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AREA",
+      "type": "double",
+      "description": "Source attribute `AREA` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Acerage",
+      "type": "double",
+      "description": "Source attribute `Acerage` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./harlingen-city-limits.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Harlingen Official City Limits (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Harlingen Official City Limits.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 13745,
+      "file:checksum": "122052be71716d8e15ba38b477eeda7a7b96cd167ed3fc495e05fa7101f975031785"
+    },
+    "visual": {
+      "href": "./harlingen-city-limits.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Official City Limits Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Harlingen Official City Limits.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 4988,
+      "file:checksum": "122048de6d3ddd8824447ee62cee97bc7f287b0d69eedd9bac0e53d071a43f0c9eea"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Harlingen Official City Limits.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 722,
+      "file:checksum": "12204b6e2491bc3021f63e0da1b03e4807e3403d5925d9d4e39e66f5292d3ba996de"
+    },
+    "thumbnail": {
+      "href": "./harlingen-city-limits.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Harlingen Official City Limits Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Harlingen Official City Limits.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 31690,
+      "file:checksum": "12203ccfa5397c0ea072b8fc337e1d3261af2a8961260949541988df6c3c9861cb35"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Official City Limits README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Official City Limits agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/City_Limits_August_2025/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Harlingen GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Harlingen GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./harlingen-city-limits.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Official City Limits PMTiles",
+      "pmtiles:layers": [
+        "harlingen-city-limits"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/harlingen-city-limits/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "tx-cameron-tabc-alcohol-licenses",
+  "title": "TABC Active Alcohol Licenses & Permits (Cameron County)",
+  "description": "Active Texas Alcoholic Beverage Commission (TABC) liquor, beer, and wine licenses and permits in Cameron County, Texas, with trade name, license type, tier, address, city, ZIP, and status. Owner names, mailing addresses, and phone numbers stripped. Mirrored from [Texas Alcoholic Beverage Commission (TABC)](https://data.texas.gov/dataset/TABC-License-Information/7hf9-qc9f) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/tx-cameron-tabc-alcohol-licenses/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "alcohol-licenses",
+    "business",
+    "economy-and-housing",
+    "hospitality",
+    "tabc",
+    "tabular"
+  ],
+  "providers": [
+    {
+      "name": "Texas Alcoholic Beverage Commission (TABC)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://data.texas.gov/dataset/TABC-License-Information/7hf9-qc9f"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1952-11-17T00:00:00Z",
+          "2028-12-03T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:49Z",
+  "table:columns": [
+    {
+      "name": "master_file_id",
+      "type": "string",
+      "description": "Source attribute `master_file_id` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "license_type",
+      "type": "string",
+      "description": "Source attribute `license_type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "license_id",
+      "type": "string",
+      "description": "Source attribute `license_id` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "primary_status",
+      "type": "string",
+      "description": "Source attribute `primary_status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "license_status",
+      "type": "string",
+      "description": "Source attribute `license_status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "current_issued_date",
+      "type": "datetime",
+      "description": "Source attribute `current_issued_date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "status_change_date",
+      "type": "datetime",
+      "description": "Source attribute `status_change_date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "expiration_date",
+      "type": "datetime",
+      "description": "Source attribute `expiration_date` (TIMESTAMP; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "expiration_year",
+      "type": "integer",
+      "description": "License expiration year (integer)."
+    },
+    {
+      "name": "expiration_month",
+      "type": "integer",
+      "description": "License expiration month (1–12, integer)."
+    },
+    {
+      "name": "expiration_day",
+      "type": "integer",
+      "description": "License expiration day of month (1–31, integer)."
+    },
+    {
+      "name": "trade_name",
+      "type": "string",
+      "description": "Source attribute `trade_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "gun_sign",
+      "type": "string",
+      "description": "Source attribute `gun_sign` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "original_issue_date",
+      "type": "datetime",
+      "description": "Source attribute `original_issue_date` (TIMESTAMP; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "tier",
+      "type": "string",
+      "description": "Source attribute `tier` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "address",
+      "type": "string",
+      "description": "Source attribute `address` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "description": "Source attribute `city` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "state",
+      "type": "string",
+      "description": "Source attribute `state` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "zip",
+      "type": "string",
+      "description": "5-digit USPS ZIP code normalized from upstream 5/9/10-char strings (`NULL` for 1 upstream truncated 4-digit record `'7852'`)."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Source attribute `county` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "country",
+      "type": "string",
+      "description": "Source attribute `country` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "legacy_clp",
+      "type": "string",
+      "description": "Source attribute `legacy_clp` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "wine_percent",
+      "type": "string",
+      "description": "Source attribute `wine_percent` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "subordinates",
+      "type": "string",
+      "description": "Source attribute `subordinates` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lh",
+      "type": "string",
+      "description": "Source attribute `lh` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "address_2",
+      "type": "string",
+      "description": "Source attribute `address_2` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "fb",
+      "type": "string",
+      "description": "Source attribute `fb` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "secondary_status",
+      "type": "string",
+      "description": "Source attribute `secondary_status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lp",
+      "type": "string",
+      "description": "Source attribute `lp` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bp",
+      "type": "string",
+      "description": "Source attribute `bp` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "e",
+      "type": "string",
+      "description": "Source attribute `e` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "zip4",
+      "type": "string",
+      "description": "4-digit ZIP+4 suffix extracted from 9/10-char upstream TABC ZIP strings (nullable)."
+    }
+  ],
+  "table:row_count": 1650,
+  "assets": {
+    "data": {
+      "href": "./tx-cameron-tabc-alcohol-licenses.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TABC Active Alcohol Licenses & Permits (Cameron County) (Parquet)",
+      "description": "Primary ZSTD-compressed Parquet table for TABC Active Alcohol Licenses & Permits (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 98652,
+      "file:checksum": "12207fa96e1f5a5ea89a1db510f5616a7245d0d6582de00e49050e57770a566d6955"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TABC Active Alcohol Licenses & Permits (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TABC Active Alcohol Licenses & Permits (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.texas.gov/dataset/TABC-License-Information/7hf9-qc9f",
+      "type": "text/html",
+      "title": "Upstream Texas Alcoholic Beverage Commission (TABC) source page"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/tx-cameron-tabc-alcohol-licenses/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

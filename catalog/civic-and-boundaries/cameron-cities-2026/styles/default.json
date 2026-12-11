@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "Cameron County Incorporated Municipalities (All 19 Cities incl. Starbase TX) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-cities-2026.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-cities-2026-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cameron-cities-2026",
+      "paint": {
+        "fill-color": "#3D8B8E",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cameron-cities-2026-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cameron-cities-2026",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

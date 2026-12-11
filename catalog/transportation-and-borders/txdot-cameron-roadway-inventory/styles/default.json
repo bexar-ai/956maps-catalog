@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "TxDOT Roadway Inventory Network (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../txdot-cameron-roadway-inventory.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "txdot-cameron-roadway-inventory-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "txdot-cameron-roadway-inventory",
+      "paint": {
+        "line-color": "#3182CE",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

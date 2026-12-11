@@ -1,0 +1,247 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "bpub-utility-ccn-electric",
+  "title": "Brownsville PUB Electric Utility CCN Boundaries",
+  "description": "88 electric service CCN polygons (layer 2; layers 0 and 1 provide Wastewater and Water CCN boundaries). Mirrored from [Brownsville Public Utilities Board / PUC Texas](https://services1.arcgis.com/RCeKzom3YjVSzLle/arcgis/rest/services/Utility_CCN_Boundaries/FeatureServer/2) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/infrastructure-and-utilities/bpub-utility-ccn-electric/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Brownsville PUB",
+    "Cameron County",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "infrastructure-and-utilities"
+  ],
+  "providers": [
+    {
+      "name": "Brownsville Public Utilities Board / PUC Texas",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services1.arcgis.com/RCeKzom3YjVSzLle/arcgis/rest/services/Utility_CCN_Boundaries/FeatureServer/2"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.863243,
+          25.837215,
+          -97.144851,
+          26.411396
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:36Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 88,
+  "table:row_count": 88,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "AREA",
+      "type": "double",
+      "description": "GISDBA.Electric_Cert_Areas.AREA (source field `AREA`)."
+    },
+    {
+      "name": "PERIMETER",
+      "type": "double",
+      "description": "Source attribute `PERIMETER` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELECBND_",
+      "type": "double",
+      "description": "Source attribute `ELECBND_` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELEC_CERTI",
+      "type": "string",
+      "description": "Source attribute `ELEC_CERTI` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACRES",
+      "type": "integer",
+      "description": "Source attribute `ACRES` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SQMI",
+      "type": "double",
+      "description": "Source attribute `SQMI` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DESIGNID",
+      "type": "string",
+      "description": "Source attribute `DESIGNID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WORKLOCATI",
+      "type": "string",
+      "description": "Source attribute `WORKLOCATI` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WORKFLOWST",
+      "type": "double",
+      "description": "Source attribute `WORKFLOWST` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WORKFUNCTI",
+      "type": "double",
+      "description": "Source attribute `WORKFUNCTI` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./bpub-utility-ccn-electric.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Brownsville PUB Electric Utility CCN Boundaries (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for Brownsville PUB Electric Utility CCN Boundaries.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 442568,
+      "file:checksum": "122034826d52849c108ce910272df75177a0ab2d930e4711db2410d69f914c23b238"
+    },
+    "visual": {
+      "href": "./bpub-utility-ccn-electric.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Brownsville PUB Electric Utility CCN Boundaries Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Brownsville PUB Electric Utility CCN Boundaries.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 553419,
+      "file:checksum": "12207c865b027356fcd7e0ffa3ac4cb6bb43adfe5beeccdaf09b487ca492f7a15259"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Brownsville PUB Electric Utility CCN Boundaries.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 751,
+      "file:checksum": "122010c23f8fad1f6836b252eaf7c6a3395447378ef5cb67f646b6a882daeda8151c"
+    },
+    "thumbnail": {
+      "href": "./bpub-utility-ccn-electric.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Brownsville PUB Electric Utility CCN Boundaries Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Brownsville PUB Electric Utility CCN Boundaries.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 43934,
+      "file:checksum": "1220f5c5d9eecca21270cd46aa23935b3b69c3d98edf76d1fd0825bebbccbf82ecd2"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Brownsville PUB Electric Utility CCN Boundaries README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Brownsville PUB Electric Utility CCN Boundaries agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services1.arcgis.com/RCeKzom3YjVSzLle/arcgis/rest/services/Utility_CCN_Boundaries/FeatureServer/2",
+      "type": "text/html",
+      "title": "Upstream Brownsville Public Utilities Board / PUC Texas source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Brownsville Public Utilities Board / PUC Texas Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./bpub-utility-ccn-electric.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Brownsville PUB Electric Utility CCN Boundaries PMTiles",
+      "pmtiles:layers": [
+        "bpub-utility-ccn-electric"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/infrastructure-and-utilities/bpub-utility-ccn-electric/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

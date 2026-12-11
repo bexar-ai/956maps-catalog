@@ -1,0 +1,436 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "harlingen-cip",
+  "title": "City of Harlingen Capital Improvement Projects (CIP)",
+  "description": "170 capital improvement project polygons with department, category, phase, and progress fields. Mirrored from [City of Harlingen Engineering / GIS](https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/HARLINGEN_CAPITAL_IMPROVEMENT_PROJECTS/FeatureServer/1) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/infrastructure-and-utilities/harlingen-cip/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Harlingen",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "infrastructure-and-utilities"
+  ],
+  "providers": [
+    {
+      "name": "City of Harlingen Engineering / GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/HARLINGEN_CAPITAL_IMPROVEMENT_PROJECTS/FeatureServer/1"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.975988,
+          26.055098,
+          -97.476845,
+          26.347911
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2025-12-22T18:52:27Z",
+          "2027-12-21T06:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:37Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 170,
+  "table:row_count": 170,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "DISPLAY",
+      "type": "string",
+      "description": "Source attribute `DISPLAY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMPLETED",
+      "type": "string",
+      "description": "Source attribute `COMPLETED` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STORYMAP",
+      "type": "string",
+      "description": "Source attribute `STORYMAP` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ASSIGN",
+      "type": "string",
+      "description": "Source attribute `ASSIGN` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "REPORT",
+      "type": "string",
+      "description": "Source attribute `REPORT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PCOUNT",
+      "type": "integer",
+      "description": "Source attribute `PCOUNT` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ID",
+      "type": "string",
+      "description": "Source attribute `ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DEPARTMENT",
+      "type": "string",
+      "description": "Source attribute `DEPARTMENT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CATEGORY",
+      "type": "string",
+      "description": "Source attribute `CATEGORY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CATEGORY_ICON",
+      "type": "string",
+      "description": "CATEGORY ICON (source field `CATEGORY_ICON`)."
+    },
+    {
+      "name": "SUBCATEGORY",
+      "type": "string",
+      "description": "SUB-CATEGORY (source field `SUBCATEGORY`)."
+    },
+    {
+      "name": "PHASE",
+      "type": "string",
+      "description": "Source attribute `PHASE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DESCRIPTION",
+      "type": "string",
+      "description": "Source attribute `DESCRIPTION` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NTP",
+      "type": "datetime",
+      "description": "Source attribute `NTP` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CONTRACT_TIME",
+      "type": "double",
+      "description": "CONTRACT DAYS (source field `CONTRACT_TIME`)."
+    },
+    {
+      "name": "PLANNING_PROGRESS",
+      "type": "integer",
+      "description": "Source attribute `PLANNING_PROGRESS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PRO_SERVICES_PROGRESS",
+      "type": "integer",
+      "description": "Source attribute `PRO_SERVICES_PROGRESS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SCHEMATIC_DESIGN_PROGRESS",
+      "type": "integer",
+      "description": "Source attribute `SCHEMATIC_DESIGN_PROGRESS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACQUISITION_PROGRESS",
+      "type": "integer",
+      "description": "Source attribute `ACQUISITION_PROGRESS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLANS30_PROGRESS",
+      "type": "integer",
+      "description": "Source attribute `PLANS30_PROGRESS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLANS60_PROGRESS",
+      "type": "integer",
+      "description": "Source attribute `PLANS60_PROGRESS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLANS90_PROGRESS",
+      "type": "integer",
+      "description": "Source attribute `PLANS90_PROGRESS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLANS100_PROGRESS",
+      "type": "integer",
+      "description": "Source attribute `PLANS100_PROGRESS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BID_PROGRESS",
+      "type": "integer",
+      "description": "Source attribute `BID_PROGRESS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CITY_COUNCIL_PROGRESS",
+      "type": "integer",
+      "description": "Source attribute `CITY_COUNCIL_PROGRESS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CONSTRUCTION_PROGRESS",
+      "type": "integer",
+      "description": "Source attribute `CONSTRUCTION_PROGRESS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUBSTANTIAL_PROGRESS",
+      "type": "integer",
+      "description": "Source attribute `SUBSTANTIAL_PROGRESS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMPLETED_PROGRESS",
+      "type": "integer",
+      "description": "Source attribute `COMPLETED_PROGRESS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMPLETED_END",
+      "type": "datetime",
+      "description": "Source attribute `COMPLETED_END` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACCOUNT_NUMBER",
+      "type": "string",
+      "description": "ACCOUNT NUMBER (source field `ACCOUNT_NUMBER`)."
+    },
+    {
+      "name": "ACCOUNT_NAME",
+      "type": "string",
+      "description": "ACCOUNT NAME (source field `ACCOUNT_NAME`)."
+    },
+    {
+      "name": "TOTAL_BUDGET",
+      "type": "double",
+      "description": "TOTAL BUDGET (source field `TOTAL_BUDGET`)."
+    },
+    {
+      "name": "PROJECT_ACTUAL_COST",
+      "type": "double",
+      "description": "PROJECT ACTUAL COST (source field `PROJECT_ACTUAL_COST`)."
+    },
+    {
+      "name": "PROJECT_PAID_TO_DATE",
+      "type": "double",
+      "description": "PROJECT PAID-TO-DATE (source field `PROJECT_PAID_TO_DATE`)."
+    },
+    {
+      "name": "PROJECT_BALANCE",
+      "type": "double",
+      "description": "PROJECT BALANCE (source field `PROJECT_BALANCE`)."
+    },
+    {
+      "name": "CURRENT_STATUS",
+      "type": "string",
+      "description": "CURRENT STATUS (source field `CURRENT_STATUS`)."
+    },
+    {
+      "name": "PRIOR_STATUS",
+      "type": "string",
+      "description": "PRIOR STATUS (source field `PRIOR_STATUS`)."
+    },
+    {
+      "name": "STATUS01",
+      "type": "string",
+      "description": "STATUS 1 (source field `STATUS01`)."
+    },
+    {
+      "name": "STATUS02",
+      "type": "string",
+      "description": "STATUS 2 (source field `STATUS02`)."
+    },
+    {
+      "name": "STATUS03",
+      "type": "string",
+      "description": "STATUS 3 (source field `STATUS03`)."
+    },
+    {
+      "name": "STATUS04",
+      "type": "string",
+      "description": "STATUS 4 (source field `STATUS04`)."
+    },
+    {
+      "name": "STATUS05",
+      "type": "string",
+      "description": "STATUS 5 (source field `STATUS05`)."
+    },
+    {
+      "name": "STATUS06",
+      "type": "string",
+      "description": "STATUS 6 (source field `STATUS06`)."
+    },
+    {
+      "name": "PW_PAVING_MILES",
+      "type": "integer",
+      "description": "Source attribute `PW_PAVING_MILES` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OVERALL_PROGRESS",
+      "type": "double",
+      "description": "OVERALL PROGRESS (source field `OVERALL_PROGRESS`)."
+    },
+    {
+      "name": "DISTRICT",
+      "type": "string",
+      "description": "Source attribute `DISTRICT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CreationDate_1",
+      "type": "datetime",
+      "description": "CreationDate (source field `CreationDate_1`)."
+    },
+    {
+      "name": "EditDate_1",
+      "type": "datetime",
+      "description": "EditDate (source field `EditDate_1`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./harlingen-cip.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Harlingen Capital Improvement Projects (CIP) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Harlingen Capital Improvement Projects (CIP).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 78013,
+      "file:checksum": "1220793d9e72147926a3185d477d8615075da12675f8812c0c73e0ee677ef073552c"
+    },
+    "visual": {
+      "href": "./harlingen-cip.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Capital Improvement Projects (CIP) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Harlingen Capital Improvement Projects (CIP).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 425571,
+      "file:checksum": "1220e6cecb0c4697a43366bf874504b221508208ebb904cbe14522a34dd630ea6288"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Harlingen Capital Improvement Projects (CIP).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 696,
+      "file:checksum": "1220414e8a6257b4909ac9d31080b44f80c3ac203f1ab59f80fbe9e0ba2d6204206b"
+    },
+    "thumbnail": {
+      "href": "./harlingen-cip.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Harlingen Capital Improvement Projects (CIP) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Harlingen Capital Improvement Projects (CIP).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 38126,
+      "file:checksum": "1220054ada37918835791ba1ef8e190c8edc194f79afdb66a3b8a5cd1570f8ff436e"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Capital Improvement Projects (CIP) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Capital Improvement Projects (CIP) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/HARLINGEN_CAPITAL_IMPROVEMENT_PROJECTS/FeatureServer/1",
+      "type": "text/html",
+      "title": "Upstream City of Harlingen Engineering / GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Harlingen Engineering / GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./harlingen-cip.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Capital Improvement Projects (CIP) PMTiles",
+      "pmtiles:layers": [
+        "harlingen-cip"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/infrastructure-and-utilities/harlingen-cip/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

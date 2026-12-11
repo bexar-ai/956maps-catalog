@@ -1,0 +1,421 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "hrsa-cameron-hpsa",
+  "title": "HRSA Health Professional Shortage Areas — Primary, Mental & Dental (Cameron County)",
+  "description": "Health Resources & Services Administration (HRSA) Health Professional Shortage Area (HPSA) designations for primary care, mental health, and dental health across Cameron County, Texas, with HPSA scores, shortage population estimates, and designation status. Mirrored from [Health Resources & Services Administration (HRSA)](https://data.hrsa.gov/data/download) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/hrsa-cameron-hpsa/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries",
+    "healthcare-shortage",
+    "hpsa",
+    "hrsa",
+    "public-health",
+    "tabular"
+  ],
+  "providers": [
+    {
+      "name": "Health Resources & Services Administration (HRSA)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://data.hrsa.gov/data/download"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "table:columns": [
+    {
+      "name": "HPSA Name",
+      "type": "string",
+      "description": "Source attribute `HPSA Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA ID",
+      "type": "string",
+      "description": "Source attribute `HPSA ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Designation Type",
+      "type": "string",
+      "description": "Source attribute `Designation Type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Discipline Class",
+      "type": "string",
+      "description": "Source attribute `HPSA Discipline Class` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Score",
+      "type": "integer",
+      "description": "Source attribute `HPSA Score` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PC MCTA Score",
+      "type": "double",
+      "description": "Source attribute `PC MCTA Score` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Primary State Abbreviation",
+      "type": "string",
+      "description": "Source attribute `Primary State Abbreviation` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Status",
+      "type": "string",
+      "description": "Source attribute `HPSA Status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Designation Date",
+      "type": "string",
+      "description": "Source attribute `HPSA Designation Date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Designation Last Update Date",
+      "type": "string",
+      "description": "Source attribute `HPSA Designation Last Update Date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Metropolitan Indicator",
+      "type": "string",
+      "description": "Source attribute `Metropolitan Indicator` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Geography Identification Number",
+      "type": "string",
+      "description": "Source attribute `HPSA Geography Identification Number` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Degree of Shortage",
+      "type": "string",
+      "description": "Source attribute `HPSA Degree of Shortage` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Withdrawn Date",
+      "type": "string",
+      "description": "Source attribute `Withdrawn Date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA FTE",
+      "type": "double",
+      "description": "Source attribute `HPSA FTE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Designation Population",
+      "type": "double",
+      "description": "Source attribute `HPSA Designation Population` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "% of Population Below 100% Poverty",
+      "type": "double",
+      "description": "Source attribute `% of Population Below 100% Poverty` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Formal Ratio",
+      "type": "string",
+      "description": "Source attribute `HPSA Formal Ratio` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Population Type",
+      "type": "string",
+      "description": "Source attribute `HPSA Population Type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Rural Status",
+      "type": "string",
+      "description": "Source attribute `Rural Status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Break in Designation",
+      "type": "string",
+      "description": "Source attribute `Break in Designation` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Common County Name",
+      "type": "string",
+      "description": "Source attribute `Common County Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Common Region Name",
+      "type": "string",
+      "description": "Source attribute `Common Region Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Common State Abbreviation",
+      "type": "string",
+      "description": "Source attribute `Common State Abbreviation` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Common State County FIPS Code",
+      "type": "string",
+      "description": "Source attribute `Common State County FIPS Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Common State FIPS Code",
+      "type": "string",
+      "description": "Source attribute `Common State FIPS Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Common State Name",
+      "type": "string",
+      "description": "Source attribute `Common State Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "County Equivalent Name",
+      "type": "string",
+      "description": "Source attribute `County Equivalent Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "County or County Equivalent Federal Information Processing Standard Code",
+      "type": "string",
+      "description": "Source attribute `County or County Equivalent Federal Information Processing Standard Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Discipline Class Number",
+      "type": "integer",
+      "description": "Source attribute `Discipline Class Number` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Component Name",
+      "type": "string",
+      "description": "Source attribute `HPSA Component Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Component State Abbreviation",
+      "type": "string",
+      "description": "Source attribute `HPSA Component State Abbreviation` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Component Type Code",
+      "type": "string",
+      "description": "Source attribute `HPSA Component Type Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Component Type Description",
+      "type": "string",
+      "description": "Source attribute `HPSA Component Type Description` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Designation Population Type Description",
+      "type": "string",
+      "description": "Source attribute `HPSA Designation Population Type Description` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Estimated Served Population",
+      "type": "double",
+      "description": "Source attribute `HPSA Estimated Served Population` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Estimated Underserved Population",
+      "type": "double",
+      "description": "Source attribute `HPSA Estimated Underserved Population` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Metropolitan Indicator Code",
+      "type": "string",
+      "description": "Source attribute `HPSA Metropolitan Indicator Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Population Type Code",
+      "type": "string",
+      "description": "Source attribute `HPSA Population Type Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Provider Ratio Goal",
+      "type": "string",
+      "description": "Source attribute `HPSA Provider Ratio Goal` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Resident Civilian Population",
+      "type": "double",
+      "description": "Source attribute `HPSA Resident Civilian Population` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Shortage",
+      "type": "double",
+      "description": "Source attribute `HPSA Shortage` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Status Code",
+      "type": "string",
+      "description": "Source attribute `HPSA Status Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Type Code",
+      "type": "string",
+      "description": "Source attribute `HPSA Type Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPSA Withdrawn Date String",
+      "type": "string",
+      "description": "Source attribute `HPSA Withdrawn Date String` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Primary State FIPS Code",
+      "type": "string",
+      "description": "Source attribute `Primary State FIPS Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Primary State Name",
+      "type": "string",
+      "description": "Source attribute `Primary State Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Provider Type",
+      "type": "string",
+      "description": "Source attribute `Provider Type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Rural Status Code",
+      "type": "string",
+      "description": "Source attribute `Rural Status Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State Abbreviation",
+      "type": "string",
+      "description": "Source attribute `State Abbreviation` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State and County Federal Information Processing Standard Code",
+      "type": "string",
+      "description": "Source attribute `State and County Federal Information Processing Standard Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State FIPS Code",
+      "type": "string",
+      "description": "Source attribute `State FIPS Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State Name",
+      "type": "string",
+      "description": "Source attribute `State Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "U.S. - Mexico Border 100 Kilometer Indicator",
+      "type": "string",
+      "description": "Source attribute `U.S. - Mexico Border 100 Kilometer Indicator` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "U.S. - Mexico Border County Indicator",
+      "type": "string",
+      "description": "Source attribute `U.S. - Mexico Border County Indicator` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Data Warehouse Record Create Date",
+      "type": "string",
+      "description": "Source attribute `Data Warehouse Record Create Date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Data Warehouse Record Create Date Text",
+      "type": "string",
+      "description": "Source attribute `Data Warehouse Record Create Date Text` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "hpsa_discipline",
+      "type": "string",
+      "description": "Source attribute `hpsa_discipline` (VARCHAR; publisher has not released a separate field definition)."
+    }
+  ],
+  "table:row_count": 298,
+  "assets": {
+    "data": {
+      "href": "./hrsa-cameron-hpsa.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "HRSA Health Professional Shortage Areas — Primary, Mental & Dental (Cameron County) (Parquet)",
+      "description": "Primary ZSTD-compressed Parquet table for HRSA Health Professional Shortage Areas — Primary, Mental & Dental (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 43885,
+      "file:checksum": "1220297980f553bfd4ca9ce7506d26a72e76557d4226eea40943bab771c980634b1a"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "HRSA Health Professional Shortage Areas — Primary, Mental & Dental (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "HRSA Health Professional Shortage Areas — Primary, Mental & Dental (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.hrsa.gov/data/download",
+      "type": "text/html",
+      "title": "Upstream Health Resources & Services Administration (HRSA) source page"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/hrsa-cameron-hpsa/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

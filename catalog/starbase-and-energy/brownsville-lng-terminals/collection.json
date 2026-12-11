@@ -1,0 +1,249 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "brownsville-lng-terminals",
+  "title": "Port of Brownsville LNG Export Terminals (FERC / EIA)",
+  "description": "All three FERC-approved Brownsville Ship Channel liquefied natural gas (LNG) export terminal sites in Cameron County: Rio Grande LNG (NextDecade, 3.6 Bcf/d, $15B active Phase 1 construction), Texas LNG Brownsville (0.55 Bcf/d), and Annova LNG Brownsville (0.9 Bcf/d, paused/cancelled). Mirrored from [FERC / EIA (North American LNG Terminals)](https://services.arcgis.com/jDGuO8tYggdCCnUJ/arcgis/rest/services/Existing_and_Proposed_North_American_LNG_Import_and_Export_Terminals/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/brownsville-lng-terminals/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Annova LNG",
+    "Cameron County",
+    "LNG",
+    "Port of Brownsville",
+    "Rio Grande LNG",
+    "Rio Grande Valley",
+    "Texas",
+    "Texas LNG",
+    "energy",
+    "starbase-and-energy"
+  ],
+  "providers": [
+    {
+      "name": "FERC / EIA (North American LNG Terminals)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/jDGuO8tYggdCCnUJ/arcgis/rest/services/Existing_and_Proposed_North_American_LNG_Import_and_Export_Terminals/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.373875,
+          25.963034,
+          -97.233439,
+          26.043853
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "integer",
+      "description": "Source attribute `FID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Type",
+      "type": "string",
+      "description": "Source attribute `Type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Country",
+      "type": "string",
+      "description": "Source attribute `Country` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Location",
+      "type": "string",
+      "description": "Source attribute `Location` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State",
+      "type": "string",
+      "description": "Source attribute `State` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Capacity_B",
+      "type": "double",
+      "description": "Export capacity in **billion cubic feet per day (Bcf/d)**."
+    },
+    {
+      "name": "Operator",
+      "type": "string",
+      "description": "LNG project developer / operator company."
+    },
+    {
+      "name": "Status",
+      "type": "string",
+      "description": "Source attribute `Status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Cost_Billi",
+      "type": "integer",
+      "description": "Estimated project capital cost in **USD billions**."
+    },
+    {
+      "name": "Dollars_To",
+      "type": "double",
+      "description": "Source attribute `Dollars_To` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Latitude",
+      "type": "double",
+      "description": "Source attribute `Latitude` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Longitude",
+      "type": "double",
+      "description": "Source attribute `Longitude` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 3,
+  "assets": {
+    "data": {
+      "href": "./brownsville-lng-terminals.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Port of Brownsville LNG Export Terminals (FERC / EIA) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Port of Brownsville LNG Export Terminals (FERC / EIA).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 6699,
+      "file:checksum": "1220f01864ae2dd89837cb9420a5a3c10a5041d6c0261427554e4e0b2a4cc3417dfd"
+    },
+    "visual": {
+      "href": "./brownsville-lng-terminals.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Port of Brownsville LNG Export Terminals (FERC / EIA) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Port of Brownsville LNG Export Terminals (FERC / EIA).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 4620,
+      "file:checksum": "12207381566a32741d1eb70c8f371fa02d1ec064c5f519df17fa987481350fdf59d5"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Port of Brownsville LNG Export Terminals (FERC / EIA).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 780,
+      "file:checksum": "1220c5e5ef02b810b743ca9ea2ad1bead0e194f0436dc816d8c694bc41fb9f26989c"
+    },
+    "thumbnail": {
+      "href": "./brownsville-lng-terminals.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Port of Brownsville LNG Export Terminals (FERC / EIA) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Port of Brownsville LNG Export Terminals (FERC / EIA).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 28479,
+      "file:checksum": "122018e1eb6eb203bc1f3d53a685ff39ae9a5efddef09ce78de9eb9bd51611af98e4"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Port of Brownsville LNG Export Terminals (FERC / EIA) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Port of Brownsville LNG Export Terminals (FERC / EIA) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/jDGuO8tYggdCCnUJ/arcgis/rest/services/Existing_and_Proposed_North_American_LNG_Import_and_Export_Terminals/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream FERC / EIA (North American LNG Terminals) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./brownsville-lng-terminals.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Port of Brownsville LNG Export Terminals (FERC / EIA) PMTiles",
+      "pmtiles:layers": [
+        "brownsville-lng-terminals"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/brownsville-lng-terminals/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 3,
+  "proj:code": "EPSG:4326"
+}

@@ -1,0 +1,303 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "bts-intermodal-liquid-bulk",
+  "title": "BTS NTAD Intermodal Freight Facilities — Liquid Bulk Terminals (Port of Brownsville)",
+  "description": "USDOT BTS intermodal liquid bulk marine/rail/truck freight terminal facilities in the Port of Brownsville and Port of Harlingen energy logistics corridor. Mirrored from [USDOT Bureau of Transportation Statistics (NTAD)](https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Intermodal_Freight_Facilities_Liquid_Bulk/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/bts-intermodal-liquid-bulk/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "BTS",
+    "Cameron County",
+    "Port of Brownsville",
+    "Rio Grande Valley",
+    "Texas",
+    "freight",
+    "intermodal",
+    "liquid bulk",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "USDOT Bureau of Transportation Statistics (NTAD)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Intermodal_Freight_Facilities_Liquid_Bulk/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.601684,
+          25.952501,
+          -97.2132,
+          26.201207
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:17Z",
+  "table:columns": [
+    {
+      "name": "UID",
+      "type": "string",
+      "description": "Source attribute `UID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAV_UNIT_I",
+      "type": "string",
+      "description": "Source attribute `NAV_UNIT_I` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Source_URL",
+      "type": "string",
+      "description": "Source attribute `Source_URL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Operator_Name",
+      "type": "string",
+      "description": "Source attribute `Operator_Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Additional_Operator_ID_Info",
+      "type": "string",
+      "description": "Source attribute `Additional_Operator_ID_Info` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Facility_Parent",
+      "type": "string",
+      "description": "Source attribute `Facility_Parent` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Physical_Facility_Address",
+      "type": "string",
+      "description": "Source attribute `Physical_Facility_Address` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State",
+      "type": "string",
+      "description": "Source attribute `State` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Transport_Modes",
+      "type": "string",
+      "description": "Source attribute `Transport_Modes` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Rail",
+      "type": "string",
+      "description": "Source attribute `Rail` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Truck",
+      "type": "string",
+      "description": "Source attribute `Truck` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Barge",
+      "type": "string",
+      "description": "Source attribute `Barge` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Rail_Cars_Capacity",
+      "type": "string",
+      "description": "Source attribute `Rail_Cars_Capacity` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Truck_Capacity",
+      "type": "double",
+      "description": "Source attribute `Truck_Capacity` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Ships_Capacity",
+      "type": "double",
+      "description": "Source attribute `Ships_Capacity` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Piers_Capacity",
+      "type": "double",
+      "description": "Source attribute `Piers_Capacity` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Capacity_Gallons",
+      "type": "string",
+      "description": "Source attribute `Capacity_Gallons` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Capacity_Barrels",
+      "type": "double",
+      "description": "Source attribute `Capacity_Barrels` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Biofuel",
+      "type": "string",
+      "description": "Source attribute `Biofuel` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Petroleum_Products",
+      "type": "string",
+      "description": "Source attribute `Petroleum_Products` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Other",
+      "type": "string",
+      "description": "Source attribute `Other` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Liquid_Type_Detail",
+      "type": "string",
+      "description": "Source attribute `Liquid_Type_Detail` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SCTG_CODE",
+      "type": "string",
+      "description": "Source attribute `SCTG_CODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 9,
+  "assets": {
+    "data": {
+      "href": "./bts-intermodal-liquid-bulk.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "BTS NTAD Intermodal Freight Facilities — Liquid Bulk Terminals (Port of Brownsville) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for BTS NTAD Intermodal Freight Facilities — Liquid Bulk Terminals (Port of Brownsville).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 13512,
+      "file:checksum": "1220d3674bd39f7b711b12829cc53fc205296c16ba93efdb0d26164afb26eff41ba9"
+    },
+    "visual": {
+      "href": "./bts-intermodal-liquid-bulk.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "BTS NTAD Intermodal Freight Facilities — Liquid Bulk Terminals (Port of Brownsville) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of BTS NTAD Intermodal Freight Facilities — Liquid Bulk Terminals (Port of Brownsville).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 28009,
+      "file:checksum": "12204f856519877d442f1bff9e100d426d7f5e85a2fc25992df28da2c59c9ca0a965"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for BTS NTAD Intermodal Freight Facilities — Liquid Bulk Terminals (Port of Brownsville).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 795,
+      "file:checksum": "1220068be0dab820816297c68b278619a8cfd499dbbd602ea82191ae9e13c4a85cb7"
+    },
+    "thumbnail": {
+      "href": "./bts-intermodal-liquid-bulk.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "BTS NTAD Intermodal Freight Facilities — Liquid Bulk Terminals (Port of Brownsville) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for BTS NTAD Intermodal Freight Facilities — Liquid Bulk Terminals (Port of Brownsville).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 28393,
+      "file:checksum": "1220c3673d1874ce41baca26c1bcbd4b58bfe07d843b3e1cc1c54d744a22078f4d36"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "BTS NTAD Intermodal Freight Facilities — Liquid Bulk Terminals (Port of Brownsville) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "BTS NTAD Intermodal Freight Facilities — Liquid Bulk Terminals (Port of Brownsville) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Intermodal_Freight_Facilities_Liquid_Bulk/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream USDOT Bureau of Transportation Statistics (NTAD) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./bts-intermodal-liquid-bulk.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "BTS NTAD Intermodal Freight Facilities — Liquid Bulk Terminals (Port of Brownsville) PMTiles",
+      "pmtiles:layers": [
+        "bts-intermodal-liquid-bulk"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/bts-intermodal-liquid-bulk/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 9,
+  "proj:code": "EPSG:4326"
+}

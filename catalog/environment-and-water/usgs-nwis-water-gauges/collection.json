@@ -1,0 +1,259 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "usgs-nwis-water-gauges",
+  "title": "USGS NWIS Stream, Resaca & Groundwater Monitoring Stations (Cameron County)",
+  "description": "USGS National Water Information System (NWIS) surface-water, coastal, and groundwater monitoring stations in Cameron County (FIPS 48061), flagged with active real-time telemetry status and measured parameters. Mirrored from [U.S. Geological Survey (USGS)](https://waterdata.usgs.gov/tx/nwis/rt) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/usgs-nwis-water-gauges/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Arroyo Colorado",
+    "Cameron County",
+    "NWIS",
+    "Rio Grande",
+    "Rio Grande Valley",
+    "Texas",
+    "USGS",
+    "environment-and-water",
+    "stream gauges",
+    "water monitoring"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Geological Survey (USGS)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://waterdata.usgs.gov/tx/nwis/rt"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.842094,
+          25.876748,
+          -97.136359,
+          26.406737
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:35Z",
+  "table:row_count": 135,
+  "table:columns": [
+    {
+      "name": "agency_cd",
+      "type": "string",
+      "description": "Source attribute `agency_cd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "site_no",
+      "type": "string",
+      "description": "Source attribute `site_no` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "station_nm",
+      "type": "string",
+      "description": "Source attribute `station_nm` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "site_tp_cd",
+      "type": "string",
+      "description": "Source attribute `site_tp_cd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "dec_lat_va",
+      "type": "string",
+      "description": "Source attribute `dec_lat_va` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "dec_long_va",
+      "type": "string",
+      "description": "Source attribute `dec_long_va` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "coord_acy_cd",
+      "type": "string",
+      "description": "Source attribute `coord_acy_cd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "dec_coord_datum_cd",
+      "type": "string",
+      "description": "Source attribute `dec_coord_datum_cd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "alt_va",
+      "type": "double",
+      "description": "Source attribute `alt_va` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "alt_acy_va",
+      "type": "string",
+      "description": "Source attribute `alt_acy_va` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "alt_datum_cd",
+      "type": "string",
+      "description": "Source attribute `alt_datum_cd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "huc_cd",
+      "type": "string",
+      "description": "Source attribute `huc_cd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "is_active_realtime",
+      "type": "boolean",
+      "description": "Source attribute `is_active_realtime` (BOOLEAN; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "active_parameters",
+      "type": "string",
+      "description": "Source attribute `active_parameters` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./usgs-nwis-water-gauges.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USGS NWIS Stream, Resaca & Groundwater Monitoring Stations (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for USGS NWIS Stream, Resaca & Groundwater Monitoring Stations (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 16257,
+      "file:checksum": "1220da60948cec2690ae6579f352890de1479da18917676558ed0ad707a12e1edcb7"
+    },
+    "visual": {
+      "href": "./usgs-nwis-water-gauges.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USGS NWIS Stream, Resaca & Groundwater Monitoring Stations (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USGS NWIS Stream, Resaca & Groundwater Monitoring Stations (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 10646,
+      "file:checksum": "122087b6eb11885befd9e0dc55bff3be29da8371d7540465c53a16ae9ce75567ab3f"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USGS NWIS Stream, Resaca & Groundwater Monitoring Stations (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 793,
+      "file:checksum": "122091325db0673e06e5680654cf10c8f9bc25dee051bb0b02e3184128859a5cf598"
+    },
+    "thumbnail": {
+      "href": "./usgs-nwis-water-gauges.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USGS NWIS Stream, Resaca & Groundwater Monitoring Stations (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USGS NWIS Stream, Resaca & Groundwater Monitoring Stations (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 34195,
+      "file:checksum": "1220ec86c399e7d9715dae5152c4faeb22e7be7d530e70d4fc1d8df641205c450f7f"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USGS NWIS Stream, Resaca & Groundwater Monitoring Stations (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USGS NWIS Stream, Resaca & Groundwater Monitoring Stations (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://waterdata.usgs.gov/tx/nwis/rt",
+      "type": "text/html",
+      "title": "Upstream U.S. Geological Survey (USGS) source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./usgs-nwis-water-gauges.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USGS NWIS Stream, Resaca & Groundwater Monitoring Stations (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "usgs-nwis-water-gauges"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/usgs-nwis-water-gauges/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 135
+}

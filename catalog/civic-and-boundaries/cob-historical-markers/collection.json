@@ -1,0 +1,226 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-historical-markers",
+  "title": "City of Brownsville Historical Markers",
+  "description": "77 historical marker point locations across Brownsville (updated Sept 2025). Mirrored from [City of Brownsville GIS](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Brownsville_Historical_Markers/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/cob-historical-markers/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "Point",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Brownsville_Historical_Markers/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.597984,
+          25.852356,
+          -97.417419,
+          26.102836
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 77,
+  "table:row_count": 77,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double",
+      "description": "Source attribute `LATITUDE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double",
+      "description": "Source attribute `LONGITUDE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ATLAS_NUM",
+      "type": "integer",
+      "description": "Source attribute `ATLAS_NUM` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PROJ_X",
+      "type": "double",
+      "description": "Source attribute `PROJ_X` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PROJ_Y",
+      "type": "double",
+      "description": "Source attribute `PROJ_Y` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MarkerNum",
+      "type": "double",
+      "description": "Source attribute `MarkerNum` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-historical-markers.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Brownsville Historical Markers (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Brownsville Historical Markers.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 10155,
+      "file:checksum": "12207f96fc28709043ffcce46e50c0fa0cebc8eab3bb3716b105823ce70c2cc883da"
+    },
+    "visual": {
+      "href": "./cob-historical-markers.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Historical Markers Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Brownsville Historical Markers.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 13347,
+      "file:checksum": "1220d32b19d33e10c439cd605a44b5f394d89507174874faf0081472b67d2d08666f"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Brownsville Historical Markers.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 756,
+      "file:checksum": "1220ce0954bea8e5da3332b6e7ddff53e026af9e7b964a4980f0fd06a350aca8aaef"
+    },
+    "thumbnail": {
+      "href": "./cob-historical-markers.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Brownsville Historical Markers Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Brownsville Historical Markers.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 31485,
+      "file:checksum": "122086368d5010738960f073deb7127b72784f54415bdfe54cdccdf30291f6237278"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Historical Markers README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Historical Markers agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Brownsville_Historical_Markers/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-historical-markers.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Historical Markers PMTiles",
+      "pmtiles:layers": [
+        "cob-historical-markers"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/cob-historical-markers/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

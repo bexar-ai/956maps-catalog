@@ -1,0 +1,273 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "census-tiger-cameron-zctas",
+  "title": "US Census TIGERweb 2020 ZIP Code Tabulation Areas (ZCTAs — Cameron County)",
+  "description": "Official US Census Bureau 2020 ZIP Code Tabulation Area (ZCTA5) polygons covering Cameron County, Texas (78520–78597). Direct join backbone for HUD Small Area Fair Market Rents (SAFMR) and ZIP-level economic statistics. Mirrored from [US Census Bureau](https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_restmapservice.html) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/census-tiger-cameron-zctas/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "boundaries",
+    "census",
+    "civic-and-boundaries",
+    "tigerweb",
+    "zcta",
+    "zip-codes"
+  ],
+  "providers": [
+    {
+      "name": "US Census Bureau",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_restmapservice.html"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.935395,
+          25.837048,
+          -97.14288,
+          26.440063
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:45Z",
+  "table:columns": [
+    {
+      "name": "OID",
+      "type": "string",
+      "description": "Source attribute `OID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ZCTA5",
+      "type": "string",
+      "description": "Source attribute `ZCTA5` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GEOID",
+      "type": "string",
+      "description": "Source attribute `GEOID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BASENAME",
+      "type": "string",
+      "description": "Source attribute `BASENAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LSADC",
+      "type": "string",
+      "description": "Source attribute `LSADC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ZCTA5CC",
+      "type": "string",
+      "description": "Source attribute `ZCTA5CC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MTFCC",
+      "type": "string",
+      "description": "Source attribute `MTFCC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FUNCSTAT",
+      "type": "string",
+      "description": "Source attribute `FUNCSTAT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AREALAND",
+      "type": "integer",
+      "description": "Source attribute `AREALAND` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AREAWATER",
+      "type": "integer",
+      "description": "Source attribute `AREAWATER` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CENTLAT",
+      "type": "string",
+      "description": "Source attribute `CENTLAT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CENTLON",
+      "type": "string",
+      "description": "Source attribute `CENTLON` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "INTPTLAT",
+      "type": "string",
+      "description": "Source attribute `INTPTLAT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "INTPTLON",
+      "type": "string",
+      "description": "Source attribute `INTPTLON` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HU100",
+      "type": "integer",
+      "description": "Source attribute `HU100` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "POP100",
+      "type": "integer",
+      "description": "Source attribute `POP100` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 17,
+  "assets": {
+    "data": {
+      "href": "./census-tiger-cameron-zctas.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "US Census TIGERweb 2020 ZIP Code Tabulation Areas (ZCTAs — Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for US Census TIGERweb 2020 ZIP Code Tabulation Areas (ZCTAs — Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 161370,
+      "file:checksum": "12206a82337beee727d165a81fe09ccd906ffdb592f8895145220c6b3968fbe0f6fd"
+    },
+    "visual": {
+      "href": "./census-tiger-cameron-zctas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "US Census TIGERweb 2020 ZIP Code Tabulation Areas (ZCTAs — Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of US Census TIGERweb 2020 ZIP Code Tabulation Areas (ZCTAs — Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 461868,
+      "file:checksum": "122042e32d50b6951c6fe39504a1e7a463d6404d6a7a7729c23a701230da0e5673ca"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for US Census TIGERweb 2020 ZIP Code Tabulation Areas (ZCTAs — Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 785,
+      "file:checksum": "1220e91fc6834e9173ce3d37513cc7906f149720b00fc21f71edc746d87034844de7"
+    },
+    "thumbnail": {
+      "href": "./census-tiger-cameron-zctas.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "US Census TIGERweb 2020 ZIP Code Tabulation Areas (ZCTAs — Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for US Census TIGERweb 2020 ZIP Code Tabulation Areas (ZCTAs — Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 45142,
+      "file:checksum": "1220fb1429f87be0cf6f6ec9addca2bf8a4b15028bdd2b1c871558b462a91d86db46"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "US Census TIGERweb 2020 ZIP Code Tabulation Areas (ZCTAs — Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "US Census TIGERweb 2020 ZIP Code Tabulation Areas (ZCTAs — Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_restmapservice.html",
+      "type": "text/html",
+      "title": "Upstream US Census Bureau source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./census-tiger-cameron-zctas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "US Census TIGERweb 2020 ZIP Code Tabulation Areas (ZCTAs — Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "census-tiger-cameron-zctas"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/census-tiger-cameron-zctas/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 17,
+  "proj:code": "EPSG:4326"
+}

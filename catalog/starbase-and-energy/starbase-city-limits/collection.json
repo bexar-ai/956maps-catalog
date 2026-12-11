@@ -1,0 +1,204 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "starbase-city-limits",
+  "title": "City of Starbase, TX Municipal Boundary (Incorporated May 2025)",
+  "description": "Proposed City of Starbase municipal boundary polygon imported from Cameron County's AutoCAD survey (`SUR 24.021 TO 9 Proposed City Limits of Starbase.dwg`, 3.74 km²). For official federal/Census statistical joins, compare with `census-starbase-boundary-2026` (4.09 km²). Mirrored from [Cameron County Department of Transportation / GIS](https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/Space_X_City_Limits/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/starbase-city-limits/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "starbase-and-energy"
+  ],
+  "providers": [
+    {
+      "name": "Cameron County Department of Transportation / GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/Space_X_City_Limits/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.263474,
+          25.956476,
+          -97.148832,
+          25.999274
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2024-12-12T04:35:39Z",
+          "2024-12-12T04:35:39Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:17Z",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DocName",
+      "type": "string",
+      "description": "Upstream AutoCAD survey drawing name (`SUR 24.021 TO 9 Proposed City Limits of Starbase.dwg`)."
+    },
+    {
+      "name": "DocUpdate",
+      "type": "datetime",
+      "description": "Upstream CAD drawing update timestamp (UTC)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 1,
+  "geoparquet:feature_count": 1,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./starbase-city-limits.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Starbase, TX Municipal Boundary (Incorporated May 2025) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for City of Starbase, TX Municipal Boundary (Incorporated May 2025).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 9710,
+      "file:checksum": "12206e893278eefaf9edd41034e7d4ab938434979bcc292a367acc40a6121389687b"
+    },
+    "visual": {
+      "href": "./starbase-city-limits.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Starbase, TX Municipal Boundary (Incorporated May 2025) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Starbase, TX Municipal Boundary (Incorporated May 2025).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 10205,
+      "file:checksum": "1220a5239e3c44b7fc873b40d7cd38a1a2c78018a39817c8679edd148c4319ead6ef"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Starbase, TX Municipal Boundary (Incorporated May 2025).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 742,
+      "file:checksum": "122037d6f88a49aadec1215e84091143f5aab3eb9d1a8c16022da2b23fca468f8754"
+    },
+    "thumbnail": {
+      "href": "./starbase-city-limits.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Starbase, TX Municipal Boundary (Incorporated May 2025) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Starbase, TX Municipal Boundary (Incorporated May 2025).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 33816,
+      "file:checksum": "1220ecc701ea192c72ac5d38034a09a073461ae4ccc37f56270a6d9a78569cda9959"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Starbase, TX Municipal Boundary (Incorporated May 2025) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Starbase, TX Municipal Boundary (Incorporated May 2025) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/Space_X_City_Limits/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Cameron County Department of Transportation / GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Cameron County Department of Transportation / GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./starbase-city-limits.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Starbase, TX Municipal Boundary (Incorporated May 2025) PMTiles",
+      "pmtiles:layers": [
+        "starbase-city-limits"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/starbase-city-limits/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

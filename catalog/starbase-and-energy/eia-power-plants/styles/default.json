@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "EIA Utility-Scale Power Plants — Wind, Solar, Gas & Battery Storage (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../eia-power-plants.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "eia-power-plants-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "eia-power-plants",
+      "paint": {
+        "circle-color": "#B7791F",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

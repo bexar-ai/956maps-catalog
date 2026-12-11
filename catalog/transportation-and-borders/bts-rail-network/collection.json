@@ -1,0 +1,300 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "bts-rail-network",
+  "title": "BTS NTAD North American Rail Network (Union Pacific, CPKC & Port of Brownsville BRG)",
+  "description": "Federal Railroad Administration (FRA) / USDOT BTS North American Rail Network lines across Cameron County, including Union Pacific mainlines, the CPKC international rail bridge to Matamoros, and OmniTRAX Brownsville & Rio Grande International Railway (BRG) industrial trackage inside the Port of Brownsville. Mirrored from [USDOT Bureau of Transportation Statistics (BTS) / FRA](https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_North_American_Rail_Network_Lines/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/bts-rail-network/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "BTS",
+    "CPKC",
+    "Cameron County",
+    "FRA",
+    "Port of Brownsville",
+    "Rio Grande Valley",
+    "Texas",
+    "Union Pacific",
+    "freight",
+    "rail",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "USDOT Bureau of Transportation Statistics (BTS) / FRA",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_North_American_Rail_Network_Lines/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.987685,
+          25.858785,
+          -97.342395,
+          26.491437
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:17Z",
+  "table:columns": [
+    {
+      "name": "FRAARCID",
+      "type": "integer",
+      "description": "Source attribute `FRAARCID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FRFRANODE",
+      "type": "integer",
+      "description": "Source attribute `FRFRANODE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TOFRANODE",
+      "type": "integer",
+      "description": "Source attribute `TOFRANODE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STFIPS",
+      "type": "string",
+      "description": "Source attribute `STFIPS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNTYFIPS",
+      "type": "string",
+      "description": "Source attribute `CNTYFIPS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STCNTYFIPS",
+      "type": "string",
+      "description": "Source attribute `STCNTYFIPS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATEAB",
+      "type": "string",
+      "description": "Source attribute `STATEAB` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTRY",
+      "type": "string",
+      "description": "Source attribute `COUNTRY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FRADISTRCT",
+      "type": "integer",
+      "description": "Source attribute `FRADISTRCT` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RROWNER1",
+      "type": "string",
+      "description": "Source attribute `RROWNER1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRKRGHTS1",
+      "type": "string",
+      "description": "Source attribute `TRKRGHTS1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRKRGHTS2",
+      "type": "string",
+      "description": "Source attribute `TRKRGHTS2` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRKRGHTS3",
+      "type": "string",
+      "description": "Source attribute `TRKRGHTS3` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DIVISION",
+      "type": "string",
+      "description": "Source attribute `DIVISION` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUBDIV",
+      "type": "string",
+      "description": "Source attribute `SUBDIV` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BRANCH",
+      "type": "string",
+      "description": "Source attribute `BRANCH` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "YARDNAME",
+      "type": "string",
+      "description": "Source attribute `YARDNAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRACKS",
+      "type": "integer",
+      "description": "Source attribute `TRACKS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NET",
+      "type": "string",
+      "description": "Source attribute `NET` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MILES",
+      "type": "double",
+      "description": "Source attribute `MILES` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "KM",
+      "type": "double",
+      "description": "Source attribute `KM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TIMEZONE",
+      "type": "string",
+      "description": "Source attribute `TIMEZONE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 322,
+  "assets": {
+    "data": {
+      "href": "./bts-rail-network.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "BTS NTAD North American Rail Network (Union Pacific, CPKC & Port of Brownsville BRG) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for BTS NTAD North American Rail Network (Union Pacific, CPKC & Port of Brownsville BRG).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 53683,
+      "file:checksum": "12202dd156e9fb6c806e1c96c56544c1cf050bbf8da52c8f843306c2ee62041019d4"
+    },
+    "visual": {
+      "href": "./bts-rail-network.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "BTS NTAD North American Rail Network (Union Pacific, CPKC & Port of Brownsville BRG) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of BTS NTAD North American Rail Network (Union Pacific, CPKC & Port of Brownsville BRG).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 296055,
+      "file:checksum": "12200b21446f3cb44fce7e075c07f16eeed97f1f21410feb38e48ee739728539f842"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for BTS NTAD North American Rail Network (Union Pacific, CPKC & Port of Brownsville BRG).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 695,
+      "file:checksum": "12209ed23c1e0c2cdcd04102a6d3fedcef4603d5b0782aeb9bd708fec921bb2e76d6"
+    },
+    "thumbnail": {
+      "href": "./bts-rail-network.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "BTS NTAD North American Rail Network (Union Pacific, CPKC & Port of Brownsville BRG) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for BTS NTAD North American Rail Network (Union Pacific, CPKC & Port of Brownsville BRG).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 38267,
+      "file:checksum": "122063dd200885a2da15b8996bb2eea35d4f94d51e84bd2c815832fe6b163714def6"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "BTS NTAD North American Rail Network (Union Pacific, CPKC & Port of Brownsville BRG) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "BTS NTAD North American Rail Network (Union Pacific, CPKC & Port of Brownsville BRG) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_North_American_Rail_Network_Lines/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream USDOT Bureau of Transportation Statistics (BTS) / FRA source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./bts-rail-network.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "BTS NTAD North American Rail Network (Union Pacific, CPKC & Port of Brownsville BRG) PMTiles",
+      "pmtiles:layers": [
+        "bts-rail-network"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/bts-rail-network/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 322,
+  "proj:code": "EPSG:4326"
+}

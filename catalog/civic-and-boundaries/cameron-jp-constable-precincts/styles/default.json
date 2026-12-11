@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "Cameron County Justice of the Peace & Constable Precincts — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-jp-constable-precincts.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-jp-constable-precincts-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cameron-jp-constable-precincts",
+      "paint": {
+        "fill-color": "#2A7B82",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cameron-jp-constable-precincts-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cameron-jp-constable-precincts",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

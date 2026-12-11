@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "Texas OAG / TWDB Colonias Boundaries & Infrastructure Classification (2020, Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../tx-oag-colonias-2020.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "tx-oag-colonias-2020-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "tx-oag-colonias-2020",
+      "paint": {
+        "fill-color": "#4C51BF",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "tx-oag-colonias-2020-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "tx-oag-colonias-2020",
+      "paint": {
+        "line-color": "#322659",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

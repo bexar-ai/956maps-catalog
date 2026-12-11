@@ -1,0 +1,236 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "harlingen-subdivisions",
+  "title": "City of Harlingen Subdivisions",
+  "description": "102 recent platted subdivisions with FY approval, plat year, lot counts, and residential/commercial type. Mirrored from [City of Harlingen Planning & Development / GIS](https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Subdivisions/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/parcels-and-property/harlingen-subdivisions/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Harlingen",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "parcels-and-property"
+  ],
+  "providers": [
+    {
+      "name": "City of Harlingen Planning & Development / GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Subdivisions/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.798066,
+          26.144626,
+          -97.629518,
+          26.260658
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:02Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 102,
+  "table:row_count": 102,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Name",
+      "type": "string",
+      "description": "Source attribute `Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FYApproval",
+      "type": "string",
+      "description": "P&Z Approval FY (source field `FYApproval`)."
+    },
+    {
+      "name": "YearPZApproved",
+      "type": "string",
+      "description": "P&Z Approval Year (source field `YearPZApproved`)."
+    },
+    {
+      "name": "Year_Platted",
+      "type": "double",
+      "description": "Year Platted (source field `Year_Platted`)."
+    },
+    {
+      "name": "Type",
+      "type": "string",
+      "description": "Source attribute `Type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Lots",
+      "type": "double",
+      "description": "Source attribute `Lots` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Note",
+      "type": "string",
+      "description": "Source attribute `Note` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Construction",
+      "type": "string",
+      "description": "Under Construction (2026) (source field `Construction`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./harlingen-subdivisions.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Harlingen Subdivisions (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Harlingen Subdivisions.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 20347,
+      "file:checksum": "12208ec01543347f1681b0e9938a9d7305d77401f3f90d2453901261ac59cdb172c7"
+    },
+    "visual": {
+      "href": "./harlingen-subdivisions.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Subdivisions Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Harlingen Subdivisions.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 33443,
+      "file:checksum": "1220c27d7f0c73eae715c4f9e7b3da25a31215b6207ae742061c016303e5d3eec648"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Harlingen Subdivisions.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 719,
+      "file:checksum": "12202e401a8e55ab1453bdfdc03d1fdc97f7c19376479f1b659fbc659877de705e76"
+    },
+    "thumbnail": {
+      "href": "./harlingen-subdivisions.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Harlingen Subdivisions Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Harlingen Subdivisions.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 31616,
+      "file:checksum": "12201b94cd4e9820e5052c94321ca334b821ae87280425ae842b831ca56d378c6541"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Subdivisions README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Subdivisions agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Subdivisions/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Harlingen Planning & Development / GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Harlingen Planning & Development / GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./harlingen-subdivisions.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Subdivisions PMTiles",
+      "pmtiles:layers": [
+        "harlingen-subdivisions"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/parcels-and-property/harlingen-subdivisions/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

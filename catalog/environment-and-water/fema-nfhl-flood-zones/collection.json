@@ -1,0 +1,254 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "fema-nfhl-flood-zones",
+  "title": "FEMA National Flood Hazard Layer (NFHL) Flood Zones (Cameron County)",
+  "description": "Official FEMA National Flood Hazard Layer (NFHL) flood hazard zone polygons for Cameron County (DFIRM 48061C), including coastal high-velocity wave action Zone VE along South Padre Island, Port Isabel, and Boca Chica / Starbase, 100-year Special Flood Hazard Areas (Zones A, AE, AH, AO), regulatory floodways, and Zone X sub-types. Mirrored from [Federal Emergency Management Agency (FEMA)](https://msc.fema.gov/portal/home) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/fema-nfhl-flood-zones/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "FEMA",
+    "NFHL",
+    "Rio Grande Valley",
+    "Texas",
+    "Zone VE",
+    "coastal flood",
+    "environment-and-water",
+    "flood hazard",
+    "floodplain"
+  ],
+  "providers": [
+    {
+      "name": "Federal Emergency Management Agency (FEMA)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://msc.fema.gov/portal/home"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.861928,
+          25.837224,
+          -97.125007,
+          26.411444
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:13Z",
+  "table:row_count": 1578,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "GFID",
+      "type": "string",
+      "description": "Source attribute `GFID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DFIRM_ID",
+      "type": "string",
+      "description": "FEMA Digital Flood Insurance Rate Map study identifier (`48061C` = Cameron County, TX)."
+    },
+    {
+      "name": "VERSION_ID",
+      "type": "string",
+      "description": "Source attribute `VERSION_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FLD_AR_ID",
+      "type": "string",
+      "description": "Source attribute `FLD_AR_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STUDY_TYP",
+      "type": "string",
+      "description": "Source attribute `STUDY_TYP` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FLD_ZONE",
+      "type": "string",
+      "description": "FEMA flood zone designation (`VE` = coastal high-velocity wave 1% annual chance, `AE`/`A`/`AH`/`AO` = 1% annual chance SFHA, `X` = moderate or minimal hazard — always check `ZONE_SUBTY`)."
+    },
+    {
+      "name": "ZONE_SUBTY",
+      "type": "string",
+      "description": "FEMA flood zone subtype distinguishing `0.2 PCT ANNUAL CHANCE FLOOD HAZARD` (500-year), `AREA OF MINIMAL FLOOD HAZARD`, `FLOODWAY`, `1 PCT FUTURE CONDITIONS`, and `AREA WITH REDUCED FLOOD RISK DUE TO LEVEE`."
+    },
+    {
+      "name": "SFHA_TF",
+      "type": "string",
+      "description": "Special Flood Hazard Area flag (`T` = mandatory federal flood insurance 1% annual chance zone, `F` = outside SFHA)."
+    },
+    {
+      "name": "STATIC_BFE",
+      "type": "double",
+      "description": "Static Base Flood Elevation in feet NAVD88 (FEMA -9999 sentinels converted to NULL)."
+    },
+    {
+      "name": "V_DATUM",
+      "type": "string",
+      "description": "Vertical datum for Base Flood Elevation (typically `NAVD88`)."
+    },
+    {
+      "name": "DEPTH",
+      "type": "double",
+      "description": "Flood depth in feet (FEMA -9999 sentinels converted to NULL)."
+    },
+    {
+      "name": "LEN_UNIT",
+      "type": "string",
+      "description": "Source attribute `LEN_UNIT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SOURCE_CIT",
+      "type": "string",
+      "description": "Source attribute `SOURCE_CIT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./fema-nfhl-flood-zones.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "FEMA National Flood Hazard Layer (NFHL) Flood Zones (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for FEMA National Flood Hazard Layer (NFHL) Flood Zones (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 1732297,
+      "file:checksum": "122025a5f3b6e8dc836904ba120b35c456273f82e19d94eb022033d0528658b2185f"
+    },
+    "visual": {
+      "href": "./fema-nfhl-flood-zones.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FEMA National Flood Hazard Layer (NFHL) Flood Zones (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of FEMA National Flood Hazard Layer (NFHL) Flood Zones (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 961192,
+      "file:checksum": "122044987179f617a0c587e736e1552cae68ade4daa3a0aa408c204f0330d6fbac76"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for FEMA National Flood Hazard Layer (NFHL) Flood Zones (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 752,
+      "file:checksum": "1220a85d7f5c5489499b48e5659245982f2b71b6d3b22c12374344b274c971477cdc"
+    },
+    "thumbnail": {
+      "href": "./fema-nfhl-flood-zones.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "FEMA National Flood Hazard Layer (NFHL) Flood Zones (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for FEMA National Flood Hazard Layer (NFHL) Flood Zones (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 88685,
+      "file:checksum": "1220e1768a66b68b602d34aeaaf945d0a1599dbdbdc83746706e8b5da4bf4886a220"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "FEMA National Flood Hazard Layer (NFHL) Flood Zones (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "FEMA National Flood Hazard Layer (NFHL) Flood Zones (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://msc.fema.gov/portal/home",
+      "type": "text/html",
+      "title": "Upstream Federal Emergency Management Agency (FEMA) source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./fema-nfhl-flood-zones.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FEMA National Flood Hazard Layer (NFHL) Flood Zones (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "fema-nfhl-flood-zones"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/fema-nfhl-flood-zones/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 1578
+}

@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "South Padre Island Tax Increment Reinvestment Zone (TIRZ) Parcels — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../spi-tirz.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "spi-tirz-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "spi-tirz",
+      "paint": {
+        "fill-color": "#553C9A",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "spi-tirz-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "spi-tirz",
+      "paint": {
+        "line-color": "#322659",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-ordinance-enforcement-zones",
+  "title": "City of Brownsville Code & Ordinance Enforcement Zones",
+  "description": "7 municipal ordinance/code enforcement administrative districts. Mirrored from [City of Brownsville GIS](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/OE_Boundaries/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/cob-ordinance-enforcement-zones/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/OE_Boundaries/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.646961,
+          25.839995,
+          -97.273595,
+          26.215871
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 7,
+  "table:row_count": 7,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "Id",
+      "type": "integer",
+      "description": "Source attribute `Id` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ZONE",
+      "type": "string",
+      "description": "Source attribute `ZONE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "EMPLOYEE_N",
+      "type": "string",
+      "description": "Source attribute `EMPLOYEE_N` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-ordinance-enforcement-zones.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Brownsville Code & Ordinance Enforcement Zones (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Brownsville Code & Ordinance Enforcement Zones.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 24365,
+      "file:checksum": "1220a0f5337c18822cc091020bbb4660acca40395aec27edcad0d4353a532d740194"
+    },
+    "visual": {
+      "href": "./cob-ordinance-enforcement-zones.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Code & Ordinance Enforcement Zones Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Brownsville Code & Ordinance Enforcement Zones.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 5087,
+      "file:checksum": "122095f6c7b30c6dea4b38155bed2a4f2bcc12e92cbbe0bc4035f7b8128f2d9a34cd"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Brownsville Code & Ordinance Enforcement Zones.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 788,
+      "file:checksum": "1220621d9f7b84b18c45f65fea3f9e39c25967d85594bfce0dc96b9f1e9b7cc6e334"
+    },
+    "thumbnail": {
+      "href": "./cob-ordinance-enforcement-zones.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Brownsville Code & Ordinance Enforcement Zones Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Brownsville Code & Ordinance Enforcement Zones.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 48962,
+      "file:checksum": "122013523e9a5ba50fc41840694656d0b8728c8341b846e430585680df322e7e0a65"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Code & Ordinance Enforcement Zones README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Code & Ordinance Enforcement Zones agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/OE_Boundaries/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-ordinance-enforcement-zones.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Code & Ordinance Enforcement Zones PMTiles",
+      "pmtiles:layers": [
+        "cob-ordinance-enforcement-zones"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/cob-ordinance-enforcement-zones/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

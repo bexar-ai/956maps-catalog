@@ -1,0 +1,249 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "twdb-water-wells",
+  "title": "TWDB Groundwater Database (GWDB) Water Wells (Cameron County)",
+  "description": "Texas Water Development Board (TWDB) Groundwater Database (GWDB) monitored water wells in Cameron County, with state well number, aquifer, well depth, water use, and surface elevation (personal owner PII stripped). Mirrored from [Texas Water Development Board (TWDB)](https://www.twdb.texas.gov/groundwater/data/gwdbrpt.asp) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/twdb-water-wells/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "GWDB",
+    "Gulf Coast Aquifer",
+    "Rio Grande Valley",
+    "TWDB",
+    "Texas",
+    "environment-and-water",
+    "groundwater",
+    "water wells"
+  ],
+  "providers": [
+    {
+      "name": "Texas Water Development Board (TWDB)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.twdb.texas.gov/groundwater/data/gwdbrpt.asp"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.861389,
+          25.903889,
+          -97.163612,
+          26.343056
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:29Z",
+  "table:row_count": 554,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "StateWellNumber",
+      "type": "string",
+      "description": "Source attribute `StateWellNumber` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PrimaryWaterUse",
+      "type": "string",
+      "description": "Source attribute `PrimaryWaterUse` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Elevation",
+      "type": "integer",
+      "description": "Source attribute `Elevation` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WaterLevelObservationType",
+      "type": "string",
+      "description": "Source attribute `WaterLevelObservationType` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WaterQualityAvailable",
+      "type": "string",
+      "description": "Source attribute `WaterQualityAvailable` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AquiferCodeName",
+      "type": "string",
+      "description": "Source attribute `AquiferCodeName` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CoordDDLat",
+      "type": "double",
+      "description": "Source attribute `CoordDDLat` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CoordDDLong",
+      "type": "double",
+      "description": "Source attribute `CoordDDLong` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CountyName",
+      "type": "string",
+      "description": "Source attribute `CountyName` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WellType",
+      "type": "string",
+      "description": "Source attribute `WellType` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WellDepth",
+      "type": "double",
+      "description": "Source attribute `WellDepth` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./twdb-water-wells.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TWDB Groundwater Database (GWDB) Water Wells (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for TWDB Groundwater Database (GWDB) Water Wells (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 29619,
+      "file:checksum": "12201fc94191027b48653fe3e0521e9126667b4a828cb8de78c586a7e3f36d75cc8d"
+    },
+    "visual": {
+      "href": "./twdb-water-wells.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TWDB Groundwater Database (GWDB) Water Wells (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TWDB Groundwater Database (GWDB) Water Wells (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 23485,
+      "file:checksum": "122035a8985e147196ea8424e42a4f6203da1c4a930058af3436d04f3c8971b732a0"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TWDB Groundwater Database (GWDB) Water Wells (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 761,
+      "file:checksum": "12205af60d05c19c417fe0a6e8de83a658a89568a60b1f271c395c115024e294a5e5"
+    },
+    "thumbnail": {
+      "href": "./twdb-water-wells.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TWDB Groundwater Database (GWDB) Water Wells (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TWDB Groundwater Database (GWDB) Water Wells (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 51526,
+      "file:checksum": "1220f63de7741fc3d48044ec4a1cc5692415da20a2b734f3b4857a6ea961cc0bff84"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TWDB Groundwater Database (GWDB) Water Wells (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TWDB Groundwater Database (GWDB) Water Wells (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.twdb.texas.gov/groundwater/data/gwdbrpt.asp",
+      "type": "text/html",
+      "title": "Upstream Texas Water Development Board (TWDB) source"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.twdb.texas.gov/groundwater/data/gwdbrpt.asp",
+      "type": "text/html",
+      "title": "Texas Water Development Board (TWDB) Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./twdb-water-wells.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TWDB Groundwater Database (GWDB) Water Wells (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "twdb-water-wells"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/twdb-water-wells/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 554
+}

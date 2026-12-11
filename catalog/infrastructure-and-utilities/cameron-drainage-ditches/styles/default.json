@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "Cameron County Drainage Ditches Network — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-drainage-ditches.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-drainage-ditches-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cameron-drainage-ditches",
+      "paint": {
+        "line-color": "#4D7C0F",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

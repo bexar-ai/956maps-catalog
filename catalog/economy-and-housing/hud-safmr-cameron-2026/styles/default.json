@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "HUD FY2026 Small Area Fair Market Rents (SAFMR) by ZIP — Brownsville-Harlingen MSA — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../hud-safmr-cameron-2026.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "hud-safmr-cameron-2026-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "hud-safmr-cameron-2026",
+      "paint": {
+        "fill-color": "#4C51BF",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "hud-safmr-cameron-2026-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "hud-safmr-cameron-2026",
+      "paint": {
+        "line-color": "#322659",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

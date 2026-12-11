@@ -1,0 +1,350 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "eia-power-plants",
+  "title": "EIA Utility-Scale Power Plants — Wind, Solar, Gas & Battery Storage (Cameron County)",
+  "description": "U.S. Energy Information Administration (EIA) utility-scale electric generating plants (>1 MW) in the Cameron County ERCOT corridor (>1,350 MW total), spanning major wind farms (Los Vientos 1A/1B, La Chalupa, Cameron Wind 1, Palmas Wind, San Roman), utility solar (Nebula Solar 135 MW, Vancourt Solar 45 MW), Silas Ray natural gas plant, and grid-scale BESS battery storage sites. Includes `in_cameron_county` flag distinguishing exact Cameron plants from border Willacy/Hidalgo wind farms. Mirrored from [U.S. Energy Information Administration (EIA) via HIFLD Geoplatform](https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Power_Plants_in_the_US/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/eia-power-plants/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "EIA",
+    "ERCOT",
+    "Rio Grande Valley",
+    "Texas",
+    "battery storage",
+    "energy",
+    "power plants",
+    "solar",
+    "starbase-and-energy",
+    "wind"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Energy Information Administration (EIA) via HIFLD Geoplatform",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Power_Plants_in_the_US/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.912557,
+          25.9131,
+          -97.377599,
+          26.475278
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "Plant_Code",
+      "type": "integer",
+      "description": "Energy Information Administration (EIA) Power Plant Identification Number (source field `Plant_Code`)."
+    },
+    {
+      "name": "Plant_Name",
+      "type": "string",
+      "description": "Electric Power Plant Name (source field `Plant_Name`)."
+    },
+    {
+      "name": "Utility_ID",
+      "type": "integer",
+      "description": "Energy Information Administration (EIA) Utility Identifier (source field `Utility_ID`)."
+    },
+    {
+      "name": "Utility_Na",
+      "type": "string",
+      "description": "Operating Utility Name (source field `Utility_Na`)."
+    },
+    {
+      "name": "sector_nam",
+      "type": "string",
+      "description": "Electric Power Sector (source field `sector_nam`)."
+    },
+    {
+      "name": "Street_Add",
+      "type": "string",
+      "description": "Plant Street Address (source field `Street_Add`)."
+    },
+    {
+      "name": "City",
+      "type": "string",
+      "description": "Plant City Location (source field `City`)."
+    },
+    {
+      "name": "County",
+      "type": "string",
+      "description": "Plant County Location (source field `County`)."
+    },
+    {
+      "name": "State",
+      "type": "string",
+      "description": "Plant State Location (source field `State`)."
+    },
+    {
+      "name": "Zip",
+      "type": "string",
+      "description": "Plant ZIP Code (source field `Zip`)."
+    },
+    {
+      "name": "PrimSource",
+      "type": "string",
+      "description": "Primary energy source (`wind`, `solar`, `natural gas`, `batteries`, `petroleum`)."
+    },
+    {
+      "name": "source_des",
+      "type": "string",
+      "description": "Energy Source Description (source field `source_des`)."
+    },
+    {
+      "name": "tech_desc",
+      "type": "string",
+      "description": "Generation Technology Description (source field `tech_desc`)."
+    },
+    {
+      "name": "Install_MW",
+      "type": "double",
+      "description": "Nameplate installed generating capacity in **megawatts (MW)**."
+    },
+    {
+      "name": "Total_MW",
+      "type": "double",
+      "description": "Net summer generating capacity in **megawatts (MW)**."
+    },
+    {
+      "name": "Bat_MW",
+      "type": "double",
+      "description": "Battery Storage Capacity (Megawatts) (source field `Bat_MW`)."
+    },
+    {
+      "name": "Bio_MW",
+      "type": "integer",
+      "description": "Biomass Generation Capacity (Megawatts) (source field `Bio_MW`)."
+    },
+    {
+      "name": "Coal_MW",
+      "type": "integer",
+      "description": "Coal-Fired Generation Capacity (Megawatts) (source field `Coal_MW`)."
+    },
+    {
+      "name": "Geo_MW",
+      "type": "integer",
+      "description": "Geothermal Generation Capacity (Megawatts) (source field `Geo_MW`)."
+    },
+    {
+      "name": "Hydro_MW",
+      "type": "integer",
+      "description": "Hydroelectric Generation Capacity (Megawatts) (source field `Hydro_MW`)."
+    },
+    {
+      "name": "HydroPS_MW",
+      "type": "integer",
+      "description": "Pumped Storage Hydroelectric Capacity (Megawatts) (source field `HydroPS_MW`)."
+    },
+    {
+      "name": "NG_MW",
+      "type": "double",
+      "description": "Natural Gas Generation Capacity (Megawatts) (source field `NG_MW`)."
+    },
+    {
+      "name": "Nuclear_MW",
+      "type": "integer",
+      "description": "Nuclear Generation Capacity (Megawatts) (source field `Nuclear_MW`)."
+    },
+    {
+      "name": "Crude_MW",
+      "type": "double",
+      "description": "Petroleum-Fired Generation Capacity (Megawatts) (source field `Crude_MW`)."
+    },
+    {
+      "name": "Solar_MW",
+      "type": "integer",
+      "description": "Solar Generation Capacity (Megawatts) (source field `Solar_MW`)."
+    },
+    {
+      "name": "Wind_MW",
+      "type": "double",
+      "description": "Wind Generation Capacity (Megawatts) (source field `Wind_MW`)."
+    },
+    {
+      "name": "Other_MW",
+      "type": "integer",
+      "description": "Other Generation Capacity (Megawatts) (source field `Other_MW`)."
+    },
+    {
+      "name": "Source",
+      "type": "string",
+      "description": "Energy Information Administration (EIA) Data Source Surveys (source field `Source`)."
+    },
+    {
+      "name": "Period",
+      "type": "string",
+      "description": "Data Reporting Period (source field `Period`)."
+    },
+    {
+      "name": "Longitude",
+      "type": "double",
+      "description": "Plant Longitude (source field `Longitude`)."
+    },
+    {
+      "name": "Latitude",
+      "type": "double",
+      "description": "Plant Latitude (source field `Latitude`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "in_cameron_county",
+      "type": "boolean",
+      "description": "Boolean flag: `true` if `County = 'Cameron'`, `false` for adjacent Willacy/Hidalgo border plants in the padded bbox."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 21,
+  "assets": {
+    "data": {
+      "href": "./eia-power-plants.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "EIA Utility-Scale Power Plants — Wind, Solar, Gas & Battery Storage (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for EIA Utility-Scale Power Plants — Wind, Solar, Gas & Battery Storage (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 15006,
+      "file:checksum": "12205cf78d7da763d631882220cb0777f999a68122c6295dd2eb5e3a13d89aa4faaa"
+    },
+    "visual": {
+      "href": "./eia-power-plants.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EIA Utility-Scale Power Plants — Wind, Solar, Gas & Battery Storage (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of EIA Utility-Scale Power Plants — Wind, Solar, Gas & Battery Storage (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 49888,
+      "file:checksum": "1220676d60ee5a068310b6176681166b32aefb71f2801712c7cc8d4cd4ac06d5f54e"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for EIA Utility-Scale Power Plants — Wind, Solar, Gas & Battery Storage (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 786,
+      "file:checksum": "12204cf25a2605ebb9a79b858041bc950f65a752e1869e90d82dae0c48e85adb2adf"
+    },
+    "thumbnail": {
+      "href": "./eia-power-plants.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "EIA Utility-Scale Power Plants — Wind, Solar, Gas & Battery Storage (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for EIA Utility-Scale Power Plants — Wind, Solar, Gas & Battery Storage (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 28918,
+      "file:checksum": "1220a867c0677d1dcff97e47f0c35ae5f80eafb9a796ed9ec91b118ae932e0e0f910"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "EIA Utility-Scale Power Plants — Wind, Solar, Gas & Battery Storage (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "EIA Utility-Scale Power Plants — Wind, Solar, Gas & Battery Storage (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Power_Plants_in_the_US/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream U.S. Energy Information Administration (EIA) via HIFLD Geoplatform source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./eia-power-plants.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EIA Utility-Scale Power Plants — Wind, Solar, Gas & Battery Storage (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "eia-power-plants"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/eia-power-plants/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 21,
+  "proj:code": "EPSG:4326"
+}

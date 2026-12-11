@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of Brownsville Planned Development (PD) Districts — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cob-zoning-pd.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cob-zoning-pd-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cob-zoning-pd",
+      "paint": {
+        "fill-color": "#A44A3F",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cob-zoning-pd-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cob-zoning-pd",
+      "paint": {
+        "line-color": "#7A2F17",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

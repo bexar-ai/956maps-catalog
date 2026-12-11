@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of Brownsville Municipal Facilities & Department Buildings — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cob-city-facilities.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cob-city-facilities-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cob-city-facilities",
+      "paint": {
+        "fill-color": "#3D8B8E",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cob-city-facilities-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cob-city-facilities",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

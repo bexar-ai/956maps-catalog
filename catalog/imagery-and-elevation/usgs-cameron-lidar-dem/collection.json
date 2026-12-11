@@ -1,0 +1,383 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/raster/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/render/v2.0.0/schema.json"
+  ],
+  "id": "usgs-cameron-lidar-dem",
+  "title": "USGS 3DEP Coastal LiDAR Bare-Earth DEM (Cameron County, 5m)",
+  "description": "Countywide 5-meter bare-earth Digital Elevation Model (DEM) covering Cameron County, Texas (FIPS 48061), mosaicked from USGS 3DEP 1-meter airborne LiDAR tiles (43 tiles from the 2022–2024 TX_LowerRioGrande_D22 project prioritized on top of 48 tiles from TX_South_B8_2018 for complete western edge coverage). Elevations are NAVD88 meters (Float32) in NAD83 / UTM Zone 14N (`EPSG:26914`) for coastal storm-surge, resaca drainage, levee, and 3D terrain modeling across Brownsville, Harlingen, South Padre Island, and Starbase / Boca Chica, paired with a Web Mercator (`EPSG:3857`) multidirectional hillshaded hypsometric visual COG for instant interactive browsing. Explore on the [956maps data browser](https://956maps.com/#/imagery-and-elevation/usgs-cameron-lidar-dem/collection.json) or read [AGENTS.md](AGENTS.md) for rasterio, rioxarray, and GDAL HTTP streaming recipes.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Brownsville",
+    "South Padre Island",
+    "Starbase",
+    "USGS 3DEP",
+    "LiDAR",
+    "DEM",
+    "elevation",
+    "coastal terrain",
+    "hillshade",
+    "COG",
+    "5m"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Geological Survey (USGS) 3D Elevation Program (3DEP)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.usgs.gov/3d-elevation-program"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.866794,
+          25.833378,
+          -97.082269,
+          26.419957
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2018-01-01T00:00:00Z",
+          "2024-09-24T23:59:59Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:12:07Z",
+  "proj:code": "EPSG:26914",
+  "proj:shape": [
+    12815,
+    15541
+  ],
+  "proj:transform": [
+    5.0,
+    0.0,
+    613565.0,
+    0.0,
+    -5.0,
+    2922695.0
+  ],
+  "renders": {
+    "hillshade": {
+      "title": "Shaded Relief (Coastal Hypsometric Hillshade)",
+      "assets": [
+        "visual"
+      ],
+      "bidx": [
+        1,
+        2,
+        3
+      ],
+      "rescale": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    },
+    "elevation": {
+      "title": "Bare-Earth Elevation (NAVD88 Meters)",
+      "assets": [
+        "data"
+      ],
+      "bidx": [
+        1
+      ],
+      "rescale": [
+        [
+          -0.59,
+          17.57
+        ]
+      ],
+      "nodata": -9999.0,
+      "colormap": [
+        [
+          0.0,
+          [
+            34,
+            94,
+            118
+          ]
+        ],
+        [
+          0.12,
+          [
+            58,
+            134,
+            132
+          ]
+        ],
+        [
+          0.28,
+          [
+            108,
+            166,
+            128
+          ]
+        ],
+        [
+          0.48,
+          [
+            176,
+            198,
+            138
+          ]
+        ],
+        [
+          0.68,
+          [
+            226,
+            214,
+            158
+          ]
+        ],
+        [
+          0.85,
+          [
+            208,
+            162,
+            114
+          ]
+        ],
+        [
+          0.95,
+          [
+            176,
+            118,
+            86
+          ]
+        ],
+        [
+          1.0,
+          [
+            238,
+            232,
+            224
+          ]
+        ]
+      ]
+    }
+  },
+  "assets": {
+    "data": {
+      "href": "./usgs-cameron-lidar-dem.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Cameron County 5m Bare-Earth LiDAR DEM (Float32 COG, NAVD88 Meters)",
+      "description": "Single-band Float32 Cloud-Optimized GeoTIFF (5m resolution, EPSG:26914 NAD83 / UTM Zone 14N, NAVD88 meters quantized to 1/128 m [7.8 mm], ZSTD level 15 with floating-point predictor 3, 512x512 tiles, AVERAGE internal overviews, nodata=-9999.0).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 161357289,
+      "file:checksum": "1220310148576d61b47a531e7d2a7869abade220782301bf45e1a3887fd765427841",
+      "proj:code": "EPSG:26914",
+      "proj:shape": [
+        12815,
+        15541
+      ],
+      "proj:transform": [
+        5.0,
+        0.0,
+        613565.0,
+        0.0,
+        -5.0,
+        2922695.0
+      ],
+      "nodata": -9999.0,
+      "data_type": "float32",
+      "bands": [
+        {
+          "name": "elevation",
+          "description": "Bare-earth ground elevation in meters above NAVD88.",
+          "data_type": "float32",
+          "nodata": -9999.0,
+          "unit": "metre",
+          "statistics": {
+            "minimum": -4.82,
+            "maximum": 36.93,
+            "mean": 6.189,
+            "stddev": 5.584,
+            "valid_percent": 62.2
+          },
+          "raster:sampling": "area",
+          "raster:spatial_resolution": 5
+        }
+      ]
+    },
+    "visual": {
+      "href": "./usgs-cameron-lidar-dem-hillshade.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "Cameron County Shaded Relief (Coastal Hypsometric Hillshade Visual COG)",
+      "description": "Pre-rendered 8-bit RGBA Web Mercator (EPSG:3857) multidirectional hillshade (8x vertical exaggeration for low-relief coastal delta topography) blended with coastal hypsometric elevation tint (WEBP Q88, 512x512 tiles, LANCZOS overviews).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 12090956,
+      "file:checksum": "1220b38d6538c8b956394564333b9e30676c00aeb6d46458fad07f995cf904e67646",
+      "proj:code": "EPSG:3857",
+      "proj:shape": [
+        13081,
+        15709
+      ],
+      "proj:transform": [
+        5.56,
+        0.0,
+        -10894486.399999999,
+        0.0,
+        -5.56,
+        3051189.0
+      ],
+      "data_type": "uint8",
+      "bands": [
+        {
+          "name": "red",
+          "data_type": "uint8",
+          "statistics": {
+            "minimum": 18.0,
+            "maximum": 255.0,
+            "mean": 114.923,
+            "stddev": 65.499,
+            "valid_percent": 100.0
+          }
+        },
+        {
+          "name": "green",
+          "data_type": "uint8",
+          "statistics": {
+            "minimum": 52.0,
+            "maximum": 255.0,
+            "mean": 143.741,
+            "stddev": 38.327,
+            "valid_percent": 100.0
+          }
+        },
+        {
+          "name": "blue",
+          "data_type": "uint8",
+          "statistics": {
+            "minimum": 47.0,
+            "maximum": 248.0,
+            "mean": 120.861,
+            "stddev": 18.535,
+            "valid_percent": 100.0
+          }
+        },
+        {
+          "name": "alpha",
+          "data_type": "uint8",
+          "statistics": {
+            "minimum": 0.0,
+            "maximum": 255.0,
+            "mean": 154.953,
+            "stddev": 124.509,
+            "valid_percent": 100.0
+          }
+        }
+      ]
+    },
+    "thumbnail": {
+      "href": "./usgs-cameron-lidar-dem.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County LiDAR Bare-Earth DEM Shaded Relief Preview",
+      "description": "3:2 shaded relief terrain preview of the Cameron County 5m USGS 3DEP LiDAR DEM.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 59192,
+      "file:checksum": "1220f483b5f1cfd6fe7ccdbec06377aa2bc216033b9bd38769209bc46d7033743c3a"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USGS 3DEP Coastal LiDAR Bare-Earth DEM README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USGS 3DEP Coastal LiDAR Bare-Earth DEM agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.usgs.gov/3d-elevation-program",
+      "type": "text/html",
+      "title": "USGS 3D Elevation Program (3DEP)"
+    },
+    {
+      "rel": "via",
+      "href": "https://tnmaccess.nationalmap.gov/api/v1/products?datasets=Digital%20Elevation%20Model%20(DEM)%201%20meter&bbox=-97.96,25.78,-97.06,26.48",
+      "type": "application/json",
+      "title": "USGS The National Map Access API — 1m LiDAR DEM tiles for Cameron County"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "type": "text/html",
+      "title": "CC0 1.0 Universal Public Domain Dedication (U.S. Federal Public Domain)"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/imagery-and-elevation/usgs-cameron-lidar-dem/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

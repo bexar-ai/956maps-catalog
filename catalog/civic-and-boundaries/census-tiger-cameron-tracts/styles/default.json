@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "US Census TIGERweb Census Tracts (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../census-tiger-cameron-tracts.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "census-tiger-cameron-tracts-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "census-tiger-cameron-tracts",
+      "paint": {
+        "fill-color": "#0F4C5C",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "census-tiger-cameron-tracts-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "census-tiger-cameron-tracts",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

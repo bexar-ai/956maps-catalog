@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of La Feria Official Zoning Districts — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../la-feria-zoning.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "la-feria-zoning-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "la-feria-zoning",
+      "paint": {
+        "fill-color": "#D97706",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "la-feria-zoning-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "la-feria-zoning",
+      "paint": {
+        "line-color": "#7A2F17",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

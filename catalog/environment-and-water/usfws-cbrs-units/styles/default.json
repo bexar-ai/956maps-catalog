@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "USFWS Coastal Barrier Resources System (CBRS) — Boca Chica & South Padre Island — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../usfws-cbrs-units.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "usfws-cbrs-units-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "usfws-cbrs-units",
+      "paint": {
+        "fill-color": "#0891B2",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "usfws-cbrs-units-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "usfws-cbrs-units",
+      "paint": {
+        "line-color": "#164E63",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

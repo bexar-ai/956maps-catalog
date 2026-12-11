@@ -1,0 +1,230 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "usace-nld-levees",
+  "title": "USACE National Levee Database (NLD) — USIBWC Lower Rio Grande Levee Systems",
+  "description": "FEMA-accredited USIBWC Lower Rio Grande Flood Control Project levee alignments in Cameron County (Lower Rio Grande Levee System, Left Floodway, and Right Floodway) from the USACE National Levee Database, including system-wide protected population (546,740 people), structures at risk (190,441), and accreditation ratings. Mirrored from [U.S. Army Corps of Engineers (USACE NLD) / USIBWC](https://levees.sec.usace.army.mil/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/infrastructure-and-utilities/usace-nld-levees/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Arroyo Colorado",
+    "Cameron County",
+    "NLD",
+    "Rio Grande",
+    "Rio Grande Valley",
+    "Texas",
+    "USACE",
+    "USIBWC",
+    "flood control",
+    "infrastructure-and-utilities",
+    "levees"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Army Corps of Engineers (USACE NLD) / USIBWC",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://levees.sec.usace.army.mil/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.96,
+          25.85454,
+          -97.372706,
+          26.38244
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:38Z",
+  "table:row_count": 3,
+  "table:columns": [
+    {
+      "name": "system_id",
+      "type": "integer",
+      "description": "USACE National Levee Database unique levee system identifier."
+    },
+    {
+      "name": "system_name",
+      "type": "string",
+      "description": "Source attribute `system_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "counties",
+      "type": "string",
+      "description": "Source attribute `counties` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "states",
+      "type": "string",
+      "description": "Source attribute `states` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "people_at_risk",
+      "type": "integer",
+      "description": "Total population in the leveed area protected by the full regional levee system (across Cameron/Hidalgo/Willacy counties)."
+    },
+    {
+      "name": "structures_at_risk",
+      "type": "integer",
+      "description": "Total structures in the leveed area protected by the full regional levee system."
+    },
+    {
+      "name": "levee_miles",
+      "type": "double",
+      "description": "Source attribute `levee_miles` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "fema_accreditation_rating",
+      "type": "string",
+      "description": "FEMA NFIP levee accreditation status."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./usace-nld-levees.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USACE National Levee Database (NLD) — USIBWC Lower Rio Grande Levee Systems (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for USACE National Levee Database (NLD) — USIBWC Lower Rio Grande Levee Systems.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 125679,
+      "file:checksum": "1220343fb042e49a36f0960145ceaef600f002bf0829e214cd831cc9ede9ff4112f8"
+    },
+    "visual": {
+      "href": "./usace-nld-levees.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USACE National Levee Database (NLD) — USIBWC Lower Rio Grande Levee Systems Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USACE National Levee Database (NLD) — USIBWC Lower Rio Grande Levee Systems.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 15431,
+      "file:checksum": "1220b22de0e1590789c5fdd2b62396d2220fd5f681e93998932b861fe150fdee31e9"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USACE National Levee Database (NLD) — USIBWC Lower Rio Grande Levee Systems.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 688,
+      "file:checksum": "1220de76572f107a1bb5907e9a182fac56a55cf6cf873376c005f70effdc555840da"
+    },
+    "thumbnail": {
+      "href": "./usace-nld-levees.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USACE National Levee Database (NLD) — USIBWC Lower Rio Grande Levee Systems Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USACE National Levee Database (NLD) — USIBWC Lower Rio Grande Levee Systems.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 38433,
+      "file:checksum": "122099fa52d61363c29a42291417431fedfaff48cdbc4d9549ef3a53dea68ed79bc9"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USACE National Levee Database (NLD) — USIBWC Lower Rio Grande Levee Systems README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USACE National Levee Database (NLD) — USIBWC Lower Rio Grande Levee Systems agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://levees.sec.usace.army.mil/",
+      "type": "text/html",
+      "title": "Upstream U.S. Army Corps of Engineers (USACE NLD) / USIBWC source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./usace-nld-levees.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USACE National Levee Database (NLD) — USIBWC Lower Rio Grande Levee Systems PMTiles",
+      "pmtiles:layers": [
+        "usace-nld-levees"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/infrastructure-and-utilities/usace-nld-levees/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 3
+}

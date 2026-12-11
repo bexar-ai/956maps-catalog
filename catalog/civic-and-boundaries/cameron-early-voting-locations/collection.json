@@ -1,0 +1,204 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cameron-early-voting-locations",
+  "title": "Cameron County Early Voting Polling Places",
+  "description": "25 countywide early voting polling location points (updated Oct 2026). Mirrored from [Cameron County Elections / City of Brownsville GIS](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Cameron_County_Early_Voting_Polling_Places_view/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/cameron-early-voting-locations/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries"
+  ],
+  "providers": [
+    {
+      "name": "Cameron County Elections / City of Brownsville GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Cameron_County_Early_Voting_Polling_Places_view/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.846005,
+          25.895225,
+          -97.170285,
+          26.253297
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:43Z",
+  "table:columns": [
+    {
+      "name": "excel_row_id",
+      "type": "integer",
+      "description": "rowId (source field `excel_row_id`)."
+    },
+    {
+      "name": "FIELD_NAME_A",
+      "type": "string",
+      "description": "LOCATION (source field `FIELD_NAME_A`)."
+    },
+    {
+      "name": "FIELD_NAME_B",
+      "type": "string",
+      "description": "ADDRESS (source field `FIELD_NAME_B`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 25,
+  "geoparquet:feature_count": 25,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./cameron-early-voting-locations.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County Early Voting Polling Places (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Cameron County Early Voting Polling Places.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 5614,
+      "file:checksum": "1220e20a4a47c55de57a679c732c4e0e757eb0b89c181624a8baa488980416e5c775"
+    },
+    "visual": {
+      "href": "./cameron-early-voting-locations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Early Voting Polling Places Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County Early Voting Polling Places.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 3257,
+      "file:checksum": "12206e780d581080d56bbf0a96d8166ea03a25886e96fd7095469b792989381b0bb7"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Cameron County Early Voting Polling Places.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 784,
+      "file:checksum": "12203a78c7412650a658e06fc6006e7db652ca09a118915694bc035375abfa00fbb5"
+    },
+    "thumbnail": {
+      "href": "./cameron-early-voting-locations.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County Early Voting Polling Places Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County Early Voting Polling Places.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 29137,
+      "file:checksum": "122006af54c46e818d24f8388f5c590431a1e3933cab836c139e2955ca18ced31adc"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County Early Voting Polling Places README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County Early Voting Polling Places agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Cameron_County_Early_Voting_Polling_Places_view/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Cameron County Elections / City of Brownsville GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Cameron County Elections / City of Brownsville GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cameron-early-voting-locations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Early Voting Polling Places PMTiles",
+      "pmtiles:layers": [
+        "cameron-early-voting-locations"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/cameron-early-voting-locations/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

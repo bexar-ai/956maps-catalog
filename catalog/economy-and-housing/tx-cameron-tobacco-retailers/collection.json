@@ -1,0 +1,186 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "tx-cameron-tobacco-retailers",
+  "title": "Texas Comptroller Active Tobacco Retailers (Cameron County)",
+  "description": "Active cigarette and tobacco retail outlets permitted by the Texas Comptroller of Public Accounts in Cameron County, Texas, with commercial outlet name, street address, city, ZIP, permit type, and begin date. Taxpayer IDs and owner/taxpayer names stripped. Mirrored from [Texas Comptroller of Public Accounts](https://data.texas.gov/dataset/Active-Tobacco-Retailers/n4rp-ar9b) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/tx-cameron-tobacco-retailers/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "business",
+    "comptroller",
+    "economy-and-housing",
+    "retail",
+    "tabular",
+    "tobacco"
+  ],
+  "providers": [
+    {
+      "name": "Texas Comptroller of Public Accounts",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://data.texas.gov/dataset/Active-Tobacco-Retailers/n4rp-ar9b"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1998-06-01T00:00:00Z",
+          "2026-11-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:49Z",
+  "table:columns": [
+    {
+      "name": "out_name",
+      "type": "string",
+      "description": "Source attribute `out_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "address",
+      "type": "string",
+      "description": "Source attribute `address` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "description": "Source attribute `city` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "state",
+      "type": "string",
+      "description": "Source attribute `state` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "zip",
+      "type": "string",
+      "description": "Source attribute `zip` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "zip_plus_four",
+      "type": "string",
+      "description": "Source attribute `zip_plus_four` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Source attribute `county` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "loc_nr",
+      "type": "string",
+      "description": "Source attribute `loc_nr` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "permit_type",
+      "type": "string",
+      "description": "Source attribute `permit_type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "permit_number",
+      "type": "string",
+      "description": "Source attribute `permit_number` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "permit_begin_date",
+      "type": "datetime",
+      "description": "Source attribute `permit_begin_date` (TIMESTAMP; publisher has not released a separate field definition)."
+    }
+  ],
+  "table:row_count": 647,
+  "assets": {
+    "data": {
+      "href": "./tx-cameron-tobacco-retailers.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Texas Comptroller Active Tobacco Retailers (Cameron County) (Parquet)",
+      "description": "Primary ZSTD-compressed Parquet table for Texas Comptroller Active Tobacco Retailers (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 22634,
+      "file:checksum": "12203125caa30d4a7ec1df0fb82d529442c84b90fe1a0bf9650648e933be878efced"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Texas Comptroller Active Tobacco Retailers (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Texas Comptroller Active Tobacco Retailers (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.texas.gov/dataset/Active-Tobacco-Retailers/n4rp-ar9b",
+      "type": "text/html",
+      "title": "Upstream Texas Comptroller of Public Accounts source page"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/tx-cameron-tobacco-retailers/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "nhdplus-waterbodies",
+  "title": "USGS NHDPlus High-Res Waterbodies & Resacas (Cameron County)",
+  "description": "USGS National Hydrography Dataset (NHDPlus HR) waterbody polygons clipped to Cameron County, mapping Resaca de la Palma, Resaca del Rancho Viejo, Town Resaca, Loma Alta Lake, Bahia Grande, and Laguna Madre. Mirrored from [U.S. Geological Survey (USGS National Map)](https://www.usgs.gov/national-hydrography/nhdplus-high-resolution) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/nhdplus-waterbodies/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Bahia Grande",
+    "Cameron County",
+    "Laguna Madre",
+    "NHDPlus",
+    "Rio Grande Valley",
+    "Texas",
+    "USGS",
+    "environment-and-water",
+    "resacas",
+    "waterbodies"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Geological Survey (USGS National Map)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.usgs.gov/national-hydrography/nhdplus-high-resolution"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.96,
+          25.78,
+          -97.150139,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2003-12-09T00:00:00Z",
+          "2021-04-01T15:16:45Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:14Z",
+  "table:row_count": 3414,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "PERMANENT_IDENTIFIER",
+      "type": "string",
+      "description": "Source attribute `PERMANENT_IDENTIFIER` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FDATE",
+      "type": "datetime",
+      "description": "Source attribute `FDATE` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RESOLUTION",
+      "type": "integer",
+      "description": "Resolution (source field `RESOLUTION`)."
+    },
+    {
+      "name": "GNIS_ID",
+      "type": "string",
+      "description": "Source attribute `GNIS_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GNIS_NAME",
+      "type": "string",
+      "description": "Source attribute `GNIS_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AREASQKM",
+      "type": "double",
+      "description": "Source attribute `AREASQKM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELEVATION",
+      "type": "double",
+      "description": "Elevation (source field `ELEVATION`)."
+    },
+    {
+      "name": "REACHCODE",
+      "type": "string",
+      "description": "Source attribute `REACHCODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FTYPE",
+      "type": "integer",
+      "description": "FType (source field `FTYPE`)."
+    },
+    {
+      "name": "FCODE",
+      "type": "integer",
+      "description": "FCode (source field `FCODE`)."
+    },
+    {
+      "name": "VISIBILITYFILTER",
+      "type": "integer",
+      "description": "VisibilityFilter (source field `VISIBILITYFILTER`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./nhdplus-waterbodies.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USGS NHDPlus High-Res Waterbodies & Resacas (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for USGS NHDPlus High-Res Waterbodies & Resacas (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 1044982,
+      "file:checksum": "1220fa37ad166f66f9f7f21b9e73263bc675696bb7c64fb70fda2a1f3911429ba103"
+    },
+    "visual": {
+      "href": "./nhdplus-waterbodies.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USGS NHDPlus High-Res Waterbodies & Resacas (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USGS NHDPlus High-Res Waterbodies & Resacas (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1575940,
+      "file:checksum": "1220977d98dc6bb1c61fd823dea296f73a12099caed2a3a6af8ab7d4e0eb80cca482"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USGS NHDPlus High-Res Waterbodies & Resacas (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 734,
+      "file:checksum": "1220a81b811a43fb9a9a609d14ad2fca9993e27482caf4a5624cb6c816f5cf931f60"
+    },
+    "thumbnail": {
+      "href": "./nhdplus-waterbodies.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USGS NHDPlus High-Res Waterbodies & Resacas (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USGS NHDPlus High-Res Waterbodies & Resacas (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 76800,
+      "file:checksum": "1220a7552cbce580757ee649bfd2d5be8c4eb0b22c4fa4c740376352c73c51e1f0d4"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USGS NHDPlus High-Res Waterbodies & Resacas (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USGS NHDPlus High-Res Waterbodies & Resacas (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.usgs.gov/national-hydrography/nhdplus-high-resolution",
+      "type": "text/html",
+      "title": "Upstream U.S. Geological Survey (USGS National Map) source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./nhdplus-waterbodies.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USGS NHDPlus High-Res Waterbodies & Resacas (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "nhdplus-waterbodies"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/nhdplus-waterbodies/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 3414
+}

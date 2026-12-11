@@ -1,0 +1,203 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "port-brownsville-ship-channel",
+  "title": "Port of Brownsville / Brazos Island Harbor (BIH) Ship Channel",
+  "description": "17-mile Brownsville Ship Channel alignment for the Brazos Island Harbor Channel Improvement Project (52-ft deepening project; layer 0, layer 1 provides channel segments). Mirrored from [U.S. Army Corps of Engineers Galveston District](https://services5.arcgis.com/1Q69X8bhNiDzwAVJ/arcgis/rest/services/Brazos_Island_Harbor_Channel_Improvement_Project/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/port-brownsville-ship-channel/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Army Corps of Engineers Galveston District",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services5.arcgis.com/1Q69X8bhNiDzwAVJ/arcgis/rest/services/Brazos_Island_Harbor_Channel_Improvement_Project/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.402346,
+          25.949412,
+          -97.110836,
+          26.066777
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "channelLin",
+      "type": "string",
+      "description": "Source attribute `channelLin` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Channel_Co",
+      "type": "string",
+      "description": "Source attribute `Channel_Co` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Name",
+      "type": "string",
+      "description": "Source attribute `Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 2,
+  "geoparquet:feature_count": 2,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./port-brownsville-ship-channel.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Port of Brownsville / Brazos Island Harbor (BIH) Ship Channel (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Port of Brownsville / Brazos Island Harbor (BIH) Ship Channel.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 7867,
+      "file:checksum": "12209b98f74128f7a208b9e84716a2dadd95e46d88aea875d3b436ea4f7eb21ced81"
+    },
+    "visual": {
+      "href": "./port-brownsville-ship-channel.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Port of Brownsville / Brazos Island Harbor (BIH) Ship Channel Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Port of Brownsville / Brazos Island Harbor (BIH) Ship Channel.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 16368,
+      "file:checksum": "1220fd4b6d9f3d3e56d1a4e79c6579d6d6a1095e7b433f12f73621690ecc4e8abf6e"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Port of Brownsville / Brazos Island Harbor (BIH) Ship Channel.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 711,
+      "file:checksum": "12208d127938eb43eb8c3be096c215b5e4a2fd9d75a06c5e2eda991b5de03807b593"
+    },
+    "thumbnail": {
+      "href": "./port-brownsville-ship-channel.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Port of Brownsville / Brazos Island Harbor (BIH) Ship Channel Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Port of Brownsville / Brazos Island Harbor (BIH) Ship Channel.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 36958,
+      "file:checksum": "1220863e51cc150315992e669f8904a979241f4fc8689096ba0ec6304d83f78e30e7"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Port of Brownsville / Brazos Island Harbor (BIH) Ship Channel README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Port of Brownsville / Brazos Island Harbor (BIH) Ship Channel agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services5.arcgis.com/1Q69X8bhNiDzwAVJ/arcgis/rest/services/Brazos_Island_Harbor_Channel_Improvement_Project/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream U.S. Army Corps of Engineers Galveston District source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./port-brownsville-ship-channel.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Port of Brownsville / Brazos Island Harbor (BIH) Ship Channel PMTiles",
+      "pmtiles:layers": [
+        "port-brownsville-ship-channel"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/port-brownsville-ship-channel/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

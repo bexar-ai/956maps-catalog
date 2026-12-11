@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "EPA LMOP Municipal Solid Waste Landfills (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../epa-lmop-landfills.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "epa-lmop-landfills-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "epa-lmop-landfills",
+      "paint": {
+        "circle-color": "#0E7490",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

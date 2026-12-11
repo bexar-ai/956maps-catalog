@@ -1,0 +1,256 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cameron-fire-ems-stations",
+  "title": "Cameron County Fire Stations & EMS / Ambulance Facilities",
+  "description": "Countywide fire stations and EMS/ambulance facility point locations across Cameron County, Texas (29 facilities from USGS National Map Structures Layers 16 & 15, clipped to Cameron County), spanning Brownsville, Harlingen, San Benito, South Padre Island, Port Isabel, Los Fresnos, La Feria, Rio Hondo, Santa Rosa, and unincorporated volunteer fire departments. Mirrored from [U.S. Geological Survey (USGS National Map Structures)](https://carto.nationalmap.gov/arcgis/rest/services/structures/MapServer/16) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/cameron-fire-ems-stations/collection.json) or read [AGENTS.md](AGENTS.md) for DuckDB recipes and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "ambulance",
+    "cameron county",
+    "emergency services",
+    "ems",
+    "fire stations",
+    "public safety",
+    "safety-and-emergency",
+    "usgs"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Geological Survey (USGS National Map Structures)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.usgs.gov/core-science-systems/ngp/tnm-delivery"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.828728,
+          25.903409,
+          -97.169952,
+          26.323221
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:14Z",
+  "table:row_count": 29,
+  "table:columns": [
+    {
+      "name": "permanent_id",
+      "type": "string",
+      "description": "USGS National Structures Dataset permanent identifier."
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "Fire station or EMS facility name."
+    },
+    {
+      "name": "facility_type",
+      "type": "string",
+      "description": "Facility category (`Fire Station / EMS` or `Ambulance / EMS Service`)."
+    },
+    {
+      "name": "address",
+      "type": "string",
+      "description": "Street address of the facility."
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "description": "Municipality or community."
+    },
+    {
+      "name": "state",
+      "type": "string",
+      "description": "Two-letter state abbreviation (`TX`)."
+    },
+    {
+      "name": "zip_code",
+      "type": "string",
+      "description": "5-digit ZIP code."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Standardized county name (`Cameron`)."
+    },
+    {
+      "name": "fcode",
+      "type": "integer",
+      "description": "USGS National Structures Dataset feature code."
+    },
+    {
+      "name": "source_dataset",
+      "type": "string",
+      "description": "Upstream USGS National Map layer provenance."
+    },
+    {
+      "name": "latitude",
+      "type": "double",
+      "description": "WGS84 latitude (decimal degrees)."
+    },
+    {
+      "name": "longitude",
+      "type": "double",
+      "description": "WGS84 longitude (decimal degrees)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (POINT) stored in WGS84 (`EPSG:4326`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cameron-fire-ems-stations.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County Fire Stations & EMS / Ambulance Facilities (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (`ROW_GROUP_SIZE=8192`, ZSTD) with bbox covering column in EPSG:4326.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 9503,
+      "file:checksum": "12201530a3eafb6c1cf7d6569e53f5966d48967505c6e437c1a6081edd2f6a0df47a"
+    },
+    "visual": {
+      "href": "./cameron-fire-ems-stations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Fire Stations & EMS / Ambulance Facilities Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County Fire Stations & EMS / Ambulance Facilities.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 35625,
+      "file:checksum": "1220141236a3f37f51c7aaaa1205437df363a80565bb8bc10f16c8e86a5f12b183f2"
+    },
+    "thumbnail": {
+      "href": "./cameron-fire-ems-stations.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County Fire Stations & EMS / Ambulance Facilities Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County Fire Stations & EMS / Ambulance Facilities.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 29054,
+      "file:checksum": "122098163705341eed42eeb324bf1008108b1b1b33e5f7479e63e4ddc3d46827fcb9"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Cameron County Fire Stations & EMS / Ambulance Facilities.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 784,
+      "file:checksum": "122057c5331ea48ff669ea5832768481a558fece6a4ceb20374a5a0d95f377459bb7"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County Fire Stations & EMS / Ambulance Facilities README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County Fire Stations & EMS / Ambulance Facilities agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://carto.nationalmap.gov/arcgis/rest/services/structures/MapServer/16",
+      "type": "text/html",
+      "title": "Upstream U.S. Geological Survey (USGS National Map Structures) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.usa.gov/government-copyright",
+      "type": "text/html",
+      "title": "U.S. Federal Public Domain (17 U.S.C. § 105)"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cameron-fire-ems-stations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Fire Stations & EMS / Ambulance Facilities PMTiles",
+      "pmtiles:layers": [
+        "cameron-fire-ems-stations"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/cameron-fire-ems-stations/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 29
+}

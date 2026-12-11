@@ -1,0 +1,330 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "epa-npdes-permits",
+  "title": "EPA FRS NPDES Wastewater Permits & Outfalls — Starbase, SpaceX, LNG & Port of Brownsville",
+  "description": "U.S. EPA Facility Registry Service (FRS) National Pollutant Discharge Elimination System (NPDES) permits and industrial/stormwater discharge sites in Cameron County (`COUNTY_NAME='CAMERON'`). Directly geocodes `STARBASE - PAD 2` (`TXR05GD61`), `STARBASE LAUNCH PAD SITE` (`TXR1554TU`), `SPACEX - HUDDLESTON SITE` (`TXR1532XZ`), Valero Brownsville Terminal, and Port of Brownsville industrial facilities. Mirrored from [U.S. Environmental Protection Agency (EPA OEI FRS)](https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/MapServer/11) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/epa-npdes-permits/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "EPA",
+    "LNG",
+    "NPDES",
+    "Rio Grande Valley",
+    "SpaceX",
+    "Starbase",
+    "Texas",
+    "permits",
+    "starbase-and-energy",
+    "wastewater"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Environmental Protection Agency (EPA OEI FRS)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/MapServer/11"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.853714,
+          25.868161,
+          -97.151607,
+          26.336726
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1977-11-25T00:00:00Z",
+          "2026-11-12T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "REGISTRY_ID",
+      "type": "string",
+      "description": "Source attribute `REGISTRY_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PRIMARY_NAME",
+      "type": "string",
+      "description": "Source attribute `PRIMARY_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LOCATION_ADDRESS",
+      "type": "string",
+      "description": "Source attribute `LOCATION_ADDRESS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CITY_NAME",
+      "type": "string",
+      "description": "Source attribute `CITY_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTY_NAME",
+      "type": "string",
+      "description": "Source attribute `COUNTY_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FIPS_CODE",
+      "type": "string",
+      "description": "Source attribute `FIPS_CODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE_CODE",
+      "type": "string",
+      "description": "Source attribute `STATE_CODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "POSTAL_CODE",
+      "type": "string",
+      "description": "Source attribute `POSTAL_CODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LATITUDE83",
+      "type": "double",
+      "description": "Source attribute `LATITUDE83` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LONGITUDE83",
+      "type": "double",
+      "description": "Source attribute `LONGITUDE83` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HUC8_CODE",
+      "type": "string",
+      "description": "Source attribute `HUC8_CODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACCURACY_VALUE",
+      "type": "double",
+      "description": "Source attribute `ACCURACY_VALUE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COLLECT_MTH_DESC",
+      "type": "string",
+      "description": "Source attribute `COLLECT_MTH_DESC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "REF_POINT_DESC",
+      "type": "string",
+      "description": "Source attribute `REF_POINT_DESC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CREATE_DATE",
+      "type": "datetime",
+      "description": "Source attribute `CREATE_DATE` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UPDATE_DATE",
+      "type": "datetime",
+      "description": "Source attribute `UPDATE_DATE` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LAST_REPORTED_DATE",
+      "type": "datetime",
+      "description": "lAST_REPORTED_DATE (source field `LAST_REPORTED_DATE`)."
+    },
+    {
+      "name": "FAC_URL",
+      "type": "string",
+      "description": "Source attribute `FAC_URL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PGM_SYS_ID",
+      "type": "string",
+      "description": "Source attribute `PGM_SYS_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PGM_SYS_ACRNM",
+      "type": "string",
+      "description": "Source attribute `PGM_SYS_ACRNM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "INTEREST_TYPE",
+      "type": "string",
+      "description": "Source attribute `INTEREST_TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PROGRAM_URL",
+      "type": "string",
+      "description": "Source attribute `PROGRAM_URL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PUBLIC_IND",
+      "type": "string",
+      "description": "Source attribute `PUBLIC_IND` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACTIVE_STATUS",
+      "type": "string",
+      "description": "Source attribute `ACTIVE_STATUS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PGM_REPORT_URL",
+      "type": "string",
+      "description": "Source attribute `PGM_REPORT_URL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FED_FACILITY_CODE",
+      "type": "string",
+      "description": "Federal Facility Code (source field `FED_FACILITY_CODE`)."
+    },
+    {
+      "name": "EPA_REGION_CODE",
+      "type": "string",
+      "description": "EPA Region Code (source field `EPA_REGION_CODE`)."
+    },
+    {
+      "name": "KEY_FIELD",
+      "type": "string",
+      "description": "Key Field (source field `KEY_FIELD`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 938,
+  "assets": {
+    "data": {
+      "href": "./epa-npdes-permits.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "EPA FRS NPDES Wastewater Permits & Outfalls — Starbase, SpaceX, LNG & Port of Brownsville (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for EPA FRS NPDES Wastewater Permits & Outfalls — Starbase, SpaceX, LNG & Port of Brownsville.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 67707,
+      "file:checksum": "1220dcbde392a49409b8c2536acd13449c7f67be35af14997802bf889bacc6dceb99"
+    },
+    "visual": {
+      "href": "./epa-npdes-permits.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EPA FRS NPDES Wastewater Permits & Outfalls — Starbase, SpaceX, LNG & Port of Brownsville Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of EPA FRS NPDES Wastewater Permits & Outfalls — Starbase, SpaceX, LNG & Port of Brownsville.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 379875,
+      "file:checksum": "12209ca1340a479986c59933ac2bdf3ee513fec481b56c91ca36347561e6bf6d3596"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for EPA FRS NPDES Wastewater Permits & Outfalls — Starbase, SpaceX, LNG & Port of Brownsville.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 794,
+      "file:checksum": "1220ad3bd756fa895d1541337590fdd83ab3d47bdbf5c8a4d3e52c6415dbdbdbc16e"
+    },
+    "thumbnail": {
+      "href": "./epa-npdes-permits.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "EPA FRS NPDES Wastewater Permits & Outfalls — Starbase, SpaceX, LNG & Port of Brownsville Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for EPA FRS NPDES Wastewater Permits & Outfalls — Starbase, SpaceX, LNG & Port of Brownsville.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 50051,
+      "file:checksum": "12201045b2bda2355b65ee3c26dd17ae2347b6d014cffcd0f8a022dfee60a7ac137d"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "EPA FRS NPDES Wastewater Permits & Outfalls — Starbase, SpaceX, LNG & Port of Brownsville README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "EPA FRS NPDES Wastewater Permits & Outfalls — Starbase, SpaceX, LNG & Port of Brownsville agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/MapServer/11",
+      "type": "text/html",
+      "title": "Upstream U.S. Environmental Protection Agency (EPA OEI FRS) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./epa-npdes-permits.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EPA FRS NPDES Wastewater Permits & Outfalls — Starbase, SpaceX, LNG & Port of Brownsville PMTiles",
+      "pmtiles:layers": [
+        "epa-npdes-permits"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/epa-npdes-permits/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 938,
+  "proj:code": "EPSG:4326"
+}

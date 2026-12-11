@@ -1,0 +1,274 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "twdb-brackish-groundwater",
+  "title": "TWDB Brackish Groundwater (BRACS) Wells (Cameron County)",
+  "description": "TWDB Brackish Resources Aquifer Characterization System (BRACS) well records in Cameron County — a foundational dataset for Rio Grande Valley brackish desalination supply planning (e.g., Southmost Regional Water Authority). Mirrored from [Texas Water Development Board (TWDB)](https://www.twdb.texas.gov/innovativewater/bracs/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/twdb-brackish-groundwater/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "BRACS",
+    "Cameron County",
+    "Rio Grande Valley",
+    "TWDB",
+    "Texas",
+    "brackish groundwater",
+    "desalination",
+    "environment-and-water",
+    "water supply"
+  ],
+  "providers": [
+    {
+      "name": "Texas Water Development Board (TWDB)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.twdb.texas.gov/innovativewater/bracs/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.958333,
+          25.903888,
+          -97.064727,
+          26.478617
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:29Z",
+  "table:row_count": 471,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "WellId",
+      "type": "string",
+      "description": "Source attribute `WellId` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SourceWellData",
+      "type": "string",
+      "description": "Source attribute `SourceWellData` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ApiNumber",
+      "type": "double",
+      "description": "Source attribute `ApiNumber` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CountyName",
+      "type": "string",
+      "description": "Source attribute `CountyName` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DepthWell",
+      "type": "double",
+      "description": "Source attribute `DepthWell` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DepthTotal",
+      "type": "double",
+      "description": "Source attribute `DepthTotal` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DrillDate",
+      "type": "string",
+      "description": "Source attribute `DrillDate` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "KellyBushingHeight",
+      "type": "integer",
+      "description": "Source attribute `KellyBushingHeight` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WellType",
+      "type": "string",
+      "description": "Source attribute `WellType` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LatitudeDD",
+      "type": "double",
+      "description": "Source attribute `LatitudeDD` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LongitudeDD",
+      "type": "double",
+      "description": "Source attribute `LongitudeDD` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WellNumber",
+      "type": "string",
+      "description": "Source attribute `WellNumber` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TrackNumber",
+      "type": "double",
+      "description": "Source attribute `TrackNumber` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "StateWellNumber",
+      "type": "double",
+      "description": "Source attribute `StateWellNumber` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WaterSourceCode",
+      "type": "string",
+      "description": "Source attribute `WaterSourceCode` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "QNumber",
+      "type": "string",
+      "description": "Source attribute `QNumber` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./twdb-brackish-groundwater.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TWDB Brackish Groundwater (BRACS) Wells (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for TWDB Brackish Groundwater (BRACS) Wells (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 38066,
+      "file:checksum": "1220ba3977147614b16badf19d2375d1abd15201d859e89bf0d532961bd23d08d02a"
+    },
+    "visual": {
+      "href": "./twdb-brackish-groundwater.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TWDB Brackish Groundwater (BRACS) Wells (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TWDB Brackish Groundwater (BRACS) Wells (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 58702,
+      "file:checksum": "12204937112f3bc1f718fc943afcd375354818ef615fd55cee7f963cc66bc2fa1e47"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TWDB Brackish Groundwater (BRACS) Wells (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 783,
+      "file:checksum": "12205857aa3894fa63d891c25a3983de160ec2e7d3c798469c9156d784d9042d83d7"
+    },
+    "thumbnail": {
+      "href": "./twdb-brackish-groundwater.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TWDB Brackish Groundwater (BRACS) Wells (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TWDB Brackish Groundwater (BRACS) Wells (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 50498,
+      "file:checksum": "122055721abf93c8e35b99bdda906f71324cd87a485ca79787f391e4ef82ef809425"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TWDB Brackish Groundwater (BRACS) Wells (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TWDB Brackish Groundwater (BRACS) Wells (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.twdb.texas.gov/innovativewater/bracs/",
+      "type": "text/html",
+      "title": "Upstream Texas Water Development Board (TWDB) source"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.twdb.texas.gov/innovativewater/bracs/",
+      "type": "text/html",
+      "title": "Texas Water Development Board (TWDB) Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./twdb-brackish-groundwater.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TWDB Brackish Groundwater (BRACS) Wells (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "twdb-brackish-groundwater"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/twdb-brackish-groundwater/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 471
+}

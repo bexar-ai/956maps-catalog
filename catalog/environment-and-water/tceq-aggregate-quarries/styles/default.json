@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "TCEQ Aggregate Production Operations (Sand, Gravel & Caliche Quarries — Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../tceq-aggregate-quarries.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "tceq-aggregate-quarries-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "tceq-aggregate-quarries",
+      "paint": {
+        "circle-color": "#155E75",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

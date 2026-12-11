@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "FAA / USDOT Commercial Spaceports — SpaceX Boca Chica (Starbase TX) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../bts-ntad-spaceports-starbase.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "bts-ntad-spaceports-starbase-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "bts-ntad-spaceports-starbase",
+      "paint": {
+        "circle-color": "#B45309",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

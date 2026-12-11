@@ -1,0 +1,208 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "census-lodes8-cameron-od-2023",
+  "title": "US Census LEHD LODES8 Tract-to-Tract Commute Flows (2023, Cameron County)",
+  "description": "US Census Bureau LEHD LODES8 (2023) origin-destination commute flows aggregated to Census Tract pairs for all workers living or working in Cameron County, Texas (within-county, inbound from Hidalgo/Willacy/TX, and outbound commutes) broken down by earnings, age, and broad industry sector. Mirrored from [US Census Bureau LEHD](https://lehd.ces.census.gov/data/) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/census-lodes8-cameron-od-2023/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "census",
+    "commute",
+    "economy-and-housing",
+    "employment",
+    "lehd",
+    "lodes8",
+    "origin-destination",
+    "tabular"
+  ],
+  "providers": [
+    {
+      "name": "US Census Bureau LEHD",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://lehd.ces.census.gov/data/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:48Z",
+  "table:columns": [
+    {
+      "name": "h_tract",
+      "type": "string",
+      "description": "Home (residence) 11-digit Census Tract GEOID (source field `h_tract`)."
+    },
+    {
+      "name": "w_tract",
+      "type": "string",
+      "description": "Work (employment) 11-digit Census Tract GEOID (source field `w_tract`)."
+    },
+    {
+      "name": "S000",
+      "type": "integer",
+      "description": "Total jobs commuting from home tract to work tract (source field `S000`)."
+    },
+    {
+      "name": "SA01",
+      "type": "integer",
+      "description": "Source attribute `SA01` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SA02",
+      "type": "integer",
+      "description": "Source attribute `SA02` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SA03",
+      "type": "integer",
+      "description": "Source attribute `SA03` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SE01",
+      "type": "integer",
+      "description": "Source attribute `SE01` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SE02",
+      "type": "integer",
+      "description": "Source attribute `SE02` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SE03",
+      "type": "integer",
+      "description": "Source attribute `SE03` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SI01",
+      "type": "integer",
+      "description": "Source attribute `SI01` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SI02",
+      "type": "integer",
+      "description": "Source attribute `SI02` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SI03",
+      "type": "integer",
+      "description": "Source attribute `SI03` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "h_county_fips",
+      "type": "string",
+      "description": "Source attribute `h_county_fips` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "w_county_fips",
+      "type": "string",
+      "description": "Source attribute `w_county_fips` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "commute_flow_type",
+      "type": "string",
+      "description": "Flow direction relative to Cameron County (within_cameron, inbound_to_cameron, outbound_from_cameron) (source field `commute_flow_type`)."
+    }
+  ],
+  "table:row_count": 59953,
+  "assets": {
+    "data": {
+      "href": "./census-lodes8-cameron-od-2023.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "US Census LEHD LODES8 Tract-to-Tract Commute Flows (2023, Cameron County) (Parquet)",
+      "description": "Primary ZSTD-compressed Parquet table for US Census LEHD LODES8 Tract-to-Tract Commute Flows (2023, Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 265295,
+      "file:checksum": "122030444e755379963cf3e9bed9fd822a7f840e3ede3fc5812bedad43c6bc9cc77a"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "US Census LEHD LODES8 Tract-to-Tract Commute Flows (2023, Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "US Census LEHD LODES8 Tract-to-Tract Commute Flows (2023, Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://lehd.ces.census.gov/data/",
+      "type": "text/html",
+      "title": "Upstream US Census Bureau LEHD source page"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/census-lodes8-cameron-od-2023/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "Harlingen WaterWorks System (HWWS) Water Mains — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../harlingen-hwws-water-mains.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "harlingen-hwws-water-mains-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "harlingen-hwws-water-mains",
+      "paint": {
+        "line-color": "#0F766E",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

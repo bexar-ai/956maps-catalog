@@ -1,0 +1,279 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cameron-ccid2-canals",
+  "title": "Cameron County Irrigation District No. 2 (CCID2) Canal Infrastructure",
+  "description": "615 irrigation canal and pipeline segments in the San Benito/Rio Hondo area. Mirrored from [Cameron County Irrigation District No. 2](https://services1.arcgis.com/Po4Ovr1TE8RGH4jw/arcgis/rest/services/CCID2_Infrastructure_May_2023/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/infrastructure-and-utilities/cameron-ccid2-canals/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "infrastructure-and-utilities"
+  ],
+  "providers": [
+    {
+      "name": "Cameron County Irrigation District No. 2",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services1.arcgis.com/Po4Ovr1TE8RGH4jw/arcgis/rest/services/CCID2_Infrastructure_May_2023/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.78142,
+          25.967702,
+          -97.465184,
+          26.314478
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:36Z",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "integer",
+      "description": "Source attribute `FID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DIAM_IN",
+      "type": "integer",
+      "description": "Source attribute `DIAM_IN` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DISTRICT",
+      "type": "string",
+      "description": "Source attribute `DISTRICT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TYPE",
+      "type": "string",
+      "description": "Source attribute `TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LINING",
+      "type": "string",
+      "description": "Source attribute `LINING` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TYPE_LININ",
+      "type": "string",
+      "description": "Source attribute `TYPE_LININ` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LENGTH_FT",
+      "type": "double",
+      "description": "Source attribute `LENGTH_FT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMMENT",
+      "type": "string",
+      "description": "Source attribute `COMMENT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LENGTH_MI",
+      "type": "double",
+      "description": "Source attribute `LENGTH_MI` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "INSTALLED",
+      "type": "string",
+      "description": "Source attribute `INSTALLED` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Prop_Line",
+      "type": "string",
+      "description": "Source attribute `Prop_Line` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Dist_Priva",
+      "type": "string",
+      "description": "Source attribute `Dist_Priva` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "X",
+      "type": "double",
+      "description": "Source attribute `X` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Y",
+      "type": "double",
+      "description": "Source attribute `Y` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "R_O_W_",
+      "type": "integer",
+      "description": "Source attribute `R_O_W_` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Shape_Le_1",
+      "type": "double",
+      "description": "Source attribute `Shape_Le_1` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GlobalID_2",
+      "type": "string",
+      "description": "Source attribute `GlobalID_2` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 615,
+  "geoparquet:feature_count": 615,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./cameron-ccid2-canals.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County Irrigation District No. 2 (CCID2) Canal Infrastructure (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Cameron County Irrigation District No. 2 (CCID2) Canal Infrastructure.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 155166,
+      "file:checksum": "1220a58b2616e78342424dfe27b8e994e17d0a405797c22aaf773aa2b337a3d0bd4b"
+    },
+    "visual": {
+      "href": "./cameron-ccid2-canals.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Irrigation District No. 2 (CCID2) Canal Infrastructure Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County Irrigation District No. 2 (CCID2) Canal Infrastructure.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 817055,
+      "file:checksum": "122012a20d517069991cf34b504d3bb564c95378258e3227058c68a23d68aa68c004"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Cameron County Irrigation District No. 2 (CCID2) Canal Infrastructure.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 692,
+      "file:checksum": "122002acc75093d5dca5a8cc75a799e41e057cf3646791f3f1885f171364c9040805"
+    },
+    "thumbnail": {
+      "href": "./cameron-ccid2-canals.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County Irrigation District No. 2 (CCID2) Canal Infrastructure Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County Irrigation District No. 2 (CCID2) Canal Infrastructure.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 58778,
+      "file:checksum": "122057974d0d759bfcfa495bef7d686c373d81966b8d31377258a5e2485f145d86bc"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County Irrigation District No. 2 (CCID2) Canal Infrastructure README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County Irrigation District No. 2 (CCID2) Canal Infrastructure agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services1.arcgis.com/Po4Ovr1TE8RGH4jw/arcgis/rest/services/CCID2_Infrastructure_May_2023/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Cameron County Irrigation District No. 2 source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Cameron County Irrigation District No. 2 Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cameron-ccid2-canals.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Irrigation District No. 2 (CCID2) Canal Infrastructure PMTiles",
+      "pmtiles:layers": [
+        "cameron-ccid2-canals"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/infrastructure-and-utilities/cameron-ccid2-canals/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

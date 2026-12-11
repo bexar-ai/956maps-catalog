@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "City of Brownsville Bicycle Facilities — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cob-bike-facilities.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cob-bike-facilities-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cob-bike-facilities",
+      "paint": {
+        "line-color": "#2C5282",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

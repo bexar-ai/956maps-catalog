@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "RGVMPO Regional Off-Street Trails — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rgvmpo-active-trails.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "rgvmpo-active-trails-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "rgvmpo-active-trails",
+      "paint": {
+        "line-color": "#1E40AF",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "Cameron County Maintained Road Inventory (2026) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-road-inventory-2026.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-road-inventory-2026-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cameron-road-inventory-2026",
+      "paint": {
+        "line-color": "#2B6CB0",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

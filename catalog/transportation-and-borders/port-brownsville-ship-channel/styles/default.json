@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "Port of Brownsville / Brazos Island Harbor (BIH) Ship Channel — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../port-brownsville-ship-channel.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "port-brownsville-ship-channel-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "port-brownsville-ship-channel",
+      "paint": {
+        "line-color": "#2B6CB0",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

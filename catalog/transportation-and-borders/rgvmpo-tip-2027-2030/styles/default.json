@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "RGVMPO Transportation Improvement Program (FY 2027–2030 TIP) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rgvmpo-tip-2027-2030.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "rgvmpo-tip-2027-2030-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "rgvmpo-tip-2027-2030",
+      "paint": {
+        "line-color": "#0369A1",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rgvmpo-freight-network",
+  "title": "RGVMPO Highway Freight & Intermodal Network",
+  "description": "85 RGV Highway Freight Network corridors (40 in Cameron County; sibling layers 0, 1, 4 cover Seaports, Border Crossings, Railroads). Mirrored from [Rio Grande Valley Metropolitan Planning Organization](https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/2024_Freight_and_Intermodal_Planning/FeatureServer/3) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/rgvmpo-freight-network/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "Rio Grande Valley Metropolitan Planning Organization",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/2024_Freight_and_Intermodal_Planning/FeatureServer/3"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -98.411608,
+          25.892211,
+          -97.164759,
+          26.336527
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RTE_NM",
+      "type": "string",
+      "description": "Source attribute `RTE_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 44,
+  "geoparquet:feature_count": 44,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./rgvmpo-freight-network.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "RGVMPO Highway Freight & Intermodal Network (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for RGVMPO Highway Freight & Intermodal Network.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 65048,
+      "file:checksum": "1220d9196b7cd4766936add72d73aa22b93517de67e19f3e4ff3e17def23907d5b0b"
+    },
+    "visual": {
+      "href": "./rgvmpo-freight-network.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Highway Freight & Intermodal Network Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of RGVMPO Highway Freight & Intermodal Network.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 10963,
+      "file:checksum": "1220f98672801b5f43b8ac88e4318e7061fb1d14b080686b9fac765c255479f414e2"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for RGVMPO Highway Freight & Intermodal Network.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 672,
+      "file:checksum": "12203e01d7a0c79092e7a377cb5ae5fb8a3d3965af60db67b4103ae127eeb97cd157"
+    },
+    "thumbnail": {
+      "href": "./rgvmpo-freight-network.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "RGVMPO Highway Freight & Intermodal Network Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for RGVMPO Highway Freight & Intermodal Network.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 43331,
+      "file:checksum": "1220b6fe54fd3f519d95fa8286562783a874c61d65fce377e1dff4f5faad327188a3"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Highway Freight & Intermodal Network README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Highway Freight & Intermodal Network agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/2024_Freight_and_Intermodal_Planning/FeatureServer/3",
+      "type": "text/html",
+      "title": "Upstream Rio Grande Valley Metropolitan Planning Organization source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Rio Grande Valley Metropolitan Planning Organization Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgvmpo-freight-network.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Highway Freight & Intermodal Network PMTiles",
+      "pmtiles:layers": [
+        "rgvmpo-freight-network"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/rgvmpo-freight-network/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

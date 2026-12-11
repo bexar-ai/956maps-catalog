@@ -1,0 +1,475 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "census-lodes8-cameron-wac-2023",
+  "title": "US Census LEHD LODES8 Workplace Employment by Census Block (2023, Cameron County)",
+  "description": "US Census Bureau LEHD LODES8 (2023) Workplace Area Characteristics (all jobs S000/JT00) for Cameron County, Texas (FIPS 48061), joined directly onto 2020 Census Block polygons. Maps job concentration by earnings tier, age group, and 20 NAICS sectors (CNS01–CNS20) across Port of Brownsville, Starbase/Boca Chica, Downtown Brownsville, Harlingen Medical District, and South Padre Island. Mirrored from [US Census Bureau LEHD](https://lehd.ces.census.gov/data/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/census-lodes8-cameron-wac-2023/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "blocks",
+    "census",
+    "economy-and-housing",
+    "employment",
+    "jobs",
+    "lehd",
+    "lodes8",
+    "workplace"
+  ],
+  "providers": [
+    {
+      "name": "US Census Bureau LEHD",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://lehd.ces.census.gov/data/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.861877,
+          25.844984,
+          -97.144738,
+          26.345234
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:48Z",
+  "table:columns": [
+    {
+      "name": "w_geocode",
+      "type": "string",
+      "description": "2020 Census Block 15-digit FIPS GEOID (workplace) (source field `w_geocode`)."
+    },
+    {
+      "name": "TRACT",
+      "type": "string",
+      "description": "Source attribute `TRACT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BLOCK",
+      "type": "string",
+      "description": "Source attribute `BLOCK` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AREALAND",
+      "type": "integer",
+      "description": "Source attribute `AREALAND` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "C000",
+      "type": "integer",
+      "description": "Total number of jobs in block (source field `C000`)."
+    },
+    {
+      "name": "CA01",
+      "type": "integer",
+      "description": "Jobs for workers age 29 or younger (source field `CA01`)."
+    },
+    {
+      "name": "CA02",
+      "type": "integer",
+      "description": "Jobs for workers age 30 to 54 (source field `CA02`)."
+    },
+    {
+      "name": "CA03",
+      "type": "integer",
+      "description": "Jobs for workers age 55 or older (source field `CA03`)."
+    },
+    {
+      "name": "CE01",
+      "type": "integer",
+      "description": "Jobs with earnings $1,250/month or less (source field `CE01`)."
+    },
+    {
+      "name": "CE02",
+      "type": "integer",
+      "description": "Jobs with earnings $1,251/month to $3,333/month (source field `CE02`)."
+    },
+    {
+      "name": "CE03",
+      "type": "integer",
+      "description": "Jobs with earnings greater than $3,333/month (source field `CE03`)."
+    },
+    {
+      "name": "CNS01",
+      "type": "integer",
+      "description": "Source attribute `CNS01` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS02",
+      "type": "integer",
+      "description": "Source attribute `CNS02` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS03",
+      "type": "integer",
+      "description": "Source attribute `CNS03` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS04",
+      "type": "integer",
+      "description": "Source attribute `CNS04` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS05",
+      "type": "integer",
+      "description": "Source attribute `CNS05` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS06",
+      "type": "integer",
+      "description": "Source attribute `CNS06` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS07",
+      "type": "integer",
+      "description": "Source attribute `CNS07` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS08",
+      "type": "integer",
+      "description": "Source attribute `CNS08` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS09",
+      "type": "integer",
+      "description": "Source attribute `CNS09` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS10",
+      "type": "integer",
+      "description": "Source attribute `CNS10` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS11",
+      "type": "integer",
+      "description": "Source attribute `CNS11` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS12",
+      "type": "integer",
+      "description": "Source attribute `CNS12` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS13",
+      "type": "integer",
+      "description": "Source attribute `CNS13` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS14",
+      "type": "integer",
+      "description": "Source attribute `CNS14` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS15",
+      "type": "integer",
+      "description": "Source attribute `CNS15` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS16",
+      "type": "integer",
+      "description": "Source attribute `CNS16` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS17",
+      "type": "integer",
+      "description": "Source attribute `CNS17` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS18",
+      "type": "integer",
+      "description": "Source attribute `CNS18` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS19",
+      "type": "integer",
+      "description": "Source attribute `CNS19` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNS20",
+      "type": "integer",
+      "description": "Source attribute `CNS20` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CR01",
+      "type": "integer",
+      "description": "Source attribute `CR01` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CR02",
+      "type": "integer",
+      "description": "Source attribute `CR02` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CR03",
+      "type": "integer",
+      "description": "Source attribute `CR03` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CR04",
+      "type": "integer",
+      "description": "Source attribute `CR04` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CR05",
+      "type": "integer",
+      "description": "Source attribute `CR05` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CR07",
+      "type": "integer",
+      "description": "Source attribute `CR07` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CT01",
+      "type": "integer",
+      "description": "Source attribute `CT01` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CT02",
+      "type": "integer",
+      "description": "Source attribute `CT02` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CD01",
+      "type": "integer",
+      "description": "Source attribute `CD01` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CD02",
+      "type": "integer",
+      "description": "Source attribute `CD02` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CD03",
+      "type": "integer",
+      "description": "Source attribute `CD03` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CD04",
+      "type": "integer",
+      "description": "Source attribute `CD04` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CS01",
+      "type": "integer",
+      "description": "Source attribute `CS01` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CS02",
+      "type": "integer",
+      "description": "Source attribute `CS02` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CFA01",
+      "type": "integer",
+      "description": "Source attribute `CFA01` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CFA02",
+      "type": "integer",
+      "description": "Source attribute `CFA02` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CFA03",
+      "type": "integer",
+      "description": "Source attribute `CFA03` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CFA04",
+      "type": "integer",
+      "description": "Source attribute `CFA04` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CFA05",
+      "type": "integer",
+      "description": "Source attribute `CFA05` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CFS01",
+      "type": "integer",
+      "description": "Source attribute `CFS01` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CFS02",
+      "type": "integer",
+      "description": "Source attribute `CFS02` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CFS03",
+      "type": "integer",
+      "description": "Source attribute `CFS03` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CFS04",
+      "type": "integer",
+      "description": "Source attribute `CFS04` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CFS05",
+      "type": "integer",
+      "description": "Source attribute `CFS05` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "createdate",
+      "type": "integer",
+      "description": "Source attribute `createdate` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "tract_geoid",
+      "type": "string",
+      "description": "Source attribute `tract_geoid` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 2180,
+  "assets": {
+    "data": {
+      "href": "./census-lodes8-cameron-wac-2023.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "US Census LEHD LODES8 Workplace Employment by Census Block (2023, Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for US Census LEHD LODES8 Workplace Employment by Census Block (2023, Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 635882,
+      "file:checksum": "1220723577903b263ee1c700ee9ced667330fb70f0668ef99f7f957c1d9a8b486da7"
+    },
+    "visual": {
+      "href": "./census-lodes8-cameron-wac-2023.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "US Census LEHD LODES8 Workplace Employment by Census Block (2023, Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of US Census LEHD LODES8 Workplace Employment by Census Block (2023, Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1844352,
+      "file:checksum": "1220e3f5808a9f6f16fc95d80eeeb0feb4d13443745aaf4892345b81103fd42e0c49"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for US Census LEHD LODES8 Workplace Employment by Census Block (2023, Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 810,
+      "file:checksum": "1220089d02bee5b17449278db93141d113bac4bb8cb32b8acd9b6d96de3d09f0b178"
+    },
+    "thumbnail": {
+      "href": "./census-lodes8-cameron-wac-2023.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "US Census LEHD LODES8 Workplace Employment by Census Block (2023, Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for US Census LEHD LODES8 Workplace Employment by Census Block (2023, Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 74879,
+      "file:checksum": "12204ed3e4b28e1fc96b0c24f939f32361a710421bc78657c51be6a82692bebdd752"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "US Census LEHD LODES8 Workplace Employment by Census Block (2023, Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "US Census LEHD LODES8 Workplace Employment by Census Block (2023, Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://lehd.ces.census.gov/data/",
+      "type": "text/html",
+      "title": "Upstream US Census Bureau LEHD source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./census-lodes8-cameron-wac-2023.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "US Census LEHD LODES8 Workplace Employment by Census Block (2023, Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "census-lodes8-cameron-wac-2023"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/census-lodes8-cameron-wac-2023/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 2180,
+  "proj:code": "EPSG:4326"
+}

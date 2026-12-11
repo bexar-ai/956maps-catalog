@@ -1,0 +1,294 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "hud-safmr-cameron-2026",
+  "title": "HUD FY2026 Small Area Fair Market Rents (SAFMR) by ZIP — Brownsville-Harlingen MSA",
+  "description": "US HUD FY2026 Small Area Fair Market Rents (0BR–4BR rent benchmarks with 90%–110% payment standard ranges) for the Brownsville-Harlingen, TX MSA (CBSA 15180) joined onto Cameron County 2020 Census ZCTA polygons for direct choropleth mapping. Mirrored from [US Department of Housing and Urban Development (HUD)](https://www.huduser.gov/portal/datasets/fmr/smallarea/index.html) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/hud-safmr-cameron-2026/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "affordability",
+    "economy-and-housing",
+    "housing",
+    "hud",
+    "rents",
+    "safmr",
+    "zcta"
+  ],
+  "providers": [
+    {
+      "name": "US Department of Housing and Urban Development (HUD)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.huduser.gov/portal/datasets/fmr/smallarea/index.html"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.935395,
+          25.837048,
+          -97.14288,
+          26.440063
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:49Z",
+  "table:columns": [
+    {
+      "name": "zip_code",
+      "type": "string",
+      "description": "Source attribute `zip_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GEOID",
+      "type": "string",
+      "description": "Source attribute `GEOID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AREALAND",
+      "type": "integer",
+      "description": "Source attribute `AREALAND` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AREAWATER",
+      "type": "integer",
+      "description": "Source attribute `AREAWATER` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "hud_area_code",
+      "type": "string",
+      "description": "Source attribute `hud_area_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "hud_fair_market_rent_area_name",
+      "type": "string",
+      "description": "Source attribute `hud_fair_market_rent_area_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_0br",
+      "type": "integer",
+      "description": "Source attribute `safmr_0br` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_0br_-_90%_payment_standard",
+      "type": "integer",
+      "description": "Source attribute `safmr_0br_-_90%_payment_standard` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_0br_-_110%_payment_standard",
+      "type": "integer",
+      "description": "Source attribute `safmr_0br_-_110%_payment_standard` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_1br",
+      "type": "integer",
+      "description": "Source attribute `safmr_1br` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_1br_-_90%_payment_standard",
+      "type": "integer",
+      "description": "Source attribute `safmr_1br_-_90%_payment_standard` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_1br_-_110%_payment_standard",
+      "type": "integer",
+      "description": "Source attribute `safmr_1br_-_110%_payment_standard` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_2br",
+      "type": "integer",
+      "description": "Source attribute `safmr_2br` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_2br_-_90%_payment_standard",
+      "type": "integer",
+      "description": "Source attribute `safmr_2br_-_90%_payment_standard` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_2br_-_110%_payment_standard",
+      "type": "integer",
+      "description": "Source attribute `safmr_2br_-_110%_payment_standard` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_3br",
+      "type": "integer",
+      "description": "Source attribute `safmr_3br` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_3br_-_90%_payment_standard",
+      "type": "integer",
+      "description": "Source attribute `safmr_3br_-_90%_payment_standard` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_3br_-_110%_payment_standard",
+      "type": "integer",
+      "description": "Source attribute `safmr_3br_-_110%_payment_standard` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_4br",
+      "type": "integer",
+      "description": "Source attribute `safmr_4br` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_4br_-_90%_payment_standard",
+      "type": "integer",
+      "description": "Source attribute `safmr_4br_-_90%_payment_standard` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "safmr_4br_-_110%_payment_standard",
+      "type": "integer",
+      "description": "Source attribute `safmr_4br_-_110%_payment_standard` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 17,
+  "assets": {
+    "data": {
+      "href": "./hud-safmr-cameron-2026.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "HUD FY2026 Small Area Fair Market Rents (SAFMR) by ZIP — Brownsville-Harlingen MSA (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for HUD FY2026 Small Area Fair Market Rents (SAFMR) by ZIP — Brownsville-Harlingen MSA.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 164261,
+      "file:checksum": "12208c8115bbda7c870415a4a96b91875139d9c03cc447f8245249a378efeb18665e"
+    },
+    "visual": {
+      "href": "./hud-safmr-cameron-2026.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HUD FY2026 Small Area Fair Market Rents (SAFMR) by ZIP — Brownsville-Harlingen MSA Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of HUD FY2026 Small Area Fair Market Rents (SAFMR) by ZIP — Brownsville-Harlingen MSA.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 488260,
+      "file:checksum": "122020dfe81100befc3e148c6812bfae8c08ab99ddd310aa245b1e742d81c5a45dc3"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for HUD FY2026 Small Area Fair Market Rents (SAFMR) by ZIP — Brownsville-Harlingen MSA.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 773,
+      "file:checksum": "12200dcf97306883499da0b7c9bda21bd86d8d6ef46bd1af4e9698826f329655c4e3"
+    },
+    "thumbnail": {
+      "href": "./hud-safmr-cameron-2026.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "HUD FY2026 Small Area Fair Market Rents (SAFMR) by ZIP — Brownsville-Harlingen MSA Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for HUD FY2026 Small Area Fair Market Rents (SAFMR) by ZIP — Brownsville-Harlingen MSA.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 46254,
+      "file:checksum": "12203c4153df65b4f1259336e1c1cb0a6889ea7e9f056256d179c5bed3cd3d180a20"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "HUD FY2026 Small Area Fair Market Rents (SAFMR) by ZIP — Brownsville-Harlingen MSA README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "HUD FY2026 Small Area Fair Market Rents (SAFMR) by ZIP — Brownsville-Harlingen MSA agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.huduser.gov/portal/datasets/fmr/smallarea/index.html",
+      "type": "text/html",
+      "title": "Upstream US Department of Housing and Urban Development (HUD) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./hud-safmr-cameron-2026.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HUD FY2026 Small Area Fair Market Rents (SAFMR) by ZIP — Brownsville-Harlingen MSA PMTiles",
+      "pmtiles:layers": [
+        "hud-safmr-cameron-2026"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/hud-safmr-cameron-2026/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 17,
+  "proj:code": "EPSG:4326"
+}

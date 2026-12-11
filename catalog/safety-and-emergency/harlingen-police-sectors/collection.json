@@ -1,0 +1,266 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "harlingen-police-sectors",
+  "title": "City of Harlingen Police Sectors",
+  "description": "14 Harlingen Police Department patrol sectors. Mirrored from [City of Harlingen Police Department / GIS](https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Police_Sectors/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/harlingen-police-sectors/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Harlingen",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "safety-and-emergency"
+  ],
+  "providers": [
+    {
+      "name": "City of Harlingen Police Department / GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Police_Sectors/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.795465,
+          26.050649,
+          -97.589777,
+          26.27921
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2013-01-14T00:00:00Z",
+          "2013-01-14T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:15Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 14,
+  "table:row_count": 14,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "ID",
+      "type": "integer",
+      "description": "Source attribute `ID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FULLNAME",
+      "type": "string",
+      "description": "Source attribute `FULLNAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AGENCY",
+      "type": "string",
+      "description": "Source attribute `AGENCY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACTION",
+      "type": "string",
+      "description": "Source attribute `ACTION` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MESSAGE",
+      "type": "integer",
+      "description": "Source attribute `MESSAGE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RESPONSE",
+      "type": "string",
+      "description": "Source attribute `RESPONSE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LABEL_ANGL",
+      "type": "integer",
+      "description": "Source attribute `LABEL_ANGL` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LABEL_X",
+      "type": "double",
+      "description": "Source attribute `LABEL_X` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LABEL_Y",
+      "type": "double",
+      "description": "Source attribute `LABEL_Y` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LAST_EDIT",
+      "type": "datetime",
+      "description": "Source attribute `LAST_EDIT` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LENGTH",
+      "type": "integer",
+      "description": "Source attribute `LENGTH` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "N_POINTS",
+      "type": "integer",
+      "description": "Source attribute `N_POINTS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AREA_",
+      "type": "integer",
+      "description": "Source attribute `AREA_` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "N_RINGS",
+      "type": "integer",
+      "description": "Source attribute `N_RINGS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./harlingen-police-sectors.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Harlingen Police Sectors (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Harlingen Police Sectors.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 34975,
+      "file:checksum": "12200ae105dcf5bbcc2de9254bd4c01b6b4e7205114a30f4732bb58edd2958adb687"
+    },
+    "visual": {
+      "href": "./harlingen-police-sectors.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Police Sectors Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Harlingen Police Sectors.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 91196,
+      "file:checksum": "1220a04c218a27ff759e469c679ff0af51edef17407a4aee8e6c184c0c4e2490398b"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Harlingen Police Sectors.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 731,
+      "file:checksum": "1220afec4335d25c85c2e23cffcdc29c6eb8e1c01a71ae02aa3106b237700af3c414"
+    },
+    "thumbnail": {
+      "href": "./harlingen-police-sectors.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Harlingen Police Sectors Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Harlingen Police Sectors.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 40544,
+      "file:checksum": "1220f8be46761366cf8bffa1191594eba27bea0b4efde51eb81ca0b1da3a9d14752f"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Police Sectors README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Police Sectors agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Police_Sectors/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Harlingen Police Department / GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Harlingen Police Department / GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./harlingen-police-sectors.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Police Sectors PMTiles",
+      "pmtiles:layers": [
+        "harlingen-police-sectors"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/harlingen-police-sectors/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "spi-etj",
+  "title": "City of South Padre Island Extraterritorial Jurisdiction (ETJ)",
+  "description": "Official SPI Extraterritorial Jurisdiction polygon (Map08_13__26_WFL1 layer 0). Mirrored from [City of South Padre Island GIS](https://services6.arcgis.com/TA3XSF3CMBs0MVja/arcgis/rest/services/Map08_13__26_WFL1/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/spi-etj/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries"
+  ],
+  "providers": [
+    {
+      "name": "City of South Padre Island GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services6.arcgis.com/TA3XSF3CMBs0MVja/arcgis/rest/services/Map08_13__26_WFL1/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.199228,
+          26.244111,
+          -97.178881,
+          26.244318
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ETJ",
+      "type": "string",
+      "description": "Source attribute `ETJ` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 1,
+  "geoparquet:feature_count": 1,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./spi-etj.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of South Padre Island Extraterritorial Jurisdiction (ETJ) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for City of South Padre Island Extraterritorial Jurisdiction (ETJ).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 3796,
+      "file:checksum": "1220de7f08cb8be3d9415dc38997b6c8e2624ad6ce0473d400435828f16d7414b389"
+    },
+    "visual": {
+      "href": "./spi-etj.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of South Padre Island Extraterritorial Jurisdiction (ETJ) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of South Padre Island Extraterritorial Jurisdiction (ETJ).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1001,
+      "file:checksum": "1220711b45d3dbee0e11919745c802e3b129f823eaf56c0cf0dd81f9265da2c2dcf5"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of South Padre Island Extraterritorial Jurisdiction (ETJ).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 676,
+      "file:checksum": "1220843b8079b8c1839eb518405987cb3bfa8429ed8819b7a830bbd133e102b75ae0"
+    },
+    "thumbnail": {
+      "href": "./spi-etj.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of South Padre Island Extraterritorial Jurisdiction (ETJ) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of South Padre Island Extraterritorial Jurisdiction (ETJ).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 15269,
+      "file:checksum": "12202a6940c99a9ad793804e7bd4aabd97b3ffaf4b2e8c4279a02ee0bfe300f4b212"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of South Padre Island Extraterritorial Jurisdiction (ETJ) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of South Padre Island Extraterritorial Jurisdiction (ETJ) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services6.arcgis.com/TA3XSF3CMBs0MVja/arcgis/rest/services/Map08_13__26_WFL1/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of South Padre Island GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of South Padre Island GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./spi-etj.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of South Padre Island Extraterritorial Jurisdiction (ETJ) PMTiles",
+      "pmtiles:layers": [
+        "spi-etj"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/spi-etj/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of Brownsville Resacas — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cob-resacas.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cob-resacas-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cob-resacas",
+      "paint": {
+        "fill-color": "#155E75",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cob-resacas-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cob-resacas",
+      "paint": {
+        "line-color": "#164E63",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

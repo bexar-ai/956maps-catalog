@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of Brownsville Annexation History — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cob-annexation-history.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cob-annexation-history-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cob-annexation-history",
+      "paint": {
+        "fill-color": "#2A7B82",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cob-annexation-history-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cob-annexation-history",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

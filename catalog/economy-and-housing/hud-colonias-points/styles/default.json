@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "HUD / Texas Border Colonias Communities — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../hud-colonias-points.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "hud-colonias-points-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "hud-colonias-points",
+      "paint": {
+        "circle-color": "#7C3AED",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

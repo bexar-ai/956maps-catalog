@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of South Padre Island Extraterritorial Jurisdiction (ETJ) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../spi-etj.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "spi-etj-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "spi-etj",
+      "paint": {
+        "fill-color": "#1B5E63",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "spi-etj-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "spi-etj",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

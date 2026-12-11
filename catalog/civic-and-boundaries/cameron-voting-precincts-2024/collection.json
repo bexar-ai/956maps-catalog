@@ -1,0 +1,203 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cameron-voting-precincts-2024",
+  "title": "Cameron County Official Voting Precincts (2024 — 101 Precincts)",
+  "description": "Official Cameron County GIS voting precinct boundaries (101 precincts keyed on VoterTabul / precinct_num) matching the November 2024 General Election precinct tabulation. Mirrored from [Cameron County GIS](https://www.cameroncountytx.gov/elections/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/cameron-voting-precincts-2024/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "boundaries",
+    "cameron-county",
+    "civic-and-boundaries",
+    "elections",
+    "voting-precincts"
+  ],
+  "providers": [
+    {
+      "name": "Cameron County GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.cameroncountytx.gov/elections/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.862175,
+          25.837164,
+          -97.142984,
+          26.411571
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:43Z",
+  "table:columns": [
+    {
+      "name": "VoterTabul",
+      "type": "integer",
+      "description": "Source attribute `VoterTabul` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "precinct_num",
+      "type": "integer",
+      "description": "Normalized integer voting precinct number matching 2024 election returns (source field `precinct_num`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 101,
+  "assets": {
+    "data": {
+      "href": "./cameron-voting-precincts-2024.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County Official Voting Precincts (2024 — 101 Precincts) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Cameron County Official Voting Precincts (2024 — 101 Precincts).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 172821,
+      "file:checksum": "1220de75bd2cc936a34bdf84ae571d634e96e776ddf88526837cf828898d4241a66c"
+    },
+    "visual": {
+      "href": "./cameron-voting-precincts-2024.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Official Voting Precincts (2024 — 101 Precincts) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County Official Voting Precincts (2024 — 101 Precincts).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 361385,
+      "file:checksum": "1220911cb49846ab298ed56f4cf6ef3751ec902866671c719070465b4977d484de8c"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Cameron County Official Voting Precincts (2024 — 101 Precincts).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 789,
+      "file:checksum": "12203a96bace461e3854a35db0addb624f0e8c616c61a55a7c38f0d1e69f46616b15"
+    },
+    "thumbnail": {
+      "href": "./cameron-voting-precincts-2024.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County Official Voting Precincts (2024 — 101 Precincts) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County Official Voting Precincts (2024 — 101 Precincts).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 50997,
+      "file:checksum": "122019c5c602ea7025781c0d2ee76041446b6f81699c654dbde7d4f7c673a1585a56"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County Official Voting Precincts (2024 — 101 Precincts) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County Official Voting Precincts (2024 — 101 Precincts) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.cameroncountytx.gov/elections/",
+      "type": "text/html",
+      "title": "Upstream Cameron County GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Cameron County GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cameron-voting-precincts-2024.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Official Voting Precincts (2024 — 101 Precincts) PMTiles",
+      "pmtiles:layers": [
+        "cameron-voting-precincts-2024"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/cameron-voting-precincts-2024/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 101,
+  "proj:code": "EPSG:4326"
+}

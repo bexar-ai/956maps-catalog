@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "TWDB Public Water System Service Areas (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../twdb-public-water-service-areas.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "twdb-public-water-service-areas-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "twdb-public-water-service-areas",
+      "paint": {
+        "fill-color": "#388E3C",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "twdb-public-water-service-areas-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "twdb-public-water-service-areas",
+      "paint": {
+        "line-color": "#1C4532",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

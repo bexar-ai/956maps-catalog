@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "FEMA / ORNL USA Structures Building Footprints (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../usa-structures-buildings.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "usa-structures-buildings-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "usa-structures-buildings",
+      "paint": {
+        "fill-color": "#C8643B",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "usa-structures-buildings-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "usa-structures-buildings",
+      "paint": {
+        "line-color": "#7A2F17",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "TEA Public & Charter School Campuses with 2025 A–F Ratings (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../tea-cameron-schools.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "tea-cameron-schools-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "tea-cameron-schools",
+      "paint": {
+        "circle-color": "#3D8B8E",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

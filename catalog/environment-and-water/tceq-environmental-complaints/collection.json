@@ -1,0 +1,257 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "tceq-environmental-complaints",
+  "title": "TCEQ Environmental Complaints & Investigations (Cameron County)",
+  "description": "TCEQ public environmental complaints and field investigation outcomes in Cameron County covering air, water, waste, and industrial nuisance reports (any personal complainant PII fields stripped). Mirrored from [Texas Commission on Environmental Quality (TCEQ) via data.texas.gov](https://data.texas.gov/resource/tdzs-qqjn) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/tceq-environmental-complaints/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "TCEQ",
+    "Texas",
+    "air quality",
+    "complaints",
+    "enforcement",
+    "environment",
+    "environment-and-water"
+  ],
+  "providers": [
+    {
+      "name": "Texas Commission on Environmental Quality (TCEQ) via data.texas.gov",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://data.texas.gov/resource/tdzs-qqjn"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:18Z",
+  "table:columns": [
+    {
+      "name": "incid_track_num",
+      "type": "string",
+      "description": "Source attribute `incid_track_num` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "rn",
+      "type": "string",
+      "description": "Source attribute `rn` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "reg_ent_name",
+      "type": "string",
+      "description": "Source attribute `reg_ent_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "incid_rcvd_dt",
+      "type": "string",
+      "description": "Source attribute `incid_rcvd_dt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "num_complaining_num",
+      "type": "string",
+      "description": "Source attribute `num_complaining_num` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "inc_status",
+      "type": "string",
+      "description": "Source attribute `inc_status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "incid_status_dt",
+      "type": "string",
+      "description": "Source attribute `incid_status_dt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "media_cd",
+      "type": "string",
+      "description": "Source attribute `media_cd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "pgm_name",
+      "type": "string",
+      "description": "Source attribute `pgm_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lvl_num",
+      "type": "string",
+      "description": "Source attribute `lvl_num` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "team_assigned",
+      "type": "string",
+      "description": "Source attribute `team_assigned` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "desc_txt",
+      "type": "string",
+      "description": "Source attribute `desc_txt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "incid_desc",
+      "type": "string",
+      "description": "Source attribute `incid_desc` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Source attribute `county` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "incid_comment",
+      "type": "string",
+      "description": "Source attribute `incid_comment` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "incid_action",
+      "type": "string",
+      "description": "Source attribute `incid_action` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "region_for_rn",
+      "type": "string",
+      "description": "Source attribute `region_for_rn` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "invest_status",
+      "type": "string",
+      "description": "Source attribute `invest_status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "invest_status_dt",
+      "type": "string",
+      "description": "Source attribute `invest_status_dt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "start_dt",
+      "type": "string",
+      "description": "Source attribute `start_dt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "end_dt",
+      "type": "string",
+      "description": "Source attribute `end_dt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "invest_num",
+      "type": "string",
+      "description": "Source attribute `invest_num` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "naics_cd",
+      "type": "string",
+      "description": "Source attribute `naics_cd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "notice_type",
+      "type": "string",
+      "description": "Source attribute `notice_type` (VARCHAR; publisher has not released a separate field definition)."
+    }
+  ],
+  "table:row_count": 1616,
+  "assets": {
+    "data": {
+      "href": "./tceq-environmental-complaints.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TCEQ Environmental Complaints & Investigations (Cameron County) (Parquet)",
+      "description": "Primary ZSTD-compressed Parquet table for TCEQ Environmental Complaints & Investigations (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 420419,
+      "file:checksum": "1220473f888874c3dab192760591c7d79acf105be8fe08a44eccabca83a0a0c17364"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TCEQ Environmental Complaints & Investigations (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TCEQ Environmental Complaints & Investigations (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.texas.gov/resource/tdzs-qqjn",
+      "type": "text/html",
+      "title": "Upstream Texas Commission on Environmental Quality (TCEQ) via data.texas.gov source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://data.texas.gov/",
+      "type": "text/html",
+      "title": "Texas Commission on Environmental Quality (TCEQ) via data.texas.gov Terms of Use"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/tceq-environmental-complaints/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

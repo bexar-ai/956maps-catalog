@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "EPA AirNow Ozone & PM2.5 Air Quality Monitoring Stations (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../epa-airnow-monitors.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "epa-airnow-monitors-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "epa-airnow-monitors",
+      "paint": {
+        "circle-color": "#0F766E",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "infrastructure-and-utilities",
+  "title": "Infrastructure & Utilities",
+  "description": "Water and wastewater service areas, drainage districts, stormwater networks, electric transmission, broadband availability, municipal parks, and public utilities across Cameron County. Browse collections in the [956maps data browser](https://956maps.com/#/infrastructure-and-utilities/catalog.json) or read [AGENTS.md](AGENTS.md) for DuckDB query conventions.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Infrastructure & Utilities README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Infrastructure & Utilities agent guide"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/infrastructure-and-utilities/catalog.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    },
+    {
+      "rel": "child",
+      "href": "./bpub-lead-service-lines/collection.json",
+      "type": "application/json",
+      "title": "Brownsville PUB Lead & Copper Service Line Inventory (LCRR)"
+    },
+    {
+      "rel": "child",
+      "href": "./bpub-utility-ccn-electric/collection.json",
+      "type": "application/json",
+      "title": "Brownsville PUB Electric Utility CCN Boundaries"
+    },
+    {
+      "rel": "child",
+      "href": "./cameron-ccdd5-ditches/collection.json",
+      "type": "application/json",
+      "title": "Cameron County Drainage District No. 5 (CCDD5) Drain Ditches"
+    },
+    {
+      "rel": "child",
+      "href": "./cameron-ccid2-canals/collection.json",
+      "type": "application/json",
+      "title": "Cameron County Irrigation District No. 2 (CCID2) Canal Infrastructure"
+    },
+    {
+      "rel": "child",
+      "href": "./cameron-ccn-sewer/collection.json",
+      "type": "application/json",
+      "title": "Cameron County Sewer Utility CCN Service Areas"
+    },
+    {
+      "rel": "child",
+      "href": "./cameron-ccn-water/collection.json",
+      "type": "application/json",
+      "title": "Cameron County Water Utility CCN Service Areas"
+    },
+    {
+      "rel": "child",
+      "href": "./cameron-drainage-districts/collection.json",
+      "type": "application/json",
+      "title": "Cameron County Drainage Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./cameron-drainage-ditches/collection.json",
+      "type": "application/json",
+      "title": "Cameron County Drainage Ditches Network"
+    },
+    {
+      "rel": "child",
+      "href": "./cameron-irrigation-districts/collection.json",
+      "type": "application/json",
+      "title": "Cameron County Irrigation Districts"
+    },
+    {
+      "rel": "child",
+      "href": "./fcc-bdc-cameron-block-groups/collection.json",
+      "type": "application/json",
+      "title": "FCC Broadband Data Collection (BDC) Availability by Census Block Group (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./fcc-bdc-cameron-h3/collection.json",
+      "type": "application/json",
+      "title": "FCC Broadband Data Collection (BDC) Availability by H3-8 Hexagon (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./harlingen-cip/collection.json",
+      "type": "application/json",
+      "title": "City of Harlingen Capital Improvement Projects (CIP)"
+    },
+    {
+      "rel": "child",
+      "href": "./harlingen-detention-ponds/collection.json",
+      "type": "application/json",
+      "title": "City of Harlingen Stormwater Detention Ponds"
+    },
+    {
+      "rel": "child",
+      "href": "./harlingen-hwws-sewer-mains/collection.json",
+      "type": "application/json",
+      "title": "Harlingen WaterWorks System (HWWS) Sanitary Sewer Gravity Mains"
+    },
+    {
+      "rel": "child",
+      "href": "./harlingen-hwws-water-mains/collection.json",
+      "type": "application/json",
+      "title": "Harlingen WaterWorks System (HWWS) Water Mains"
+    },
+    {
+      "rel": "child",
+      "href": "./harlingen-storm-sewer/collection.json",
+      "type": "application/json",
+      "title": "City of Harlingen Storm Sewer Lines"
+    },
+    {
+      "rel": "child",
+      "href": "./hifld-cellular-towers/collection.json",
+      "type": "application/json",
+      "title": "HIFLD / FCC Cellular Communications Towers (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./port-brownsville-dredge-areas/collection.json",
+      "type": "application/json",
+      "title": "Port of Brownsville / BIH Dredged Material Placement Areas"
+    },
+    {
+      "rel": "child",
+      "href": "./tceq-water-irrigation-districts/collection.json",
+      "type": "application/json",
+      "title": "TCEQ Water & Irrigation Districts Registry (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./twdb-public-water-service-areas/collection.json",
+      "type": "application/json",
+      "title": "TWDB Public Water System Service Areas (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./usace-nld-levees/collection.json",
+      "type": "application/json",
+      "title": "USACE National Levee Database (NLD) — USIBWC Lower Rio Grande Levee Systems"
+    }
+  ],
+  "updated": "2026-12-07T18:24:38Z"
+}

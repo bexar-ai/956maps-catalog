@@ -1,0 +1,260 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "fbi-cameron-police-staffing",
+  "title": "FBI Police Employee Staffing (LEOKA/LEE) — Cameron County Agencies (1960–2025)",
+  "description": "Annual sworn officer and civilian police staffing counts (1960–2025) from the FBI Law Enforcement Employees (LEE) dataset filtered to all 31 reporting Cameron County and UTRGV law enforcement ORIs. Mirrored from [Federal Bureau of Investigation (FBI CJIS / Crime Data Explorer)](https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/fbi-cameron-police-staffing/collection.json) or read [AGENTS.md](AGENTS.md) for DuckDB recipes and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "brownsville",
+    "fbi",
+    "harlingen",
+    "law enforcement employees",
+    "officers",
+    "police staffing",
+    "public safety",
+    "safety-and-emergency"
+  ],
+  "providers": [
+    {
+      "name": "Federal Bureau of Investigation (FBI CJIS / Crime Data Explorer)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://cde.ucr.cjis.gov/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:14Z",
+  "table:row_count": 725,
+  "table:columns": [
+    {
+      "name": "ori",
+      "type": "string",
+      "description": "9-character FBI Originating Agency Identifier (ORI)."
+    },
+    {
+      "name": "agency_name",
+      "type": "string",
+      "description": "Canonical FBI law enforcement agency name."
+    },
+    {
+      "name": "agency_type",
+      "type": "string",
+      "description": "FBI agency classification (`City`, `County`, `University or College`, `Other`)."
+    },
+    {
+      "name": "municipality",
+      "type": "string",
+      "description": "Normalized Cameron County municipality or institutional label."
+    },
+    {
+      "name": "counties",
+      "type": "string",
+      "description": "County or multi-county jurisdiction (`CAMERON` or `CAMERON, HIDALGO` for UTRGV PD)."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Standardized catalog county tag (`Cameron`)."
+    },
+    {
+      "name": "straddles_county_line",
+      "type": "boolean",
+      "description": "True for UTRGV PD (`TX1084100`), headquartered in Hidalgo County while patrolling Cameron County campuses."
+    },
+    {
+      "name": "year",
+      "type": "integer",
+      "description": "Reporting calendar year."
+    },
+    {
+      "name": "data_year",
+      "type": "integer",
+      "description": "Original FBI LEE reporting calendar year."
+    },
+    {
+      "name": "population_group_desc",
+      "type": "string",
+      "description": "FBI population group tier description."
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "description": "Service population reported by FBI UCR for the agency-year (0 for non-municipal/university agencies)."
+    },
+    {
+      "name": "male_officer_ct",
+      "type": "integer",
+      "description": "Count of full-time male sworn law enforcement officers."
+    },
+    {
+      "name": "male_civilian_ct",
+      "type": "integer",
+      "description": "Count of full-time male civilian employees."
+    },
+    {
+      "name": "male_total_ct",
+      "type": "integer",
+      "description": "Total male full-time law enforcement employees."
+    },
+    {
+      "name": "female_officer_ct",
+      "type": "integer",
+      "description": "Count of full-time female sworn law enforcement officers."
+    },
+    {
+      "name": "female_civilian_ct",
+      "type": "integer",
+      "description": "Count of full-time female civilian employees."
+    },
+    {
+      "name": "female_total_ct",
+      "type": "integer",
+      "description": "Total female full-time law enforcement employees."
+    },
+    {
+      "name": "officer_ct",
+      "type": "integer",
+      "description": "Total full-time sworn law enforcement officers."
+    },
+    {
+      "name": "civilian_ct",
+      "type": "integer",
+      "description": "Total full-time civilian law enforcement employees."
+    },
+    {
+      "name": "total_employees_ct",
+      "type": "integer",
+      "description": "Total full-time police employees (sworn + civilian)."
+    },
+    {
+      "name": "officers_per_1k",
+      "type": "double",
+      "description": "Sworn officers per 1,000 residents (null where population is 0)."
+    },
+    {
+      "name": "total_employees_per_1k",
+      "type": "double",
+      "description": "Total employees per 1,000 residents (null where population is 0)."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./fbi-cameron-police-staffing.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "FBI Police Employee Staffing (LEOKA/LEE) — Cameron County Agencies (1960–2025) (Parquet)",
+      "description": "Primary ZSTD-compressed tabular Parquet dataset (`ROW_GROUP_SIZE=16384`), sorted by `(ori, year)`.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 25075,
+      "file:checksum": "12209602491de39905c9c4116737b32cbff2f245f2d776e6badec5f3a1974f0bcf57"
+    },
+    "thumbnail": {
+      "href": "./fbi-cameron-police-staffing.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "FBI Police Employee Staffing (LEOKA/LEE) — Cameron County Agencies (1960–2025) Area of Interest Preview",
+      "description": "3:2 (900x600) Cameron County area-of-interest preview for FBI Police Employee Staffing (LEOKA/LEE) — Cameron County Agencies (1960–2025).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 30217,
+      "file:checksum": "12200f26f13b6774cb88a04f19c8114236a2d60474b1c3019fa8da977f1e374e1a54"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "FBI Police Employee Staffing (LEOKA/LEE) — Cameron County Agencies (1960–2025) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "FBI Police Employee Staffing (LEOKA/LEE) — Cameron County Agencies (1960–2025) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads",
+      "type": "text/html",
+      "title": "Upstream Federal Bureau of Investigation (FBI CJIS / Crime Data Explorer) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.usa.gov/government-copyright",
+      "type": "text/html",
+      "title": "U.S. Federal Public Domain (17 U.S.C. § 105)"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/fbi-cameron-police-staffing/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "USGS U.S. Wind Turbine Database (USWTDB) — Cameron County & Border Wind Corridor — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../uswtdb-wind-turbines.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "uswtdb-wind-turbines-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "uswtdb-wind-turbines",
+      "paint": {
+        "circle-color": "#D97706",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "usace-channel-areas",
+  "title": "USACE National Channel Framework — Federal Navigation Channel Areas (Cameron County)",
+  "description": "USACE National Channel Framework federally maintained navigation channel area polygons for the Brownsville Ship Channel, Brazos Santiago Pass, Port Isabel, Harlingen, and GIWW reaches. Mirrored from [U.S. Army Corps of Engineers (USACE eHydro)](https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/National_Channel_Framework/FeatureServer/1) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/usace-channel-areas/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Brownsville Ship Channel",
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "USACE",
+    "maritime",
+    "navigation channels",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Army Corps of Engineers (USACE eHydro)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/National_Channel_Framework/FeatureServer/1"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.598904,
+          25.949407,
+          -97.110828,
+          26.558899
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-10-20T00:00:00Z",
+          "2026-10-21T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:24Z",
+  "table:columns": [
+    {
+      "name": "channelareaidpk",
+      "type": "string",
+      "description": "channelAreaIDPK (source field `channelareaidpk`)."
+    },
+    {
+      "name": "mediaidfk",
+      "type": "string",
+      "description": "mediaIDFK (source field `mediaidfk`)."
+    },
+    {
+      "name": "sdsid",
+      "type": "string",
+      "description": "sdsID (source field `sdsid`)."
+    },
+    {
+      "name": "sdsmetadataid",
+      "type": "string",
+      "description": "sdsMetadataID (source field `sdsmetadataid`)."
+    },
+    {
+      "name": "sourceprojection",
+      "type": "string",
+      "description": "SourceProjection (source field `sourceprojection`)."
+    },
+    {
+      "name": "sdsfeaturename",
+      "type": "string",
+      "description": "SDSFEATURENAME (source field `sdsfeaturename`)."
+    },
+    {
+      "name": "sourceagency",
+      "type": "string",
+      "description": "SOURCEAGENCY (source field `sourceagency`)."
+    },
+    {
+      "name": "dateuploaded",
+      "type": "datetime",
+      "description": "DATEUPLOADED (source field `dateuploaded`)."
+    },
+    {
+      "name": "usacedistrictcode",
+      "type": "string",
+      "description": "usaceDistrictCode (source field `usacedistrictcode`)."
+    },
+    {
+      "name": "sourcedatalocation",
+      "type": "string",
+      "description": "Source attribute `sourcedatalocation` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "datenotified",
+      "type": "datetime",
+      "description": "Source attribute `datenotified` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "dateloadedenterprise",
+      "type": "datetime",
+      "description": "Source attribute `dateloadedenterprise` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "projectedarea",
+      "type": "double",
+      "description": "projectedArea (source field `projectedarea`)."
+    },
+    {
+      "name": "areasizeuom",
+      "type": "string",
+      "description": "areaSizeUom (source field `areasizeuom`)."
+    },
+    {
+      "name": "channelcategory",
+      "type": "string",
+      "description": "channelCategory (source field `channelcategory`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 26,
+  "assets": {
+    "data": {
+      "href": "./usace-channel-areas.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USACE National Channel Framework — Federal Navigation Channel Areas (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for USACE National Channel Framework — Federal Navigation Channel Areas (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 73664,
+      "file:checksum": "1220aaa120fb42d7edc349ea7ad497942e0a1530c7ec648ba25d9ba483363d3b50b3"
+    },
+    "visual": {
+      "href": "./usace-channel-areas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USACE National Channel Framework — Federal Navigation Channel Areas (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USACE National Channel Framework — Federal Navigation Channel Areas (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 143019,
+      "file:checksum": "12206b0a137a518e3acbefe0d769d95943e463afa3dde5e9dfccc06e40c5187a81c6"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USACE National Channel Framework — Federal Navigation Channel Areas (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 760,
+      "file:checksum": "1220289462dc98eb7c444dd54cf94d600d51819eebfb2c8b9332a947c6bb3786cafd"
+    },
+    "thumbnail": {
+      "href": "./usace-channel-areas.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USACE National Channel Framework — Federal Navigation Channel Areas (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USACE National Channel Framework — Federal Navigation Channel Areas (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 26682,
+      "file:checksum": "122047dc8add047c58ef0027950b7254ba3a5131831c6f3ba1d0fe3770c2a510f98f"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USACE National Channel Framework — Federal Navigation Channel Areas (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USACE National Channel Framework — Federal Navigation Channel Areas (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/National_Channel_Framework/FeatureServer/1",
+      "type": "text/html",
+      "title": "Upstream U.S. Army Corps of Engineers (USACE eHydro) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./usace-channel-areas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USACE National Channel Framework — Federal Navigation Channel Areas (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "usace-channel-areas"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/usace-channel-areas/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 26,
+  "proj:code": "EPSG:4326"
+}

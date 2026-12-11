@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "City of La Feria 9-1-1 Streets — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../la-feria-streets.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "la-feria-streets-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "la-feria-streets",
+      "paint": {
+        "line-color": "#2C5282",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

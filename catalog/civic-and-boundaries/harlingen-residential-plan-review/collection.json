@@ -1,0 +1,216 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "harlingen-residential-plan-review",
+  "title": "City of Harlingen Residential Plan Review & Permits Tracker",
+  "description": "439 residential development/new single-family dwelling (NSFD) plan review points with permit number and status. Mirrored from [City of Harlingen Planning & Development / GIS](https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/ResidentialPlanReviewTrackingCorrect/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/harlingen-residential-plan-review/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Harlingen",
+    "Point",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries"
+  ],
+  "providers": [
+    {
+      "name": "City of Harlingen Planning & Development / GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/ResidentialPlanReviewTrackingCorrect/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.795201,
+          26.112534,
+          -97.169541,
+          26.251622
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 439,
+  "table:row_count": 439,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "PermitNumber",
+      "type": "string",
+      "description": "Permit Number (source field `PermitNumber`)."
+    },
+    {
+      "name": "ProjectType",
+      "type": "string",
+      "description": "Project Type (source field `ProjectType`)."
+    },
+    {
+      "name": "ProjectAddress",
+      "type": "string",
+      "description": "Project Address (source field `ProjectAddress`)."
+    },
+    {
+      "name": "PropertyID",
+      "type": "string",
+      "description": "Property ID (source field `PropertyID`)."
+    },
+    {
+      "name": "CurrentStatus",
+      "type": "string",
+      "description": "Current Status (source field `CurrentStatus`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./harlingen-residential-plan-review.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Harlingen Residential Plan Review & Permits Tracker (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Harlingen Residential Plan Review & Permits Tracker.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 22008,
+      "file:checksum": "12209a9f6ffbbdc5f5c5e3555281c6fb8bf5e4468f39b53873ee6bc6b8542aaf06df"
+    },
+    "visual": {
+      "href": "./harlingen-residential-plan-review.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Residential Plan Review & Permits Tracker Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Harlingen Residential Plan Review & Permits Tracker.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 45980,
+      "file:checksum": "12208e54ba849fe4f26ac56b6cb5134e071bcc68cab53cb3a9638be59ce0264c3baa"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Harlingen Residential Plan Review & Permits Tracker.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 810,
+      "file:checksum": "1220d329df87fe29e3c8e62f111cce3c162679cc72e52d6972671b324bbf877c84a3"
+    },
+    "thumbnail": {
+      "href": "./harlingen-residential-plan-review.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Harlingen Residential Plan Review & Permits Tracker Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Harlingen Residential Plan Review & Permits Tracker.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 34530,
+      "file:checksum": "12202fcf865af629b9b0ce82a784fbd50dac8fd4ca8fc2e97ec174714478e2bf2138"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Residential Plan Review & Permits Tracker README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Residential Plan Review & Permits Tracker agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/ResidentialPlanReviewTrackingCorrect/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Harlingen Planning & Development / GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Harlingen Planning & Development / GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./harlingen-residential-plan-review.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Residential Plan Review & Permits Tracker PMTiles",
+      "pmtiles:layers": [
+        "harlingen-residential-plan-review"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/harlingen-residential-plan-review/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

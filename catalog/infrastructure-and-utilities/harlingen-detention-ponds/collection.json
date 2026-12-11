@@ -1,0 +1,196 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "harlingen-detention-ponds",
+  "title": "City of Harlingen Stormwater Detention Ponds",
+  "description": "14 municipal stormwater detention pond polygons (Storm_Drain layer 9). Mirrored from [City of Harlingen Engineering / GIS](https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Storm_Drain/FeatureServer/9) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/infrastructure-and-utilities/harlingen-detention-ponds/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Harlingen",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "infrastructure-and-utilities"
+  ],
+  "providers": [
+    {
+      "name": "City of Harlingen Engineering / GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Storm_Drain/FeatureServer/9"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.794413,
+          26.128562,
+          -97.647747,
+          26.219737
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:37Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 14,
+  "table:row_count": 14,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "Id",
+      "type": "integer",
+      "description": "Source attribute `Id` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./harlingen-detention-ponds.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Harlingen Stormwater Detention Ponds (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Harlingen Stormwater Detention Ponds.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 5226,
+      "file:checksum": "1220ac2ac34c42fb438c87eed269d0767ae17b87e3e7c3a46dc95199341ff4e94184"
+    },
+    "visual": {
+      "href": "./harlingen-detention-ponds.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Stormwater Detention Ponds Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Harlingen Stormwater Detention Ponds.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 4652,
+      "file:checksum": "1220bad247f9ae2ed106892e0dcab8d9551d5febd4e6c10f1e6a99ddedcc08011c0a"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Harlingen Stormwater Detention Ponds.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 748,
+      "file:checksum": "122017cc825481416edbef500f20622b1a65637777cb6b6993e1e1db48e26ff0e598"
+    },
+    "thumbnail": {
+      "href": "./harlingen-detention-ponds.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Harlingen Stormwater Detention Ponds Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Harlingen Stormwater Detention Ponds.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 40778,
+      "file:checksum": "1220498e5a9a081779ef1f9d9c35403b334a5f4f436512e8df7ed9b44bf8b405473f"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Stormwater Detention Ponds README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Stormwater Detention Ponds agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Storm_Drain/FeatureServer/9",
+      "type": "text/html",
+      "title": "Upstream City of Harlingen Engineering / GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Harlingen Engineering / GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./harlingen-detention-ponds.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Stormwater Detention Ponds PMTiles",
+      "pmtiles:layers": [
+        "harlingen-detention-ponds"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/infrastructure-and-utilities/harlingen-detention-ponds/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

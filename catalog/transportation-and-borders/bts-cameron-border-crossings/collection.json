@@ -1,0 +1,188 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "bts-cameron-border-crossings",
+  "title": "BTS International Border Crossing Entry Data — Brownsville & Progreso POEs (1996–2026)",
+  "description": "Monthly US Bureau of Transportation Statistics (BTS / CBP) inbound international border crossing counts (1996–2026) at the Brownsville Port of Entry (which includes Gateway, B&M, Veterans/Los Tomates, and Free Trade/Los Indios international bridges) and neighboring Progreso Port of Entry, broken out by trucks, trains, rail/truck containers, buses, personal vehicles, passengers, and pedestrians. Mirrored from [US Bureau of Transportation Statistics (BTS / CBP)](https://data.transportation.gov/Research-and-Statistics/Border-Crossing-Entry-Data/keg4-3bc2) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/bts-cameron-border-crossings/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "border-crossings",
+    "brownsville",
+    "bts",
+    "cbp",
+    "progreso",
+    "tabular",
+    "trade",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "US Bureau of Transportation Statistics (BTS / CBP)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://data.transportation.gov/Research-and-Statistics/Border-Crossing-Entry-Data/keg4-3bc2"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1996-01-01T00:00:00Z",
+          "2026-10-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:17Z",
+  "table:columns": [
+    {
+      "name": "port_name",
+      "type": "string",
+      "description": "CBP Port of Entry name (Brownsville or Progreso) (source field `port_name`)."
+    },
+    {
+      "name": "state",
+      "type": "string",
+      "description": "Source attribute `state` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "port_code",
+      "type": "string",
+      "description": "CBP Port of Entry code (2301=Brownsville, 2309=Progreso) (source field `port_code`)."
+    },
+    {
+      "name": "border",
+      "type": "string",
+      "description": "Source attribute `border` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "date",
+      "type": "datetime",
+      "description": "Monthly observation date (source field `date`)."
+    },
+    {
+      "name": "measure",
+      "type": "string",
+      "description": "Crossing mode (Personal Vehicle Passengers, Personal Vehicles, Pedestrians, Trucks, Trains, Buses, etc.) (source field `measure`)."
+    },
+    {
+      "name": "value",
+      "type": "integer",
+      "description": "Monthly inbound crossing count (source field `value`)."
+    },
+    {
+      "name": "latitude",
+      "type": "double",
+      "description": "Source attribute `latitude` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "longitude",
+      "type": "double",
+      "description": "Source attribute `longitude` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "year",
+      "type": "integer",
+      "description": "Source attribute `year` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "month",
+      "type": "integer",
+      "description": "Source attribute `month` (BIGINT; publisher has not released a separate field definition)."
+    }
+  ],
+  "table:row_count": 5297,
+  "assets": {
+    "data": {
+      "href": "./bts-cameron-border-crossings.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "BTS International Border Crossing Entry Data — Brownsville & Progreso POEs (1996–2026) (Parquet)",
+      "description": "Primary ZSTD-compressed Parquet table for BTS International Border Crossing Entry Data — Brownsville & Progreso POEs (1996–2026).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 24463,
+      "file:checksum": "1220ae9741155c7f610cce4c67a0ea0e5d7f0a3fabe47baa0e12873537fb2eae4dc5"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "BTS International Border Crossing Entry Data — Brownsville & Progreso POEs (1996–2026) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "BTS International Border Crossing Entry Data — Brownsville & Progreso POEs (1996–2026) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.transportation.gov/Research-and-Statistics/Border-Crossing-Entry-Data/keg4-3bc2",
+      "type": "text/html",
+      "title": "Upstream US Bureau of Transportation Statistics (BTS / CBP) source page"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/bts-cameron-border-crossings/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

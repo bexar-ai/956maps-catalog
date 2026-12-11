@@ -1,0 +1,221 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-parks-boundaries",
+  "title": "City of Brownsville Parks",
+  "description": "54 municipal park boundary polygons. Mirrored from [City of Brownsville Parks & Recreation / GIS](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/COB_Parks_Boundaries_view/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/cob-parks-boundaries/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "environment-and-water"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville Parks & Recreation / GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/COB_Parks_Boundaries_view/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.549064,
+          25.886184,
+          -97.437752,
+          26.025241
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:10Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 54,
+  "table:row_count": 54,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "fid",
+      "type": "integer",
+      "description": "FID (source field `fid`)."
+    },
+    {
+      "name": "adtn_nam",
+      "type": "string",
+      "description": "Source attribute `adtn_nam` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "situs_disp",
+      "type": "string",
+      "description": "Source attribute `situs_disp` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "acres",
+      "type": "double",
+      "description": "Source attribute `acres` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "description": "Status (source field `status`)."
+    },
+    {
+      "name": "comments",
+      "type": "string",
+      "description": "Comments (source field `comments`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-parks-boundaries.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Brownsville Parks (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Brownsville Parks.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 35257,
+      "file:checksum": "12201357097939ad24a8954caf091acafca464d34f87b15085fc873930c22f0270e7"
+    },
+    "visual": {
+      "href": "./cob-parks-boundaries.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Parks Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Brownsville Parks.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 32586,
+      "file:checksum": "12205ad6c738f274618268e6bd8e42ad5dae0779a12a3d08d871ed19d67096bf4b56"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Brownsville Parks.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 704,
+      "file:checksum": "122075354d022b7bf990e5d97347ead63c6af12832a8873b771daa3fafabad4b6609"
+    },
+    "thumbnail": {
+      "href": "./cob-parks-boundaries.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Brownsville Parks Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Brownsville Parks.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 37394,
+      "file:checksum": "12200b0f883b13050198faa11999dc8caa3d74ec446249b0ac984417ac9572e339d2"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Parks README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Parks agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/COB_Parks_Boundaries_view/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville Parks & Recreation / GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville Parks & Recreation / GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-parks-boundaries.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Parks PMTiles",
+      "pmtiles:layers": [
+        "cob-parks-boundaries"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/cob-parks-boundaries/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

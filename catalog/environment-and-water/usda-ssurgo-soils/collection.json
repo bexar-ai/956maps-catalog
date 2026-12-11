@@ -1,0 +1,336 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "usda-ssurgo-soils",
+  "title": "USDA NRCS SSURGO Soil Survey (Cameron County TX061)",
+  "description": "Complete countywide USDA Natural Resources Conservation Service (NRCS) Soil Survey Geographic (SSURGO) dataset for Cameron County (TX061), mapping coastal saline clays (Lomalta, Barrada, Point Isabel), Rio Grande alluvial prime farmland loams (Harlingen, Laredo, Raymondville, Benito), and barrier island dune sands (Mustang, Galveston) enriched with drainage, hydrologic group, prime farmland, foundation limitations (engdwobdcd), and shrink-swell linear extensibility (max_lep_r). Mirrored from [USDA Natural Resources Conservation Service (NRCS)](https://websoilsurvey.nrcs.usda.gov/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/usda-ssurgo-soils/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "NRCS",
+    "Rio Grande Valley",
+    "SSURGO",
+    "TX061",
+    "Texas",
+    "USDA",
+    "clay",
+    "environment-and-water",
+    "prime farmland",
+    "shrink-swell",
+    "soils"
+  ],
+  "providers": [
+    {
+      "name": "USDA Natural Resources Conservation Service (NRCS)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://websoilsurvey.nrcs.usda.gov/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.862416,
+          25.837065,
+          -97.145895,
+          26.411641
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:31Z",
+  "table:row_count": 6609,
+  "table:columns": [
+    {
+      "name": "mupolygonkey",
+      "type": "integer",
+      "description": "Unique USDA SSURGO soil polygon primary key."
+    },
+    {
+      "name": "areasymbol",
+      "type": "string",
+      "description": "USDA Soil Survey Area code (`TX061` = Cameron County, Texas)."
+    },
+    {
+      "name": "musym",
+      "type": "string",
+      "description": "Soil map unit symbol (e.g., `Ha` Harlingen clay, `La` Laredo silty clay loam, `PO` Point Isabel clay loam)."
+    },
+    {
+      "name": "mukey",
+      "type": "string",
+      "description": "USDA SSURGO map unit key joining `mupolygon`, `mapunit`, `muaggatt`, and `component`."
+    },
+    {
+      "name": "muname",
+      "type": "string",
+      "description": "Official soil map unit name including soil series, surface texture, and slope range."
+    },
+    {
+      "name": "mukind",
+      "type": "string",
+      "description": "Source attribute `mukind` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "farmlndcl",
+      "type": "string",
+      "description": "USDA prime farmland classification."
+    },
+    {
+      "name": "muacres",
+      "type": "integer",
+      "description": "Source attribute `muacres` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "drclassdcd",
+      "type": "string",
+      "description": "Dominant condition natural soil drainage class."
+    },
+    {
+      "name": "drclasswettest",
+      "type": "string",
+      "description": "Source attribute `drclasswettest` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "hydgrpdcd",
+      "type": "string",
+      "description": "Hydrologic soil group (`A` high infiltration through `D` high runoff / slow infiltration)."
+    },
+    {
+      "name": "flodfreqdcd",
+      "type": "string",
+      "description": "Dominant condition flooding frequency class (`None`, `Rare`, `Occasional`, `Frequent`)."
+    },
+    {
+      "name": "flodfreqmax",
+      "type": "string",
+      "description": "Source attribute `flodfreqmax` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "pondfreqprs",
+      "type": "string",
+      "description": "Source attribute `pondfreqprs` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "wtdepannmin",
+      "type": "integer",
+      "description": "Minimum annual water table depth in centimeters."
+    },
+    {
+      "name": "wtdepaprjunmin",
+      "type": "integer",
+      "description": "Source attribute `wtdepaprjunmin` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "aws025wta",
+      "type": "double",
+      "description": "Source attribute `aws025wta` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "aws050wta",
+      "type": "double",
+      "description": "Source attribute `aws050wta` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "aws0100wta",
+      "type": "double",
+      "description": "Source attribute `aws0100wta` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "aws0150wta",
+      "type": "double",
+      "description": "Weighted-average available water storage (0–150 cm) in centimeters."
+    },
+    {
+      "name": "engdwobdcd",
+      "type": "string",
+      "description": "Engineering rating for dwellings without basements (foundation / shrink-swell / wetness limitation)."
+    },
+    {
+      "name": "engsldcd",
+      "type": "string",
+      "description": "Source attribute `engsldcd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "slopegraddcp",
+      "type": "double",
+      "description": "Source attribute `slopegraddcp` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "dom_compname",
+      "type": "string",
+      "description": "Dominant major soil component series name."
+    },
+    {
+      "name": "dom_comppct",
+      "type": "integer",
+      "description": "Source attribute `dom_comppct` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "dom_taxorder",
+      "type": "string",
+      "description": "USDA Soil Taxonomy order of the dominant component (e.g., Vertisols, Mollisols, Inceptisols, Entisols)."
+    },
+    {
+      "name": "dom_taxsubgrp",
+      "type": "string",
+      "description": "Source attribute `dom_taxsubgrp` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "max_lep_r",
+      "type": "double",
+      "description": "Maximum representative Linear Extensibility Percent (`lep_r`) across major component horizons — direct quantitative measure of expansive clay shrink-swell potential (>6% = high, >9% = very high)."
+    },
+    {
+      "name": "max_clay_pct",
+      "type": "double",
+      "description": "Maximum representative total clay percentage across major component horizons."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./usda-ssurgo-soils.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USDA NRCS SSURGO Soil Survey (Cameron County TX061) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for USDA NRCS SSURGO Soil Survey (Cameron County TX061).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 3908795,
+      "file:checksum": "122063f2b78b2218bc94c63ff4b2294549bdfa2ca3be09f209d9b9e153eb5a41837c"
+    },
+    "visual": {
+      "href": "./usda-ssurgo-soils.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USDA NRCS SSURGO Soil Survey (Cameron County TX061) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USDA NRCS SSURGO Soil Survey (Cameron County TX061).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 4515577,
+      "file:checksum": "122084d71be339b30d347eb3ae2e8258979fbb7f79c525d7280b094e5c1fd3db17dc"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USDA NRCS SSURGO Soil Survey (Cameron County TX061).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 715,
+      "file:checksum": "1220a0d8ab94af434c51c7efd19ef7c2fc5ae892871c14ffac9a101bb3bd9df14aac"
+    },
+    "thumbnail": {
+      "href": "./usda-ssurgo-soils.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USDA NRCS SSURGO Soil Survey (Cameron County TX061) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USDA NRCS SSURGO Soil Survey (Cameron County TX061).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 104975,
+      "file:checksum": "122014e5e494e05c40e8343caab879ff37cf527449c39a5f47e80396549378ac0e23"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USDA NRCS SSURGO Soil Survey (Cameron County TX061) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USDA NRCS SSURGO Soil Survey (Cameron County TX061) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://websoilsurvey.nrcs.usda.gov/",
+      "type": "text/html",
+      "title": "Upstream USDA Natural Resources Conservation Service (NRCS) source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./usda-ssurgo-soils.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USDA NRCS SSURGO Soil Survey (Cameron County TX061) PMTiles",
+      "pmtiles:layers": [
+        "usda-ssurgo-soils"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/usda-ssurgo-soils/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 6609
+}

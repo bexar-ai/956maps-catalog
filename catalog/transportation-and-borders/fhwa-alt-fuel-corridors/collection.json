@@ -1,0 +1,314 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "fhwa-alt-fuel-corridors",
+  "title": "FHWA Alternative Fuel Corridors (I-69E / US-77 & I-2 — Cameron County)",
+  "description": "FHWA designated Alternative Fuel Corridors (EV charging, CNG/LNG, hydrogen readiness) along I-69E / US-77 and I-2 in Cameron County. Mirrored from [Federal Highway Administration (FHWA) / USDOT BTS NTAD](https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Alternative_Fuel_Corridors/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/fhwa-alt-fuel-corridors/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "EV",
+    "FHWA",
+    "I-2",
+    "I-69E",
+    "Rio Grande Valley",
+    "Texas",
+    "alternative fuel",
+    "corridors",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "Federal Highway Administration (FHWA) / USDOT BTS NTAD",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Alternative_Fuel_Corridors/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.96,
+          25.892211,
+          -97.477628,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "LENGTH",
+      "type": "double",
+      "description": "Source attribute `LENGTH` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AFC_NUMBER",
+      "type": "string",
+      "description": "Source attribute `AFC_NUMBER` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ROADTYPE",
+      "type": "string",
+      "description": "Source attribute `ROADTYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NUMBER",
+      "type": "string",
+      "description": "Source attribute `NUMBER` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PRIMARY_NA",
+      "type": "string",
+      "description": "Source attribute `PRIMARY_NA` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ALT_NAME_1",
+      "type": "string",
+      "description": "Source attribute `ALT_NAME_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ALT_NAME_2",
+      "type": "string",
+      "description": "Source attribute `ALT_NAME_2` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE",
+      "type": "string",
+      "description": "Source attribute `STATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ALTFUEL_RO",
+      "type": "integer",
+      "description": "Source attribute `ALTFUEL_RO` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "EV_ROUND",
+      "type": "integer",
+      "description": "Source attribute `EV_ROUND` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "EV",
+      "type": "integer",
+      "description": "Source attribute `EV` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELECTRICVE",
+      "type": "string",
+      "description": "Source attribute `ELECTRICVE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNG_ROUND",
+      "type": "integer",
+      "description": "Source attribute `CNG_ROUND` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNG",
+      "type": "integer",
+      "description": "Source attribute `CNG` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMNATURAL",
+      "type": "string",
+      "description": "Source attribute `COMNATURAL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LNG_ROUND",
+      "type": "integer",
+      "description": "Source attribute `LNG_ROUND` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LNG",
+      "type": "integer",
+      "description": "Source attribute `LNG` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LIQNATURAL",
+      "type": "string",
+      "description": "Source attribute `LIQNATURAL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LPG_ROUND",
+      "type": "integer",
+      "description": "Source attribute `LPG_ROUND` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LPG",
+      "type": "integer",
+      "description": "Source attribute `LPG` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PROPANE",
+      "type": "string",
+      "description": "Source attribute `PROPANE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HY_ROUND",
+      "type": "integer",
+      "description": "Source attribute `HY_ROUND` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HY",
+      "type": "integer",
+      "description": "Source attribute `HY` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Len_miles",
+      "type": "double",
+      "description": "Source attribute `Len_miles` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NOT_NHS",
+      "type": "integer",
+      "description": "Source attribute `NOT_NHS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 2,
+  "assets": {
+    "data": {
+      "href": "./fhwa-alt-fuel-corridors.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "FHWA Alternative Fuel Corridors (I-69E / US-77 & I-2 — Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for FHWA Alternative Fuel Corridors (I-69E / US-77 & I-2 — Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 22030,
+      "file:checksum": "1220eb9836041833dbfefe8140067ea92295304edf2992828aa16cc8bc5b6ca011e3"
+    },
+    "visual": {
+      "href": "./fhwa-alt-fuel-corridors.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FHWA Alternative Fuel Corridors (I-69E / US-77 & I-2 — Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of FHWA Alternative Fuel Corridors (I-69E / US-77 & I-2 — Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 56911,
+      "file:checksum": "12204bb96cd319c0e8d28923aed6676db25fc7c47bebf4136cf8bea3db1df54a38b1"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for FHWA Alternative Fuel Corridors (I-69E / US-77 & I-2 — Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 704,
+      "file:checksum": "122043bff2e34ad67a2b56c0d6ed49be9d5c0290ccc16888248aa64855032e4d889a"
+    },
+    "thumbnail": {
+      "href": "./fhwa-alt-fuel-corridors.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "FHWA Alternative Fuel Corridors (I-69E / US-77 & I-2 — Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for FHWA Alternative Fuel Corridors (I-69E / US-77 & I-2 — Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 31240,
+      "file:checksum": "12203e04f37abe41e1cd255467ccceecaa03190b5c60ccc6ef5dabb42cfce57883bc"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "FHWA Alternative Fuel Corridors (I-69E / US-77 & I-2 — Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "FHWA Alternative Fuel Corridors (I-69E / US-77 & I-2 — Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Alternative_Fuel_Corridors/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Federal Highway Administration (FHWA) / USDOT BTS NTAD source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./fhwa-alt-fuel-corridors.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FHWA Alternative Fuel Corridors (I-69E / US-77 & I-2 — Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "fhwa-alt-fuel-corridors"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/fhwa-alt-fuel-corridors/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 2,
+  "proj:code": "EPSG:4326"
+}

@@ -1,0 +1,784 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rgvmpo-collisions-severity",
+  "title": "RGVMPO Traffic Collisions by Severity",
+  "description": "26,609 regional traffic collision records with 141 TxDOT CRIS attributes (7,043 in Cameron County). Mirrored from [RGVMPO / TxDOT CRIS](https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Collisions_by_Severity_RGVMAB/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/rgvmpo-collisions-severity/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "safety-and-emergency"
+  ],
+  "providers": [
+    {
+      "name": "RGVMPO / TxDOT CRIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Collisions_by_Severity_RGVMAB/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.857706,
+          25.862676,
+          -97.16407,
+          26.311999
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "Crash_ID",
+      "type": "integer",
+      "description": "Source attribute `Crash_ID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "F_1000_Dam",
+      "type": "string",
+      "description": "Source attribute `F_1000_Dam` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Active_Sch",
+      "type": "string",
+      "description": "Source attribute `Active_Sch` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Adjusted_A",
+      "type": "string",
+      "description": "Source attribute `Adjusted_A` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Adjusted_P",
+      "type": "string",
+      "description": "Source attribute `Adjusted_P` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Adjusted_R",
+      "type": "string",
+      "description": "Source attribute `Adjusted_R` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Agency",
+      "type": "string",
+      "description": "Source attribute `Agency` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "At_Interse",
+      "type": "string",
+      "description": "Source attribute `At_Interse` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Average_Da",
+      "type": "string",
+      "description": "Source attribute `Average_Da` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Average__1",
+      "type": "string",
+      "description": "Source attribute `Average__1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Bridge_Det",
+      "type": "string",
+      "description": "Source attribute `Bridge_Det` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Case_ID",
+      "type": "string",
+      "description": "Source attribute `Case_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "City",
+      "type": "string",
+      "description": "Source attribute `City` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Commercial",
+      "type": "string",
+      "description": "Source attribute `Commercial` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Constructi",
+      "type": "string",
+      "description": "Source attribute `Constructi` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Construc_1",
+      "type": "string",
+      "description": "Source attribute `Construc_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Contributi",
+      "type": "string",
+      "description": "Source attribute `Contributi` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Primary_Co",
+      "type": "string",
+      "description": "Source attribute `Primary_Co` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PCF_Catego",
+      "type": "string",
+      "description": "Source attribute `PCF_Catego` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Control_Se",
+      "type": "integer",
+      "description": "Source attribute `Control_Se` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Control__1",
+      "type": "double",
+      "description": "Source attribute `Control__1` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "County",
+      "type": "string",
+      "description": "Source attribute `County` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Date",
+      "type": "string",
+      "description": "Source attribute `Crash_Date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Deat",
+      "type": "integer",
+      "description": "Source attribute `Crash_Deat` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Mont",
+      "type": "integer",
+      "description": "Source attribute `Crash_Mont` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Non_",
+      "type": "integer",
+      "description": "Source attribute `Crash_Non_` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Not_",
+      "type": "integer",
+      "description": "Source attribute `Crash_Not_` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Numb",
+      "type": "integer",
+      "description": "Source attribute `Crash_Numb` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Poss",
+      "type": "integer",
+      "description": "Source attribute `Crash_Poss` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Seve",
+      "type": "string",
+      "description": "Source attribute `Crash_Seve` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Susp",
+      "type": "integer",
+      "description": "Source attribute `Crash_Susp` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Time",
+      "type": "integer",
+      "description": "Source attribute `Crash_Time` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Tota",
+      "type": "integer",
+      "description": "Source attribute `Crash_Tota` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Unkn",
+      "type": "integer",
+      "description": "Source attribute `Crash_Unkn` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Year",
+      "type": "integer",
+      "description": "Source attribute `Crash_Year` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crossing_N",
+      "type": "string",
+      "description": "Source attribute `Crossing_N` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Date_Arriv",
+      "type": "string",
+      "description": "Source attribute `Date_Arriv` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Date_Notif",
+      "type": "string",
+      "description": "Source attribute `Date_Notif` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Date_Roadw",
+      "type": "string",
+      "description": "Source attribute `Date_Roadw` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Date_Scene",
+      "type": "string",
+      "description": "Source attribute `Date_Scene` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Day_of_Wee",
+      "type": "string",
+      "description": "Source attribute `Day_of_Wee` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DFO",
+      "type": "double",
+      "description": "Source attribute `DFO` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "First_Harm",
+      "type": "string",
+      "description": "Source attribute `First_Harm` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MVIW",
+      "type": "string",
+      "description": "Source attribute `MVIW` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Highway_La",
+      "type": "string",
+      "description": "Source attribute `Highway_La` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Highway_Nu",
+      "type": "string",
+      "description": "Source attribute `Highway_Nu` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Highway_Sy",
+      "type": "string",
+      "description": "Source attribute `Highway_Sy` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Hour_of_Da",
+      "type": "string",
+      "description": "Source attribute `Hour_of_Da` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Inside_Sho",
+      "type": "string",
+      "description": "Source attribute `Inside_Sho` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Intersecti",
+      "type": "string",
+      "description": "Source attribute `Intersecti` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Intersec_1",
+      "type": "string",
+      "description": "Source attribute `Intersec_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Intersec_2",
+      "type": "string",
+      "description": "Source attribute `Intersec_2` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Intersec_5",
+      "type": "string",
+      "description": "Source attribute `Intersec_5` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Intersec_7",
+      "type": "string",
+      "description": "Source attribute `Intersec_7` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Latitude",
+      "type": "double",
+      "description": "Source attribute `Latitude` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Left_Curb_",
+      "type": "string",
+      "description": "Source attribute `Left_Curb_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Left_Shoul",
+      "type": "string",
+      "description": "Source attribute `Left_Shoul` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Left_Sho_1",
+      "type": "string",
+      "description": "Source attribute `Left_Sho_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Left_Sho_2",
+      "type": "string",
+      "description": "Source attribute `Left_Sho_2` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Light_Cond",
+      "type": "string",
+      "description": "Source attribute `Light_Cond` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Longitude",
+      "type": "double",
+      "description": "Source attribute `Longitude` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Manner_of_",
+      "type": "string",
+      "description": "Source attribute `Manner_of_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Type_of_Co",
+      "type": "string",
+      "description": "Source attribute `Type_of_Co` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Median_Typ",
+      "type": "string",
+      "description": "Source attribute `Median_Typ` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Median_Wid",
+      "type": "string",
+      "description": "Source attribute `Median_Wid` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Median_W_1",
+      "type": "string",
+      "description": "Source attribute `Median_W_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Medical_Ad",
+      "type": "string",
+      "description": "Source attribute `Medical_Ad` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MPO",
+      "type": "string",
+      "description": "Source attribute `MPO` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Number_of_",
+      "type": "string",
+      "description": "Source attribute `Number_of_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Number_of1",
+      "type": "string",
+      "description": "Source attribute `Number_of1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Object_Str",
+      "type": "string",
+      "description": "Source attribute `Object_Str` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "On_System_",
+      "type": "string",
+      "description": "Source attribute `On_System_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Other_Fact",
+      "type": "string",
+      "description": "Source attribute `Other_Fact` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Outside_Sh",
+      "type": "string",
+      "description": "Source attribute `Outside_Sh` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Percentage",
+      "type": "string",
+      "description": "Source attribute `Percentage` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Percenta_1",
+      "type": "string",
+      "description": "Source attribute `Percenta_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Physical_F",
+      "type": "string",
+      "description": "Source attribute `Physical_F` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Physical_1",
+      "type": "string",
+      "description": "Source attribute `Physical_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Population",
+      "type": "string",
+      "description": "Source attribute `Population` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Private_Dr",
+      "type": "string",
+      "description": "Source attribute `Private_Dr` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Property_D",
+      "type": "string",
+      "description": "Source attribute `Property_D` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Railroad_F",
+      "type": "string",
+      "description": "Source attribute `Railroad_F` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Reference_",
+      "type": "string",
+      "description": "Source attribute `Reference_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Reference1",
+      "type": "string",
+      "description": "Source attribute `Reference1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Right_Curb",
+      "type": "string",
+      "description": "Source attribute `Right_Curb` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Right_of_W",
+      "type": "string",
+      "description": "Source attribute `Right_of_W` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Right_Shou",
+      "type": "string",
+      "description": "Source attribute `Right_Shou` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Right_Sh_1",
+      "type": "string",
+      "description": "Source attribute `Right_Sh_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Right_Sh_2",
+      "type": "string",
+      "description": "Source attribute `Right_Sh_2` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Road_Class",
+      "type": "string",
+      "description": "Source attribute `Road_Class` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Roadbed_Wi",
+      "type": "string",
+      "description": "Source attribute `Roadbed_Wi` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Roadway_Al",
+      "type": "string",
+      "description": "Source attribute `Roadway_Al` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Roadway_Fu",
+      "type": "string",
+      "description": "Source attribute `Roadway_Fu` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Roadway_Pa",
+      "type": "string",
+      "description": "Source attribute `Roadway_Pa` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Roadway_Re",
+      "type": "string",
+      "description": "Source attribute `Roadway_Re` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Roadway_Ty",
+      "type": "string",
+      "description": "Source attribute `Roadway_Ty` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Rural_Flag",
+      "type": "string",
+      "description": "Source attribute `Rural_Flag` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Rural_Urba",
+      "type": "string",
+      "description": "Source attribute `Rural_Urba` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "School_Bus",
+      "type": "string",
+      "description": "Source attribute `School_Bus` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Speed_Limi",
+      "type": "integer",
+      "description": "Source attribute `Speed_Limi` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Street_Nam",
+      "type": "string",
+      "description": "Source attribute `Street_Nam` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Street_Num",
+      "type": "string",
+      "description": "Source attribute `Street_Num` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Surface_Co",
+      "type": "string",
+      "description": "Source attribute `Surface_Co` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Surface_Wi",
+      "type": "string",
+      "description": "Source attribute `Surface_Wi` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Time_Roadw",
+      "type": "string",
+      "description": "Source attribute `Time_Roadw` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Time_Scene",
+      "type": "string",
+      "description": "Source attribute `Time_Scene` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Toll_Road_",
+      "type": "string",
+      "description": "Source attribute `Toll_Road_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Traffic_Co",
+      "type": "string",
+      "description": "Source attribute `Traffic_Co` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TxDOT_Repo",
+      "type": "string",
+      "description": "Source attribute `TxDOT_Repo` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Weather_Co",
+      "type": "string",
+      "description": "Source attribute `Weather_Co` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Bicycle_Co",
+      "type": "string",
+      "description": "Source attribute `Bicycle_Co` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Pedestrian",
+      "type": "string",
+      "description": "Source attribute `Pedestrian` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Bike_Ped_C",
+      "type": "string",
+      "description": "Source attribute `Bike_Ped_C` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HIN_VISION",
+      "type": "string",
+      "description": "Source attribute `HIN_VISION` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HIN_TJKM",
+      "type": "string",
+      "description": "Source attribute `HIN_TJKM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MODE",
+      "type": "string",
+      "description": "Source attribute `MODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CF_TJKM",
+      "type": "string",
+      "description": "Source attribute `CF_TJKM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Disadvanta",
+      "type": "string",
+      "description": "Source attribute `Disadvanta` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Check_",
+      "type": "integer",
+      "description": "Check (source field `Check_`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 6884,
+  "geoparquet:feature_count": 6884,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./rgvmpo-collisions-severity.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "RGVMPO Traffic Collisions by Severity (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for RGVMPO Traffic Collisions by Severity.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 639876,
+      "file:checksum": "1220d1726456c269f532fc79620efec35f2147ba212ec6a9ecca1c1fe820f806c013"
+    },
+    "visual": {
+      "href": "./rgvmpo-collisions-severity.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Traffic Collisions by Severity Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of RGVMPO Traffic Collisions by Severity.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 453813,
+      "file:checksum": "1220d0fb7800d87df20167aee139f110295681159256cbb1312d33b8955b5a605608"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for RGVMPO Traffic Collisions by Severity.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 767,
+      "file:checksum": "12209104e8a3f37fc2b290c8adb726f48433d6b524715346ab6e38ba9f97daafc397"
+    },
+    "thumbnail": {
+      "href": "./rgvmpo-collisions-severity.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "RGVMPO Traffic Collisions by Severity Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for RGVMPO Traffic Collisions by Severity.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 63193,
+      "file:checksum": "1220a8060c173175e622a7c6b8ca82e77949fe7430857c36b5e190336854fdd39c61"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Traffic Collisions by Severity README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Traffic Collisions by Severity agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Collisions_by_Severity_RGVMAB/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream RGVMPO / TxDOT CRIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "RGVMPO / TxDOT CRIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgvmpo-collisions-severity.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Traffic Collisions by Severity PMTiles",
+      "pmtiles:layers": [
+        "rgvmpo-collisions-severity"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/rgvmpo-collisions-severity/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

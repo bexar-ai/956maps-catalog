@@ -1,0 +1,313 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "noaa-hurricane-tracks",
+  "title": "NOAA Historic Tropical Cyclone & Hurricane Tracks (Cameron County)",
+  "description": "Historic tropical cyclone and hurricane tracks crossing Cameron County and the Lower Texas Coast (including Hurricane Beulah 1967, Allen 1980, Dolly 2008, and Hanna 2020), clipped to the Cameron County study area. Mirrored from [NOAA National Hurricane Center (NHC) / IBTrACS via HIFLD](https://www.nhc.noaa.gov/data/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/noaa-hurricane-tracks/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "NHC",
+    "NOAA",
+    "Rio Grande Valley",
+    "Texas",
+    "environment-and-water",
+    "hurricanes",
+    "storm tracks",
+    "tropical cyclones"
+  ],
+  "providers": [
+    {
+      "name": "NOAA National Hurricane Center (NHC) / IBTrACS via HIFLD",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.nhc.noaa.gov/data/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.96,
+          25.88,
+          -97.0999,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1961-09-13T04:00:00Z",
+          "2023-06-04T04:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:14Z",
+  "table:row_count": 152,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "om",
+      "type": "string",
+      "description": "Windstorm Number (source field `om`)."
+    },
+    {
+      "name": "edat",
+      "type": "string",
+      "description": "End Date (source field `edat`)."
+    },
+    {
+      "name": "mt",
+      "type": "string",
+      "description": "Magnitude Type (source field `mt`)."
+    },
+    {
+      "name": "date",
+      "type": "string",
+      "description": "Date (Year, Month, Day) (source field `date`)."
+    },
+    {
+      "name": "time",
+      "type": "string",
+      "description": "Event Time String (source field `time`)."
+    },
+    {
+      "name": "st",
+      "type": "string",
+      "description": "State Abbreviation Code (source field `st`)."
+    },
+    {
+      "name": "etime",
+      "type": "string",
+      "description": "End Time (source field `etime`)."
+    },
+    {
+      "name": "wid",
+      "type": "integer",
+      "description": "Windstorm Path Width (Yards) (source field `wid`)."
+    },
+    {
+      "name": "len",
+      "type": "integer",
+      "description": "Windstorm Path Length (Miles) (source field `len`)."
+    },
+    {
+      "name": "elon",
+      "type": "double",
+      "description": "Ending Longitude Coordinate (source field `elon`)."
+    },
+    {
+      "name": "elat",
+      "type": "double",
+      "description": "Ending Latitude Coordinate (source field `elat`)."
+    },
+    {
+      "name": "slon",
+      "type": "double",
+      "description": "Starting Longitude Coordinate (source field `slon`)."
+    },
+    {
+      "name": "slat",
+      "type": "double",
+      "description": "Starting Latitude Coordinate (source field `slat`)."
+    },
+    {
+      "name": "closs",
+      "type": "integer",
+      "description": "Crop Loss (in millions of dollars) (source field `closs`)."
+    },
+    {
+      "name": "inj",
+      "type": "integer",
+      "description": "Total Injury Count (source field `inj`)."
+    },
+    {
+      "name": "fat",
+      "type": "integer",
+      "description": "Total Fatalities Count (source field `fat`)."
+    },
+    {
+      "name": "mag",
+      "type": "integer",
+      "description": "Windstorm Speed (Knots) (source field `mag`)."
+    },
+    {
+      "name": "stn",
+      "type": "integer",
+      "description": "State Numeric Identifier (source field `stn`)."
+    },
+    {
+      "name": "stf",
+      "type": "integer",
+      "description": "State Federal Information Processing Standards (FIPS) Code (source field `stf`)."
+    },
+    {
+      "name": "tz",
+      "type": "integer",
+      "description": "Time Zone Code (source field `tz`)."
+    },
+    {
+      "name": "dy",
+      "type": "integer",
+      "description": "Day of Occurrence (source field `dy`)."
+    },
+    {
+      "name": "mo",
+      "type": "integer",
+      "description": "Month of Occurrence (source field `mo`)."
+    },
+    {
+      "name": "yr",
+      "type": "integer",
+      "description": "Year of Occurrence (source field `yr`)."
+    },
+    {
+      "name": "loss",
+      "type": "double",
+      "description": "Property Damage Loss (in millions of dollars) (source field `loss`)."
+    },
+    {
+      "name": "Date_Calc",
+      "type": "datetime",
+      "description": "Standardized Event Date (source field `Date_Calc`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./noaa-hurricane-tracks.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "NOAA Historic Tropical Cyclone & Hurricane Tracks (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for NOAA Historic Tropical Cyclone & Hurricane Tracks (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 19617,
+      "file:checksum": "1220af68f3a07d1c1489b66ab6fac90e188b2041e5378cde14b332713ef0c48fa1cc"
+    },
+    "visual": {
+      "href": "./noaa-hurricane-tracks.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "NOAA Historic Tropical Cyclone & Hurricane Tracks (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of NOAA Historic Tropical Cyclone & Hurricane Tracks (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 26312,
+      "file:checksum": "12202a2fba041eb001b12aa942668165295d361ba4404f41d51977653c67a1649280"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for NOAA Historic Tropical Cyclone & Hurricane Tracks (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 692,
+      "file:checksum": "1220d8462bfb2eb82e07dd868ed5333757878e7785a53eff4c5f0dc039529b11b2d1"
+    },
+    "thumbnail": {
+      "href": "./noaa-hurricane-tracks.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "NOAA Historic Tropical Cyclone & Hurricane Tracks (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for NOAA Historic Tropical Cyclone & Hurricane Tracks (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 39545,
+      "file:checksum": "1220c8b3c30b2a5d585b9ca2126003239d80c44ef577389def8d5c6c3d30510844c8"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "NOAA Historic Tropical Cyclone & Hurricane Tracks (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "NOAA Historic Tropical Cyclone & Hurricane Tracks (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.nhc.noaa.gov/data/",
+      "type": "text/html",
+      "title": "Upstream NOAA National Hurricane Center (NHC) / IBTrACS via HIFLD source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./noaa-hurricane-tracks.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "NOAA Historic Tropical Cyclone & Hurricane Tracks (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "noaa-hurricane-tracks"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/noaa-hurricane-tracks/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 152
+}

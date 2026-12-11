@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "City of South Padre Island Public Beach Accesses — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../spi-beach-accesses.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "spi-beach-accesses-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "spi-beach-accesses",
+      "paint": {
+        "circle-color": "#0891B2",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

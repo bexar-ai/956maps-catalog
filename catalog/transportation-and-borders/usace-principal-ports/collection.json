@@ -1,0 +1,239 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "usace-principal-ports",
+  "title": "USACE Principal Ports — Port of Brownsville (#41) & Port of Harlingen (#123)",
+  "description": "USACE Waterborne Commerce Principal Port polygons and freight tonnage rankings for Cameron County: Port of Brownsville (Rank #41 U.S. port, 11.26M short tons — 7.76M foreign / 3.50M domestic) and Port of Harlingen Authority (Rank #123, 1.99M short tons). Mirrored from [USACE Waterborne Commerce Statistics Center](https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/Principal_Ports/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/usace-principal-ports/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Port of Brownsville",
+    "Port of Harlingen",
+    "Rio Grande Valley",
+    "Texas",
+    "USACE",
+    "freight",
+    "maritime",
+    "ports",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "USACE Waterborne Commerce Statistics Center",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/Principal_Ports/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.804155,
+          25.837168,
+          -97.119077,
+          26.402264
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:24Z",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RANK",
+      "type": "integer",
+      "description": "U.S. national Principal Port tonnage rank."
+    },
+    {
+      "name": "PORT",
+      "type": "integer",
+      "description": "Source attribute `PORT` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TYPE",
+      "type": "string",
+      "description": "Source attribute `TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PORTNAME",
+      "type": "string",
+      "description": "Source attribute `PORTNAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TOTAL",
+      "type": "integer",
+      "description": "Total annual waterborne commerce in **short tons**."
+    },
+    {
+      "name": "DOMESTIC",
+      "type": "integer",
+      "description": "Domestic annual commerce in **short tons**."
+    },
+    {
+      "name": "FOREIGN_",
+      "type": "integer",
+      "description": "Foreign annual commerce in **short tons**."
+    },
+    {
+      "name": "IMPORTS",
+      "type": "integer",
+      "description": "Source attribute `IMPORTS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "EXPORTS",
+      "type": "integer",
+      "description": "Source attribute `EXPORTS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 2,
+  "assets": {
+    "data": {
+      "href": "./usace-principal-ports.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USACE Principal Ports — Port of Brownsville (#41) & Port of Harlingen (#123) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for USACE Principal Ports — Port of Brownsville (#41) & Port of Harlingen (#123).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 32862,
+      "file:checksum": "12205a4f72b6d628d30ed7869df93a9ceb70909bd4b118cad634a4e686f3e8ee2763"
+    },
+    "visual": {
+      "href": "./usace-principal-ports.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USACE Principal Ports — Port of Brownsville (#41) & Port of Harlingen (#123) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USACE Principal Ports — Port of Brownsville (#41) & Port of Harlingen (#123).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 144510,
+      "file:checksum": "12207f13fab64440ed17048e2615370a5c9882cdb051c1d41c61b208466c84ad56aa"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USACE Principal Ports — Port of Brownsville (#41) & Port of Harlingen (#123).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 762,
+      "file:checksum": "12208cf9efd9dafe528239a562a38f2229861804002845f281f5b411d3f73dc5bda4"
+    },
+    "thumbnail": {
+      "href": "./usace-principal-ports.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USACE Principal Ports — Port of Brownsville (#41) & Port of Harlingen (#123) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USACE Principal Ports — Port of Brownsville (#41) & Port of Harlingen (#123).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 34706,
+      "file:checksum": "12203cb45286b93cbca6540ac3c401ab0cf1491e1f9a3f1a98c4d0a4a9dfabd8d3be"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USACE Principal Ports — Port of Brownsville (#41) & Port of Harlingen (#123) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USACE Principal Ports — Port of Brownsville (#41) & Port of Harlingen (#123) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/Principal_Ports/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream USACE Waterborne Commerce Statistics Center source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./usace-principal-ports.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USACE Principal Ports — Port of Brownsville (#41) & Port of Harlingen (#123) PMTiles",
+      "pmtiles:layers": [
+        "usace-principal-ports"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/usace-principal-ports/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 2,
+  "proj:code": "EPSG:4326"
+}

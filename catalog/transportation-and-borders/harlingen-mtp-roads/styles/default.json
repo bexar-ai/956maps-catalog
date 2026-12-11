@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "City of Harlingen Proposed Master Thoroughfare Plan Roads — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../harlingen-mtp-roads.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "harlingen-mtp-roads-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "harlingen-mtp-roads",
+      "paint": {
+        "line-color": "#2B6CB0",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

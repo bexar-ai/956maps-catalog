@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "Texas RRC Horizontal & Directional Oil/Gas Well Paths (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rrc-horizontal-well-paths.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "rrc-horizontal-well-paths-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "rrc-horizontal-well-paths",
+      "paint": {
+        "line-color": "#D97706",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

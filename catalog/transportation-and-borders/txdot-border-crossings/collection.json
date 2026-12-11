@@ -1,0 +1,304 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "txdot-border-crossings",
+  "title": "TxDOT International Border Crossings (Cameron County Ports of Entry)",
+  "description": "28 Texas-Mexico ports of entry (4 in Cameron County: Gateway, B&M, Veterans International Bridges in Brownsville, and Free Trade International Bridge at Los Indios; OWNER is public bridge authority). Mirrored from [Texas Department of Transportation](https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Border_Crossings/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/txdot-border-crossings/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "Texas Department of Transportation",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Border_Crossings/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.9505,
+          25.88389,
+          -97.47611,
+          26.0602
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "XING_NM",
+      "type": "string",
+      "description": "Crossing (source field `XING_NM`)."
+    },
+    {
+      "name": "REGN_NM",
+      "type": "string",
+      "description": "Region (source field `REGN_NM`)."
+    },
+    {
+      "name": "LAT",
+      "type": "double",
+      "description": "Latitude (source field `LAT`)."
+    },
+    {
+      "name": "LONG",
+      "type": "double",
+      "description": "Longitude (source field `LONG`)."
+    },
+    {
+      "name": "CROSS_NM",
+      "type": "string",
+      "description": "Crossing (Old) (source field `CROSS_NM`)."
+    },
+    {
+      "name": "RPT_STAT",
+      "type": "string",
+      "description": "Reporting Status (source field `RPT_STAT`)."
+    },
+    {
+      "name": "CRS_TYPE",
+      "type": "string",
+      "description": "Crossing Type (source field `CRS_TYPE`)."
+    },
+    {
+      "name": "OWNER",
+      "type": "string",
+      "description": "Owner (source field `OWNER`)."
+    },
+    {
+      "name": "OPRTR",
+      "type": "string",
+      "description": "Operator (source field `OPRTR`)."
+    },
+    {
+      "name": "JURIS_TYPE",
+      "type": "string",
+      "description": "Jurisdiction (source field `JURIS_TYPE`)."
+    },
+    {
+      "name": "PED",
+      "type": "integer",
+      "description": "Pedestrian (source field `PED`)."
+    },
+    {
+      "name": "VEH_COML",
+      "type": "integer",
+      "description": "Commercial (source field `VEH_COML`)."
+    },
+    {
+      "name": "VEH_CAR",
+      "type": "integer",
+      "description": "Car (source field `VEH_CAR`)."
+    },
+    {
+      "name": "RR_BRDGE",
+      "type": "integer",
+      "description": "Rail Bridge (source field `RR_BRDGE`)."
+    },
+    {
+      "name": "TOLL_BRDGE",
+      "type": "integer",
+      "description": "Toll (source field `TOLL_BRDGE`)."
+    },
+    {
+      "name": "ST_ADDR",
+      "type": "string",
+      "description": "Street Address (source field `ST_ADDR`)."
+    },
+    {
+      "name": "TX_STATE_HOUSE",
+      "type": "integer",
+      "description": "Texas House District (source field `TX_STATE_HOUSE`)."
+    },
+    {
+      "name": "TX_STATE_SEN",
+      "type": "integer",
+      "description": "Texas Senate District (source field `TX_STATE_SEN`)."
+    },
+    {
+      "name": "CONGL_DIST",
+      "type": "integer",
+      "description": "Congressional District (source field `CONGL_DIST`)."
+    },
+    {
+      "name": "OPR_HRS",
+      "type": "string",
+      "description": "Hours of Operation (source field `OPR_HRS`)."
+    },
+    {
+      "name": "TOLL_FEE",
+      "type": "string",
+      "description": "Toll Fee (source field `TOLL_FEE`)."
+    },
+    {
+      "name": "URL",
+      "type": "string",
+      "description": "Website (source field `URL`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 5,
+  "geoparquet:feature_count": 5,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./txdot-border-crossings.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TxDOT International Border Crossings (Cameron County Ports of Entry) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for TxDOT International Border Crossings (Cameron County Ports of Entry).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 11497,
+      "file:checksum": "12206ddea062cc5d49ca9504a8cb509209192f729b8247a26834e6d12b4babe2e2cd"
+    },
+    "visual": {
+      "href": "./txdot-border-crossings.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT International Border Crossings (Cameron County Ports of Entry) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TxDOT International Border Crossings (Cameron County Ports of Entry).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 4039,
+      "file:checksum": "122098b100fe1cca5f048d225ef5fc15e318841b3711132d3687bffaca7f331bfd1a"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TxDOT International Border Crossings (Cameron County Ports of Entry).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 786,
+      "file:checksum": "1220a753980819f9a84d7373bb5af1ec4b0a5a962bf3b3581bd38e09207f7bc22203"
+    },
+    "thumbnail": {
+      "href": "./txdot-border-crossings.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TxDOT International Border Crossings (Cameron County Ports of Entry) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TxDOT International Border Crossings (Cameron County Ports of Entry).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 26247,
+      "file:checksum": "1220b244223321ed2e3f20109499330d93a901c8a64e8e7b794576e9f1301af77369"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TxDOT International Border Crossings (Cameron County Ports of Entry) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TxDOT International Border Crossings (Cameron County Ports of Entry) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Border_Crossings/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Texas Department of Transportation source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Texas Department of Transportation Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./txdot-border-crossings.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT International Border Crossings (Cameron County Ports of Entry) PMTiles",
+      "pmtiles:layers": [
+        "txdot-border-crossings"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/txdot-border-crossings/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

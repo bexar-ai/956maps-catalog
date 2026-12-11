@@ -1,0 +1,244 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rgvmpo-pi-spi-bus-stops",
+  "title": "Port Isabel & South Padre Island Transit Bus Stops",
+  "description": "75 Island Metro & Laguna Madre transit bus stop locations. Mirrored from [RGVMPO / City of South Padre Island Island Metro](https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/PI_SPI_Bus_Stops/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/rgvmpo-pi-spi-bus-stops/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "RGVMPO / City of South Padre Island Island Metro",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/PI_SPI_Bus_Stops/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.260824,
+          26.069091,
+          -97.162939,
+          26.140843
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "integer",
+      "description": "Source attribute `FID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OID_",
+      "type": "integer",
+      "description": "Source attribute `OID_` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Name",
+      "type": "string",
+      "description": "Source attribute `Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Latitude",
+      "type": "double",
+      "description": "Source attribute `Latitude` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Longitude",
+      "type": "double",
+      "description": "Source attribute `Longitude` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Agency",
+      "type": "double",
+      "description": "Source attribute `Agency` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Routes_serviced",
+      "type": "double",
+      "description": "Source attribute `Routes_serviced` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Bus_stop_signage",
+      "type": "double",
+      "description": "Source attribute `Bus_stop_signage` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Shelter",
+      "type": "double",
+      "description": "Source attribute `Shelter` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Bench",
+      "type": "double",
+      "description": "Source attribute `Bench` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Comments",
+      "type": "double",
+      "description": "Source attribute `Comments` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 75,
+  "geoparquet:feature_count": 75,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./rgvmpo-pi-spi-bus-stops.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Port Isabel & South Padre Island Transit Bus Stops (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Port Isabel & South Padre Island Transit Bus Stops.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 9818,
+      "file:checksum": "1220fae702e5411d73ed4f73877f32e61e0ba31eab067719bf4e466ede2c94717d4d"
+    },
+    "visual": {
+      "href": "./rgvmpo-pi-spi-bus-stops.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Port Isabel & South Padre Island Transit Bus Stops Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Port Isabel & South Padre Island Transit Bus Stops.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 21044,
+      "file:checksum": "12205e4460d8357860a6e054e0f6c1e7e8b4b86c0c70c8d6b4bba661f7c63c80ffea"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Port Isabel & South Padre Island Transit Bus Stops.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 771,
+      "file:checksum": "12203e602a4b4bf6e6845fbd33fadd79798c36f0b9584df9f356d53127855e4513ba"
+    },
+    "thumbnail": {
+      "href": "./rgvmpo-pi-spi-bus-stops.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Port Isabel & South Padre Island Transit Bus Stops Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Port Isabel & South Padre Island Transit Bus Stops.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 22351,
+      "file:checksum": "12200b62d59aa97d58525090cb5dd96d8770fb189b1812bde5a35a518c1e170947d0"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Port Isabel & South Padre Island Transit Bus Stops README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Port Isabel & South Padre Island Transit Bus Stops agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/PI_SPI_Bus_Stops/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream RGVMPO / City of South Padre Island Island Metro source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "RGVMPO / City of South Padre Island Island Metro Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgvmpo-pi-spi-bus-stops.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Port Isabel & South Padre Island Transit Bus Stops PMTiles",
+      "pmtiles:layers": [
+        "rgvmpo-pi-spi-bus-stops"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/rgvmpo-pi-spi-bus-stops/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

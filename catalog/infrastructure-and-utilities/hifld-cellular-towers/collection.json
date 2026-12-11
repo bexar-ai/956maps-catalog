@@ -1,0 +1,313 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "hifld-cellular-towers",
+  "title": "HIFLD / FCC Cellular Communications Towers (Cameron County)",
+  "description": "FCC-licensed cellular communications tower sites across Brownsville, Harlingen, San Benito, South Padre Island, Port Isabel, and Starbase corridors in Cameron County. Mirrored from [DHS HIFLD / FCC via Geoplatform](https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Cellular_Towers_in_the_United_States/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/infrastructure-and-utilities/hifld-cellular-towers/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "FCC",
+    "HIFLD",
+    "Rio Grande Valley",
+    "Texas",
+    "cellular towers",
+    "infrastructure",
+    "infrastructure-and-utilities",
+    "telecommunications"
+  ],
+  "providers": [
+    {
+      "name": "DHS HIFLD / FCC via Geoplatform",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Cellular_Towers_in_the_United_States/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.958722,
+          25.873472,
+          -97.163111,
+          26.455056
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:38Z",
+  "table:columns": [
+    {
+      "name": "UniqSysID",
+      "type": "integer",
+      "description": "Source attribute `UniqSysID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Licensee",
+      "type": "string",
+      "description": "Source attribute `Licensee` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Callsign",
+      "type": "string",
+      "description": "Source attribute `Callsign` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LocNum",
+      "type": "integer",
+      "description": "Source attribute `LocNum` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LatDeg",
+      "type": "integer",
+      "description": "Source attribute `LatDeg` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LatMin",
+      "type": "integer",
+      "description": "Source attribute `LatMin` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LatSec",
+      "type": "double",
+      "description": "Source attribute `LatSec` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LatDir",
+      "type": "string",
+      "description": "Source attribute `LatDir` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LonDeg",
+      "type": "integer",
+      "description": "Source attribute `LonDeg` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LonMin",
+      "type": "integer",
+      "description": "Source attribute `LonMin` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LonSec",
+      "type": "double",
+      "description": "Source attribute `LonSec` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LonDir",
+      "type": "string",
+      "description": "Source attribute `LonDir` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LocAdd",
+      "type": "string",
+      "description": "Source attribute `LocAdd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LocCity",
+      "type": "string",
+      "description": "Source attribute `LocCity` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LocCounty",
+      "type": "string",
+      "description": "Source attribute `LocCounty` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LocState",
+      "type": "string",
+      "description": "Source attribute `LocState` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Nepa",
+      "type": "string",
+      "description": "Source attribute `Nepa` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TowReg",
+      "type": "integer",
+      "description": "Source attribute `TowReg` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SupStruc",
+      "type": "double",
+      "description": "Supporting structure height in **meters** (FCC ASR)."
+    },
+    {
+      "name": "AllStruc",
+      "type": "double",
+      "description": "Overall structure height including antenna in **meters** (FCC ASR)."
+    },
+    {
+      "name": "StrucType",
+      "type": "string",
+      "description": "Source attribute `StrucType` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LicStatus",
+      "type": "string",
+      "description": "Source attribute `LicStatus` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "latdec",
+      "type": "double",
+      "description": "Source attribute `latdec` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "londec",
+      "type": "double",
+      "description": "Source attribute `londec` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "url",
+      "type": "string",
+      "description": "Source attribute `url` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 45,
+  "assets": {
+    "data": {
+      "href": "./hifld-cellular-towers.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "HIFLD / FCC Cellular Communications Towers (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for HIFLD / FCC Cellular Communications Towers (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 14771,
+      "file:checksum": "12205c59bc71c604d7e6f84964022fb8d0923b2a7f543ec33593706cf66a8b7ec5f5"
+    },
+    "visual": {
+      "href": "./hifld-cellular-towers.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HIFLD / FCC Cellular Communications Towers (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of HIFLD / FCC Cellular Communications Towers (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 76424,
+      "file:checksum": "12204e5c92aedc7a97ab64598a8befc78d3b1e21eced4b4de876126e9f922f8d5412"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for HIFLD / FCC Cellular Communications Towers (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 774,
+      "file:checksum": "122077448bdd0c582da6ef790b2f86f41ac2e5aa63c0879f2623b68b13657a947446"
+    },
+    "thumbnail": {
+      "href": "./hifld-cellular-towers.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "HIFLD / FCC Cellular Communications Towers (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for HIFLD / FCC Cellular Communications Towers (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 30010,
+      "file:checksum": "12204dcef20a1c4c5141ceb84efc6389548f82a74a6f461de8505d168e6c2cd5a28c"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "HIFLD / FCC Cellular Communications Towers (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "HIFLD / FCC Cellular Communications Towers (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Cellular_Towers_in_the_United_States/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream DHS HIFLD / FCC via Geoplatform source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./hifld-cellular-towers.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HIFLD / FCC Cellular Communications Towers (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "hifld-cellular-towers"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/infrastructure-and-utilities/hifld-cellular-towers/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 45,
+  "proj:code": "EPSG:4326"
+}

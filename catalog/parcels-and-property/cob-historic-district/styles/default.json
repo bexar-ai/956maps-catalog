@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of Brownsville Heritage / Historic Districts (O-11) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cob-historic-district.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cob-historic-district-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cob-historic-district",
+      "paint": {
+        "fill-color": "#B84A27",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cob-historic-district-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cob-historic-district",
+      "paint": {
+        "line-color": "#7A2F17",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

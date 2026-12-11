@@ -1,0 +1,229 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cameron-ccn-water",
+  "title": "Cameron County Water Utility CCN Service Areas",
+  "description": "26 water utility Certificate of Convenience and Necessity (CCN) polygons (25 intersecting Cameron County). Mirrored from [Cameron County CCDOT / PUC Texas](https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/CCN_WATER_GSC_CAMERON_view/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/infrastructure-and-utilities/cameron-ccn-water/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "infrastructure-and-utilities"
+  ],
+  "providers": [
+    {
+      "name": "Cameron County CCDOT / PUC Texas",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/CCN_WATER_GSC_CAMERON_view/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -98.189533,
+          25.837021,
+          -97.276585,
+          26.621947
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:37Z",
+  "table:columns": [
+    {
+      "name": "TYPE",
+      "type": "integer",
+      "description": "Source attribute `TYPE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CCN_NO",
+      "type": "string",
+      "description": "Source attribute `CCN_NO` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UTILITY",
+      "type": "string",
+      "description": "Source attribute `UTILITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTY",
+      "type": "string",
+      "description": "Source attribute `COUNTY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATUS",
+      "type": "string",
+      "description": "Source attribute `STATUS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CCN_TYPE",
+      "type": "string",
+      "description": "Source attribute `CCN_TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ADDRESS",
+      "type": "string",
+      "description": "Source attribute `ADDRESS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WEBSITE",
+      "type": "string",
+      "description": "Source attribute `WEBSITE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 25,
+  "geoparquet:feature_count": 25,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./cameron-ccn-water.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County Water Utility CCN Service Areas (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Cameron County Water Utility CCN Service Areas.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 358441,
+      "file:checksum": "122069686147abae7d957a7b5cd55e44030b89fd40e488ec8c8613dd47096e42e2f1"
+    },
+    "visual": {
+      "href": "./cameron-ccn-water.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Water Utility CCN Service Areas Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County Water Utility CCN Service Areas.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 210645,
+      "file:checksum": "1220256cb4cc0bd227c7be00ffbc4cfe8d7ddae05e76df93c72294a82b3ddc7211a5"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Cameron County Water Utility CCN Service Areas.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 710,
+      "file:checksum": "1220786e23f53ff002e61bc1eafb7050fb4e413b2997f6b016a07939b486428ee797"
+    },
+    "thumbnail": {
+      "href": "./cameron-ccn-water.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County Water Utility CCN Service Areas Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County Water Utility CCN Service Areas.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 41592,
+      "file:checksum": "122030c9ae097b8d6bf41ad1d97f43653f0939fb6f7261faa9b17569035f419501e9"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County Water Utility CCN Service Areas README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County Water Utility CCN Service Areas agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/CCN_WATER_GSC_CAMERON_view/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Cameron County CCDOT / PUC Texas source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Cameron County CCDOT / PUC Texas Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cameron-ccn-water.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Water Utility CCN Service Areas PMTiles",
+      "pmtiles:layers": [
+        "cameron-ccn-water"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/infrastructure-and-utilities/cameron-ccn-water/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

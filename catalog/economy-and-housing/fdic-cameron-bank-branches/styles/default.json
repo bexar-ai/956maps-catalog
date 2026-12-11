@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "FDIC Insured Retail Bank Branches (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../fdic-cameron-bank-branches.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "fdic-cameron-bank-branches-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "fdic-cameron-bank-branches",
+      "paint": {
+        "circle-color": "#7C3AED",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

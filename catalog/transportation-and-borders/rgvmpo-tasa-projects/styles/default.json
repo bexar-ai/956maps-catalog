@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "RGVMPO Transportation Alternatives (TASA) Bike & Ped Projects — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rgvmpo-tasa-projects.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "rgvmpo-tasa-projects-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "rgvmpo-tasa-projects",
+      "paint": {
+        "line-color": "#3182CE",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

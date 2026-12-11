@@ -1,0 +1,211 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "spi-zoning",
+  "title": "City of South Padre Island Official Zoning Districts",
+  "description": "308 official SPI zoning district polygons with Municode ordinance links (Map10_15_2_WFL1 layer 5). Mirrored from [City of South Padre Island GIS](https://services6.arcgis.com/TA3XSF3CMBs0MVja/arcgis/rest/services/Map10_15_2_WFL1/FeatureServer/5) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/parcels-and-property/spi-zoning/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Polygon",
+    "Rio Grande Valley",
+    "South Padre Island",
+    "Texas",
+    "parcels-and-property"
+  ],
+  "providers": [
+    {
+      "name": "City of South Padre Island GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services6.arcgis.com/TA3XSF3CMBs0MVja/arcgis/rest/services/Map10_15_2_WFL1/FeatureServer/5"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.18218,
+          26.074452,
+          -97.157258,
+          26.172601
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:04Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 308,
+  "table:row_count": 308,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Layer",
+      "type": "string",
+      "description": "ZONE (source field `Layer`)."
+    },
+    {
+      "name": "Link",
+      "type": "string",
+      "description": "Link to Ord/PBEDC (source field `Link`)."
+    },
+    {
+      "name": "ZoneDist",
+      "type": "string",
+      "description": "Source attribute `ZoneDist` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./spi-zoning.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of South Padre Island Official Zoning Districts (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of South Padre Island Official Zoning Districts.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 58627,
+      "file:checksum": "12208c2e1f5dd7867920ec12fee558e0ab35ef5fbc212cbfe42d477f79f821946d92"
+    },
+    "visual": {
+      "href": "./spi-zoning.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of South Padre Island Official Zoning Districts Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of South Padre Island Official Zoning Districts.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 96113,
+      "file:checksum": "12209a861b064e2c7298ca5b214f2e1d0de908f494f9dea8bb951e39e54f49a7e591"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of South Padre Island Official Zoning Districts.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 681,
+      "file:checksum": "12201c5dc492d9f3d7176eefa2b84027e0a826cb914478d818c4d0cf901a7a6b1c8c"
+    },
+    "thumbnail": {
+      "href": "./spi-zoning.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of South Padre Island Official Zoning Districts Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of South Padre Island Official Zoning Districts.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 20626,
+      "file:checksum": "122050bf04f88190af6b55a994a849a2bef1f231afbc1133004cd93e912b8a11e225"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of South Padre Island Official Zoning Districts README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of South Padre Island Official Zoning Districts agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services6.arcgis.com/TA3XSF3CMBs0MVja/arcgis/rest/services/Map10_15_2_WFL1/FeatureServer/5",
+      "type": "text/html",
+      "title": "Upstream City of South Padre Island GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of South Padre Island GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./spi-zoning.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of South Padre Island Official Zoning Districts PMTiles",
+      "pmtiles:layers": [
+        "spi-zoning"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/parcels-and-property/spi-zoning/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

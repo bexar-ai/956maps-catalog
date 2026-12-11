@@ -1,0 +1,259 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "tpwd-conservation-areas",
+  "title": "TPWD Conservation Opportunity Areas (Cameron County)",
+  "description": "Texas Conservation Action Plan (TCAP) Conservation Opportunity Area priority polygons clipped to Cameron County, identifying priority Tamaulipan brushland, coastal prairie, estuarine, and migratory bird corridors. Mirrored from [Texas Parks & Wildlife Department (TPWD)](https://tpwd.texas.gov/gis/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/tpwd-conservation-areas/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "TCAP",
+    "TPWD",
+    "Texas",
+    "conservation",
+    "ecology",
+    "environment-and-water",
+    "wildlife corridors"
+  ],
+  "providers": [
+    {
+      "name": "Texas Parks & Wildlife Department (TPWD)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://tpwd.texas.gov/gis/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.96,
+          25.83738,
+          -97.06,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:29Z",
+  "table:row_count": 394,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "Veg_ID",
+      "type": "integer",
+      "description": "Source attribute `Veg_ID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Descriptive_Landcover",
+      "type": "string",
+      "description": "Source attribute `Descriptive_Landcover` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Habitat_Name",
+      "type": "string",
+      "description": "Source attribute `Habitat_Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HUC12",
+      "type": "string",
+      "description": "Source attribute `HUC12` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Restoration_Intensity",
+      "type": "string",
+      "description": "Source attribute `Restoration_Intensity` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Fragmentation_Level",
+      "type": "string",
+      "description": "Source attribute `Fragmentation_Level` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COA_Category",
+      "type": "string",
+      "description": "Source attribute `COA_Category` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Acres",
+      "type": "double",
+      "description": "Source attribute `Acres` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Observed_Species",
+      "type": "string",
+      "description": "Source attribute `Observed_Species` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Range_Expected_Species",
+      "type": "string",
+      "description": "Source attribute `Range_Expected_Species` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Model_Version",
+      "type": "string",
+      "description": "Source attribute `Model_Version` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SWAP_System",
+      "type": "string",
+      "description": "Source attribute `SWAP_System` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Ecological_Score",
+      "type": "double",
+      "description": "Source attribute `Ecological_Score` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./tpwd-conservation-areas.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TPWD Conservation Opportunity Areas (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for TPWD Conservation Opportunity Areas (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 5630783,
+      "file:checksum": "122078475443f209f9586bc64d322ec1e10ec48a3767fe17e22c8451671df251c250"
+    },
+    "visual": {
+      "href": "./tpwd-conservation-areas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TPWD Conservation Opportunity Areas (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TPWD Conservation Opportunity Areas (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 7187687,
+      "file:checksum": "12208c9c6902e138101b69fa63ed7dac6a4ed9e494af1fe59438e4ded557b8e226af"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TPWD Conservation Opportunity Areas (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 746,
+      "file:checksum": "1220a1d6cbf4b7b8a6f09255fe5495554ebdda73ba14412d6dbd9d7c3c5d21ef04d1"
+    },
+    "thumbnail": {
+      "href": "./tpwd-conservation-areas.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TPWD Conservation Opportunity Areas (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TPWD Conservation Opportunity Areas (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 116590,
+      "file:checksum": "1220e5e64a0192be3e2ce2f8f9f3142100b12c845be332d4e345751742f3a0a60d5c"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TPWD Conservation Opportunity Areas (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TPWD Conservation Opportunity Areas (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://tpwd.texas.gov/gis/",
+      "type": "text/html",
+      "title": "Upstream Texas Parks & Wildlife Department (TPWD) source"
+    },
+    {
+      "rel": "license",
+      "href": "https://tpwd.texas.gov/gis/",
+      "type": "text/html",
+      "title": "Texas Parks & Wildlife Department (TPWD) Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./tpwd-conservation-areas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TPWD Conservation Opportunity Areas (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "tpwd-conservation-areas"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/tpwd-conservation-areas/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 394
+}

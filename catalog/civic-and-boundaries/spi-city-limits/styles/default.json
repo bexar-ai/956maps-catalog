@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of South Padre Island City Limits — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../spi-city-limits.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "spi-city-limits-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "spi-city-limits",
+      "paint": {
+        "fill-color": "#19647E",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "spi-city-limits-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "spi-city-limits",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

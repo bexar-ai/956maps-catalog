@@ -1,0 +1,226 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-sidewalks",
+  "title": "City of Brownsville Sidewalk Network",
+  "description": "16,421 sidewalk centerline segments from Brownsville Sidewalk & Trail Master Plan (Developer_Map_Ver02_WFL1 layer 10). Mirrored from [City of Brownsville GIS](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Developer_Map_Ver02_WFL1/FeatureServer/10) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/cob-sidewalks/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "LineString",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Developer_Map_Ver02_WFL1/FeatureServer/10"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.60713,
+          25.859876,
+          -97.394054,
+          26.074378
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:21Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 16421,
+  "table:row_count": 16421,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "ASSETID",
+      "type": "integer",
+      "description": "Source attribute `ASSETID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IMAGE_",
+      "type": "string",
+      "description": "Source attribute `IMAGE_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STREET",
+      "type": "string",
+      "description": "Source attribute `STREET` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CONDITION",
+      "type": "string",
+      "description": "Source attribute `CONDITION` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMMENT_",
+      "type": "string",
+      "description": "Source attribute `COMMENT_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DISTRICT",
+      "type": "string",
+      "description": "Source attribute `DISTRICT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HYPERLINK",
+      "type": "string",
+      "description": "Source attribute `HYPERLINK` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-sidewalks.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Brownsville Sidewalk Network (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Brownsville Sidewalk Network.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 1265094,
+      "file:checksum": "1220bc5ea213214bd6ccd6102c10304f36391a7119d61d33413151dd76b4d92bd5c8"
+    },
+    "visual": {
+      "href": "./cob-sidewalks.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Sidewalk Network Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Brownsville Sidewalk Network.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1021536,
+      "file:checksum": "12203b11c91b90dc54f01a2e7cff172e0219235c22b63df0e6498aa81944a549a61d"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Brownsville Sidewalk Network.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 638,
+      "file:checksum": "1220132b235706928ac8274bc8f5b5e9b4f157e1028b6fb49a7b42782af60ca451c5"
+    },
+    "thumbnail": {
+      "href": "./cob-sidewalks.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Brownsville Sidewalk Network Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Brownsville Sidewalk Network.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 58820,
+      "file:checksum": "1220e71b148214cd9ff542db01ab85f59483fe784e1a78be8990e135a2ad0e0b2422"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Sidewalk Network README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Sidewalk Network agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Developer_Map_Ver02_WFL1/FeatureServer/10",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-sidewalks.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Sidewalk Network PMTiles",
+      "pmtiles:layers": [
+        "cob-sidewalks"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/cob-sidewalks/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

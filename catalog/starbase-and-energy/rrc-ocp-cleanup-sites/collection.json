@@ -1,0 +1,229 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rrc-ocp-cleanup-sites",
+  "title": "Texas RRC Operator Cleanup Program (OCP) Remediation Sites (Cameron County)",
+  "description": "Railroad Commission of Texas (RRC) Operator Cleanup Program (OCP) oilfield environmental assessment and remediation sites in Cameron County. Mirrored from [Railroad Commission of Texas (RRC)](https://gis.rrc.texas.gov/server/rest/services/rrc_public/RRC_Public_Viewer_Srvs/MapServer/33) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/rrc-ocp-cleanup-sites/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "RRC",
+    "Rio Grande Valley",
+    "Texas",
+    "cleanup",
+    "environment",
+    "oil and gas",
+    "remediation",
+    "starbase-and-energy"
+  ],
+  "providers": [
+    {
+      "name": "Railroad Commission of Texas (RRC)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://gis.rrc.texas.gov/server/rest/services/rrc_public/RRC_Public_Viewer_Srvs/MapServer/33"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.573513,
+          26.05883,
+          -97.221448,
+          26.41733
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "SITE_NAME",
+      "type": "string",
+      "description": "Source attribute `SITE_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double",
+      "description": "Source attribute `LATITUDE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double",
+      "description": "Source attribute `LONGITUDE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTY",
+      "type": "string",
+      "description": "Source attribute `COUNTY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DISTRICT",
+      "type": "string",
+      "description": "Source attribute `DISTRICT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATUS",
+      "type": "string",
+      "description": "Source attribute `STATUS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OCP_ID",
+      "type": "integer",
+      "description": "Source attribute `OCP_ID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 3,
+  "assets": {
+    "data": {
+      "href": "./rrc-ocp-cleanup-sites.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Texas RRC Operator Cleanup Program (OCP) Remediation Sites (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Texas RRC Operator Cleanup Program (OCP) Remediation Sites (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 4954,
+      "file:checksum": "1220dbd45216f78405e6b5ad691621d22abb1f3bb44d9cf7447777cc672e6f451f25"
+    },
+    "visual": {
+      "href": "./rrc-ocp-cleanup-sites.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Texas RRC Operator Cleanup Program (OCP) Remediation Sites (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Texas RRC Operator Cleanup Program (OCP) Remediation Sites (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 4243,
+      "file:checksum": "122017ad4357d26067a73257fb060d2237b5743e47d027e8e1e5b56a2d1eee03c959"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Texas RRC Operator Cleanup Program (OCP) Remediation Sites (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 790,
+      "file:checksum": "1220cc1444fc9d6e791b2a4a985b26042a161ec5e606a91f0907f2e32bfc78d1d3a2"
+    },
+    "thumbnail": {
+      "href": "./rrc-ocp-cleanup-sites.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Texas RRC Operator Cleanup Program (OCP) Remediation Sites (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Texas RRC Operator Cleanup Program (OCP) Remediation Sites (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 23746,
+      "file:checksum": "1220f5419f4005616344cb3d6edb9395565618417bdfb247c968ce9b0368f6eb29bd"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Texas RRC Operator Cleanup Program (OCP) Remediation Sites (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Texas RRC Operator Cleanup Program (OCP) Remediation Sites (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://gis.rrc.texas.gov/server/rest/services/rrc_public/RRC_Public_Viewer_Srvs/MapServer/33",
+      "type": "text/html",
+      "title": "Upstream Railroad Commission of Texas (RRC) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.rrc.texas.gov/",
+      "type": "text/html",
+      "title": "Railroad Commission of Texas (RRC) Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rrc-ocp-cleanup-sites.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Texas RRC Operator Cleanup Program (OCP) Remediation Sites (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "rrc-ocp-cleanup-sites"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/rrc-ocp-cleanup-sites/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 3,
+  "proj:code": "EPSG:4326"
+}

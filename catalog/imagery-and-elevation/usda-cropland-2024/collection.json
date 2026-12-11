@@ -1,0 +1,434 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/raster/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/classification/v2.0.0/schema.json"
+  ],
+  "id": "usda-cropland-2024",
+  "title": "USDA NASS Cropland Data Layer 2024 (Cameron County)",
+  "description": "Annual 30-meter crop-specific and land-cover classification raster covering Cameron County, Texas (FIPS 48061) for the 2024 growing season, produced by the USDA National Agricultural Statistics Service (NASS) from moderate-resolution satellite imagery and agricultural ground truth. Encoded as a lossless Cloud-Optimized GeoTIFF (ZSTD) preserving the official USDA CDL color table and pixel values across 32 observed land-cover and crop classes, including Rio Grande Valley sorghum, cotton, citrus, coastal wetlands, and Laguna Madre open water. Explore on the [956maps data browser](https://956maps.com/#/imagery-and-elevation/usda-cropland-2024/collection.json) or read [AGENTS.md](AGENTS.md) for rasterio, rioxarray, and GDAL HTTP streaming recipes.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Brownsville",
+    "Harlingen",
+    "USDA NASS",
+    "Cropland Data Layer",
+    "CDL",
+    "land cover",
+    "agriculture",
+    "COG",
+    "raster",
+    "30m"
+  ],
+  "providers": [
+    {
+      "name": "USDA National Agricultural Statistics Service (NASS)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.nass.usda.gov/Research_and_Science/Cropland/SARS1a.php"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.869511,
+          25.82994,
+          -97.1428,
+          26.412822
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2024-01-01T00:00:00Z",
+          "2024-12-31T23:59:59Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:11:57Z",
+  "proj:code": "EPSG:5070",
+  "proj:shape": [
+    2096,
+    2411
+  ],
+  "proj:transform": [
+    30.0,
+    0.0,
+    -187995.0,
+    0.0,
+    -30.0,
+    373785.0
+  ],
+  "assets": {
+    "data": {
+      "href": "./usda-cropland-2024.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "USDA NASS 2024 Cropland Data Layer — Cameron County (30m COG)",
+      "description": "Single-band 8-bit thematic Cloud-Optimized GeoTIFF (30m resolution, EPSG:5070 NAD83 / Conus Albers, ZSTD level 19 compression with predictor 2, 512x512 internal tiles, NEAREST overviews, nodata=0) preserving the USDA NASS CDL palette.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 1092928,
+      "file:checksum": "1220bd44f41dcb77a5516f2bc814f929d0935638958f0f3eba8bbf8371224c0609bb",
+      "proj:code": "EPSG:5070",
+      "proj:shape": [
+        2096,
+        2411
+      ],
+      "proj:transform": [
+        30.0,
+        0.0,
+        -187995.0,
+        0.0,
+        -30.0,
+        373785.0
+      ],
+      "nodata": 0,
+      "data_type": "uint8",
+      "bands": [
+        {
+          "name": "cropland_class",
+          "description": "USDA NASS 2024 Cropland Data Layer thematic class code (0 = nodata collar outside Cameron County).",
+          "data_type": "uint8",
+          "nodata": 0,
+          "statistics": {
+            "minimum": 1.0,
+            "maximum": 243.0,
+            "mean": 113.7767,
+            "stddev": 70.2959,
+            "valid_percent": 53.64
+          },
+          "raster:sampling": "area",
+          "raster:spatial_resolution": 30
+        }
+      ],
+      "classification:classes": [
+        {
+          "value": 0,
+          "name": "background",
+          "title": "Background / Outside Cameron County",
+          "description": "No-data collar pixels outside the Cameron County boundary.",
+          "nodata": true
+        },
+        {
+          "value": 1,
+          "name": "corn",
+          "title": "Corn",
+          "description": "USDA NASS CDL class 1: Corn (7,293.9 acres in Cameron County, 1.21% of county area).",
+          "color_hint": "FFD200"
+        },
+        {
+          "value": 2,
+          "name": "cotton",
+          "title": "Cotton",
+          "description": "USDA NASS CDL class 2: Cotton (44,533.0 acres in Cameron County, 7.39% of county area).",
+          "color_hint": "FF2525"
+        },
+        {
+          "value": 4,
+          "name": "sorghum",
+          "title": "Sorghum",
+          "description": "USDA NASS CDL class 4: Sorghum (90,532.9 acres in Cameron County, 15.02% of county area).",
+          "color_hint": "FF9E0A"
+        },
+        {
+          "value": 5,
+          "name": "soybeans",
+          "title": "Soybeans",
+          "description": "USDA NASS CDL class 5: Soybeans (46.9 acres in Cameron County, 0.01% of county area).",
+          "color_hint": "256F00"
+        },
+        {
+          "value": 6,
+          "name": "sunflowers",
+          "title": "Sunflowers",
+          "description": "USDA NASS CDL class 6: Sunflowers (576.0 acres in Cameron County, 0.10% of county area).",
+          "color_hint": "FFFF00"
+        },
+        {
+          "value": 12,
+          "name": "sweet_corn",
+          "title": "Sweet Corn",
+          "description": "USDA NASS CDL class 12: Sweet Corn (6.9 acres in Cameron County, 0.00% of county area).",
+          "color_hint": "DDA40A"
+        },
+        {
+          "value": 36,
+          "name": "alfalfa",
+          "title": "Alfalfa",
+          "description": "USDA NASS CDL class 36: Alfalfa (570.2 acres in Cameron County, 0.09% of county area).",
+          "color_hint": "FFA4E1"
+        },
+        {
+          "value": 37,
+          "name": "other_hay_non_alfalfa",
+          "title": "Other Hay/Non Alfalfa",
+          "description": "USDA NASS CDL class 37: Other Hay/Non Alfalfa (3,639.0 acres in Cameron County, 0.60% of county area).",
+          "color_hint": "A4F18B"
+        },
+        {
+          "value": 41,
+          "name": "sugarbeets",
+          "title": "Sugarbeets",
+          "description": "USDA NASS CDL class 41: Sugarbeets (127.0 acres in Cameron County, 0.02% of county area).",
+          "color_hint": "A800E3"
+        },
+        {
+          "value": 44,
+          "name": "other_crops",
+          "title": "Other Crops",
+          "description": "USDA NASS CDL class 44: Other Crops (222.2 acres in Cameron County, 0.04% of county area).",
+          "color_hint": "00AE4A"
+        },
+        {
+          "value": 45,
+          "name": "sugarcane",
+          "title": "Sugarcane",
+          "description": "USDA NASS CDL class 45: Sugarcane (26.9 acres in Cameron County, 0.00% of county area).",
+          "color_hint": "B07DFF"
+        },
+        {
+          "value": 48,
+          "name": "watermelons",
+          "title": "Watermelons",
+          "description": "USDA NASS CDL class 48: Watermelons (1.8 acres in Cameron County, 0.00% of county area).",
+          "color_hint": "FF6666"
+        },
+        {
+          "value": 49,
+          "name": "onions",
+          "title": "Onions",
+          "description": "USDA NASS CDL class 49: Onions (699.4 acres in Cameron County, 0.12% of county area).",
+          "color_hint": "FFCC66"
+        },
+        {
+          "value": 53,
+          "name": "peas",
+          "title": "Peas",
+          "description": "USDA NASS CDL class 53: Peas (10.9 acres in Cameron County, 0.00% of county area).",
+          "color_hint": "53FF00"
+        },
+        {
+          "value": 57,
+          "name": "herbs",
+          "title": "Herbs",
+          "description": "USDA NASS CDL class 57: Herbs (4,940.9 acres in Cameron County, 0.82% of county area).",
+          "color_hint": "7DD2FF"
+        },
+        {
+          "value": 61,
+          "name": "fallow_idle_cropland",
+          "title": "Fallow/Idle Cropland",
+          "description": "USDA NASS CDL class 61: Fallow/Idle Cropland (23,634.1 acres in Cameron County, 3.92% of county area).",
+          "color_hint": "BEBE77"
+        },
+        {
+          "value": 72,
+          "name": "citrus",
+          "title": "Citrus",
+          "description": "USDA NASS CDL class 72: Citrus (826.2 acres in Cameron County, 0.14% of county area).",
+          "color_hint": "FFFF7D"
+        },
+        {
+          "value": 111,
+          "name": "open_water",
+          "title": "Open Water",
+          "description": "USDA NASS CDL class 111: Open Water (34,633.3 acres in Cameron County, 5.74% of county area).",
+          "color_hint": "4A6FA2"
+        },
+        {
+          "value": 121,
+          "name": "developed_open_space",
+          "title": "Developed/Open Space",
+          "description": "USDA NASS CDL class 121: Developed/Open Space (30,960.0 acres in Cameron County, 5.14% of county area).",
+          "color_hint": "9A9A9A"
+        },
+        {
+          "value": 122,
+          "name": "developed_low_intensity",
+          "title": "Developed/Low Intensity",
+          "description": "USDA NASS CDL class 122: Developed/Low Intensity (32,030.0 acres in Cameron County, 5.31% of county area).",
+          "color_hint": "9A9A9A"
+        },
+        {
+          "value": 123,
+          "name": "developed_medium_intensity",
+          "title": "Developed/Medium Intensity",
+          "description": "USDA NASS CDL class 123: Developed/Medium Intensity (26,682.3 acres in Cameron County, 4.43% of county area).",
+          "color_hint": "9A9A9A"
+        },
+        {
+          "value": 124,
+          "name": "developed_high_intensity",
+          "title": "Developed/High Intensity",
+          "description": "USDA NASS CDL class 124: Developed/High Intensity (9,635.7 acres in Cameron County, 1.60% of county area).",
+          "color_hint": "9A9A9A"
+        },
+        {
+          "value": 131,
+          "name": "barren",
+          "title": "Barren",
+          "description": "USDA NASS CDL class 131: Barren (11,632.8 acres in Cameron County, 1.93% of county area).",
+          "color_hint": "CCBEA2"
+        },
+        {
+          "value": 141,
+          "name": "deciduous_forest",
+          "title": "Deciduous Forest",
+          "description": "USDA NASS CDL class 141: Deciduous Forest (3,896.1 acres in Cameron County, 0.65% of county area).",
+          "color_hint": "92CC92"
+        },
+        {
+          "value": 142,
+          "name": "evergreen_forest",
+          "title": "Evergreen Forest",
+          "description": "USDA NASS CDL class 142: Evergreen Forest (6,592.5 acres in Cameron County, 1.09% of county area).",
+          "color_hint": "92CC92"
+        },
+        {
+          "value": 143,
+          "name": "mixed_forest",
+          "title": "Mixed Forest",
+          "description": "USDA NASS CDL class 143: Mixed Forest (7,703.1 acres in Cameron County, 1.28% of county area).",
+          "color_hint": "92CC92"
+        },
+        {
+          "value": 152,
+          "name": "shrubland",
+          "title": "Shrubland",
+          "description": "USDA NASS CDL class 152: Shrubland (71,967.9 acres in Cameron County, 11.94% of county area).",
+          "color_hint": "C5D59E"
+        },
+        {
+          "value": 176,
+          "name": "grass_pasture",
+          "title": "Grass/Pasture",
+          "description": "USDA NASS CDL class 176: Grass/Pasture (95,487.4 acres in Cameron County, 15.84% of county area).",
+          "color_hint": "E8FFBE"
+        },
+        {
+          "value": 190,
+          "name": "woody_wetlands",
+          "title": "Woody Wetlands",
+          "description": "USDA NASS CDL class 190: Woody Wetlands (3,631.0 acres in Cameron County, 0.60% of county area).",
+          "color_hint": "7DB0B0"
+        },
+        {
+          "value": 195,
+          "name": "herbaceous_wetlands",
+          "title": "Herbaceous Wetlands",
+          "description": "USDA NASS CDL class 195: Herbaceous Wetlands (90,083.5 acres in Cameron County, 14.94% of county area).",
+          "color_hint": "7DB0B0"
+        },
+        {
+          "value": 212,
+          "name": "oranges",
+          "title": "Oranges",
+          "description": "USDA NASS CDL class 212: Oranges (168.6 acres in Cameron County, 0.03% of county area).",
+          "color_hint": "E36F25"
+        },
+        {
+          "value": 243,
+          "name": "cabbage",
+          "title": "Cabbage",
+          "description": "USDA NASS CDL class 243: Cabbage (75.8 acres in Cameron County, 0.01% of county area).",
+          "color_hint": "FF6666"
+        }
+      ]
+    },
+    "thumbnail": {
+      "href": "./usda-cropland-2024.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USDA NASS 2024 Cropland Data Layer Preview",
+      "description": "3:2 map preview thumbnail rendered from the 2024 Cameron County USDA CDL palette with county boundary.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 133289,
+      "file:checksum": "12202569abc2c71b19063e59d118e372083fd09076117a7d627b9b7b912590a894f0"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USDA NASS Cropland Data Layer 2024 README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USDA NASS Cropland Data Layer 2024 agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://nassgeodata.gmu.edu/CropScape/",
+      "type": "text/html",
+      "title": "USDA NASS CropScape Cropland Data Layer portal"
+    },
+    {
+      "rel": "via",
+      "href": "https://nassgeodata.gmu.edu/axis2/services/CDLService/GetCDLFile?year=2024&fips=48061",
+      "type": "application/xml",
+      "title": "USDA NASS CropScape CDL 2024 API endpoint for Cameron County (FIPS 48061)"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "type": "text/html",
+      "title": "CC0 1.0 Universal (U.S. Federal Public Domain, 17 USC 105)"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/imagery-and-elevation/usda-cropland-2024/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "hhsc-cameron-childcare",
+  "title": "TX HHSC Licensed Childcare & Residential Care Operations (Cameron County)",
+  "description": "Texas Health and Human Services Commission (HHSC) licensed child care centers, after-school programs, and care operations in Cameron County, Texas, with licensed capacity, ages served, programs, and inspection/deficiency counts. Operator personal names, emails, phone numbers, and residential home addresses are redacted. Mirrored from [Texas Health and Human Services Commission (HHSC)](https://data.texas.gov/dataset/HHSC-CCL-Daycare-and-Residential-Operations-Data/bc5r-88dy) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/hhsc-cameron-childcare/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "childcare",
+    "civic",
+    "civic-and-boundaries",
+    "daycare",
+    "family-services",
+    "hhsc",
+    "tabular"
+  ],
+  "providers": [
+    {
+      "name": "Texas Health and Human Services Commission (HHSC)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://data.texas.gov/dataset/HHSC-CCL-Daycare-and-Residential-Operations-Data/bc5r-88dy"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1986-02-13T00:00:00Z",
+          "2026-12-03T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "table:columns": [
+    {
+      "name": "operation_id",
+      "type": "string",
+      "description": "Source attribute `operation_id` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "operation_type",
+      "type": "string",
+      "description": "Source attribute `operation_type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "operation_number",
+      "type": "string",
+      "description": "Source attribute `operation_number` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "operation_name",
+      "type": "string",
+      "description": "Source attribute `operation_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "programs_provided",
+      "type": "string",
+      "description": "Source attribute `programs_provided` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "location_address",
+      "type": "string",
+      "description": "Source attribute `location_address` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Source attribute `county` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "type_of_issuance",
+      "type": "string",
+      "description": "Source attribute `type_of_issuance` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "issuance_date",
+      "type": "datetime",
+      "description": "Permit issuance date parsed from TX HHSC ISO timestamp (source field `issuance_date`)."
+    },
+    {
+      "name": "conditions_on_permit",
+      "type": "string",
+      "description": "Source attribute `conditions_on_permit` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "accepts_child_care_subsidies",
+      "type": "string",
+      "description": "Source attribute `accepts_child_care_subsidies` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "hours_of_operation",
+      "type": "string",
+      "description": "Source attribute `hours_of_operation` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "days_of_operation",
+      "type": "string",
+      "description": "Source attribute `days_of_operation` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "total_capacity",
+      "type": "integer",
+      "description": "Source attribute `total_capacity` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "open_foster_homes",
+      "type": "integer",
+      "description": "Source attribute `open_foster_homes` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "open_branch_offices",
+      "type": "integer",
+      "description": "Source attribute `open_branch_offices` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "licensed_to_serve_ages",
+      "type": "string",
+      "description": "Source attribute `licensed_to_serve_ages` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "corrective_action",
+      "type": "string",
+      "description": "Source attribute `corrective_action` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "adverse_action",
+      "type": "string",
+      "description": "Source attribute `adverse_action` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "temporarily_closed",
+      "type": "string",
+      "description": "Source attribute `temporarily_closed` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "deficiency_high",
+      "type": "integer",
+      "description": "Source attribute `deficiency_high` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "deficiency_medium_high",
+      "type": "integer",
+      "description": "Source attribute `deficiency_medium_high` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "deficiency_medium",
+      "type": "integer",
+      "description": "Source attribute `deficiency_medium` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "deficiency_medium_low",
+      "type": "integer",
+      "description": "Source attribute `deficiency_medium_low` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "deficiency_low",
+      "type": "integer",
+      "description": "Source attribute `deficiency_low` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "total_inspections",
+      "type": "integer",
+      "description": "Source attribute `total_inspections` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "total_assessments",
+      "type": "integer",
+      "description": "Source attribute `total_assessments` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "total_reports",
+      "type": "integer",
+      "description": "Source attribute `total_reports` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "total_self_reports",
+      "type": "integer",
+      "description": "Source attribute `total_self_reports` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "location_address_geo",
+      "type": "string",
+      "description": "Source attribute `location_address_geo` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "care_type",
+      "type": "string",
+      "description": "Source attribute `care_type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "operation_status",
+      "type": "string",
+      "description": "Source attribute `operation_status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "address_line",
+      "type": "string",
+      "description": "Source attribute `address_line` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "description": "Source attribute `city` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "state",
+      "type": "string",
+      "description": "Source attribute `state` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "zipcode",
+      "type": "string",
+      "description": "5-digit USPS ZIP code normalized from upstream ZIP+4 strings (source field `zipcode`)."
+    },
+    {
+      "name": "website_address",
+      "type": "string",
+      "description": "Source attribute `website_address` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "zip4",
+      "type": "string",
+      "description": "4-digit ZIP+4 suffix for commercial Licensed Centers only (NULL for all residential home-based operations)."
+    }
+  ],
+  "table:row_count": 201,
+  "assets": {
+    "data": {
+      "href": "./hhsc-cameron-childcare.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TX HHSC Licensed Childcare & Residential Care Operations (Cameron County) (Parquet)",
+      "description": "Primary ZSTD-compressed Parquet table for TX HHSC Licensed Childcare & Residential Care Operations (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 41996,
+      "file:checksum": "1220895daa7cfb4fd2bf3dc3dfd35e72edcdc3bcf31b5c463f980b9c19634adf4d71"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TX HHSC Licensed Childcare & Residential Care Operations (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TX HHSC Licensed Childcare & Residential Care Operations (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.texas.gov/dataset/HHSC-CCL-Daycare-and-Residential-Operations-Data/bc5r-88dy",
+      "type": "text/html",
+      "title": "Upstream Texas Health and Human Services Commission (HHSC) source page"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/hhsc-cameron-childcare/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

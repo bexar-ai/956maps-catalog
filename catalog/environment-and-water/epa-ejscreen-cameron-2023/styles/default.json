@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "EPA EJScreen Environmental Justice Indicators by Block Group (2023, Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../epa-ejscreen-cameron-2023.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "epa-ejscreen-cameron-2023-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "epa-ejscreen-cameron-2023",
+      "paint": {
+        "fill-color": "#0E7490",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "epa-ejscreen-cameron-2023-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "epa-ejscreen-cameron-2023",
+      "paint": {
+        "line-color": "#164E63",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

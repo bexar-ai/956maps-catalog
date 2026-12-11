@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "NOAA MarineCadastre Laguna Madre Seagrass Habitats (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../noaa-laguna-madre-seagrass.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "noaa-laguna-madre-seagrass-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "noaa-laguna-madre-seagrass",
+      "paint": {
+        "fill-color": "#155E75",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "noaa-laguna-madre-seagrass-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "noaa-laguna-madre-seagrass",
+      "paint": {
+        "line-color": "#164E63",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

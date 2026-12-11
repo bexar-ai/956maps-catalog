@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "RGVMPO 2024 Adjusted Urbanized Area Boundaries (UAB) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rgvmpo-uab-2024.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "rgvmpo-uab-2024-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "rgvmpo-uab-2024",
+      "paint": {
+        "fill-color": "#0F4C5C",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "rgvmpo-uab-2024-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "rgvmpo-uab-2024",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

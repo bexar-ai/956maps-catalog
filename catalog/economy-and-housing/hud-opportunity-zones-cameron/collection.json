@@ -1,0 +1,222 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "hud-opportunity-zones-cameron",
+  "title": "HUD Qualified Opportunity Zones (Cameron County)",
+  "description": "Official federal US HUD Qualified Opportunity Zone census tracts in Cameron County, Texas (16 tracts across Brownsville, Harlingen, San Benito, and the Port of Brownsville corridor). Mirrored from [US Department of Housing and Urban Development (HUD)](https://opportunityzones.hud.gov/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/hud-opportunity-zones-cameron/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "economic-development",
+    "economy-and-housing",
+    "hud",
+    "opportunity-zones",
+    "tracts"
+  ],
+  "providers": [
+    {
+      "name": "US Department of Housing and Urban Development (HUD)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://opportunityzones.hud.gov/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.862073,
+          25.872037,
+          -97.142887,
+          26.411575
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:49Z",
+  "table:columns": [
+    {
+      "name": "GEOID10",
+      "type": "string",
+      "description": "Source attribute `GEOID10` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE",
+      "type": "string",
+      "description": "Source attribute `STATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTY",
+      "type": "string",
+      "description": "Source attribute `COUNTY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRACT",
+      "type": "string",
+      "description": "Source attribute `TRACT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STUSAB",
+      "type": "string",
+      "description": "Source attribute `STUSAB` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE_NAME",
+      "type": "string",
+      "description": "Source attribute `STATE_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Rural",
+      "type": "string",
+      "description": "Source attribute `Rural` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 16,
+  "assets": {
+    "data": {
+      "href": "./hud-opportunity-zones-cameron.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "HUD Qualified Opportunity Zones (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for HUD Qualified Opportunity Zones (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 65498,
+      "file:checksum": "1220f087f71a5d61b886ef3abd2f33ec102714aaf61f59101847ce66d813bcdce5c4"
+    },
+    "visual": {
+      "href": "./hud-opportunity-zones-cameron.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HUD Qualified Opportunity Zones (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of HUD Qualified Opportunity Zones (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 204385,
+      "file:checksum": "1220dc9815a1129a017ed8c7437321460b05e746012612e60dc351d7d23b3376a477"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for HUD Qualified Opportunity Zones (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 772,
+      "file:checksum": "12202b43385f5566f589d0d3033ea98807477fa82bc62d3a18e8319a35baac8beb08"
+    },
+    "thumbnail": {
+      "href": "./hud-opportunity-zones-cameron.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "HUD Qualified Opportunity Zones (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for HUD Qualified Opportunity Zones (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 40282,
+      "file:checksum": "12207c895762c0d3f178053c93e6ef90f1967443918a9056da8c8e647109ff58078e"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "HUD Qualified Opportunity Zones (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "HUD Qualified Opportunity Zones (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://opportunityzones.hud.gov/",
+      "type": "text/html",
+      "title": "Upstream US Department of Housing and Urban Development (HUD) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./hud-opportunity-zones-cameron.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HUD Qualified Opportunity Zones (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "hud-opportunity-zones-cameron"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/hud-opportunity-zones-cameron/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 16,
+  "proj:code": "EPSG:4326"
+}

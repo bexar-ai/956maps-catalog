@@ -1,0 +1,278 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "fbi-nibrs-cameron-incidents",
+  "title": "FBI NIBRS Reported Crime Incidents & Offenses — All Cameron County Agencies (2018–2025)",
+  "description": "Incident- and offense-level FBI National Incident-Based Reporting System (NIBRS) records from annual Texas statewide extracts (2018–2025), filtered to all 31 verified Cameron County and Cameron-straddling law enforcement agencies (28 NIBRS-reporting ORIs including Brownsville PD, Harlingen PD, San Benito PD, Cameron County Sheriff's Office, South Padre Island PD, Port Isabel PD, Los Fresnos PD, La Feria PD, Laguna Vista PD, Rio Hondo PD, Palm Valley PD, Rancho Viejo PD, Primera PD, Combes PD, Indian Lake PD, Port of Brownsville PD, Cameron County Park Rangers, Constables Pct 1–5, TSTC Harlingen PD, UTRGV PD, and 5 ISD police departments). Mirrored from [Federal Bureau of Investigation (FBI CJIS / Crime Data Explorer)](https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/fbi-nibrs-cameron-incidents/collection.json) or read [AGENTS.md](AGENTS.md) for DuckDB recipes and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "brownsville",
+    "crime",
+    "fbi",
+    "harlingen",
+    "incidents",
+    "nibrs",
+    "offenses",
+    "public safety",
+    "safety-and-emergency",
+    "san benito",
+    "south padre island"
+  ],
+  "providers": [
+    {
+      "name": "Federal Bureau of Investigation (FBI CJIS / Crime Data Explorer)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://cde.ucr.cjis.gov/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2018-01-01T00:00:00Z",
+          "2025-12-31T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:15Z",
+  "table:row_count": 160890,
+  "table:columns": [
+    {
+      "name": "ori",
+      "type": "string",
+      "description": "9-character FBI Originating Agency Identifier (ORI); primary Parquet sort key."
+    },
+    {
+      "name": "agency_name",
+      "type": "string",
+      "description": "Canonical FBI Crime Data Explorer law enforcement agency name."
+    },
+    {
+      "name": "agency_type",
+      "type": "string",
+      "description": "FBI agency classification (`City`, `County`, `University or College`, or `Other`)."
+    },
+    {
+      "name": "municipality",
+      "type": "string",
+      "description": "Normalized Cameron County municipality, unincorporated county, or district label."
+    },
+    {
+      "name": "counties",
+      "type": "string",
+      "description": "Texas county coverage (`CAMERON` or `CAMERON, HIDALGO` for UTRGV PD)."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Standardized catalog county tag (`Cameron`)."
+    },
+    {
+      "name": "straddles_county_line",
+      "type": "boolean",
+      "description": "True for UTRGV PD (`TX1084100`), which patrols campuses in Cameron and Hidalgo counties."
+    },
+    {
+      "name": "incident_id",
+      "type": "integer",
+      "description": "Unique FBI NIBRS incident identifier."
+    },
+    {
+      "name": "offense_id",
+      "type": "integer",
+      "description": "Unique FBI NIBRS offense record identifier."
+    },
+    {
+      "name": "incident_date",
+      "type": "datetime",
+      "description": "Calendar date the incident occurred or was reported (`YYYY-MM-DD`)."
+    },
+    {
+      "name": "year",
+      "type": "integer",
+      "description": "Calendar year extracted from `incident_date` (2018–2025)."
+    },
+    {
+      "name": "month",
+      "type": "integer",
+      "description": "Calendar month (1–12) extracted from `incident_date`."
+    },
+    {
+      "name": "incident_hour",
+      "type": "integer",
+      "description": "Hour of day (0–23) the incident occurred, or null when unknown."
+    },
+    {
+      "name": "offense_code",
+      "type": "string",
+      "description": "Standard 3-character FBI NIBRS Group A offense code."
+    },
+    {
+      "name": "offense_name",
+      "type": "string",
+      "description": "Decoded FBI NIBRS offense description."
+    },
+    {
+      "name": "offense_category",
+      "type": "string",
+      "description": "Decoded FBI NIBRS high-level offense category."
+    },
+    {
+      "name": "crime_against",
+      "type": "string",
+      "description": "NIBRS target classification (`Person`, `Property`, `Society`, or `Not a Crime`)."
+    },
+    {
+      "name": "attempted_completed",
+      "type": "string",
+      "description": "Whether the offense was `Completed` or `Attempted`."
+    },
+    {
+      "name": "location_name",
+      "type": "string",
+      "description": "Decoded NIBRS location type."
+    },
+    {
+      "name": "weapon_types",
+      "type": "string",
+      "description": "Semicolon-delimited list of decoded weapon/force types, or null when none reported."
+    },
+    {
+      "name": "bias_desc",
+      "type": "string",
+      "description": "Semicolon-delimited list of decoded NIBRS bias motivation descriptions."
+    },
+    {
+      "name": "cleared_exceptionally",
+      "type": "string",
+      "description": "Decoded NIBRS exceptional clearance status."
+    },
+    {
+      "name": "num_offenses",
+      "type": "integer",
+      "description": "Total Group A offenses attached to this `incident_id`."
+    },
+    {
+      "name": "num_victims",
+      "type": "integer",
+      "description": "Total victim records attached to this `incident_id`."
+    },
+    {
+      "name": "num_arrestees",
+      "type": "integer",
+      "description": "Total incident-linked arrestee records attached to this `incident_id`."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./fbi-nibrs-cameron-incidents.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "FBI NIBRS Reported Crime Incidents & Offenses — All Cameron County Agencies (2018–2025) (Parquet)",
+      "description": "Primary ZSTD-compressed tabular Parquet dataset (`ROW_GROUP_SIZE=16384`), sorted by `(ori, incident_date, incident_id, offense_id)`.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 1750210,
+      "file:checksum": "12203eb007eac5f66982df300c964c19b9e88cfcd9ea1c05f4ea4ff57379c00d5a9b"
+    },
+    "thumbnail": {
+      "href": "./fbi-nibrs-cameron-incidents.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "FBI NIBRS Reported Crime Incidents & Offenses — All Cameron County Agencies (2018–2025) Area of Interest Preview",
+      "description": "3:2 (900x600) Cameron County area-of-interest preview for FBI NIBRS Reported Crime Incidents & Offenses — All Cameron County Agencies (2018–2025).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 30464,
+      "file:checksum": "122026fd369476616f3ab780b51934c1bfe8df4d8bcf4951e76f4c54abcbdd037b20"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "FBI NIBRS Reported Crime Incidents & Offenses — All Cameron County Agencies (2018–2025) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "FBI NIBRS Reported Crime Incidents & Offenses — All Cameron County Agencies (2018–2025) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads",
+      "type": "text/html",
+      "title": "Upstream Federal Bureau of Investigation (FBI CJIS / Crime Data Explorer) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.usa.gov/government-copyright",
+      "type": "text/html",
+      "title": "U.S. Federal Public Domain (17 U.S.C. § 105)"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/fbi-nibrs-cameron-incidents/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "HUD Qualified Opportunity Zones (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../hud-opportunity-zones-cameron.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "hud-opportunity-zones-cameron-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "hud-opportunity-zones-cameron",
+      "paint": {
+        "fill-color": "#4338CA",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "hud-opportunity-zones-cameron-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "hud-opportunity-zones-cameron",
+      "paint": {
+        "line-color": "#322659",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

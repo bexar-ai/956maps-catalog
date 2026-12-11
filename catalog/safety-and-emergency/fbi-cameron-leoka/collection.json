@@ -1,0 +1,279 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "fbi-cameron-leoka",
+  "title": "FBI Law Enforcement Officers Killed and Assaulted (LEOKA) — Cameron County (1995–2025)",
+  "description": "Annual officer assault records by assignment, activity, weapon type, and clearance count (1995–2025) from the FBI LEOKA program for Cameron County and UTRGV law enforcement agencies. Mirrored from [Federal Bureau of Investigation (FBI CJIS / Crime Data Explorer)](https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/fbi-cameron-leoka/collection.json) or read [AGENTS.md](AGENTS.md) for DuckDB recipes and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "cameron county",
+    "fbi",
+    "law enforcement",
+    "leoka",
+    "officer assaults",
+    "public safety",
+    "safety-and-emergency"
+  ],
+  "providers": [
+    {
+      "name": "Federal Bureau of Investigation (FBI CJIS / Crime Data Explorer)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://cde.ucr.cjis.gov/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:14Z",
+  "table:row_count": 679,
+  "table:columns": [
+    {
+      "name": "ori",
+      "type": "string",
+      "description": "9-character FBI Originating Agency Identifier (ORI)."
+    },
+    {
+      "name": "agency_name",
+      "type": "string",
+      "description": "Canonical FBI agency name."
+    },
+    {
+      "name": "agency_type",
+      "type": "string",
+      "description": "FBI agency classification."
+    },
+    {
+      "name": "municipality",
+      "type": "string",
+      "description": "Normalized Cameron County municipality or institutional label."
+    },
+    {
+      "name": "counties",
+      "type": "string",
+      "description": "County or multi-county jurisdiction."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Standardized catalog county tag (`Cameron`)."
+    },
+    {
+      "name": "straddles_county_line",
+      "type": "boolean",
+      "description": "True for UTRGV PD (`TX1084100`)."
+    },
+    {
+      "name": "year",
+      "type": "integer",
+      "description": "Reporting calendar year."
+    },
+    {
+      "name": "data_year",
+      "type": "integer",
+      "description": "Original FBI LEOKA reporting year."
+    },
+    {
+      "name": "population_group_desc",
+      "type": "string",
+      "description": "FBI population group tier description."
+    },
+    {
+      "name": "activity_code",
+      "type": "string",
+      "description": "FBI LEOKA activity code (01–11)."
+    },
+    {
+      "name": "activity_name",
+      "type": "string",
+      "description": "Decoded officer activity category at time of assault."
+    },
+    {
+      "name": "two_officer_vehicle",
+      "type": "integer",
+      "description": "Assaults involving a two-officer patrol vehicle."
+    },
+    {
+      "name": "one_officer_alone",
+      "type": "integer",
+      "description": "Assaults involving a one-officer vehicle acting alone."
+    },
+    {
+      "name": "one_officer_assisted",
+      "type": "integer",
+      "description": "Assaults involving a one-officer vehicle with assistance."
+    },
+    {
+      "name": "det_spe_alone",
+      "type": "integer",
+      "description": "Assaults involving a detective or special assignment officer alone."
+    },
+    {
+      "name": "det_spe_assisted",
+      "type": "integer",
+      "description": "Assaults involving a detective or special assignment officer assisted."
+    },
+    {
+      "name": "other_alone",
+      "type": "integer",
+      "description": "Assaults involving other assignment alone."
+    },
+    {
+      "name": "other_assisted",
+      "type": "integer",
+      "description": "Assaults involving other assignment assisted."
+    },
+    {
+      "name": "total_assaults_by_assignment",
+      "type": "integer",
+      "description": "Total officer assaults summed across assignment categories."
+    },
+    {
+      "name": "weapon_firearm",
+      "type": "integer",
+      "description": "Assaults with a firearm."
+    },
+    {
+      "name": "weapon_knife",
+      "type": "integer",
+      "description": "Assaults with a knife or cutting instrument."
+    },
+    {
+      "name": "weapon_hands_fists_feet",
+      "type": "integer",
+      "description": "Assaults with hands, fists, or feet."
+    },
+    {
+      "name": "weapon_other",
+      "type": "integer",
+      "description": "Assaults with other dangerous weapons."
+    },
+    {
+      "name": "total_assaults_by_weapon",
+      "type": "integer",
+      "description": "Total officer assaults summed across weapon categories."
+    },
+    {
+      "name": "cleared_count",
+      "type": "integer",
+      "description": "Number of officer assault incidents cleared."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./fbi-cameron-leoka.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "FBI Law Enforcement Officers Killed and Assaulted (LEOKA) — Cameron County (1995–2025) (Parquet)",
+      "description": "Primary ZSTD-compressed tabular Parquet dataset (`ROW_GROUP_SIZE=16384`), sorted by `(ori, year)`.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 14360,
+      "file:checksum": "1220abe58608814384d33cc05ec8f057e905c8b2bf30c00833008ed23d22aea7c058"
+    },
+    "thumbnail": {
+      "href": "./fbi-cameron-leoka.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "FBI Law Enforcement Officers Killed and Assaulted (LEOKA) — Cameron County (1995–2025) Area of Interest Preview",
+      "description": "3:2 (900x600) Cameron County area-of-interest preview for FBI Law Enforcement Officers Killed and Assaulted (LEOKA) — Cameron County (1995–2025).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 30430,
+      "file:checksum": "12201babfbbc32d0b77484cd3c8b98134bb58c86faac3bd1fb0a084f8b06ce0ca081"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "FBI Law Enforcement Officers Killed and Assaulted (LEOKA) — Cameron County (1995–2025) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "FBI Law Enforcement Officers Killed and Assaulted (LEOKA) — Cameron County (1995–2025) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads",
+      "type": "text/html",
+      "title": "Upstream Federal Bureau of Investigation (FBI CJIS / Crime Data Explorer) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.usa.gov/government-copyright",
+      "type": "text/html",
+      "title": "U.S. Federal Public Domain (17 U.S.C. § 105)"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/fbi-cameron-leoka/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

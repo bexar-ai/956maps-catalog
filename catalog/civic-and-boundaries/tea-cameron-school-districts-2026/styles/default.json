@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "TEA Official Independent School District Boundaries (2026, Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../tea-cameron-school-districts-2026.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "tea-cameron-school-districts-2026-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "tea-cameron-school-districts-2026",
+      "paint": {
+        "fill-color": "#2A7B82",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "tea-cameron-school-districts-2026-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "tea-cameron-school-districts-2026",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

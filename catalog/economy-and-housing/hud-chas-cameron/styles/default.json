@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "HUD CHAS Housing Cost Burden Estimates by Census Tract (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../hud-chas-cameron.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "hud-chas-cameron-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "hud-chas-cameron",
+      "paint": {
+        "fill-color": "#7C3AED",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "hud-chas-cameron-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "hud-chas-cameron",
+      "paint": {
+        "line-color": "#322659",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

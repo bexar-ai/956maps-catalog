@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "Cameron County Sewer Utility CCN Service Areas — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-ccn-sewer.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-ccn-sewer-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cameron-ccn-sewer",
+      "paint": {
+        "fill-color": "#388E3C",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cameron-ccn-sewer-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cameron-ccn-sewer",
+      "paint": {
+        "line-color": "#1C4532",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

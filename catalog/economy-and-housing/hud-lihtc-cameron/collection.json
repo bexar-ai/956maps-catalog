@@ -1,0 +1,722 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "hud-lihtc-cameron",
+  "title": "HUD Low-Income Housing Tax Credit (LIHTC) Properties (Cameron County)",
+  "description": "US Department of Housing and Urban Development (HUD) Low-Income Housing Tax Credit (LIHTC) affordable housing properties in Cameron County, Texas, including total units, low-income units, bedroom mix, placed-in-service year, and credit allocation metadata. Mirrored from [US Department of Housing and Urban Development (HUD)](https://www.huduser.gov/portal/datasets/lihtc.html) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/hud-lihtc-cameron/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "affordable-housing",
+    "economy-and-housing",
+    "housing",
+    "hud",
+    "lihtc"
+  ],
+  "providers": [
+    {
+      "name": "US Department of Housing and Urban Development (HUD)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.huduser.gov/portal/datasets/lihtc.html"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.827647,
+          25.903122,
+          -97.219201,
+          26.2862
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:49Z",
+  "table:columns": [
+    {
+      "name": "HUD_ID",
+      "type": "string",
+      "description": "Source attribute `HUD_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PROJECT",
+      "type": "string",
+      "description": "Source attribute `PROJECT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PROJ_ADD",
+      "type": "string",
+      "description": "Source attribute `PROJ_ADD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PROJ_CTY",
+      "type": "string",
+      "description": "Source attribute `PROJ_CTY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PROJ_ST",
+      "type": "string",
+      "description": "Source attribute `PROJ_ST` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PROJ_ZIP",
+      "type": "string",
+      "description": "Source attribute `PROJ_ZIP` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE_ID",
+      "type": "string",
+      "description": "Source attribute `STATE_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ALLOCAMT",
+      "type": "double",
+      "description": "Source attribute `ALLOCAMT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "N_UNITS",
+      "type": "integer",
+      "description": "Source attribute `N_UNITS` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LI_UNITS",
+      "type": "double",
+      "description": "Source attribute `LI_UNITS` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "N_0BR",
+      "type": "double",
+      "description": "Source attribute `N_0BR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "N_1BR",
+      "type": "double",
+      "description": "Source attribute `N_1BR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "N_2BR",
+      "type": "double",
+      "description": "Source attribute `N_2BR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "N_3BR",
+      "type": "double",
+      "description": "Source attribute `N_3BR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "N_4BR",
+      "type": "double",
+      "description": "Source attribute `N_4BR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "INC_CEIL",
+      "type": "string",
+      "description": "Source attribute `INC_CEIL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LOW_CEIL",
+      "type": "string",
+      "description": "Source attribute `LOW_CEIL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CEILUNIT",
+      "type": "double",
+      "description": "Source attribute `CEILUNIT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "YR_PIS",
+      "type": "string",
+      "description": "Source attribute `YR_PIS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "YR_ALLOC",
+      "type": "string",
+      "description": "Source attribute `YR_ALLOC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NON_PROF",
+      "type": "string",
+      "description": "Source attribute `NON_PROF` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BASIS",
+      "type": "string",
+      "description": "Source attribute `BASIS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BOND",
+      "type": "string",
+      "description": "Source attribute `BOND` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MFF_RA",
+      "type": "string",
+      "description": "Source attribute `MFF_RA` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FMHA_514",
+      "type": "string",
+      "description": "Source attribute `FMHA_514` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FMHA_515",
+      "type": "string",
+      "description": "Source attribute `FMHA_515` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FMHA_538",
+      "type": "string",
+      "description": "Source attribute `FMHA_538` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HOME",
+      "type": "string",
+      "description": "Source attribute `HOME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HOME_AMT",
+      "type": "double",
+      "description": "Source attribute `HOME_AMT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TCAP",
+      "type": "string",
+      "description": "Source attribute `TCAP` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TCAP_AMT",
+      "type": "double",
+      "description": "Source attribute `TCAP_AMT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CDBG",
+      "type": "string",
+      "description": "Source attribute `CDBG` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CDBG_AMT",
+      "type": "double",
+      "description": "Source attribute `CDBG_AMT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FHA",
+      "type": "string",
+      "description": "Source attribute `FHA` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HOPEVI",
+      "type": "string",
+      "description": "Source attribute `HOPEVI` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPVI_AMT",
+      "type": "double",
+      "description": "Source attribute `HPVI_AMT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TCEP",
+      "type": "string",
+      "description": "Source attribute `TCEP` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TCEP_AMT",
+      "type": "double",
+      "description": "Source attribute `TCEP_AMT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RENTASSIST",
+      "type": "string",
+      "description": "Source attribute `RENTASSIST` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRGT_POP",
+      "type": "string",
+      "description": "Source attribute `TRGT_POP` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRGT_FAM",
+      "type": "string",
+      "description": "Source attribute `TRGT_FAM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRGT_ELD",
+      "type": "string",
+      "description": "Source attribute `TRGT_ELD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRGT_DIS",
+      "type": "string",
+      "description": "Source attribute `TRGT_DIS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRGT_HML",
+      "type": "string",
+      "description": "Source attribute `TRGT_HML` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRGT_OTHER",
+      "type": "string",
+      "description": "Source attribute `TRGT_OTHER` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRGT_SPC",
+      "type": "string",
+      "description": "Source attribute `TRGT_SPC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TYPE",
+      "type": "string",
+      "description": "Source attribute `TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CREDIT",
+      "type": "string",
+      "description": "Source attribute `CREDIT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "N_UNITSR",
+      "type": "integer",
+      "description": "Source attribute `N_UNITSR` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LI_UNITR",
+      "type": "integer",
+      "description": "Source attribute `LI_UNITR` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DDA",
+      "type": "string",
+      "description": "Source attribute `DDA` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "QCT",
+      "type": "string",
+      "description": "Source attribute `QCT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DATANOTE",
+      "type": "string",
+      "description": "Source attribute `DATANOTE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "METRO_TRACT",
+      "type": "string",
+      "description": "Source attribute `METRO_TRACT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE2KX",
+      "type": "string",
+      "description": "Source attribute `STATE2KX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNTY_NM2KX",
+      "type": "string",
+      "description": "Source attribute `CNTY_NM2KX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNTY2KX",
+      "type": "string",
+      "description": "Source attribute `CNTY2KX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRACT2KX",
+      "type": "string",
+      "description": "Source attribute `TRACT2KX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BG2KX",
+      "type": "string",
+      "description": "Source attribute `BG2KX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BLOCK2KX",
+      "type": "string",
+      "description": "Source attribute `BLOCK2KX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CURCNTY_NM",
+      "type": "string",
+      "description": "Source attribute `CURCNTY_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CURCNTY",
+      "type": "string",
+      "description": "Source attribute `CURCNTY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CURCOSUB",
+      "type": "string",
+      "description": "Source attribute `CURCOSUB` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CURCOSUB_NM",
+      "type": "string",
+      "description": "Source attribute `CURCOSUB_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLACE2KX",
+      "type": "string",
+      "description": "Source attribute `PLACE2KX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLACE_NM2KX",
+      "type": "string",
+      "description": "Source attribute `PLACE_NM2KX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLACE_CC2KX",
+      "type": "string",
+      "description": "Source attribute `PLACE_CC2KX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MSA",
+      "type": "string",
+      "description": "Source attribute `MSA` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MSA_NM",
+      "type": "string",
+      "description": "Source attribute `MSA_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "METRO",
+      "type": "string",
+      "description": "Source attribute `METRO` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MICRO",
+      "type": "string",
+      "description": "Source attribute `MICRO` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FCD_FIPS91",
+      "type": "string",
+      "description": "Source attribute `FCD_FIPS91` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HLC",
+      "type": "string",
+      "description": "Source attribute `HLC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DPV",
+      "type": "string",
+      "description": "Source attribute `DPV` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STD_ADDR",
+      "type": "string",
+      "description": "Source attribute `STD_ADDR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STD_CITY",
+      "type": "string",
+      "description": "Source attribute `STD_CITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STD_ST",
+      "type": "string",
+      "description": "Source attribute `STD_ST` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STD_ZIP5",
+      "type": "string",
+      "description": "Source attribute `STD_ZIP5` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STD_ZIP9",
+      "type": "string",
+      "description": "Source attribute `STD_ZIP9` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ZCTA2KX",
+      "type": "string",
+      "description": "Source attribute `ZCTA2KX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DPBC",
+      "type": "string",
+      "description": "Source attribute `DPBC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DPBC_CKSUM",
+      "type": "string",
+      "description": "Source attribute `DPBC_CKSUM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STD_ZIP11",
+      "type": "string",
+      "description": "Source attribute `STD_ZIP11` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ADDR_TYPE",
+      "type": "string",
+      "description": "Source attribute `ADDR_TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT_NO",
+      "type": "string",
+      "description": "Source attribute `APT_NO` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT_TYPE",
+      "type": "string",
+      "description": "Source attribute `APT_TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C1PGRC",
+      "type": "string",
+      "description": "Source attribute `C1PGRC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C1PPRB",
+      "type": "string",
+      "description": "Source attribute `C1PPRB` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C1PDRC",
+      "type": "string",
+      "description": "Source attribute `C1PDRC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C1PSRC",
+      "type": "string",
+      "description": "Source attribute `C1PSRC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C1PARC",
+      "type": "string",
+      "description": "Source attribute `C1PARC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C1PRC9",
+      "type": "string",
+      "description": "Source attribute `C1PRC9` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MSGUSPS",
+      "type": "string",
+      "description": "Source attribute `MSGUSPS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LAT",
+      "type": "double",
+      "description": "Source attribute `LAT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LON",
+      "type": "double",
+      "description": "Source attribute `LON` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RC2KX",
+      "type": "string",
+      "description": "Source attribute `RC2KX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STM2KX",
+      "type": "string",
+      "description": "Source attribute `STM2KX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LVL2KX",
+      "type": "string",
+      "description": "Source attribute `LVL2KX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UR",
+      "type": "string",
+      "description": "Source attribute `UR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MSG2KX",
+      "type": "string",
+      "description": "Source attribute `MSG2KX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CBSA",
+      "type": "string",
+      "description": "Source attribute `CBSA` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CBSA_NM",
+      "type": "string",
+      "description": "Source attribute `CBSA_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NECTA",
+      "type": "string",
+      "description": "Source attribute `NECTA` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTY_LEVEL",
+      "type": "string",
+      "description": "Source attribute `COUNTY_LEVEL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLACE_LEVEL",
+      "type": "string",
+      "description": "Source attribute `PLACE_LEVEL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRACT_LEVEL",
+      "type": "string",
+      "description": "Source attribute `TRACT_LEVEL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BLKGRP_LEVEL",
+      "type": "string",
+      "description": "Source attribute `BLKGRP_LEVEL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 51,
+  "assets": {
+    "data": {
+      "href": "./hud-lihtc-cameron.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "HUD Low-Income Housing Tax Credit (LIHTC) Properties (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for HUD Low-Income Housing Tax Credit (LIHTC) Properties (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 39320,
+      "file:checksum": "12206e2faf8cb0b248b1a3bebc057a72f4d6d1130438fc5344303d9dd4439ba9a397"
+    },
+    "visual": {
+      "href": "./hud-lihtc-cameron.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HUD Low-Income Housing Tax Credit (LIHTC) Properties (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of HUD Low-Income Housing Tax Credit (LIHTC) Properties (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 111174,
+      "file:checksum": "12204115d5ed802d9e030462b64dd91217140ba4b3f9bbc7f581b3f360a1aed42f0b"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for HUD Low-Income Housing Tax Credit (LIHTC) Properties (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 772,
+      "file:checksum": "1220749d322cb264aacb8676de671077f368040e40f26d6c38deda3f89c702fbc728"
+    },
+    "thumbnail": {
+      "href": "./hud-lihtc-cameron.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "HUD Low-Income Housing Tax Credit (LIHTC) Properties (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for HUD Low-Income Housing Tax Credit (LIHTC) Properties (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 35303,
+      "file:checksum": "1220266177e39ee2b7fb929a9645c50212ebb39bb4493a5056088e14268fa2e3ae89"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "HUD Low-Income Housing Tax Credit (LIHTC) Properties (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "HUD Low-Income Housing Tax Credit (LIHTC) Properties (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.huduser.gov/portal/datasets/lihtc.html",
+      "type": "text/html",
+      "title": "Upstream US Department of Housing and Urban Development (HUD) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./hud-lihtc-cameron.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HUD Low-Income Housing Tax Credit (LIHTC) Properties (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "hud-lihtc-cameron"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/hud-lihtc-cameron/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 51,
+  "proj:code": "EPSG:4326"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of Harlingen Subdivisions — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../harlingen-subdivisions.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "harlingen-subdivisions-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "harlingen-subdivisions",
+      "paint": {
+        "fill-color": "#C8643B",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "harlingen-subdivisions-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "harlingen-subdivisions",
+      "paint": {
+        "line-color": "#7A2F17",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

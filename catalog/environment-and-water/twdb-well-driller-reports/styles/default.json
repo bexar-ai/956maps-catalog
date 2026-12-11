@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "TWDB / TDLR Submitted Water Well Driller Reports (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../twdb-well-driller-reports.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "twdb-well-driller-reports-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "twdb-well-driller-reports",
+      "paint": {
+        "circle-color": "#0E7490",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

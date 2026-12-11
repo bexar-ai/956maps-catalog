@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "TxDOT Designated Hurricane Evacuation Routes (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../txdot-cameron-evacuation-routes.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "txdot-cameron-evacuation-routes-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "txdot-cameron-evacuation-routes",
+      "paint": {
+        "line-color": "#3182CE",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

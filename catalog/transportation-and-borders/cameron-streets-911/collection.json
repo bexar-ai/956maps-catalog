@@ -1,0 +1,319 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cameron-streets-911",
+  "title": "Cameron County Authoritative 9-1-1 Street Centerlines",
+  "description": "27,114 countywide 9-1-1 road centerlines (CamCoGIS.DBO.newrds) with address ranges, surface type, road width, speed limit, and left/right city/ZIP. Mirrored from [Cameron County CCDOT / CCECD 9-1-1 GIS](https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/STREETS/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/cameron-streets-911/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "Cameron County CCDOT / CCECD 9-1-1 GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/STREETS/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.866215,
+          25.850905,
+          -97.150643,
+          26.347869
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:19Z",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Street",
+      "type": "string",
+      "description": "Source attribute `Street` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FromLeft",
+      "type": "integer",
+      "description": "Source attribute `FromLeft` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ToLeft",
+      "type": "integer",
+      "description": "Source attribute `ToLeft` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FromRight",
+      "type": "integer",
+      "description": "Source attribute `FromRight` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ToRight",
+      "type": "integer",
+      "description": "Source attribute `ToRight` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SURFACE",
+      "type": "string",
+      "description": "Source attribute `SURFACE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WIDTH",
+      "type": "string",
+      "description": "Source attribute `WIDTH` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LCITY",
+      "type": "string",
+      "description": "Source attribute `LCITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RCITY",
+      "type": "string",
+      "description": "Source attribute `RCITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STREET_LEG",
+      "type": "string",
+      "description": "Source attribute `STREET_LEG` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMMUNITY",
+      "type": "string",
+      "description": "Source attribute `COMMUNITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NEWSTDIRP",
+      "type": "string",
+      "description": "Source attribute `NEWSTDIRP` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NEWSTNAME",
+      "type": "string",
+      "description": "Source attribute `NEWSTNAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NEWSTTYPE",
+      "type": "string",
+      "description": "Source attribute `NEWSTTYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NEWSTDIR",
+      "type": "string",
+      "description": "Source attribute `NEWSTDIR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SEG_LEN_MI",
+      "type": "double",
+      "description": "Source attribute `SEG_LEN_MI` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SEG_LEN_FT",
+      "type": "double",
+      "description": "Source attribute `SEG_LEN_FT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ZIPCODE_L",
+      "type": "string",
+      "description": "Source attribute `ZIPCODE_L` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ZIPCODE_R",
+      "type": "string",
+      "description": "Source attribute `ZIPCODE_R` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "POSTAL",
+      "type": "string",
+      "description": "Source attribute `POSTAL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Cty_or_Rur",
+      "type": "string",
+      "description": "Source attribute `Cty_or_Rur` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Street_Lab",
+      "type": "string",
+      "description": "Source attribute `Street_Lab` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SPEED_LIMI",
+      "type": "string",
+      "description": "Source attribute `SPEED_LIMI` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OneWay",
+      "type": "string",
+      "description": "Source attribute `OneWay` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Side_B_O_E",
+      "type": "string",
+      "description": "Source attribute `Side_B_O_E` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 27105,
+  "geoparquet:feature_count": 27105,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./cameron-streets-911.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County Authoritative 9-1-1 Street Centerlines (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Cameron County Authoritative 9-1-1 Street Centerlines.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 2307712,
+      "file:checksum": "1220c5bb5ca87ea6a2fd39f0efc062496a9e22ccf89009efeb4ffc3dba4f219dee5d"
+    },
+    "visual": {
+      "href": "./cameron-streets-911.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Authoritative 9-1-1 Street Centerlines Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County Authoritative 9-1-1 Street Centerlines.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1456709,
+      "file:checksum": "1220a02e7ff5bbd6621d3211d9ee8d8eb4af47aca53785280033d31eddacdd2feb9d"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Cameron County Authoritative 9-1-1 Street Centerlines.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 673,
+      "file:checksum": "122074b05e23307e4c4c8b003c9e7d9f00803383542efd7bf74779c327a33e793ded"
+    },
+    "thumbnail": {
+      "href": "./cameron-streets-911.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County Authoritative 9-1-1 Street Centerlines Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County Authoritative 9-1-1 Street Centerlines.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 103687,
+      "file:checksum": "12206509e22a85702f17f6466c335adc9385df8466406904a41308b75d42ca691e68"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County Authoritative 9-1-1 Street Centerlines README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County Authoritative 9-1-1 Street Centerlines agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/STREETS/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Cameron County CCDOT / CCECD 9-1-1 GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Cameron County CCDOT / CCECD 9-1-1 GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cameron-streets-911.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Authoritative 9-1-1 Street Centerlines PMTiles",
+      "pmtiles:layers": [
+        "cameron-streets-911"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/cameron-streets-911/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

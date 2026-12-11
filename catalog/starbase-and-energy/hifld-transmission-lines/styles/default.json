@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "HIFLD / ORNL Electric Power Transmission Lines (ERCOT Grid — Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../hifld-transmission-lines.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "hifld-transmission-lines-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "hifld-transmission-lines",
+      "paint": {
+        "line-color": "#EA580C",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "tx-oag-cameron-officer-shootings",
+  "title": "Texas OAG Officer-Involved Shootings — Cameron County (2015–2024)",
+  "description": "Geocoded Cameron County peace officer-involved shooting (OIS) incidents (2015–2024, 25 total: 22 civilians shot by officers and 3 officers shot by civilians) compiled from statutory Texas OAG filings (Art. 2A.206 & 2A.207) as cleaned by the Texas Justice Initiative. All personal names, reporter emails, media links, and raw street house numbers are strictly stripped. Mirrored from [Texas Office of the Attorney General / Texas Justice Initiative](https://oag.my.site.com/oisreports/apex/OISReportsPage) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/tx-oag-cameron-officer-shootings/collection.json) or read [AGENTS.md](AGENTS.md) for DuckDB recipes and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "brownsville",
+    "harlingen",
+    "officer-involved shootings",
+    "public safety",
+    "safety-and-emergency",
+    "san benito",
+    "tji",
+    "tx oag",
+    "use of force"
+  ],
+  "providers": [
+    {
+      "name": "Texas Office of the Attorney General / Texas Justice Initiative",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://texasjusticeinitiative.org/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.696,
+          25.883,
+          -97.173,
+          26.201
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2015-11-16T00:00:00Z",
+          "2024-05-08T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:row_count": 25,
+  "table:columns": [
+    {
+      "name": "ois_report_no",
+      "type": "string",
+      "description": "Texas OAG Officer-Involved Shooting report number (synthetic key if blank in legacy filings)."
+    },
+    {
+      "name": "shoot_type",
+      "type": "string",
+      "description": "Incident direction (`Civilian Shot by Officer` or `Officer Shot by Civilian`)."
+    },
+    {
+      "name": "incident_date",
+      "type": "datetime",
+      "description": "Incident date parsed to ISO `DATE`."
+    },
+    {
+      "name": "incident_year",
+      "type": "integer",
+      "description": "Calendar year of incident (alias matching statewide schema)."
+    },
+    {
+      "name": "ori",
+      "type": "string",
+      "description": "Mapped 9-character FBI ORI for the primary agency where applicable."
+    },
+    {
+      "name": "agency_name",
+      "type": "string",
+      "description": "Primary reporting law enforcement agency."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Standardized county name (`Cameron`)."
+    },
+    {
+      "name": "agency_count",
+      "type": "integer",
+      "description": "Number of law enforcement agencies listed on the report."
+    },
+    {
+      "name": "injured_or_deceased",
+      "type": "string",
+      "description": "Harm outcome for the shot individual (`Deceased`, `Injured`, or `Unknown`)."
+    },
+    {
+      "name": "incident_city",
+      "type": "string",
+      "description": "Municipality of incident."
+    },
+    {
+      "name": "incident_zip",
+      "type": "string",
+      "description": "5-digit ZIP code of incident."
+    },
+    {
+      "name": "incident_result_of",
+      "type": "string",
+      "description": "Call or encounter type leading to the shooting."
+    },
+    {
+      "name": "deadly_weapon",
+      "type": "string",
+      "description": "Whether civilian was reported carrying a deadly weapon."
+    },
+    {
+      "name": "weapon_category",
+      "type": "string",
+      "description": "Standardized weapon category."
+    },
+    {
+      "name": "officer_on_duty",
+      "type": "string",
+      "description": "Whether involved officer was on duty."
+    },
+    {
+      "name": "multiple_officers_involved",
+      "type": "string",
+      "description": "Whether more than one officer discharged a firearm."
+    },
+    {
+      "name": "num_officers_recorded",
+      "type": "integer",
+      "description": "Number of involved officers recorded on the report."
+    },
+    {
+      "name": "civilian_age",
+      "type": "integer",
+      "description": "Age of involved civilian in years (all names removed)."
+    },
+    {
+      "name": "civilian_race",
+      "type": "string",
+      "description": "Reported race/ethnicity of involved civilian."
+    },
+    {
+      "name": "civilian_gender",
+      "type": "string",
+      "description": "Reported gender of involved civilian."
+    },
+    {
+      "name": "officer_age",
+      "type": "double",
+      "description": "Age of primary involved officer in years (all names removed)."
+    },
+    {
+      "name": "officer_race",
+      "type": "string",
+      "description": "Reported race/ethnicity of primary involved officer."
+    },
+    {
+      "name": "officer_gender",
+      "type": "string",
+      "description": "Reported gender of primary involved officer."
+    },
+    {
+      "name": "geocode_source",
+      "type": "string",
+      "description": "Geocoding provenance (`US Census Geocoder`, `ArcGIS Geocoder`, `Cameron ZIP Centroid`, or `Cameron City Centroid`)."
+    },
+    {
+      "name": "latitude",
+      "type": "double",
+      "description": "Privacy-generalized WGS84 latitude rounded to 3 decimal places (~110 m block-level precision)."
+    },
+    {
+      "name": "longitude",
+      "type": "double",
+      "description": "Privacy-generalized WGS84 longitude rounded to 3 decimal places (~110 m block-level precision)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (POINT) stored in WGS84 (`EPSG:4326`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./tx-oag-cameron-officer-shootings.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Texas OAG Officer-Involved Shootings — Cameron County (2015–2024) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (`ROW_GROUP_SIZE=8192`, ZSTD) with bbox covering column in EPSG:4326.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 12752,
+      "file:checksum": "12209807ceb5029d11fd32fd1ad07877a58f3d8369ca44905608fdb23d424b2cb508"
+    },
+    "visual": {
+      "href": "./tx-oag-cameron-officer-shootings.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Texas OAG Officer-Involved Shootings — Cameron County (2015–2024) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Texas OAG Officer-Involved Shootings — Cameron County (2015–2024).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 37269,
+      "file:checksum": "122063ad3b4c3687ad72bf8fdcb1cf0d7c15c5b3b4a3ee21d2e41432a79dc6fa54b6"
+    },
+    "thumbnail": {
+      "href": "./tx-oag-cameron-officer-shootings.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Texas OAG Officer-Involved Shootings — Cameron County (2015–2024) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Texas OAG Officer-Involved Shootings — Cameron County (2015–2024).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 35173,
+      "file:checksum": "122037443d984f72d80f599fffb75ee0c6e5dcf84736ee2eb32cf578333014553623"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "By Incident Direction",
+      "description": "MapLibre GL v8 style colored by incident direction (Civilian Shot by Officer vs. Officer Shot by Civilian).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 1042,
+      "file:checksum": "1220ba637c4386609c9e16c648244194e70bd04517b21257651427ab20c51c42c4f2"
+    },
+    "style-outcome": {
+      "href": "./styles/outcome.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "By Harm Outcome",
+      "description": "MapLibre GL v8 style colored by harm outcome (Deceased vs. Injured).",
+      "roles": [
+        "style"
+      ],
+      "file:size": 1012,
+      "file:checksum": "1220e5479c7a112a9f30e198e9f2123cc55061b313ca4571082954c49a8ab6467b2d"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Texas OAG Officer-Involved Shootings — Cameron County (2015–2024) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Texas OAG Officer-Involved Shootings — Cameron County (2015–2024) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://oag.my.site.com/oisreports/apex/OISReportsPage",
+      "type": "text/html",
+      "title": "Upstream Texas Office of the Attorney General / Texas Justice Initiative source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.texasattorneygeneral.gov/",
+      "type": "text/html",
+      "title": "Texas Statutory Public Records (Texas OAG Art. 2A.206/2A.207, cleaned by Texas Justice Initiative)"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./tx-oag-cameron-officer-shootings.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Texas OAG Officer-Involved Shootings — Cameron County (2015–2024) PMTiles",
+      "pmtiles:layers": [
+        "tx-oag-cameron-officer-shootings"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/tx-oag-cameron-officer-shootings/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 25
+}

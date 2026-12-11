@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "Port Isabel & South Padre Island Transit Bus Stops — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rgvmpo-pi-spi-bus-stops.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "rgvmpo-pi-spi-bus-stops-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "rgvmpo-pi-spi-bus-stops",
+      "paint": {
+        "circle-color": "#3182CE",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

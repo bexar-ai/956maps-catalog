@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "USACE National Channel Framework — Brownsville Ship Channel, Brazos Santiago Pass & GIWW Lines — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../usace-channel-reaches.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "usace-channel-reaches-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "usace-channel-reaches",
+      "paint": {
+        "line-color": "#0369A1",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "fcc-bdc-cameron-h3",
+  "title": "FCC Broadband Data Collection (BDC) Availability by H3-8 Hexagon (Cameron County)",
+  "description": "Federal Communications Commission (FCC) Broadband Data Collection (BDC) fixed broadband availability aggregates by H3 resolution-8 hexagon across Cameron County, Texas, mapping served, underserved, and unserved locations across Brownsville, Harlingen, rural farmland, and colonias. Mirrored from [Federal Communications Commission (FCC) / Esri PolicyMaps](https://broadbandmap.fcc.gov/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/infrastructure-and-utilities/fcc-bdc-cameron-h3/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "broadband",
+    "digital-divide",
+    "fcc",
+    "h3",
+    "infrastructure",
+    "infrastructure-and-utilities",
+    "internet"
+  ],
+  "providers": [
+    {
+      "name": "Federal Communications Commission (FCC) / Esri PolicyMaps",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://broadbandmap.fcc.gov/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.871992,
+          25.843968,
+          -97.152626,
+          26.367257
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:37Z",
+  "table:columns": [
+    {
+      "name": "GEOID",
+      "type": "string",
+      "description": "Geographic Identifier (source field `GEOID`)."
+    },
+    {
+      "name": "TotalBSLs",
+      "type": "integer",
+      "description": "Total Broadband Serviceable Locations (source field `TotalBSLs`)."
+    },
+    {
+      "name": "UnservedBSLs",
+      "type": "integer",
+      "description": "Unserved BSLs (source field `UnservedBSLs`)."
+    },
+    {
+      "name": "UnderservedBSLs",
+      "type": "integer",
+      "description": "Underserved BSLs (source field `UnderservedBSLs`)."
+    },
+    {
+      "name": "ServedBSLs",
+      "type": "integer",
+      "description": "Served BSLs (source field `ServedBSLs`)."
+    },
+    {
+      "name": "UnservedBSLsCopper",
+      "type": "integer",
+      "description": "BSLs Unserved by Copper Wire (source field `UnservedBSLsCopper`)."
+    },
+    {
+      "name": "UnderservedBSLsCopper",
+      "type": "integer",
+      "description": "BSLs Underserved by Copper Wire (source field `UnderservedBSLsCopper`)."
+    },
+    {
+      "name": "ServedBSLsCopper",
+      "type": "integer",
+      "description": "BSLs Served by Copper Wire (source field `ServedBSLsCopper`)."
+    },
+    {
+      "name": "UnservedBSLsCable",
+      "type": "integer",
+      "description": "BSLs Unserved by Cable (source field `UnservedBSLsCable`)."
+    },
+    {
+      "name": "UnderservedBSLsCable",
+      "type": "integer",
+      "description": "BSLs Underserved by Cable (source field `UnderservedBSLsCable`)."
+    },
+    {
+      "name": "ServedBSLsCable",
+      "type": "integer",
+      "description": "BSLs Served by Cable (source field `ServedBSLsCable`)."
+    },
+    {
+      "name": "UnservedBSLsFiber",
+      "type": "integer",
+      "description": "BSLs Unserved by Fiber (source field `UnservedBSLsFiber`)."
+    },
+    {
+      "name": "UnderservedBSLsFiber",
+      "type": "integer",
+      "description": "BSLs Underserved by Fiber (source field `UnderservedBSLsFiber`)."
+    },
+    {
+      "name": "ServedBSLsFiber",
+      "type": "integer",
+      "description": "BSLs Served by Fiber (source field `ServedBSLsFiber`)."
+    },
+    {
+      "name": "UnservedBSLsLTFW",
+      "type": "integer",
+      "description": "BSLs Unserved by Licensed Terrestrial Fixed Wireless (source field `UnservedBSLsLTFW`)."
+    },
+    {
+      "name": "UnderservedBSLsLTFW",
+      "type": "integer",
+      "description": "BSLs Underserved by Licensed Terrestrial Fixed Wireless (source field `UnderservedBSLsLTFW`)."
+    },
+    {
+      "name": "ServedBSLsLTFW",
+      "type": "integer",
+      "description": "BSLs Served by Licensed Terrestrial Fixed Wireless (source field `ServedBSLsLTFW`)."
+    },
+    {
+      "name": "UnservedBSLsLBRTFW",
+      "type": "integer",
+      "description": "BSLs Unserved by Licensed-by-Rule Terrestrial Fixed Wireless (source field `UnservedBSLsLBRTFW`)."
+    },
+    {
+      "name": "UnderservedBSLsLBRTFW",
+      "type": "integer",
+      "description": "BSLs Underserved by Licensed-by-Rule Terrestrial Fixed Wireless (source field `UnderservedBSLsLBRTFW`)."
+    },
+    {
+      "name": "ServedBSLsLBRTFW",
+      "type": "integer",
+      "description": "BSLs Served by Licensed-by-Rule Terrestrial Fixed Wireless (source field `ServedBSLsLBRTFW`)."
+    },
+    {
+      "name": "UnservedBSLs_6monthPrevious",
+      "type": "double",
+      "description": "Unserved BSLs 6 month Previous (source field `UnservedBSLs_6monthPrevious`)."
+    },
+    {
+      "name": "UnderservedBSLs_6monthPrevious",
+      "type": "double",
+      "description": "Underserved BSLs 6 month Previous (source field `UnderservedBSLs_6monthPrevious`)."
+    },
+    {
+      "name": "ServedBSLs_6monthPrevious",
+      "type": "double",
+      "description": "Served BSLs 6 month Previous (source field `ServedBSLs_6monthPrevious`)."
+    },
+    {
+      "name": "ServedBSLsCopper_6monthPrevious",
+      "type": "double",
+      "description": "BSLs Served by Copper Wire 6 month Previous  (source field `ServedBSLsCopper_6monthPrevious`)."
+    },
+    {
+      "name": "ServedBSLsCable_6monthPrevious",
+      "type": "double",
+      "description": "BSLs Served by Cable 6 month Previous (source field `ServedBSLsCable_6monthPrevious`)."
+    },
+    {
+      "name": "ServedBSLsFiber_6monthPrevious",
+      "type": "double",
+      "description": "BSLs Served by Fiber 6 month Previous (source field `ServedBSLsFiber_6monthPrevious`)."
+    },
+    {
+      "name": "ServedBSLsLTFW_6monthPrevious",
+      "type": "double",
+      "description": "BSLs Served by Licensed Terrestrial Fixed Wireless 6 month Previous (source field `ServedBSLsLTFW_6monthPrevious`)."
+    },
+    {
+      "name": "ServedBSLsLBRTFW_6monthPrevious",
+      "type": "double",
+      "description": "BSLs Served by Licensed-by-Rule Terrestrial Fixed Wireless 6 month Previous (source field `ServedBSLsLBRTFW_6monthPrevious`)."
+    },
+    {
+      "name": "UnservedBSLs_12monthPrevious",
+      "type": "double",
+      "description": "Unserved BSLs 12 month Previous (source field `UnservedBSLs_12monthPrevious`)."
+    },
+    {
+      "name": "UnderservedBSLs_12monthPrevious",
+      "type": "double",
+      "description": "Underserved BSLs 12 month Previous (source field `UnderservedBSLs_12monthPrevious`)."
+    },
+    {
+      "name": "ServedBSLs_12monthPrevious",
+      "type": "double",
+      "description": "Served BSLs 12 month Previous (source field `ServedBSLs_12monthPrevious`)."
+    },
+    {
+      "name": "ServedBSLsCopper_12monthPrevious",
+      "type": "double",
+      "description": "Served BSLs Copper 12 month Previous (source field `ServedBSLsCopper_12monthPrevious`)."
+    },
+    {
+      "name": "ServedBSLsCable_12monthPrevious",
+      "type": "double",
+      "description": "Served BSLs Cable 12 month Previous (source field `ServedBSLsCable_12monthPrevious`)."
+    },
+    {
+      "name": "ServedBSLsFiber_12monthPrevious",
+      "type": "double",
+      "description": "Served BSLs Fiber 12 month Previous (source field `ServedBSLsFiber_12monthPrevious`)."
+    },
+    {
+      "name": "ServedBSLsLTFW_12monthPrevious",
+      "type": "double",
+      "description": "Served BSLs LTFW 12 month Previous (source field `ServedBSLsLTFW_12monthPrevious`)."
+    },
+    {
+      "name": "ServedBSLsLBRTFW_12monthPrevious",
+      "type": "double",
+      "description": "Served BSLs LBRTFW 12 month Previous (source field `ServedBSLsLBRTFW_12monthPrevious`)."
+    },
+    {
+      "name": "Perc_Change_UnservedBSLs_6monthPrevious",
+      "type": "double",
+      "description": "Percent Change UnservedBSLs 6 Month Previous (source field `Perc_Change_UnservedBSLs_6monthPrevious`)."
+    },
+    {
+      "name": "Perc_Change_UnservedBSLs_12monthPrevious",
+      "type": "double",
+      "description": "Percent Change UnservedBSLs 12 Month Previous (source field `Perc_Change_UnservedBSLs_12monthPrevious`)."
+    },
+    {
+      "name": "Perc_Change_UnderservedBSLs_6monthPrevious",
+      "type": "double",
+      "description": "Percent Change UnderservedBSLs 6 Month Previous (source field `Perc_Change_UnderservedBSLs_6monthPrevious`)."
+    },
+    {
+      "name": "Perc_Change_UnderservedBSLs_12monthPrevious",
+      "type": "double",
+      "description": "Percent Change UnderservedBSLs 12 Month Previous (source field `Perc_Change_UnderservedBSLs_12monthPrevious`)."
+    },
+    {
+      "name": "Perc_Change_ServedBSLs_6monthPrevious",
+      "type": "double",
+      "description": "Percent Change ServedBSLs 6 Month Previous (source field `Perc_Change_ServedBSLs_6monthPrevious`)."
+    },
+    {
+      "name": "Perc_Change_ServedBSLs_12monthPrevious",
+      "type": "double",
+      "description": "Percent Change ServedBSLs 12 Month Previous (source field `Perc_Change_ServedBSLs_12monthPrevious`)."
+    },
+    {
+      "name": "UniqueProviders",
+      "type": "integer",
+      "description": "Unique Providers (Any Technology) (source field `UniqueProviders`)."
+    },
+    {
+      "name": "UniqueProvidersCopper",
+      "type": "double",
+      "description": "Unique Providers Offering Copper Wire (source field `UniqueProvidersCopper`)."
+    },
+    {
+      "name": "UniqueProvidersCable",
+      "type": "double",
+      "description": "Unique Providers Offering Cable (source field `UniqueProvidersCable`)."
+    },
+    {
+      "name": "UniqueProvidersFiber",
+      "type": "double",
+      "description": "Unique Providers Offering Fiber (source field `UniqueProvidersFiber`)."
+    },
+    {
+      "name": "UniqueProvidersLTFW",
+      "type": "double",
+      "description": "Unique Providers Offering Licensed Terrestrial Fixed Wireless (source field `UniqueProvidersLTFW`)."
+    },
+    {
+      "name": "UniqueProvidersLBRTFW",
+      "type": "double",
+      "description": "Unique Providers Offering Licensed-by-Rule Terrestrial Fixed Wireless (source field `UniqueProvidersLBRTFW`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 1622,
+  "assets": {
+    "data": {
+      "href": "./fcc-bdc-cameron-h3.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "FCC Broadband Data Collection (BDC) Availability by H3-8 Hexagon (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for FCC Broadband Data Collection (BDC) Availability by H3-8 Hexagon (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 164104,
+      "file:checksum": "1220532f9ab7fe93b953c66630647914903760f269e5bb82c838e0b259fea84c9a1c"
+    },
+    "visual": {
+      "href": "./fcc-bdc-cameron-h3.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FCC Broadband Data Collection (BDC) Availability by H3-8 Hexagon (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of FCC Broadband Data Collection (BDC) Availability by H3-8 Hexagon (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1749261,
+      "file:checksum": "12207faba64e0f5b9785276f512272d143c69add701762bdb8b63e2190b0406d48ea"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for FCC Broadband Data Collection (BDC) Availability by H3-8 Hexagon (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 750,
+      "file:checksum": "12208cc35d502945de81f0122819bb26c2b8554d30c2f491d3ccac28dc4b294697af"
+    },
+    "thumbnail": {
+      "href": "./fcc-bdc-cameron-h3.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "FCC Broadband Data Collection (BDC) Availability by H3-8 Hexagon (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for FCC Broadband Data Collection (BDC) Availability by H3-8 Hexagon (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 98534,
+      "file:checksum": "1220bfe132ca73391ebf46f91a2ca9ba9ee1a2dc287e53307879b1581887116ab292"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "FCC Broadband Data Collection (BDC) Availability by H3-8 Hexagon (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "FCC Broadband Data Collection (BDC) Availability by H3-8 Hexagon (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://broadbandmap.fcc.gov/",
+      "type": "text/html",
+      "title": "Upstream Federal Communications Commission (FCC) / Esri PolicyMaps source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.esri.com/en-us/legal/terms/full-master-agreement",
+      "type": "text/html",
+      "title": "Federal Communications Commission (FCC) / Esri PolicyMaps Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./fcc-bdc-cameron-h3.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FCC Broadband Data Collection (BDC) Availability by H3-8 Hexagon (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "fcc-bdc-cameron-h3"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/infrastructure-and-utilities/fcc-bdc-cameron-h3/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 1622,
+  "proj:code": "EPSG:4326"
+}

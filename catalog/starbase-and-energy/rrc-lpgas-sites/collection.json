@@ -1,0 +1,239 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rrc-lpgas-sites",
+  "title": "Texas RRC LP-Gas (Propane / Liquefied Petroleum Gas) Installations (Cameron County)",
+  "description": "Railroad Commission of Texas (RRC) registered Liquefied Petroleum Gas (LP-Gas / propane) bulk storage, dispenser, and commercial installation sites across the Cameron County corridor. Contact names and phone numbers have been stripped. Mirrored from [Railroad Commission of Texas (RRC)](https://gis.rrc.texas.gov/server/rest/services/rrc_public/RRC_Public_Viewer_Srvs/MapServer/11) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/rrc-lpgas-sites/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "LP-Gas",
+    "RRC",
+    "Rio Grande Valley",
+    "Texas",
+    "energy",
+    "industrial",
+    "propane",
+    "starbase-and-energy"
+  ],
+  "providers": [
+    {
+      "name": "Railroad Commission of Texas (RRC)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://gis.rrc.texas.gov/server/rest/services/rrc_public/RRC_Public_Viewer_Srvs/MapServer/11"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.959971,
+          25.86671,
+          -97.156176,
+          26.478777
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "INSTALL_ID",
+      "type": "string",
+      "description": "Source attribute `INSTALL_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DESCR",
+      "type": "string",
+      "description": "Source attribute `DESCR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NEAR_CITY",
+      "type": "string",
+      "description": "Source attribute `NEAR_CITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LOCATION",
+      "type": "string",
+      "description": "Source attribute `LOCATION` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ZIPCODE",
+      "type": "string",
+      "description": "Source attribute `ZIPCODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CITY_FLAG",
+      "type": "string",
+      "description": "Source attribute `CITY_FLAG` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NEWLONG",
+      "type": "double",
+      "description": "Source attribute `NEWLONG` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NEWLAT",
+      "type": "double",
+      "description": "Source attribute `NEWLAT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 1178,
+  "assets": {
+    "data": {
+      "href": "./rrc-lpgas-sites.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Texas RRC LP-Gas (Propane / Liquefied Petroleum Gas) Installations (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Texas RRC LP-Gas (Propane / Liquefied Petroleum Gas) Installations (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 79953,
+      "file:checksum": "1220276b81e30a5924ce646553c7fa5aef8994878d39f3e68883fa5c7bf9e39c59d7"
+    },
+    "visual": {
+      "href": "./rrc-lpgas-sites.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Texas RRC LP-Gas (Propane / Liquefied Petroleum Gas) Installations (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Texas RRC LP-Gas (Propane / Liquefied Petroleum Gas) Installations (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 273673,
+      "file:checksum": "12209a14aabbce15f92c77314af8c52b9a6a8b89a60d5087ec20de08bab24c2ba5ee"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Texas RRC LP-Gas (Propane / Liquefied Petroleum Gas) Installations (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 780,
+      "file:checksum": "1220145da3e730b412cdd542015a68b2213d4ad63154b8ee6e294344b5daa5c38fe3"
+    },
+    "thumbnail": {
+      "href": "./rrc-lpgas-sites.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Texas RRC LP-Gas (Propane / Liquefied Petroleum Gas) Installations (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Texas RRC LP-Gas (Propane / Liquefied Petroleum Gas) Installations (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 49215,
+      "file:checksum": "12209e24b4923fd59e451c2558f2adc5cfe024cfc43c6d3c82472a73d20f8c7f8097"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Texas RRC LP-Gas (Propane / Liquefied Petroleum Gas) Installations (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Texas RRC LP-Gas (Propane / Liquefied Petroleum Gas) Installations (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://gis.rrc.texas.gov/server/rest/services/rrc_public/RRC_Public_Viewer_Srvs/MapServer/11",
+      "type": "text/html",
+      "title": "Upstream Railroad Commission of Texas (RRC) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.rrc.texas.gov/",
+      "type": "text/html",
+      "title": "Railroad Commission of Texas (RRC) Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rrc-lpgas-sites.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Texas RRC LP-Gas (Propane / Liquefied Petroleum Gas) Installations (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "rrc-lpgas-sites"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/rrc-lpgas-sites/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 1178,
+  "proj:code": "EPSG:4326"
+}

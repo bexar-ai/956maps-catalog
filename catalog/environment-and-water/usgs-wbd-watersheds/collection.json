@@ -1,0 +1,268 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "usgs-wbd-watersheds",
+  "title": "USGS Watershed Boundary Dataset (WBD) HUC-12 Subwatersheds (Cameron County)",
+  "description": "USGS Watershed Boundary Dataset (WBD) 12-digit Hydrologic Unit Code (HUC-12) subwatershed boundaries intersecting and clipped to Cameron County, Texas. Mirrored from [U.S. Geological Survey (USGS National Map)](https://www.usgs.gov/national-hydrography/watershed-boundary-dataset) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/usgs-wbd-watersheds/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "HUC12",
+    "Rio Grande Valley",
+    "Texas",
+    "USGS",
+    "WBD",
+    "environment-and-water",
+    "hydrology",
+    "watersheds"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Geological Survey (USGS National Map)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.usgs.gov/national-hydrography/watershed-boundary-dataset"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.96,
+          25.78,
+          -97.088576,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2018-01-18T10:58:19Z",
+          "2024-08-15T06:55:45Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:35Z",
+  "table:row_count": 17,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "tnmid",
+      "type": "string",
+      "description": "TNMID (source field `tnmid`)."
+    },
+    {
+      "name": "metasourceid",
+      "type": "string",
+      "description": "MetaSourceID (source field `metasourceid`)."
+    },
+    {
+      "name": "sourcedatadesc",
+      "type": "string",
+      "description": "SourceDataDesc (source field `sourcedatadesc`)."
+    },
+    {
+      "name": "sourceoriginator",
+      "type": "string",
+      "description": "SourceOriginator (source field `sourceoriginator`)."
+    },
+    {
+      "name": "loaddate",
+      "type": "datetime",
+      "description": "LoadDate (source field `loaddate`)."
+    },
+    {
+      "name": "referencegnis_ids",
+      "type": "string",
+      "description": "ReferenceGNIS_IDs (source field `referencegnis_ids`)."
+    },
+    {
+      "name": "areaacres",
+      "type": "double",
+      "description": "AreaAcres (source field `areaacres`)."
+    },
+    {
+      "name": "areasqkm",
+      "type": "double",
+      "description": "AreaSqKm (source field `areasqkm`)."
+    },
+    {
+      "name": "states",
+      "type": "string",
+      "description": "States (source field `states`)."
+    },
+    {
+      "name": "huc12",
+      "type": "string",
+      "description": "HUC12 (source field `huc12`)."
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "Name (source field `name`)."
+    },
+    {
+      "name": "hutype",
+      "type": "string",
+      "description": "HUType (source field `hutype`)."
+    },
+    {
+      "name": "humod",
+      "type": "string",
+      "description": "HUMod (source field `humod`)."
+    },
+    {
+      "name": "tohuc",
+      "type": "string",
+      "description": "ToHUC (source field `tohuc`)."
+    },
+    {
+      "name": "noncontributingareaacres",
+      "type": "double",
+      "description": "NonContributingAreaAcres (source field `noncontributingareaacres`)."
+    },
+    {
+      "name": "noncontributingareasqkm",
+      "type": "double",
+      "description": "NonContributingAreaSqKm (source field `noncontributingareasqkm`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./usgs-wbd-watersheds.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USGS Watershed Boundary Dataset (WBD) HUC-12 Subwatersheds (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for USGS Watershed Boundary Dataset (WBD) HUC-12 Subwatersheds (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 90545,
+      "file:checksum": "1220c116db88985b1f5184ed2c199c89b89318cf69d6dcff4f0a50f36bc3e1183832"
+    },
+    "visual": {
+      "href": "./usgs-wbd-watersheds.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USGS Watershed Boundary Dataset (WBD) HUC-12 Subwatersheds (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USGS Watershed Boundary Dataset (WBD) HUC-12 Subwatersheds (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 28338,
+      "file:checksum": "1220d3ad0f50c35693a9808bed72abaf187761385361fc78dfa3e33f490b793ddd0c"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USGS Watershed Boundary Dataset (WBD) HUC-12 Subwatersheds (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 749,
+      "file:checksum": "1220f1f80b0cc597034bd66d79a62efedca16159f227dceb4c2badc86621350f8910"
+    },
+    "thumbnail": {
+      "href": "./usgs-wbd-watersheds.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USGS Watershed Boundary Dataset (WBD) HUC-12 Subwatersheds (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USGS Watershed Boundary Dataset (WBD) HUC-12 Subwatersheds (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 40775,
+      "file:checksum": "1220502ed80fda8de8866afa5c4f52ff6c03c33f532e866261106eae363b07bf7fc5"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USGS Watershed Boundary Dataset (WBD) HUC-12 Subwatersheds (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USGS Watershed Boundary Dataset (WBD) HUC-12 Subwatersheds (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.usgs.gov/national-hydrography/watershed-boundary-dataset",
+      "type": "text/html",
+      "title": "Upstream U.S. Geological Survey (USGS National Map) source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./usgs-wbd-watersheds.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USGS Watershed Boundary Dataset (WBD) HUC-12 Subwatersheds (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "usgs-wbd-watersheds"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/usgs-wbd-watersheds/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 17
+}

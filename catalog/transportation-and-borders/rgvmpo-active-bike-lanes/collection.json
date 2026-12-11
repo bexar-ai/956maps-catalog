@@ -1,0 +1,239 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rgvmpo-active-bike-lanes",
+  "title": "RGVMPO Regional On-Street Bicycle Facilities",
+  "description": "179 regional on-street bike lanes and routes (87 in Cameron County; ActiveTranspoFacWeb_gdb layer 2). Mirrored from [Rio Grande Valley Metropolitan Planning Organization](https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/ActiveTranspoFacWeb_gdb/FeatureServer/2) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/rgvmpo-active-bike-lanes/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "Rio Grande Valley Metropolitan Planning Organization",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/ActiveTranspoFacWeb_gdb/FeatureServer/2"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.719209,
+          25.880807,
+          -97.164525,
+          26.226693
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ST_NAME_1",
+      "type": "string",
+      "description": "Street Name (source field `ST_NAME_1`)."
+    },
+    {
+      "name": "PROTECTED_1",
+      "type": "string",
+      "description": "Protected Bike Facility (source field `PROTECTED_1`)."
+    },
+    {
+      "name": "FROM1",
+      "type": "string",
+      "description": "From (source field `FROM1`)."
+    },
+    {
+      "name": "TO_",
+      "type": "string",
+      "description": "To (source field `TO_`)."
+    },
+    {
+      "name": "FAC_TYPE",
+      "type": "string",
+      "description": "Facility Type (source field `FAC_TYPE`)."
+    },
+    {
+      "name": "COMMENTS_1",
+      "type": "string",
+      "description": "Comments (source field `COMMENTS_1`)."
+    },
+    {
+      "name": "LengthMiles",
+      "type": "double",
+      "description": "Length(In Miles) (source field `LengthMiles`)."
+    },
+    {
+      "name": "SIGNMARK",
+      "type": "double",
+      "description": "Signage and Marking (source field `SIGNMARK`)."
+    },
+    {
+      "name": "CITY_NM",
+      "type": "string",
+      "description": "Source attribute `CITY_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 87,
+  "geoparquet:feature_count": 87,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./rgvmpo-active-bike-lanes.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "RGVMPO Regional On-Street Bicycle Facilities (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for RGVMPO Regional On-Street Bicycle Facilities.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 34084,
+      "file:checksum": "122077a3506df541d310f88eafefa18be9fd58dfd92d77809c3d12d1a517352d3d84"
+    },
+    "visual": {
+      "href": "./rgvmpo-active-bike-lanes.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Regional On-Street Bicycle Facilities Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of RGVMPO Regional On-Street Bicycle Facilities.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 106475,
+      "file:checksum": "12207acd5e4512a9c2f201a1b48f662b546b21d5c4fa40756249ce705a96ac7c8799"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for RGVMPO Regional On-Street Bicycle Facilities.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 679,
+      "file:checksum": "1220407b066f3be3aabc93aff6abd394c362a0589f059c3c4d2abdd12f1072a985cb"
+    },
+    "thumbnail": {
+      "href": "./rgvmpo-active-bike-lanes.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "RGVMPO Regional On-Street Bicycle Facilities Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for RGVMPO Regional On-Street Bicycle Facilities.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 40329,
+      "file:checksum": "1220fcbbe519b78b4f28736d118bfabb16101eef6a9647d98766d90a54f2eee795f2"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Regional On-Street Bicycle Facilities README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Regional On-Street Bicycle Facilities agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/ActiveTranspoFacWeb_gdb/FeatureServer/2",
+      "type": "text/html",
+      "title": "Upstream Rio Grande Valley Metropolitan Planning Organization source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Rio Grande Valley Metropolitan Planning Organization Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgvmpo-active-bike-lanes.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Regional On-Street Bicycle Facilities PMTiles",
+      "pmtiles:layers": [
+        "rgvmpo-active-bike-lanes"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/rgvmpo-active-bike-lanes/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

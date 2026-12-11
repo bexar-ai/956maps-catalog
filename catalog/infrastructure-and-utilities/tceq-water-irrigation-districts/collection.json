@@ -1,0 +1,196 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "tceq-water-irrigation-districts",
+  "title": "TCEQ Water & Irrigation Districts Registry (Cameron County)",
+  "description": "Texas Commission on Environmental Quality (TCEQ) Water & Irrigation Districts registry filtered to Cameron County (including Cameron County Irrigation Districts #2, #6, #11, #16, Bayview, Brownsville ID, Harlingen ID, and county drainage districts). Mirrored from [Texas Commission on Environmental Quality (TCEQ) via data.texas.gov](https://data.texas.gov/dataset/Water-Districts/hr84-s96f) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/infrastructure-and-utilities/tceq-water-irrigation-districts/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "TCEQ",
+    "Texas",
+    "drainage districts",
+    "infrastructure-and-utilities",
+    "irrigation districts",
+    "water districts"
+  ],
+  "providers": [
+    {
+      "name": "Texas Commission on Environmental Quality (TCEQ) via data.texas.gov",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://data.texas.gov/dataset/Water-Districts/hr84-s96f"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:38Z",
+  "table:row_count": 34,
+  "table:columns": [
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Source attribute `county` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "district_number",
+      "type": "string",
+      "description": "Source attribute `district_number` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "district_name",
+      "type": "string",
+      "description": "Official TCEQ water or irrigation district name (normalized from upstream `distict_name`)."
+    },
+    {
+      "name": "district_type",
+      "type": "string",
+      "description": "Source attribute `district_type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "activity_status",
+      "type": "string",
+      "description": "Source attribute `activity_status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "district_address_1",
+      "type": "string",
+      "description": "District office street address line 1 (normalized from upstream `distict_address_1`)."
+    },
+    {
+      "name": "bldg_suite",
+      "type": "string",
+      "description": "Source attribute `bldg_suite` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "district_address_2",
+      "type": "string",
+      "description": "Source attribute `district_address_2` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "district_city",
+      "type": "string",
+      "description": "Source attribute `district_city` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "district_state",
+      "type": "string",
+      "description": "Source attribute `district_state` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "district_zip_code",
+      "type": "string",
+      "description": "Source attribute `district_zip_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "district_zip_4",
+      "type": "string",
+      "description": "Source attribute `district_zip_4` (VARCHAR; publisher has not released a separate field definition)."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./tceq-water-irrigation-districts.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TCEQ Water & Irrigation Districts Registry (Cameron County) (Parquet)",
+      "description": "Primary ZSTD-compressed Parquet table (ROW_GROUP_SIZE=8192) for TCEQ Water & Irrigation Districts Registry (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 9170,
+      "file:checksum": "12208fead949dcc2ff2b4989a9274e4cc1fb584accaa24d05126e1831b05eb1674e8"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TCEQ Water & Irrigation Districts Registry (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TCEQ Water & Irrigation Districts Registry (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.texas.gov/dataset/Water-Districts/hr84-s96f",
+      "type": "text/html",
+      "title": "Upstream Texas Commission on Environmental Quality (TCEQ) via data.texas.gov source"
+    },
+    {
+      "rel": "license",
+      "href": "https://data.texas.gov/",
+      "type": "text/html",
+      "title": "Texas Commission on Environmental Quality (TCEQ) via data.texas.gov Terms of Use"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/infrastructure-and-utilities/tceq-water-irrigation-districts/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

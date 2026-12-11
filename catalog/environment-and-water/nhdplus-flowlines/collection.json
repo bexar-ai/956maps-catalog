@@ -1,0 +1,260 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "nhdplus-flowlines",
+  "title": "USGS NHDPlus High-Res Hydrography Flowlines (Cameron County)",
+  "description": "USGS National Hydrography Dataset (NHDPlus HR) flowline network clipped to Cameron County, mapping the Rio Grande, Arroyo Colorado, resaca channels, irrigation canals, and coastal drainage ditches. Mirrored from [U.S. Geological Survey (USGS National Map)](https://www.usgs.gov/national-hydrography/nhdplus-high-resolution) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/nhdplus-flowlines/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Arroyo Colorado",
+    "Cameron County",
+    "NHDPlus",
+    "Rio Grande",
+    "Rio Grande Valley",
+    "Texas",
+    "USGS",
+    "environment-and-water",
+    "flowlines",
+    "hydrography",
+    "resacas"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Geological Survey (USGS National Map)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.usgs.gov/national-hydrography/nhdplus-high-resolution"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.96,
+          25.78,
+          -97.144589,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2012-01-09T00:15:41Z",
+          "2019-03-19T17:53:03Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:14Z",
+  "table:row_count": 7517,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "permanent_identifier",
+      "type": "string",
+      "description": "PERMANENT_IDENTIFIER (source field `permanent_identifier`)."
+    },
+    {
+      "name": "fdate",
+      "type": "datetime",
+      "description": "FDATE (source field `fdate`)."
+    },
+    {
+      "name": "resolution",
+      "type": "integer",
+      "description": "Resolution (source field `resolution`)."
+    },
+    {
+      "name": "gnis_id",
+      "type": "string",
+      "description": "GNIS_ID (source field `gnis_id`)."
+    },
+    {
+      "name": "gnis_name",
+      "type": "string",
+      "description": "GNIS_NAME (source field `gnis_name`)."
+    },
+    {
+      "name": "lengthkm",
+      "type": "double",
+      "description": "LENGTHKM (source field `lengthkm`)."
+    },
+    {
+      "name": "reachcode",
+      "type": "string",
+      "description": "REACHCODE (source field `reachcode`)."
+    },
+    {
+      "name": "flowdir",
+      "type": "integer",
+      "description": "FlowDir (source field `flowdir`)."
+    },
+    {
+      "name": "wbarea_permanent_identifier",
+      "type": "string",
+      "description": "WBAREA_PERMANENT_IDENTIFIER (source field `wbarea_permanent_identifier`)."
+    },
+    {
+      "name": "ftype",
+      "type": "integer",
+      "description": "FType (source field `ftype`)."
+    },
+    {
+      "name": "fcode",
+      "type": "integer",
+      "description": "FCode (source field `fcode`)."
+    },
+    {
+      "name": "innetwork",
+      "type": "integer",
+      "description": "InNetwork (source field `innetwork`)."
+    },
+    {
+      "name": "mainpath",
+      "type": "integer",
+      "description": "MainPath (source field `mainpath`)."
+    },
+    {
+      "name": "visibilityfilter",
+      "type": "integer",
+      "description": "VisibilityFilter (source field `visibilityfilter`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./nhdplus-flowlines.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USGS NHDPlus High-Res Hydrography Flowlines (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for USGS NHDPlus High-Res Hydrography Flowlines (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 1294525,
+      "file:checksum": "1220bf2523603068f62081bc16dff69acda92693eb9438cbb21159508d3a289acfb0"
+    },
+    "visual": {
+      "href": "./nhdplus-flowlines.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USGS NHDPlus High-Res Hydrography Flowlines (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USGS NHDPlus High-Res Hydrography Flowlines (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 2060373,
+      "file:checksum": "1220f779ad05941f415d1aee66f97813de5762e13e5d1d0f5820a54f71d4d36f5235"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USGS NHDPlus High-Res Hydrography Flowlines (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 674,
+      "file:checksum": "1220a73cc260ac5a2cd13c7b7cfd72b49450d4fc032b44cb1504c647aa90640af4ce"
+    },
+    "thumbnail": {
+      "href": "./nhdplus-flowlines.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USGS NHDPlus High-Res Hydrography Flowlines (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USGS NHDPlus High-Res Hydrography Flowlines (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 125454,
+      "file:checksum": "12208f57b3cd64661cffa800f86c89b6c05370a60285e3c181e49712fae55ffeb1c3"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USGS NHDPlus High-Res Hydrography Flowlines (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USGS NHDPlus High-Res Hydrography Flowlines (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.usgs.gov/national-hydrography/nhdplus-high-resolution",
+      "type": "text/html",
+      "title": "Upstream U.S. Geological Survey (USGS National Map) source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./nhdplus-flowlines.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USGS NHDPlus High-Res Hydrography Flowlines (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "nhdplus-flowlines"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/nhdplus-flowlines/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 7517
+}

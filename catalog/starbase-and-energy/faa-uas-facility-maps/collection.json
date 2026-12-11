@@ -1,0 +1,393 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "faa-uas-facility-maps",
+  "title": "FAA UAS (Drone) Facility Map LAANC Altitude Ceiling Grid (Cameron County)",
+  "description": "FAA Unmanned Aircraft System (UAS) Facility Map grid polygons defining maximum automated LAANC drone authorization ceilings around Brownsville (BRO) and Harlingen (HRL) controlled airspace. Mirrored from [Federal Aviation Administration (FAA ADDS)](https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/FAA_UAS_FacilityMap_Data/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/faa-uas-facility-maps/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "FAA",
+    "LAANC",
+    "Rio Grande Valley",
+    "Texas",
+    "UAS",
+    "airspace",
+    "drones",
+    "starbase-and-energy"
+  ],
+  "providers": [
+    {
+      "name": "Federal Aviation Administration (FAA ADDS)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/FAA_UAS_FacilityMap_Data/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.750011,
+          25.833337,
+          -97.333344,
+          26.316671
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "CEILING",
+      "type": "integer",
+      "description": "Maximum LAANC automated drone authorization altitude in **feet AGL**."
+    },
+    {
+      "name": "UNIT",
+      "type": "string",
+      "description": "Altitude unit (`FT` = feet AGL)."
+    },
+    {
+      "name": "MAP_EFF",
+      "type": "string",
+      "description": "Source attribute `MAP_EFF` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LAST_EDIT",
+      "type": "string",
+      "description": "Source attribute `LAST_EDIT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double",
+      "description": "Source attribute `LATITUDE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double",
+      "description": "Source attribute `LONGITUDE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ARPT_COUNT",
+      "type": "integer",
+      "description": "Source attribute `ARPT_COUNT` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT1_FAAID",
+      "type": "string",
+      "description": "Source attribute `APT1_FAAID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT1_ICAO",
+      "type": "string",
+      "description": "Primary controlling airport ICAO identifier (`KBRO`, `KHRL`)."
+    },
+    {
+      "name": "APT1_NAME",
+      "type": "string",
+      "description": "Source attribute `APT1_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT1_LAANC",
+      "type": "integer",
+      "description": "Source attribute `APT1_LAANC` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT2_FAAID",
+      "type": "integer",
+      "description": "Source attribute `APT2_FAAID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT2_ICAO",
+      "type": "integer",
+      "description": "Source attribute `APT2_ICAO` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT2_NAME",
+      "type": "integer",
+      "description": "Source attribute `APT2_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT2_LAANC",
+      "type": "double",
+      "description": "Source attribute `APT2_LAANC` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT3_FAAID",
+      "type": "integer",
+      "description": "Source attribute `APT3_FAAID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT3_ICAO",
+      "type": "integer",
+      "description": "Source attribute `APT3_ICAO` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT3_NAME",
+      "type": "integer",
+      "description": "Source attribute `APT3_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT3_LAANC",
+      "type": "double",
+      "description": "Source attribute `APT3_LAANC` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT4_FAAID",
+      "type": "integer",
+      "description": "Source attribute `APT4_FAAID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT4_ICAO",
+      "type": "integer",
+      "description": "Source attribute `APT4_ICAO` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT4_NAME",
+      "type": "integer",
+      "description": "Source attribute `APT4_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT4_LAANC",
+      "type": "double",
+      "description": "Source attribute `APT4_LAANC` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT5_FAAID",
+      "type": "integer",
+      "description": "Source attribute `APT5_FAAID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT5_ICAO",
+      "type": "integer",
+      "description": "Source attribute `APT5_ICAO` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT5_NAME",
+      "type": "integer",
+      "description": "Source attribute `APT5_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT5_LAANC",
+      "type": "double",
+      "description": "Source attribute `APT5_LAANC` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AIRS_COUNT",
+      "type": "integer",
+      "description": "Source attribute `AIRS_COUNT` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AIRSPACE_1",
+      "type": "string",
+      "description": "Source attribute `AIRSPACE_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AIRSPACE_2",
+      "type": "integer",
+      "description": "Source attribute `AIRSPACE_2` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AIRSPACE_3",
+      "type": "integer",
+      "description": "Source attribute `AIRSPACE_3` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AIRSPACE_4",
+      "type": "integer",
+      "description": "Source attribute `AIRSPACE_4` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AIRSPACE_5",
+      "type": "integer",
+      "description": "Source attribute `AIRSPACE_5` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "REGION",
+      "type": "string",
+      "description": "Source attribute `REGION` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT1_Enabled",
+      "type": "string",
+      "description": "Source attribute `APT1_Enabled` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT2_Enabled",
+      "type": "integer",
+      "description": "Source attribute `APT2_Enabled` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT3_Enabled",
+      "type": "integer",
+      "description": "Source attribute `APT3_Enabled` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT4_Enabled",
+      "type": "integer",
+      "description": "Source attribute `APT4_Enabled` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "APT5_Enabled",
+      "type": "integer",
+      "description": "Source attribute `APT5_Enabled` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Shape__Area_2",
+      "type": "double",
+      "description": "Source attribute `Shape__Area_2` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Shape__Length_2",
+      "type": "double",
+      "description": "Source attribute `Shape__Length_2` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 642,
+  "assets": {
+    "data": {
+      "href": "./faa-uas-facility-maps.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "FAA UAS (Drone) Facility Map LAANC Altitude Ceiling Grid (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for FAA UAS (Drone) Facility Map LAANC Altitude Ceiling Grid (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 24328,
+      "file:checksum": "1220c4490e94771111fe9dcb2ffa9e4827f6f9d1fc945eba947c1b25b13616d9d6d7"
+    },
+    "visual": {
+      "href": "./faa-uas-facility-maps.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FAA UAS (Drone) Facility Map LAANC Altitude Ceiling Grid (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of FAA UAS (Drone) Facility Map LAANC Altitude Ceiling Grid (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 381854,
+      "file:checksum": "122028e32751ebb0a9ef2d0b3f36ad1e111b2980d9799960ea40f88d501455ee6021"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for FAA UAS (Drone) Facility Map LAANC Altitude Ceiling Grid (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 757,
+      "file:checksum": "1220727e077790066be69c34b20019260171cd93a29575a0a2439f1ff8ff8ac73809"
+    },
+    "thumbnail": {
+      "href": "./faa-uas-facility-maps.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "FAA UAS (Drone) Facility Map LAANC Altitude Ceiling Grid (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for FAA UAS (Drone) Facility Map LAANC Altitude Ceiling Grid (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 45384,
+      "file:checksum": "12209ae27656e5a64e45e664aca24c8458a517085d6cf4e62099fe5e7e13651b1af7"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "FAA UAS (Drone) Facility Map LAANC Altitude Ceiling Grid (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "FAA UAS (Drone) Facility Map LAANC Altitude Ceiling Grid (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/FAA_UAS_FacilityMap_Data/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Federal Aviation Administration (FAA ADDS) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./faa-uas-facility-maps.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FAA UAS (Drone) Facility Map LAANC Altitude Ceiling Grid (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "faa-uas-facility-maps"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/faa-uas-facility-maps/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 642,
+  "proj:code": "EPSG:4326"
+}

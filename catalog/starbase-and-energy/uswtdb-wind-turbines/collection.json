@@ -1,0 +1,328 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "uswtdb-wind-turbines",
+  "title": "USGS U.S. Wind Turbine Database (USWTDB) — Cameron County & Border Wind Corridor",
+  "description": "Individual utility-scale wind turbines from the USGS U.S. Wind Turbine Database (USWTDB) across Cameron County and the adjacent Willacy/Hidalgo ERCOT wind corridor, with manufacturer, model, hub height, rotor diameter, tip height, capacity, and EIA plant ID. Filter `in_cameron_county = true` (`t_fips = '48061'`) for exact Cameron County turbines (258 turbines across Cameron, La Chalupa, Palmas Altas, San Roman, Los Vientos, and Raymond projects). Mirrored from [U.S. Geological Survey (USGS) / ACP / LBNL](https://energy.usgs.gov/uswtdb/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/uswtdb-wind-turbines/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "ERCOT",
+    "Rio Grande Valley",
+    "Texas",
+    "USGS",
+    "USWTDB",
+    "renewable energy",
+    "starbase-and-energy",
+    "wind turbines"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Geological Survey (USGS) / ACP / LBNL",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://energy.usgs.gov/uswtdb/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.880509,
+          25.901941,
+          -97.332626,
+          26.479901
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2016-08-06T00:00:00Z",
+          "2024-03-16T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:17Z",
+  "table:columns": [
+    {
+      "name": "case_id",
+      "type": "integer",
+      "description": "Source attribute `case_id` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "faa_ors",
+      "type": "string",
+      "description": "Source attribute `faa_ors` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "faa_asn",
+      "type": "string",
+      "description": "Source attribute `faa_asn` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "usgs_pr_id",
+      "type": "integer",
+      "description": "Source attribute `usgs_pr_id` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "eia_id",
+      "type": "integer",
+      "description": "Source attribute `eia_id` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "t_state",
+      "type": "string",
+      "description": "Source attribute `t_state` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "t_county",
+      "type": "string",
+      "description": "Source attribute `t_county` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "t_fips",
+      "type": "string",
+      "description": "5-digit county FIPS code (`48061` = Cameron County, TX)."
+    },
+    {
+      "name": "p_name",
+      "type": "string",
+      "description": "Source attribute `p_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "p_year",
+      "type": "integer",
+      "description": "Source attribute `p_year` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "p_tnum",
+      "type": "integer",
+      "description": "Source attribute `p_tnum` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "p_cap",
+      "type": "double",
+      "description": "Wind farm project capacity in **megawatts (MW)**."
+    },
+    {
+      "name": "t_manu",
+      "type": "string",
+      "description": "Source attribute `t_manu` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "t_model",
+      "type": "string",
+      "description": "Source attribute `t_model` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "t_cap",
+      "type": "integer",
+      "description": "Turbine rated capacity in **kilowatts (kW)**."
+    },
+    {
+      "name": "t_hh",
+      "type": "double",
+      "description": "Turbine hub height in **meters**."
+    },
+    {
+      "name": "t_rd",
+      "type": "integer",
+      "description": "Turbine rotor diameter in **meters**."
+    },
+    {
+      "name": "t_rsa",
+      "type": "double",
+      "description": "Source attribute `t_rsa` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "t_ttlh",
+      "type": "double",
+      "description": "Turbine total height from ground to blade tip in **meters**."
+    },
+    {
+      "name": "t_retrofit",
+      "type": "integer",
+      "description": "Source attribute `t_retrofit` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "t_offshore",
+      "type": "integer",
+      "description": "Source attribute `t_offshore` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "t_conf_atr",
+      "type": "integer",
+      "description": "Source attribute `t_conf_atr` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "t_conf_loc",
+      "type": "integer",
+      "description": "Source attribute `t_conf_loc` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "t_img_date",
+      "type": "datetime",
+      "description": "Source attribute `t_img_date` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "t_img_src",
+      "type": "string",
+      "description": "Source attribute `t_img_src` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "xlong",
+      "type": "double",
+      "description": "Source attribute `xlong` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ylat",
+      "type": "double",
+      "description": "Source attribute `ylat` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "in_cameron_county",
+      "type": "boolean",
+      "description": "Boolean flag: `true` for exact Cameron County (`t_fips = '48061'`), `false` for adjacent county turbines in padded bbox."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 795,
+  "assets": {
+    "data": {
+      "href": "./uswtdb-wind-turbines.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USGS U.S. Wind Turbine Database (USWTDB) — Cameron County & Border Wind Corridor (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for USGS U.S. Wind Turbine Database (USWTDB) — Cameron County & Border Wind Corridor.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 56344,
+      "file:checksum": "1220e909b36f5d2e8fd3b3fce1c10baadd3ad5ddd5a23532eb100899d1a59c0a8144"
+    },
+    "visual": {
+      "href": "./uswtdb-wind-turbines.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USGS U.S. Wind Turbine Database (USWTDB) — Cameron County & Border Wind Corridor Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USGS U.S. Wind Turbine Database (USWTDB) — Cameron County & Border Wind Corridor.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 233415,
+      "file:checksum": "1220f6dc384fe4c6f84e07c81fe972c8327e5dec5889853b9ee30d5c7749d4443ea9"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USGS U.S. Wind Turbine Database (USWTDB) — Cameron County & Border Wind Corridor.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 794,
+      "file:checksum": "12204d3a6a71c4a6427ae1b77fbf38dcbd0c9bd595ee095e14b3229354bc9e647241"
+    },
+    "thumbnail": {
+      "href": "./uswtdb-wind-turbines.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USGS U.S. Wind Turbine Database (USWTDB) — Cameron County & Border Wind Corridor Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USGS U.S. Wind Turbine Database (USWTDB) — Cameron County & Border Wind Corridor.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 51668,
+      "file:checksum": "122006e580cab379c43e6953d9b1446a213dcf3b6cb38af9f8c69de39126078a7517"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USGS U.S. Wind Turbine Database (USWTDB) — Cameron County & Border Wind Corridor README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USGS U.S. Wind Turbine Database (USWTDB) — Cameron County & Border Wind Corridor agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://energy.usgs.gov/uswtdb/",
+      "type": "text/html",
+      "title": "Upstream U.S. Geological Survey (USGS) / ACP / LBNL source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./uswtdb-wind-turbines.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USGS U.S. Wind Turbine Database (USWTDB) — Cameron County & Border Wind Corridor PMTiles",
+      "pmtiles:layers": [
+        "uswtdb-wind-turbines"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/uswtdb-wind-turbines/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 795,
+  "proj:code": "EPSG:4326"
+}

@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "City of Harlingen Fire Stations — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../harlingen-fire-stations.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "harlingen-fire-stations-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "harlingen-fire-stations",
+      "paint": {
+        "circle-color": "#C53030",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "usace-nid-dams",
+  "title": "USACE National Inventory of Dams (NID) — Cameron County",
+  "description": "U.S. Army Corps of Engineers National Inventory of Dams (NID) structures in Cameron County, Texas (42 dams, reservoirs, resaca control structures, and irrigation/flood-control impoundments with hazard classification, storage capacity, dam height, and year completed). Mirrored from [U.S. Army Corps of Engineers (USACE NID)](https://nid.sec.usace.army.mil/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/usace-nid-dams/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "NID",
+    "Rio Grande Valley",
+    "Texas",
+    "USACE",
+    "dams",
+    "environment-and-water",
+    "flood control",
+    "irrigation",
+    "reservoirs"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Army Corps of Engineers (USACE NID)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://nid.sec.usace.army.mil/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.824224,
+          25.961577,
+          -97.303306,
+          26.32806
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1970-02-04T12:00:00Z",
+          "2026-10-06T19:46:10Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:29Z",
+  "table:row_count": 42,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "NIDID",
+      "type": "string",
+      "description": "National Inventory of Dams ID (NID ID) (source field `NIDID`)."
+    },
+    {
+      "name": "FEDERAL_ID",
+      "type": "string",
+      "description": "Federal ID (source field `FEDERAL_ID`)."
+    },
+    {
+      "name": "DATA_UPDATED",
+      "type": "datetime",
+      "description": "Data Last Updated (source field `DATA_UPDATED`)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Dam Name (source field `NAME`)."
+    },
+    {
+      "name": "OWNER_TYPES",
+      "type": "string",
+      "description": "Owner Types (source field `OWNER_TYPES`)."
+    },
+    {
+      "name": "PRIMARY_OWNER_TYPE",
+      "type": "string",
+      "description": "Primary Owner Type (source field `PRIMARY_OWNER_TYPE`)."
+    },
+    {
+      "name": "STATE_FED_AGENCY",
+      "type": "string",
+      "description": "State or Federal Agency ID (source field `STATE_FED_AGENCY`)."
+    },
+    {
+      "name": "NUMBER_ASSOCIATED_STRUCTURES",
+      "type": "integer",
+      "description": "Number of Associated Structures (source field `NUMBER_ASSOCIATED_STRUCTURES`)."
+    },
+    {
+      "name": "DESIGNER_NAMES",
+      "type": "string",
+      "description": "Designer Names (source field `DESIGNER_NAMES`)."
+    },
+    {
+      "name": "NON_FED_ON_FED",
+      "type": "string",
+      "description": "Non-Federal Dam on Federal Property (source field `NON_FED_ON_FED`)."
+    },
+    {
+      "name": "STATE_REGULATED",
+      "type": "string",
+      "description": "State Regulated Dam (source field `STATE_REGULATED`)."
+    },
+    {
+      "name": "STATE_JURISDICTION",
+      "type": "string",
+      "description": "State Jurisdictional Dam (source field `STATE_JURISDICTION`)."
+    },
+    {
+      "name": "STATE_REGULATORY_AGENCY",
+      "type": "string",
+      "description": "State Regulatory Agency (source field `STATE_REGULATORY_AGENCY`)."
+    },
+    {
+      "name": "STATE_PERMITTING",
+      "type": "string",
+      "description": "State Permitting Authority (source field `STATE_PERMITTING`)."
+    },
+    {
+      "name": "STATE_INSPECTION",
+      "type": "string",
+      "description": "State Inspection Authority (source field `STATE_INSPECTION`)."
+    },
+    {
+      "name": "STATE_ENFORCEMENT",
+      "type": "string",
+      "description": "State Enforcement Authority (source field `STATE_ENFORCEMENT`)."
+    },
+    {
+      "name": "PRIMARY_SOURCE_AGENCY",
+      "type": "string",
+      "description": "Source Agency (source field `PRIMARY_SOURCE_AGENCY`)."
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double",
+      "description": "Latitude (North–South) (source field `LATITUDE`)."
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double",
+      "description": "Longitude (East–West) (source field `LONGITUDE`)."
+    },
+    {
+      "name": "STATE",
+      "type": "string",
+      "description": "State or Territory (source field `STATE`)."
+    },
+    {
+      "name": "COUNTYSTATE",
+      "type": "string",
+      "description": "County and State (source field `COUNTYSTATE`)."
+    },
+    {
+      "name": "CITY",
+      "type": "string",
+      "description": "Nearest City or Town (source field `CITY`)."
+    },
+    {
+      "name": "DISTANCE",
+      "type": "double",
+      "description": "Distance to Nearest City/Town (Miles) (source field `DISTANCE`)."
+    },
+    {
+      "name": "RIVER_OR_STREAM",
+      "type": "string",
+      "description": "River or Stream (source field `RIVER_OR_STREAM`)."
+    },
+    {
+      "name": "CONGDIST",
+      "type": "string",
+      "description": "Congressional Representative District (source field `CONGDIST`)."
+    },
+    {
+      "name": "CONG_REPRESNTATIVE",
+      "type": "string",
+      "description": "Congressional Representative (source field `CONG_REPRESNTATIVE`)."
+    },
+    {
+      "name": "FED_AGENCY_OWNERS",
+      "type": "string",
+      "description": "Federal Agency Owner (source field `FED_AGENCY_OWNERS`)."
+    },
+    {
+      "name": "FED_AGENCY_DESIGNERS",
+      "type": "string",
+      "description": "Federal Agency Involvement in Design (source field `FED_AGENCY_DESIGNERS`)."
+    },
+    {
+      "name": "FED_AGENCY_CONSTRUCTIONS",
+      "type": "string",
+      "description": "Federal Agency Involvement in Construction (source field `FED_AGENCY_CONSTRUCTIONS`)."
+    },
+    {
+      "name": "FED_AGENCY_REGULATORIES",
+      "type": "string",
+      "description": "Federal Agency Involvement in Regulatory (source field `FED_AGENCY_REGULATORIES`)."
+    },
+    {
+      "name": "FED_AGENCY_INSPECTIONS",
+      "type": "string",
+      "description": "Federal Agency Involvement in Inspection (source field `FED_AGENCY_INSPECTIONS`)."
+    },
+    {
+      "name": "FED_AGENCY_OPERATIONS",
+      "type": "string",
+      "description": "Federal Agency Involvement in Operation (source field `FED_AGENCY_OPERATIONS`)."
+    },
+    {
+      "name": "PRIMARY_PURPOSE",
+      "type": "string",
+      "description": "Primary Purpose (source field `PRIMARY_PURPOSE`)."
+    },
+    {
+      "name": "PURPOSES",
+      "type": "string",
+      "description": "Purposes (source field `PURPOSES`)."
+    },
+    {
+      "name": "PRIMARY_DAM_TYPE",
+      "type": "string",
+      "description": "Primary Dam Type (source field `PRIMARY_DAM_TYPE`)."
+    },
+    {
+      "name": "DAM_TYPES",
+      "type": "string",
+      "description": "Dam Types (source field `DAM_TYPES`)."
+    },
+    {
+      "name": "CORE_TYPES",
+      "type": "string",
+      "description": "Core Types (source field `CORE_TYPES`)."
+    },
+    {
+      "name": "FOUNDATIONS",
+      "type": "string",
+      "description": "The material upon which dam is founded (source field `FOUNDATIONS`)."
+    },
+    {
+      "name": "DAM_HEIGHT",
+      "type": "integer",
+      "description": "Dam Height (feet) (source field `DAM_HEIGHT`)."
+    },
+    {
+      "name": "HYDRAULIC_HEIGHT",
+      "type": "integer",
+      "description": "Hydraulic Height (feet) (source field `HYDRAULIC_HEIGHT`)."
+    },
+    {
+      "name": "STRUCTURAL_HEIGHT",
+      "type": "double",
+      "description": "Structural Height (feet) (source field `STRUCTURAL_HEIGHT`)."
+    },
+    {
+      "name": "NID_HEIGHT",
+      "type": "integer",
+      "description": "National Inventory of Dams (NID) Height (source field `NID_HEIGHT`)."
+    },
+    {
+      "name": "DAM_LENGTH",
+      "type": "double",
+      "description": "Dam Length (feet) (source field `DAM_LENGTH`)."
+    },
+    {
+      "name": "YEAR_COMPLETED",
+      "type": "double",
+      "description": "Year Completed (source field `YEAR_COMPLETED`)."
+    },
+    {
+      "name": "NID_STORAGE",
+      "type": "integer",
+      "description": "National Inventory of Dams (NID) Storage (source field `NID_STORAGE`)."
+    },
+    {
+      "name": "MAX_STORAGE",
+      "type": "double",
+      "description": "Maximum Storage (source field `MAX_STORAGE`)."
+    },
+    {
+      "name": "NORMAL_STORAGE",
+      "type": "double",
+      "description": "Normal Storage (acre feet) (source field `NORMAL_STORAGE`)."
+    },
+    {
+      "name": "SURFACE_AREA",
+      "type": "double",
+      "description": "Surface Area (acres) (source field `SURFACE_AREA`)."
+    },
+    {
+      "name": "DRAINAGE_AREA",
+      "type": "double",
+      "description": "Drainage Area (Square Miles) (source field `DRAINAGE_AREA`)."
+    },
+    {
+      "name": "MAX_DISCHARGE",
+      "type": "double",
+      "description": "Maximum Discharge (source field `MAX_DISCHARGE`)."
+    },
+    {
+      "name": "SPILLWAY_TYPE",
+      "type": "string",
+      "description": "Spillway Type (source field `SPILLWAY_TYPE`)."
+    },
+    {
+      "name": "SPILLWAY_WIDTH",
+      "type": "double",
+      "description": "Spillway Width (feet) (source field `SPILLWAY_WIDTH`)."
+    },
+    {
+      "name": "NUMBER_OF_LOCKS",
+      "type": "double",
+      "description": "Number of Locks (source field `NUMBER_OF_LOCKS`)."
+    },
+    {
+      "name": "LENGTH_OF_LOCKS",
+      "type": "double",
+      "description": "Length of Locks (feet) (source field `LENGTH_OF_LOCKS`)."
+    },
+    {
+      "name": "WIDTH_OF_LOCKS",
+      "type": "double",
+      "description": "Lock Width (feet) (source field `WIDTH_OF_LOCKS`)."
+    },
+    {
+      "name": "YEARS_MODIFIED",
+      "type": "string",
+      "description": "Year Modified (source field `YEARS_MODIFIED`)."
+    },
+    {
+      "name": "OUTLET_GATES",
+      "type": "string",
+      "description": "Outlet Gates (source field `OUTLET_GATES`)."
+    },
+    {
+      "name": "LAST_INSPECTION_DATE",
+      "type": "datetime",
+      "description": "Last Inspection Date (source field `LAST_INSPECTION_DATE`)."
+    },
+    {
+      "name": "INSPECTION_FREQUENCY",
+      "type": "double",
+      "description": "Inspection Frequency (source field `INSPECTION_FREQUENCY`)."
+    },
+    {
+      "name": "HAZARD_POTENTIAL",
+      "type": "string",
+      "description": "Hazard Potential Classification (source field `HAZARD_POTENTIAL`)."
+    },
+    {
+      "name": "CONDITION_ASSESSMENT",
+      "type": "string",
+      "description": "Dam Condition Assessment (source field `CONDITION_ASSESSMENT`)."
+    },
+    {
+      "name": "CONDITION_ASSESS_DATE",
+      "type": "datetime",
+      "description": "Recent Dam Assessment Date (source field `CONDITION_ASSESS_DATE`)."
+    },
+    {
+      "name": "EAP_LAST_REV_DATE",
+      "type": "datetime",
+      "description": "Emergency Action Plan (EAP) Last Reviewed Date (source field `EAP_LAST_REV_DATE`)."
+    },
+    {
+      "name": "FORMER_NAMES",
+      "type": "string",
+      "description": "Former Names (source field `FORMER_NAMES`)."
+    },
+    {
+      "name": "IS_ASSOCIATED_STRUCTURE",
+      "type": "string",
+      "description": "Is Associated Structure? (source field `IS_ASSOCIATED_STRUCTURE`)."
+    },
+    {
+      "name": "FEDERALLY_REGULATED_DAM",
+      "type": "string",
+      "description": "Federally Regulated Dam (source field `FEDERALLY_REGULATED_DAM`)."
+    },
+    {
+      "name": "BUILT_UNDER_SEC_OF_AG_AUTH",
+      "type": "string",
+      "description": "Built Under the Authority of the Secretary of Agriculture (source field `BUILT_UNDER_SEC_OF_AG_AUTH`)."
+    },
+    {
+      "name": "NRCS_WATERSHED_DAM_AUTH",
+      "type": "string",
+      "description": "Natural Resources Conservation Service (NRCS) Watershed Dam Authorization (source field `NRCS_WATERSHED_DAM_AUTH`)."
+    },
+    {
+      "name": "OPERATIONAL_STATUS",
+      "type": "string",
+      "description": "Operational Status (source field `OPERATIONAL_STATUS`)."
+    },
+    {
+      "name": "OPERATIONAL_STATUS_DATE",
+      "type": "datetime",
+      "description": "Operational Status Date (source field `OPERATIONAL_STATUS_DATE`)."
+    },
+    {
+      "name": "WEBSITE_URL",
+      "type": "string",
+      "description": "Website URL (source field `WEBSITE_URL`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./usace-nid-dams.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USACE National Inventory of Dams (NID) — Cameron County (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for USACE National Inventory of Dams (NID) — Cameron County.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 31583,
+      "file:checksum": "1220811c628944d9cf3842c4b3ec27df0d380db0ad5c9301fb663f727bfcbe2b3cbb"
+    },
+    "visual": {
+      "href": "./usace-nid-dams.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USACE National Inventory of Dams (NID) — Cameron County Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USACE National Inventory of Dams (NID) — Cameron County.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 10798,
+      "file:checksum": "1220f017d6fa83466c85dd3296562c19a23626744b227f68df99859edf93aab3a680"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USACE National Inventory of Dams (NID) — Cameron County.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 751,
+      "file:checksum": "122004e5173729f6a43f03f98e2dfca173d4423fd078f985b8cad0306051281fbd1b"
+    },
+    "thumbnail": {
+      "href": "./usace-nid-dams.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USACE National Inventory of Dams (NID) — Cameron County Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USACE National Inventory of Dams (NID) — Cameron County.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 32553,
+      "file:checksum": "1220823341cb8281d3a4747e772c7c4ed7b0838bbee0fae8bb587bffcb986faaeb80"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USACE National Inventory of Dams (NID) — Cameron County README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USACE National Inventory of Dams (NID) — Cameron County agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://nid.sec.usace.army.mil/",
+      "type": "text/html",
+      "title": "Upstream U.S. Army Corps of Engineers (USACE NID) source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./usace-nid-dams.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USACE National Inventory of Dams (NID) — Cameron County PMTiles",
+      "pmtiles:layers": [
+        "usace-nid-dams"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/usace-nid-dams/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 42
+}

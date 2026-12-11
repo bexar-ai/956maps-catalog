@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "Texas RRC Regulated Oil & Gas Pipelines (Cameron County — Valley Crossing & Whistler) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rrc-regulated-pipelines.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "rrc-regulated-pipelines-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "rrc-regulated-pipelines",
+      "paint": {
+        "line-color": "#B7791F",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

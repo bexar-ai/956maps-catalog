@@ -1,0 +1,238 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "noaa-laguna-madre-seagrass",
+  "title": "NOAA MarineCadastre Laguna Madre Seagrass Habitats (Cameron County)",
+  "description": "NOAA MarineCadastre high-detail coastal seagrass bed polygons in the Lower Laguna Madre, South Bay, and Port Isabel / South Padre Island waters of Cameron County. Mirrored from [NOAA Office for Coastal Management (MarineCadastre)](https://marinecadastre.gov/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/noaa-laguna-madre-seagrass/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Laguna Madre",
+    "MarineCadastre",
+    "NOAA",
+    "Rio Grande Valley",
+    "Texas",
+    "environment-and-water",
+    "marine habitat",
+    "seagrass"
+  ],
+  "providers": [
+    {
+      "name": "NOAA Office for Coastal Management (MarineCadastre)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://marinecadastre.gov/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.430106,
+          25.996681,
+          -97.156092,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:17Z",
+  "table:row_count": 3059,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "stateUSPS",
+      "type": "string",
+      "description": "State (source field `stateUSPS`)."
+    },
+    {
+      "name": "aquaticSetting",
+      "type": "string",
+      "description": "Setting (source field `aquaticSetting`)."
+    },
+    {
+      "name": "bioticClass",
+      "type": "string",
+      "description": "Class (source field `bioticClass`)."
+    },
+    {
+      "name": "bioticSubclass",
+      "type": "string",
+      "description": "Subclass (source field `bioticSubclass`)."
+    },
+    {
+      "name": "bioticGroup",
+      "type": "string",
+      "description": "Group (source field `bioticGroup`)."
+    },
+    {
+      "name": "CMECS",
+      "type": "string",
+      "description": "Source attribute `CMECS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "cover",
+      "type": "string",
+      "description": "Cover (source field `cover`)."
+    },
+    {
+      "name": "sourceRecord",
+      "type": "string",
+      "description": "Source Record (source field `sourceRecord`)."
+    },
+    {
+      "name": "sourceDate",
+      "type": "string",
+      "description": "Source Date (source field `sourceDate`)."
+    },
+    {
+      "name": "acres",
+      "type": "double",
+      "description": "Acres (source field `acres`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./noaa-laguna-madre-seagrass.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "NOAA MarineCadastre Laguna Madre Seagrass Habitats (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for NOAA MarineCadastre Laguna Madre Seagrass Habitats (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 3545411,
+      "file:checksum": "12202328651a8b8b77a4cf9292c89c4d572e62b54874b5b4a68bf4a6e12c3539cde1"
+    },
+    "visual": {
+      "href": "./noaa-laguna-madre-seagrass.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "NOAA MarineCadastre Laguna Madre Seagrass Habitats (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of NOAA MarineCadastre Laguna Madre Seagrass Habitats (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 2315281,
+      "file:checksum": "12206ab79f7508ccaeca359201c208d18e269611aa1fe4c8645125444eea172fad1c"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for NOAA MarineCadastre Laguna Madre Seagrass Habitats (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 776,
+      "file:checksum": "1220fd2699f3b86b513fedf1e809f3374a1efabead02b4c74189e8daed30da6c3207"
+    },
+    "thumbnail": {
+      "href": "./noaa-laguna-madre-seagrass.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "NOAA MarineCadastre Laguna Madre Seagrass Habitats (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for NOAA MarineCadastre Laguna Madre Seagrass Habitats (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 34463,
+      "file:checksum": "1220c6873547eb811730f27a3fbcabf00878a2c841050370d94fcc0bdd98397c10d5"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "NOAA MarineCadastre Laguna Madre Seagrass Habitats (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "NOAA MarineCadastre Laguna Madre Seagrass Habitats (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://marinecadastre.gov/",
+      "type": "text/html",
+      "title": "Upstream NOAA Office for Coastal Management (MarineCadastre) source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./noaa-laguna-madre-seagrass.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "NOAA MarineCadastre Laguna Madre Seagrass Habitats (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "noaa-laguna-madre-seagrass"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/noaa-laguna-madre-seagrass/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 3059
+}

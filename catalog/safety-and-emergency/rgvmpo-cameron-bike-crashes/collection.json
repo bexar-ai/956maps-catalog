@@ -1,0 +1,249 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rgvmpo-cameron-bike-crashes",
+  "title": "RGVMPO Cameron County Bicycle Crashes",
+  "description": "229 geocoded bicycle crash records in Cameron County (published Feb 2026). Mirrored from [RGVMPO / TxDOT CRIS](https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Cameron_County_Bicycle_Crashes/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/rgvmpo-cameron-bike-crashes/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "safety-and-emergency"
+  ],
+  "providers": [
+    {
+      "name": "RGVMPO / TxDOT CRIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Cameron_County_Bicycle_Crashes/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.827974,
+          25.87994,
+          -97.164071,
+          26.235255
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:15Z",
+  "table:columns": [
+    {
+      "name": "Crash_Year",
+      "type": "integer",
+      "description": "Source attribute `Crash_Year` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_ID",
+      "type": "integer",
+      "description": "Source attribute `Crash_ID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "City",
+      "type": "string",
+      "description": "Source attribute `City` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Lati",
+      "type": "double",
+      "description": "Source attribute `Crash_Lati` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Crash_Long",
+      "type": "double",
+      "description": "Source attribute `Crash_Long` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Fatal_Cras",
+      "type": "integer",
+      "description": "Source attribute `Fatal_Cras` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Suspected_",
+      "type": "integer",
+      "description": "Source attribute `Suspected_` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Suspected1",
+      "type": "integer",
+      "description": "Source attribute `Suspected1` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Possible_I",
+      "type": "integer",
+      "description": "Source attribute `Possible_I` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Non_Injury",
+      "type": "integer",
+      "description": "Source attribute `Non_Injury` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Unknown_In",
+      "type": "integer",
+      "description": "Source attribute `Unknown_In` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Total_Cras",
+      "type": "integer",
+      "description": "Source attribute `Total_Cras` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 229,
+  "geoparquet:feature_count": 229,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./rgvmpo-cameron-bike-crashes.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "RGVMPO Cameron County Bicycle Crashes (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for RGVMPO Cameron County Bicycle Crashes.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 17449,
+      "file:checksum": "12205dea16ed33c3082e5dd6ae1b4cb647f3e9168afddf0b28c2c66242b61c466ec8"
+    },
+    "visual": {
+      "href": "./rgvmpo-cameron-bike-crashes.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Cameron County Bicycle Crashes Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of RGVMPO Cameron County Bicycle Crashes.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 12032,
+      "file:checksum": "12202ff9eaed9786f1c925d5fa640452b08d2e5471b74b509dae79842e3f8691a2af"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for RGVMPO Cameron County Bicycle Crashes.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 770,
+      "file:checksum": "1220680ffba41eab0c496455437d8a2976554473fda03772a2c1ebaad90f4807f06a"
+    },
+    "thumbnail": {
+      "href": "./rgvmpo-cameron-bike-crashes.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "RGVMPO Cameron County Bicycle Crashes Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for RGVMPO Cameron County Bicycle Crashes.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 36999,
+      "file:checksum": "1220fe1afc6edb10bb744deecb15c667a43093b0533310f7ea34f47745ef9a32eea8"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Cameron County Bicycle Crashes README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Cameron County Bicycle Crashes agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Cameron_County_Bicycle_Crashes/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream RGVMPO / TxDOT CRIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "RGVMPO / TxDOT CRIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgvmpo-cameron-bike-crashes.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Cameron County Bicycle Crashes PMTiles",
+      "pmtiles:layers": [
+        "rgvmpo-cameron-bike-crashes"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/rgvmpo-cameron-bike-crashes/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

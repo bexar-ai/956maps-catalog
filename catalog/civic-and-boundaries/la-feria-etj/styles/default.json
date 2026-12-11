@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of La Feria 1-Mile Extraterritorial Jurisdiction (ETJ) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../la-feria-etj.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "la-feria-etj-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "la-feria-etj",
+      "paint": {
+        "fill-color": "#0F4C5C",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "la-feria-etj-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "la-feria-etj",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

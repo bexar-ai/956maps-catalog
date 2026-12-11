@@ -1,0 +1,201 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "harlingen-industrial-parks",
+  "title": "City of Harlingen Industrial Parks",
+  "description": "4 major industrial park boundaries (including Valley International Airport / Harlingen Industrial Park areas). Mirrored from [City of Harlingen Economic Development / GIS](https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/IndustrialParks/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/harlingen-industrial-parks/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Harlingen",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "economy-and-housing"
+  ],
+  "providers": [
+    {
+      "name": "City of Harlingen Economic Development / GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/IndustrialParks/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.640527,
+          26.182147,
+          -97.632649,
+          26.205385
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:48Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 4,
+  "table:row_count": 4,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Sub",
+      "type": "string",
+      "description": "Subdivision (source field `Sub`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./harlingen-industrial-parks.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Harlingen Industrial Parks (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Harlingen Industrial Parks.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 5083,
+      "file:checksum": "1220348fd097f167a5c16f83d1976c81a03cae3d5df91876ab7e5888dcf70ca7d387"
+    },
+    "visual": {
+      "href": "./harlingen-industrial-parks.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Industrial Parks Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Harlingen Industrial Parks.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 2308,
+      "file:checksum": "12206e0ddc3fe177d874e4ca0973ba25fb44f85bd47677491c4c0218ad9ab00ccd9d"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Harlingen Industrial Parks.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 743,
+      "file:checksum": "12203bb586464b99d043bb045dfaaefbcc19475f99491c33306144a48efd0cf7b087"
+    },
+    "thumbnail": {
+      "href": "./harlingen-industrial-parks.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Harlingen Industrial Parks Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Harlingen Industrial Parks.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 25939,
+      "file:checksum": "122060c1852dad8802fc2a0dad096aa4f12d3bdc7b9d04d44ce34f523527dec50eb9"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Industrial Parks README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Industrial Parks agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/IndustrialParks/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Harlingen Economic Development / GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Harlingen Economic Development / GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./harlingen-industrial-parks.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Industrial Parks PMTiles",
+      "pmtiles:layers": [
+        "harlingen-industrial-parks"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/harlingen-industrial-parks/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cameron-hospitals",
+  "title": "Cameron County Hospitals & Acute Care Medical Centers",
+  "description": "Countywide acute care, behavioral health, rehabilitation, and specialty hospitals across Cameron County, Texas (11 deduplicated facilities from FEMA Region 6 HIFLD Hospitals and USGS National Map Structures L14) with bed counts, trauma designations, helipad availability, and ownership categories. Mirrored from [FEMA Region 6 (HIFLD) & U.S. Geological Survey (USGS)](https://services.arcgis.com/XG15cJAlne2vxtgt/arcgis/rest/services/Region_6_Hospitals_HIFLD/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/cameron-hospitals/collection.json) or read [AGENTS.md](AGENTS.md) for DuckDB recipes and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "cameron county",
+    "emergency",
+    "fema",
+    "helipad",
+    "hifld",
+    "hospitals",
+    "medical centers",
+    "safety-and-emergency",
+    "trauma",
+    "usgs"
+  ],
+  "providers": [
+    {
+      "name": "FEMA Region 6 (HIFLD) & U.S. Geological Survey (USGS)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.fema.gov/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.707041,
+          25.917848,
+          -97.509889,
+          26.174965
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:14Z",
+  "table:row_count": 11,
+  "table:columns": [
+    {
+      "name": "name",
+      "type": "string",
+      "description": "Hospital or medical center name."
+    },
+    {
+      "name": "facility_type",
+      "type": "string",
+      "description": "Hospital type (e.g., `GENERAL ACUTE CARE`, `PSYCHIATRIC`, `REHABILITATION`)."
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "description": "Operational status (`OPEN` or `CLOSED` where reported by HIFLD)."
+    },
+    {
+      "name": "owner_type",
+      "type": "string",
+      "description": "Hospital ownership category (`PROPRIETARY`, `NON-PROFIT`, `GOVERNMENT - STATE`, etc.)."
+    },
+    {
+      "name": "beds",
+      "type": "double",
+      "description": "Licensed bed count reported by HIFLD (null where unavailable)."
+    },
+    {
+      "name": "trauma_level",
+      "type": "string",
+      "description": "Designated trauma center level (e.g., `LEVEL II`, `LEVEL III`, `LEVEL IV`, or `NOT AVAILABLE`)."
+    },
+    {
+      "name": "helipad",
+      "type": "string",
+      "description": "Helipad indicator (`Y`/`N`)."
+    },
+    {
+      "name": "address",
+      "type": "string",
+      "description": "Facility street address."
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "description": "Municipality."
+    },
+    {
+      "name": "state",
+      "type": "string",
+      "description": "Two-letter state code (`TX`)."
+    },
+    {
+      "name": "zip_code",
+      "type": "string",
+      "description": "5-digit ZIP code."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Standardized county name (`Cameron`)."
+    },
+    {
+      "name": "naics_desc",
+      "type": "string",
+      "description": "NAICS healthcare industry description."
+    },
+    {
+      "name": "source_dataset",
+      "type": "string",
+      "description": "Upstream federal source layer."
+    },
+    {
+      "name": "latitude",
+      "type": "double",
+      "description": "WGS84 latitude (decimal degrees)."
+    },
+    {
+      "name": "longitude",
+      "type": "double",
+      "description": "WGS84 longitude (decimal degrees)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (POINT) stored in WGS84 (`EPSG:4326`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cameron-hospitals.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County Hospitals & Acute Care Medical Centers (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (`ROW_GROUP_SIZE=8192`, ZSTD) with bbox covering column in EPSG:4326.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 8679,
+      "file:checksum": "1220809fa8579813f12116c4c9bd4eada112ce5ed8553fee989a18d1c5fb8522eed7"
+    },
+    "visual": {
+      "href": "./cameron-hospitals.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Hospitals & Acute Care Medical Centers Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County Hospitals & Acute Care Medical Centers.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 13635,
+      "file:checksum": "1220c052aac927df97fcb718c9cfaf0fb2000e92c8d4b0d289f51e2a0ebc7fe76bc2"
+    },
+    "thumbnail": {
+      "href": "./cameron-hospitals.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County Hospitals & Acute Care Medical Centers Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County Hospitals & Acute Care Medical Centers.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 27172,
+      "file:checksum": "122038f7a325fc40f18e0a8c9d08d22947752769d025c83e3d01122f4a5acab6c208"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Cameron County Hospitals & Acute Care Medical Centers.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 756,
+      "file:checksum": "1220fea7140787d75181b9af9b4c1f3fb2c1ddd59ee190f082f588420d8232612f43"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County Hospitals & Acute Care Medical Centers README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County Hospitals & Acute Care Medical Centers agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/XG15cJAlne2vxtgt/arcgis/rest/services/Region_6_Hospitals_HIFLD/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream FEMA Region 6 (HIFLD) & U.S. Geological Survey (USGS) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.usa.gov/government-copyright",
+      "type": "text/html",
+      "title": "U.S. Federal Public Domain (17 U.S.C. § 105)"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cameron-hospitals.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Hospitals & Acute Care Medical Centers PMTiles",
+      "pmtiles:layers": [
+        "cameron-hospitals"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/cameron-hospitals/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 11
+}

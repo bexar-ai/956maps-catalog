@@ -1,0 +1,793 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cejst-justice40-cameron",
+  "title": "CEQ Climate & Economic Justice Screening Tool (CEJST / Justice40) Tracts (Cameron County)",
+  "description": "White House Council on Environmental Quality (CEQ) Climate and Economic Justice Screening Tool (CEJST / Justice40) tract-level burden indicators for Cameron County, Texas (86 Census 2010 tracts; 79 tracts / 91.9% designated federally disadvantaged across climate, energy, health, housing, legacy pollution, transportation, water, and workforce criteria). Mirrored from [White House Council on Environmental Quality (CEQ)](https://screeningtool.geoplatform.gov/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/cejst-justice40-cameron/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "cejst",
+    "climate",
+    "environment-and-water",
+    "environmental-justice",
+    "justice40",
+    "tracts"
+  ],
+  "providers": [
+    {
+      "name": "White House Council on Environmental Quality (CEQ)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://screeningtool.geoplatform.gov/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.862294,
+          25.837164,
+          -97.14288,
+          26.411571
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:50Z",
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "GEOID10",
+      "type": "string",
+      "description": "2010 FIPS Code (source field `GEOID10`)."
+    },
+    {
+      "name": "SF",
+      "type": "string",
+      "description": "State/Territory (source field `SF`)."
+    },
+    {
+      "name": "CF",
+      "type": "string",
+      "description": "County Name (source field `CF`)."
+    },
+    {
+      "name": "DF_PFS",
+      "type": "double",
+      "description": "Diagnosed diabetes among adults aged greater than or equal to 18 years (percentile) (source field `DF_PFS`)."
+    },
+    {
+      "name": "AF_PFS",
+      "type": "double",
+      "description": "Current asthma among adults aged greater than or equal to 18 years (percentile) (source field `AF_PFS`)."
+    },
+    {
+      "name": "HDF_PFS",
+      "type": "double",
+      "description": "Coronary heart disease among adults aged greater than or equal to 18 years (percentile) (source field `HDF_PFS`)."
+    },
+    {
+      "name": "DSF_PFS",
+      "type": "double",
+      "description": "Diesel particulate matter exposure (percentile) (source field `DSF_PFS`)."
+    },
+    {
+      "name": "EBF_PFS",
+      "type": "double",
+      "description": "Energy burden (percentile) (source field `EBF_PFS`)."
+    },
+    {
+      "name": "EALR_PFS",
+      "type": "double",
+      "description": "Expected agricultural loss rate (Natural Hazards Risk Index) (percentile) (source field `EALR_PFS`)."
+    },
+    {
+      "name": "EBLR_PFS",
+      "type": "double",
+      "description": "Expected building loss rate (Natural Hazards Risk Index) (percentile) (source field `EBLR_PFS`)."
+    },
+    {
+      "name": "EPLR_PFS",
+      "type": "double",
+      "description": "Expected population loss rate (Natural Hazards Risk Index) (percentile) (source field `EPLR_PFS`)."
+    },
+    {
+      "name": "HBF_PFS",
+      "type": "double",
+      "description": "Housing burden (percent) (percentile) (source field `HBF_PFS`)."
+    },
+    {
+      "name": "LLEF_PFS",
+      "type": "double",
+      "description": "Low life expectancy (percentile) (source field `LLEF_PFS`)."
+    },
+    {
+      "name": "LIF_PFS",
+      "type": "double",
+      "description": "Linguistic isolation (percent) (percentile) (source field `LIF_PFS`)."
+    },
+    {
+      "name": "LMI_PFS",
+      "type": "double",
+      "description": "Low median household income as a percent of area median income (percentile) (source field `LMI_PFS`)."
+    },
+    {
+      "name": "PM25F_PFS",
+      "type": "double",
+      "description": "PM2.5 in the air (percentile) (source field `PM25F_PFS`)."
+    },
+    {
+      "name": "HSEF",
+      "type": "double",
+      "description": "Percent individuals age 25 or over with less than high school degree (source field `HSEF`)."
+    },
+    {
+      "name": "P100_PFS",
+      "type": "double",
+      "description": "Percent of individuals < 100% Federal Poverty Line (percentile) (source field `P100_PFS`)."
+    },
+    {
+      "name": "P200_I_PFS",
+      "type": "double",
+      "description": "Percent of individuals below 200% Federal Poverty Line (percentile) (source field `P200_I_PFS`)."
+    },
+    {
+      "name": "AJDLI_ET",
+      "type": "integer",
+      "description": "Meets the less stringent low income criterion for the adjacency index? (source field `AJDLI_ET`)."
+    },
+    {
+      "name": "LPF_PFS",
+      "type": "double",
+      "description": "Percent pre-1960s housing (lead paint indicator) (percentile) (source field `LPF_PFS`)."
+    },
+    {
+      "name": "KP_PFS",
+      "type": "double",
+      "description": "Share of homes with no kitchen or indoor plumbing (percent) (percentile) (source field `KP_PFS`)."
+    },
+    {
+      "name": "NPL_PFS",
+      "type": "double",
+      "description": "Proximity to NPL sites (percentile) (source field `NPL_PFS`)."
+    },
+    {
+      "name": "RMP_PFS",
+      "type": "double",
+      "description": "Proximity to Risk Management Plan (RMP) facilities (percentile) (source field `RMP_PFS`)."
+    },
+    {
+      "name": "TSDF_PFS",
+      "type": "double",
+      "description": "Proximity to hazardous waste sites (percentile) (source field `TSDF_PFS`)."
+    },
+    {
+      "name": "TPF",
+      "type": "integer",
+      "description": "Total population (source field `TPF`)."
+    },
+    {
+      "name": "TF_PFS",
+      "type": "double",
+      "description": "Traffic proximity and volume (percentile) (source field `TF_PFS`)."
+    },
+    {
+      "name": "UF_PFS",
+      "type": "double",
+      "description": "Unemployment (percent) (percentile) (source field `UF_PFS`)."
+    },
+    {
+      "name": "WF_PFS",
+      "type": "double",
+      "description": "Wastewater discharge (percentile) (source field `WF_PFS`)."
+    },
+    {
+      "name": "UST_PFS",
+      "type": "double",
+      "description": "Leaky underground storage tanks (percentile) (source field `UST_PFS`)."
+    },
+    {
+      "name": "N_WTR",
+      "type": "integer",
+      "description": "Water and Wastewater Disadvantaged (source field `N_WTR`)."
+    },
+    {
+      "name": "N_WKFC",
+      "type": "integer",
+      "description": "Workforce Development Disadvantaged (source field `N_WKFC`)."
+    },
+    {
+      "name": "N_CLT",
+      "type": "integer",
+      "description": "Climate Change Disadvantaged (source field `N_CLT`)."
+    },
+    {
+      "name": "N_ENY",
+      "type": "integer",
+      "description": "Energy Disadvantaged (source field `N_ENY`)."
+    },
+    {
+      "name": "N_TRN",
+      "type": "integer",
+      "description": "Transportation Disadvantaged (source field `N_TRN`)."
+    },
+    {
+      "name": "N_HSG",
+      "type": "integer",
+      "description": "Housing Disadvantaged (source field `N_HSG`)."
+    },
+    {
+      "name": "N_PLN",
+      "type": "integer",
+      "description": "Legacy Pollution Disadvantaged (source field `N_PLN`)."
+    },
+    {
+      "name": "N_HLTH",
+      "type": "integer",
+      "description": "Health Disadvantaged (source field `N_HLTH`)."
+    },
+    {
+      "name": "SN_C",
+      "type": "integer",
+      "description": "Identified as disadvantaged (source field `SN_C`)."
+    },
+    {
+      "name": "DLI",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for diabetes, is low income, and has a low percent of higher ed students? (source field `DLI`)."
+    },
+    {
+      "name": "ALI",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for asthma, is low income, and has a low percent of higher ed students? (source field `ALI`)."
+    },
+    {
+      "name": "PLHSE",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for households at or below 100% federal poverty level, has low HS attainment, and has a low percent of higher ed students? (source field `PLHSE`)."
+    },
+    {
+      "name": "LMILHSE",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for low median household income as a percent of area median income, has low HS attainment, and has a low percent of higher ed students? (source field `LMILHSE`)."
+    },
+    {
+      "name": "ULHSE",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for unemployment, has low HS attainment, and has a low percent of higher ed students? (source field `ULHSE`)."
+    },
+    {
+      "name": "EPL_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for expected population loss (source field `EPL_ET`)."
+    },
+    {
+      "name": "EAL_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for expected agricultural loss (source field `EAL_ET`)."
+    },
+    {
+      "name": "EBL_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for expected building loss (source field `EBL_ET`)."
+    },
+    {
+      "name": "EB_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for energy burden (source field `EB_ET`)."
+    },
+    {
+      "name": "PM25_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for PM 2.5 exposure (source field `PM25_ET`)."
+    },
+    {
+      "name": "DS_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for diesel particulate matter (source field `DS_ET`)."
+    },
+    {
+      "name": "TP_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for traffic proximity (source field `TP_ET`)."
+    },
+    {
+      "name": "LPP_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for lead paint and the median house value is less than 90th percentile (source field `LPP_ET`)."
+    },
+    {
+      "name": "KP_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for share of homes without indoor plumbing or a kitchen (source field `KP_ET`)."
+    },
+    {
+      "name": "HB_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for housing burden (source field `HB_ET`)."
+    },
+    {
+      "name": "RMP_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for Risk Management Plan (RMP) proximity (source field `RMP_ET`)."
+    },
+    {
+      "name": "NPL_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for NPL (superfund sites) proximity (source field `NPL_ET`)."
+    },
+    {
+      "name": "TSDF_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for proximity to hazardous waste sites (source field `TSDF_ET`)."
+    },
+    {
+      "name": "WD_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for wastewater discharge (source field `WD_ET`)."
+    },
+    {
+      "name": "UST_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for leaky underwater storage tanks (source field `UST_ET`)."
+    },
+    {
+      "name": "DB_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for diabetes (source field `DB_ET`)."
+    },
+    {
+      "name": "A_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for asthma (source field `A_ET`)."
+    },
+    {
+      "name": "HD_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for heart disease (source field `HD_ET`)."
+    },
+    {
+      "name": "LLE_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for low life expectancy (source field `LLE_ET`)."
+    },
+    {
+      "name": "UN_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for unemployment (source field `UN_ET`)."
+    },
+    {
+      "name": "LISO_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for households in linguistic isolation (source field `LISO_ET`)."
+    },
+    {
+      "name": "POV_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for households at or below 100% federal poverty level (source field `POV_ET`)."
+    },
+    {
+      "name": "LMI_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for low median household income as a percent of area median income (source field `LMI_ET`)."
+    },
+    {
+      "name": "IA_LMI_ET",
+      "type": "integer",
+      "description": "Low median household income as a percent of territory median income in 2009 exceeds 90th percentile (source field `IA_LMI_ET`)."
+    },
+    {
+      "name": "IA_UN_ET",
+      "type": "integer",
+      "description": "Unemployment (percent) in 2009 exceeds 90th percentile (source field `IA_UN_ET`)."
+    },
+    {
+      "name": "IA_POV_ET",
+      "type": "integer",
+      "description": "Percentage households below 100% of federal poverty line in 2009 exceeds 90th percentile (source field `IA_POV_ET`)."
+    },
+    {
+      "name": "TC",
+      "type": "integer",
+      "description": "Total threshold criteria exceeded (source field `TC`)."
+    },
+    {
+      "name": "CC",
+      "type": "integer",
+      "description": "Total categories exceeded (source field `CC`)."
+    },
+    {
+      "name": "IAULHSE",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for unemployment and has low HS education in 2009 (island areas)? (source field `IAULHSE`)."
+    },
+    {
+      "name": "IAPLHSE",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for households at or below 100% federal poverty level and has low HS education in 2009 (island areas)? (source field `IAPLHSE`)."
+    },
+    {
+      "name": "IALMILHSE",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for low median household income as a percent of area median income and has low HS education in 2009 (island areas)? (source field `IALMILHSE`)."
+    },
+    {
+      "name": "IALMIL_76",
+      "type": "integer",
+      "description": "Low median household income as a percent of territory median income in 2009 (percentile) (source field `IALMIL_76`)."
+    },
+    {
+      "name": "IAPLHS_77",
+      "type": "integer",
+      "description": "Percentage households below 100% of federal poverty line in 2009 for island areas (percentile) (source field `IAPLHS_77`)."
+    },
+    {
+      "name": "IAULHS_78",
+      "type": "integer",
+      "description": "Unemployment (percent) in 2009 for island areas (percentile) (source field `IAULHS_78`)."
+    },
+    {
+      "name": "LHE",
+      "type": "integer",
+      "description": "Low high school education and low percent of higher ed students (source field `LHE`)."
+    },
+    {
+      "name": "IALHE",
+      "type": "integer",
+      "description": "Low high school education in 2009 (island areas) (source field `IALHE`)."
+    },
+    {
+      "name": "IAHSEF",
+      "type": "integer",
+      "description": "Percent individuals age 25 or over with less than high school degree in 2009 (source field `IAHSEF`)."
+    },
+    {
+      "name": "N_CLT_EOMI",
+      "type": "integer",
+      "description": "At least one climate threshold exceeded (source field `N_CLT_EOMI`)."
+    },
+    {
+      "name": "N_ENY_EOMI",
+      "type": "integer",
+      "description": "At least one energy threshold exceeded (source field `N_ENY_EOMI`)."
+    },
+    {
+      "name": "N_TRN_EOMI",
+      "type": "integer",
+      "description": "At least one traffic threshold exceeded (source field `N_TRN_EOMI`)."
+    },
+    {
+      "name": "N_HSG_EOMI",
+      "type": "integer",
+      "description": "At least one housing threshold exceeded (source field `N_HSG_EOMI`)."
+    },
+    {
+      "name": "N_PLN_EOMI",
+      "type": "integer",
+      "description": "At least one pollution threshold exceeded (source field `N_PLN_EOMI`)."
+    },
+    {
+      "name": "N_WTR_EOMI",
+      "type": "integer",
+      "description": "At least one water threshold exceeded (source field `N_WTR_EOMI`)."
+    },
+    {
+      "name": "N_HLTH_88",
+      "type": "integer",
+      "description": "At least one health threshold exceeded (source field `N_HLTH_88`)."
+    },
+    {
+      "name": "N_WKFC_89",
+      "type": "integer",
+      "description": "At least one workforce threshold exceeded (source field `N_WKFC_89`)."
+    },
+    {
+      "name": "FPL200S",
+      "type": "integer",
+      "description": "Exceeds Federal Poverty Level 200 threshold (source field `FPL200S`)."
+    },
+    {
+      "name": "N_WKFC_91",
+      "type": "integer",
+      "description": "Both workforce socioeconomic indicators exceeded (source field `N_WKFC_91`)."
+    },
+    {
+      "name": "TD_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for DOT travel barriers (source field `TD_ET`)."
+    },
+    {
+      "name": "TD_PFS",
+      "type": "double",
+      "description": "DOT Travel Barriers Score (percentile) (source field `TD_PFS`)."
+    },
+    {
+      "name": "FLD_PFS",
+      "type": "double",
+      "description": "Share of properties at risk of flood in 30 years (percentile) (source field `FLD_PFS`)."
+    },
+    {
+      "name": "WFR_PFS",
+      "type": "double",
+      "description": "Share of properties at risk of fire in 30 years (percentile) (source field `WFR_PFS`)."
+    },
+    {
+      "name": "FLD_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for share of properties at risk of flood in 30 years (source field `FLD_ET`)."
+    },
+    {
+      "name": "WFR_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for share of properties at risk of fire in 30 years (source field `WFR_ET`)."
+    },
+    {
+      "name": "ADJ_ET",
+      "type": "integer",
+      "description": "Is the tract surrounded by disadvantaged communities? (source field `ADJ_ET`)."
+    },
+    {
+      "name": "IS_PFS",
+      "type": "double",
+      "description": "Share of the tract's land area that is covered by impervious surface or cropland as a percent (percentile) (source field `IS_PFS`)."
+    },
+    {
+      "name": "IS_ET",
+      "type": "integer",
+      "description": "Greater than or equal to the 90th percentile for share of the tract's land area that is covered by impervious surface or cropland as a percent and is low income? (source field `IS_ET`)."
+    },
+    {
+      "name": "AML_ET",
+      "type": "integer",
+      "description": "Is there at least one abandoned mine in this census tract, where missing data is treated as False? (source field `AML_ET`)."
+    },
+    {
+      "name": "FUDS_RAW",
+      "type": "string",
+      "description": "Is there at least one Formerly Used Defense Site (FUDS) in the tract? (source field `FUDS_RAW`)."
+    },
+    {
+      "name": "FUDS_ET",
+      "type": "integer",
+      "description": "Is there at least one Formerly Used Defense Site (FUDS) in the tract, where missing data is treated as False? (source field `FUDS_ET`)."
+    },
+    {
+      "name": "IMP_FLG",
+      "type": "string",
+      "description": "Income data has been estimated (imputed) based on neighbor income (source field `IMP_FLG`)."
+    },
+    {
+      "name": "DM_B",
+      "type": "double",
+      "description": "Percent Black or African American (source field `DM_B`)."
+    },
+    {
+      "name": "DM_AI",
+      "type": "double",
+      "description": "Percent American Indian / Alaska Native (source field `DM_AI`)."
+    },
+    {
+      "name": "DM_A",
+      "type": "double",
+      "description": "Percent Asian (source field `DM_A`)."
+    },
+    {
+      "name": "DM_HI",
+      "type": "integer",
+      "description": "Percent Native Hawaiian or Pacific (source field `DM_HI`)."
+    },
+    {
+      "name": "DM_T",
+      "type": "double",
+      "description": "Percent two or more races (source field `DM_T`)."
+    },
+    {
+      "name": "DM_W",
+      "type": "double",
+      "description": "Percent White (source field `DM_W`)."
+    },
+    {
+      "name": "DM_H",
+      "type": "double",
+      "description": "Percent Hispanic or Latino (source field `DM_H`)."
+    },
+    {
+      "name": "DM_O",
+      "type": "double",
+      "description": "Percent other races (source field `DM_O`)."
+    },
+    {
+      "name": "AGE_10",
+      "type": "double",
+      "description": "Percent age under 10 (source field `AGE_10`)."
+    },
+    {
+      "name": "AGE_MIDDLE",
+      "type": "double",
+      "description": "Percent age 10 to 64 (source field `AGE_MIDDLE`)."
+    },
+    {
+      "name": "AGE_OLD",
+      "type": "double",
+      "description": "Percent age over 64 (source field `AGE_OLD`)."
+    },
+    {
+      "name": "TA_COU_116",
+      "type": "integer",
+      "description": "Number of Tribal areas within Census tract for Alaska (source field `TA_COU_116`)."
+    },
+    {
+      "name": "TA_COUNT_C",
+      "type": "integer",
+      "description": "Number of Tribal areas within Census tract (source field `TA_COUNT_C`)."
+    },
+    {
+      "name": "TA_PERC",
+      "type": "integer",
+      "description": "Percent of the Census tract that is within Tribal areas (source field `TA_PERC`)."
+    },
+    {
+      "name": "TA_PERC_FE",
+      "type": "integer",
+      "description": "Percent of the Census tract that is within Tribal areas, for display (source field `TA_PERC_FE`)."
+    },
+    {
+      "name": "UI_EXP",
+      "type": "string",
+      "description": "Methodology type used (source field `UI_EXP`)."
+    },
+    {
+      "name": "THRHLD",
+      "type": "integer",
+      "description": "Total thresholds possible (source field `THRHLD`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 86,
+  "assets": {
+    "data": {
+      "href": "./cejst-justice40-cameron.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "CEQ Climate & Economic Justice Screening Tool (CEJST / Justice40) Tracts (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for CEQ Climate & Economic Justice Screening Tool (CEJST / Justice40) Tracts (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 202140,
+      "file:checksum": "122007ffb003463f154f1686e9b81a91892f647b5c5a1034d929c45f0b5c21d260ef"
+    },
+    "visual": {
+      "href": "./cejst-justice40-cameron.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "CEQ Climate & Economic Justice Screening Tool (CEJST / Justice40) Tracts (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of CEQ Climate & Economic Justice Screening Tool (CEJST / Justice40) Tracts (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 324941,
+      "file:checksum": "12205eba91680d95250d270b5b76917404def572aa12831d698b6dabab833c957dcc"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for CEQ Climate & Economic Justice Screening Tool (CEJST / Justice40) Tracts (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 783,
+      "file:checksum": "12209fdf430b47bbc7da4475334ce6cbee4dbe1401fbbe0434c9d55d0b883a5602e0"
+    },
+    "thumbnail": {
+      "href": "./cejst-justice40-cameron.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "CEQ Climate & Economic Justice Screening Tool (CEJST / Justice40) Tracts (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for CEQ Climate & Economic Justice Screening Tool (CEJST / Justice40) Tracts (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 45044,
+      "file:checksum": "1220c8cce9bf5c5fae79a2d0445e7b803ce761423872a8b4d8d82c3e0e934802e605"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "CEQ Climate & Economic Justice Screening Tool (CEJST / Justice40) Tracts (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "CEQ Climate & Economic Justice Screening Tool (CEJST / Justice40) Tracts (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://screeningtool.geoplatform.gov/",
+      "type": "text/html",
+      "title": "Upstream White House Council on Environmental Quality (CEQ) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cejst-justice40-cameron.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "CEQ Climate & Economic Justice Screening Tool (CEJST / Justice40) Tracts (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "cejst-justice40-cameron"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/cejst-justice40-cameron/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 86,
+  "proj:code": "EPSG:4326"
+}

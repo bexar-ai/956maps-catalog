@@ -1,0 +1,226 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-bmetro-stops",
+  "title": "Brownsville Metro (BMetro) Bus Stops",
+  "description": "576 active BMetro bus stop locations (updated Oct 2026). Mirrored from [City of Brownsville / BMetro](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/BMetro_Bus_Stops_view/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/cob-bmetro-stops/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "Point",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville / BMetro",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/BMetro_Bus_Stops_view/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.542944,
+          25.865917,
+          -97.407063,
+          26.003964
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:19Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 576,
+  "table:row_count": 576,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "Id",
+      "type": "integer",
+      "description": "Source attribute `Id` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "stop_id",
+      "type": "string",
+      "description": "Source attribute `stop_id` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "stop_code",
+      "type": "string",
+      "description": "Source attribute `stop_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "stop_name",
+      "type": "string",
+      "description": "Source attribute `stop_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "stop_lat",
+      "type": "string",
+      "description": "Source attribute `stop_lat` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "stop_lon",
+      "type": "string",
+      "description": "Source attribute `stop_lon` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "location_t",
+      "type": "string",
+      "description": "Source attribute `location_t` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-bmetro-stops.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Brownsville Metro (BMetro) Bus Stops (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for Brownsville Metro (BMetro) Bus Stops.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 33136,
+      "file:checksum": "12200fd40a0ace0bf25c9dfb8db91c78f9a495b73b6565fddab929df8e5f1283bcc5"
+    },
+    "visual": {
+      "href": "./cob-bmetro-stops.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Brownsville Metro (BMetro) Bus Stops Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Brownsville Metro (BMetro) Bus Stops.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 95684,
+      "file:checksum": "12207c892a7b971aadd2136592595353627ec57c1b8d6b52815f28df2841da78693b"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Brownsville Metro (BMetro) Bus Stops.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 736,
+      "file:checksum": "1220ebe93102e4ff1a0b42b6d359a57ef9a4db5ef62f306d1408b029b164106869d8"
+    },
+    "thumbnail": {
+      "href": "./cob-bmetro-stops.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Brownsville Metro (BMetro) Bus Stops Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Brownsville Metro (BMetro) Bus Stops.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 56650,
+      "file:checksum": "122026436d37686af11686e8e0e2b6ed69afe44cb6c47c2023642190cc21877c2c9f"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Brownsville Metro (BMetro) Bus Stops README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Brownsville Metro (BMetro) Bus Stops agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/BMetro_Bus_Stops_view/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville / BMetro source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville / BMetro Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-bmetro-stops.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Brownsville Metro (BMetro) Bus Stops PMTiles",
+      "pmtiles:layers": [
+        "cob-bmetro-stops"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/cob-bmetro-stops/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

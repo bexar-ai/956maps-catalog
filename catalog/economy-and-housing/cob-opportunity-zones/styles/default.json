@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "Cameron County Federal Opportunity Zones — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cob-opportunity-zones.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cob-opportunity-zones-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cob-opportunity-zones",
+      "paint": {
+        "fill-color": "#553C9A",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cob-opportunity-zones-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cob-opportunity-zones",
+      "paint": {
+        "line-color": "#322659",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

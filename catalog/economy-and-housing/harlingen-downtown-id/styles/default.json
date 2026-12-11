@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of Harlingen Downtown Improvement District — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../harlingen-downtown-id.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "harlingen-downtown-id-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "harlingen-downtown-id",
+      "paint": {
+        "fill-color": "#7C3AED",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "harlingen-downtown-id-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "harlingen-downtown-id",
+      "paint": {
+        "line-color": "#322659",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

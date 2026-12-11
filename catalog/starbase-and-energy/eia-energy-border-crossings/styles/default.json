@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "EIA Cross-Border Energy Liquids Pipeline Crossing (Cameron County / U.S.–Mexico) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../eia-energy-border-crossings.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "eia-energy-border-crossings-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "eia-energy-border-crossings",
+      "paint": {
+        "circle-color": "#EA580C",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

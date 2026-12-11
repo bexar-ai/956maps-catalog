@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "Cameron County GTFS Transit Routes (BTS National Transit Map: Valley Metro, BMetro, Island Metro, UTRGV) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../bts-ntm-transit-routes.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "bts-ntm-transit-routes-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "bts-ntm-transit-routes",
+      "paint": {
+        "line-color": "#0369A1",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

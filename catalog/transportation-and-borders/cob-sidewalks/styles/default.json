@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "City of Brownsville Sidewalk Network — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cob-sidewalks.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cob-sidewalks-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cob-sidewalks",
+      "paint": {
+        "line-color": "#0369A1",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "txdot-cameron-evacuation-routes",
+  "title": "TxDOT Designated Hurricane Evacuation Routes (Cameron County)",
+  "description": "Official Texas Department of Transportation (TxDOT) designated hurricane evacuation corridors serving Cameron County, South Padre Island, Port Isabel, Brownsville, and Harlingen (SH 100, I-69E/US 77, I-2/US 83). Mirrored from [Texas Department of Transportation (TxDOT)](https://gis-txdot.opendata.arcgis.com/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/txdot-cameron-evacuation-routes/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "coastal",
+    "evacuation",
+    "hurricane",
+    "transportation",
+    "transportation-and-borders",
+    "txdot"
+  ],
+  "providers": [
+    {
+      "name": "Texas Department of Transportation (TxDOT)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://gis-txdot.opendata.arcgis.com/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -98.411608,
+          25.892211,
+          -97.205868,
+          26.481313
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "RTE_RB_NM",
+      "type": "string",
+      "description": "Source attribute `RTE_RB_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ROUTE_TYPE",
+      "type": "string",
+      "description": "Source attribute `ROUTE_TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MAP_LABEL",
+      "type": "string",
+      "description": "Source attribute `MAP_LABEL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RTE_PRFX",
+      "type": "string",
+      "description": "Source attribute `RTE_PRFX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 9,
+  "assets": {
+    "data": {
+      "href": "./txdot-cameron-evacuation-routes.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TxDOT Designated Hurricane Evacuation Routes (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for TxDOT Designated Hurricane Evacuation Routes (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 38892,
+      "file:checksum": "1220f78edbbad622c514569ba30c59d7d4a964362e8c404221505c94f9c8d63a4a31"
+    },
+    "visual": {
+      "href": "./txdot-cameron-evacuation-routes.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT Designated Hurricane Evacuation Routes (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TxDOT Designated Hurricane Evacuation Routes (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 137893,
+      "file:checksum": "12203964522f0345dc4f880279dc8c82b9bc0374eabe923c1af0ccf9f9fb6b6a1b97"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TxDOT Designated Hurricane Evacuation Routes (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 717,
+      "file:checksum": "122020a3af734b300428d78c7048ebec4e9faa7e6dbaa50fcb151c33b0484354502e"
+    },
+    "thumbnail": {
+      "href": "./txdot-cameron-evacuation-routes.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TxDOT Designated Hurricane Evacuation Routes (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TxDOT Designated Hurricane Evacuation Routes (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 38248,
+      "file:checksum": "122076735545e83a2bba3988099ae7a0e5d95585ab4bd770053efa407662e86d6fb9"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TxDOT Designated Hurricane Evacuation Routes (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TxDOT Designated Hurricane Evacuation Routes (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://gis-txdot.opendata.arcgis.com/",
+      "type": "text/html",
+      "title": "Upstream Texas Department of Transportation (TxDOT) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.txdot.gov/",
+      "type": "text/html",
+      "title": "Texas Department of Transportation (TxDOT) Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./txdot-cameron-evacuation-routes.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT Designated Hurricane Evacuation Routes (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "txdot-cameron-evacuation-routes"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/txdot-cameron-evacuation-routes/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 9,
+  "proj:code": "EPSG:4326"
+}

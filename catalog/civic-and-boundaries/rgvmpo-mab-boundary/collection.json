@@ -1,0 +1,214 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rgvmpo-mab-boundary",
+  "title": "RGVMPO Metropolitan Area Boundary (MAB)",
+  "description": "Official RGVMPO Metropolitan Area Boundary polygon (layer 13). Mirrored from [Rio Grande Valley Metropolitan Planning Organization](https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/RGV_MAB/FeatureServer/13) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/rgvmpo-mab-boundary/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries"
+  ],
+  "providers": [
+    {
+      "name": "Rio Grande Valley Metropolitan Planning Organization",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/RGV_MAB/FeatureServer/13"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -99.113788,
+          25.837224,
+          -97.145327,
+          26.783005
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "table:columns": [
+    {
+      "name": "Id",
+      "type": "integer",
+      "description": "Source attribute `Id` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ETL_JOB_ID",
+      "type": "integer",
+      "description": "Source attribute `ETL_JOB_ID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MPO_NBR",
+      "type": "string",
+      "description": "Source attribute `MPO_NBR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MPO_NM",
+      "type": "string",
+      "description": "Source attribute `MPO_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Sq_mi",
+      "type": "double",
+      "description": "Source attribute `Sq_mi` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 1,
+  "geoparquet:feature_count": 1,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./rgvmpo-mab-boundary.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "RGVMPO Metropolitan Area Boundary (MAB) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for RGVMPO Metropolitan Area Boundary (MAB).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 110801,
+      "file:checksum": "1220bc4a91c7361972d85c0fe441724fa8c169b8f1a022f94e1abc69f2fc2b6ebf97"
+    },
+    "visual": {
+      "href": "./rgvmpo-mab-boundary.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Metropolitan Area Boundary (MAB) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of RGVMPO Metropolitan Area Boundary (MAB).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 20256,
+      "file:checksum": "1220e147b1bd35e66c6c89eedb253763af32615da660a9ec07cb119d75c3d1a5326b"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for RGVMPO Metropolitan Area Boundary (MAB).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 713,
+      "file:checksum": "1220c23649be4bedc6fb1e09f6c4d6d4e97a38c4ae8e8c5bada95c4ac755616a995b"
+    },
+    "thumbnail": {
+      "href": "./rgvmpo-mab-boundary.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "RGVMPO Metropolitan Area Boundary (MAB) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for RGVMPO Metropolitan Area Boundary (MAB).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 27732,
+      "file:checksum": "12203f4d0c16a1ddce0a960cbd9a7ad950db516169f7b42deb3a894b8846c61b4274"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Metropolitan Area Boundary (MAB) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Metropolitan Area Boundary (MAB) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/RGV_MAB/FeatureServer/13",
+      "type": "text/html",
+      "title": "Upstream Rio Grande Valley Metropolitan Planning Organization source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Rio Grande Valley Metropolitan Planning Organization Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgvmpo-mab-boundary.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Metropolitan Area Boundary (MAB) PMTiles",
+      "pmtiles:layers": [
+        "rgvmpo-mab-boundary"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/rgvmpo-mab-boundary/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

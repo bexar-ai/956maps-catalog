@@ -1,0 +1,245 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "economy-and-housing",
+  "title": "Economy & Housing",
+  "description": "Census demographic and housing profiles, Opportunity Zones, Tax Increment Reinvestment Zones (TIRZ), colonias, HUD affordable housing, employment, trade, and commercial activity indicators. Browse collections in the [956maps data browser](https://956maps.com/#/economy-and-housing/catalog.json) or read [AGENTS.md](AGENTS.md) for DuckDB query conventions.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Economy & Housing README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Economy & Housing agent guide"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/catalog.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    },
+    {
+      "rel": "child",
+      "href": "./bls-qcew-cameron-2025/collection.json",
+      "type": "application/json",
+      "title": "BLS Quarterly Census of Employment & Wages (QCEW) — Cameron County (2025 Annual)"
+    },
+    {
+      "rel": "child",
+      "href": "./cdc-places-cameron-2025/collection.json",
+      "type": "application/json",
+      "title": "CDC PLACES 2025 Chronic Disease, Preventive Care & Health Outcomes by Census Tract (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./census-acs5-cameron-2024/collection.json",
+      "type": "application/json",
+      "title": "US Census ACS 5-Year Demographics, Income, Housing & Well-Being by Tract (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./census-bps-cameron-permits/collection.json",
+      "type": "application/json",
+      "title": "US Census Building Permits Survey (BPS) — Cameron County Residential Housing Starts (2015–2026)"
+    },
+    {
+      "rel": "child",
+      "href": "./census-lodes8-cameron-od-2023/collection.json",
+      "type": "application/json",
+      "title": "US Census LEHD LODES8 Tract-to-Tract Commute Flows (2023, Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./census-lodes8-cameron-wac-2023/collection.json",
+      "type": "application/json",
+      "title": "US Census LEHD LODES8 Workplace Employment by Census Block (2023, Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./cob-opportunity-zones/collection.json",
+      "type": "application/json",
+      "title": "Cameron County Federal Opportunity Zones"
+    },
+    {
+      "rel": "child",
+      "href": "./cob-tirz-downtown/collection.json",
+      "type": "application/json",
+      "title": "City of Brownsville TIRZ #3 Downtown"
+    },
+    {
+      "rel": "child",
+      "href": "./fdic-cameron-bank-branches/collection.json",
+      "type": "application/json",
+      "title": "FDIC Insured Retail Bank Branches (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./fhfa-hpi-brownsville-harlingen/collection.json",
+      "type": "application/json",
+      "title": "FHFA House Price Index (HPI) — Brownsville-Harlingen, TX MSA (15180)"
+    },
+    {
+      "rel": "child",
+      "href": "./harlingen-downtown-id/collection.json",
+      "type": "application/json",
+      "title": "City of Harlingen Downtown Improvement District"
+    },
+    {
+      "rel": "child",
+      "href": "./harlingen-industrial-parks/collection.json",
+      "type": "application/json",
+      "title": "City of Harlingen Industrial Parks"
+    },
+    {
+      "rel": "child",
+      "href": "./hud-assisted-housing-cameron/collection.json",
+      "type": "application/json",
+      "title": "HUD Assisted Multifamily, Insured Multifamily, Public Housing & PHAs (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./hud-chas-cameron/collection.json",
+      "type": "application/json",
+      "title": "HUD CHAS Housing Cost Burden Estimates by Census Tract (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./hud-colonias-points/collection.json",
+      "type": "application/json",
+      "title": "HUD / Texas Border Colonias Communities"
+    },
+    {
+      "rel": "child",
+      "href": "./hud-hcv-tracts-cameron/collection.json",
+      "type": "application/json",
+      "title": "HUD Housing Choice Vouchers (Section 8) by Census Tract (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./hud-lihtc-cameron/collection.json",
+      "type": "application/json",
+      "title": "HUD Low-Income Housing Tax Credit (LIHTC) Properties (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./hud-opportunity-zones-cameron/collection.json",
+      "type": "application/json",
+      "title": "HUD Qualified Opportunity Zones (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./hud-safmr-cameron-2026/collection.json",
+      "type": "application/json",
+      "title": "HUD FY2026 Small Area Fair Market Rents (SAFMR) by ZIP — Brownsville-Harlingen MSA"
+    },
+    {
+      "rel": "child",
+      "href": "./oag-colonias-2026/collection.json",
+      "type": "application/json",
+      "title": "Texas Office of the Attorney General (OAG) Colonias Boundaries (2026)"
+    },
+    {
+      "rel": "child",
+      "href": "./spi-tirz/collection.json",
+      "type": "application/json",
+      "title": "South Padre Island Tax Increment Reinvestment Zone (TIRZ) Parcels"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-cameron-nonprofits/collection.json",
+      "type": "application/json",
+      "title": "Texas Comptroller Tax-Exempt Nonprofit Organizations (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-cameron-tabc-alcohol-licenses/collection.json",
+      "type": "application/json",
+      "title": "TABC Active Alcohol Licenses & Permits (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-cameron-tdlr-licenses-summary/collection.json",
+      "type": "application/json",
+      "title": "TDLR Occupational & Business Licenses Summary by License Type (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-cameron-tobacco-retailers/collection.json",
+      "type": "application/json",
+      "title": "Texas Comptroller Active Tobacco Retailers (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-cameron-warn-layoffs/collection.json",
+      "type": "application/json",
+      "title": "Texas Workforce Commission WARN Act Layoff Notices (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-comptroller-cameron-franchise-tax/collection.json",
+      "type": "application/json",
+      "title": "Texas Comptroller Active Franchise Tax Entities (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-comptroller-cameron-mixed-beverage/collection.json",
+      "type": "application/json",
+      "title": "Texas Comptroller Mixed Beverage Gross Receipts (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-comptroller-cameron-sales-tax/collection.json",
+      "type": "application/json",
+      "title": "Texas Comptroller Active Sales Tax Permit Holders (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-oag-colonias-2020/collection.json",
+      "type": "application/json",
+      "title": "Texas OAG / TWDB Colonias Boundaries & Infrastructure Classification (2020, Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./usda-snap-cameron-retailers/collection.json",
+      "type": "application/json",
+      "title": "USDA FNS SNAP-Authorized Food Retailers (Cameron County)"
+    }
+  ],
+  "updated": "2026-12-07T18:23:50Z"
+}

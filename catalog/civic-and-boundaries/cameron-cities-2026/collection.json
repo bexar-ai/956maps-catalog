@@ -1,0 +1,204 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cameron-cities-2026",
+  "title": "Cameron County Incorporated Municipalities (All 19 Cities incl. Starbase TX)",
+  "description": "Authoritative countywide municipal boundary polygons for all 19 incorporated Cameron County cities: Brownsville, Harlingen, San Benito, Los Fresnos, La Feria, Primera, Port Isabel, Laguna Vista, Combes, Rancho Viejo, Santa Rosa, South Padre Island, Rio Hondo, Palm Valley, Los Indios, Indian Lake, Bayview, Rangerville, and Starbase (inc. May 2025). Mirrored from [Cameron County CCDOT GIS](https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/Cities/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/cameron-cities-2026/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries"
+  ],
+  "providers": [
+    {
+      "name": "Cameron County CCDOT GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/Cities/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.861802,
+          25.84021,
+          -97.148832,
+          26.279218
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:43Z",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CITY",
+      "type": "string",
+      "description": "Source attribute `CITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "POPULATION",
+      "type": "integer",
+      "description": "Source attribute `POPULATION` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 19,
+  "geoparquet:feature_count": 19,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./cameron-cities-2026.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County Incorporated Municipalities (All 19 Cities incl. Starbase TX) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Cameron County Incorporated Municipalities (All 19 Cities incl. Starbase TX).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 65964,
+      "file:checksum": "12203ba78acd5c5d9dca5a164bccd57d2537aad1ca43da89d35c3d03056db05b1c8c"
+    },
+    "visual": {
+      "href": "./cameron-cities-2026.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Incorporated Municipalities (All 19 Cities incl. Starbase TX) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County Incorporated Municipalities (All 19 Cities incl. Starbase TX).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 23386,
+      "file:checksum": "122095af0a11716a4327b40fd5c3c4c2d91a53fb24bb768c5d430d5c450e5271bbd0"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Cameron County Incorporated Municipalities (All 19 Cities incl. Starbase TX).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 750,
+      "file:checksum": "122065c12eb730015ae778670214d1a2668b8178e6fc41d4f92db132827e62e88c87"
+    },
+    "thumbnail": {
+      "href": "./cameron-cities-2026.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County Incorporated Municipalities (All 19 Cities incl. Starbase TX) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County Incorporated Municipalities (All 19 Cities incl. Starbase TX).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 59727,
+      "file:checksum": "122055d0e09185fa2b5a97b5b4c9f3e7fa14cd44a62b0453822b43e9766226c27e26"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County Incorporated Municipalities (All 19 Cities incl. Starbase TX) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County Incorporated Municipalities (All 19 Cities incl. Starbase TX) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/Cities/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Cameron County CCDOT GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Cameron County CCDOT GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cameron-cities-2026.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Incorporated Municipalities (All 19 Cities incl. Starbase TX) PMTiles",
+      "pmtiles:layers": [
+        "cameron-cities-2026"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/cameron-cities-2026/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

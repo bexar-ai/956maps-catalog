@@ -1,0 +1,1876 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "census-acs5-cameron-2024",
+  "title": "US Census ACS 5-Year Demographics, Income, Housing & Well-Being by Tract (Cameron County)",
+  "description": "US Census Bureau American Community Survey (ACS) 5-year estimates for Cameron County Census tracts (via Esri Living Atlas official Census ACS boundary views), combining population, housing basics, median household income, child well-being/poverty context, and senior well-being indicators on tract polygons. Mirrored from [US Census Bureau (via Esri Living Atlas)](https://www.census.gov/programs-surveys/acs) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/census-acs5-cameron-2024/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "acs",
+    "census",
+    "demographics",
+    "economy-and-housing",
+    "housing",
+    "income",
+    "poverty",
+    "tracts"
+  ],
+  "providers": [
+    {
+      "name": "US Census Bureau (via Esri Living Atlas)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.census.gov/programs-surveys/acs"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.862302,
+          25.837168,
+          -97.144588,
+          26.411238
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:48Z",
+  "table:columns": [
+    {
+      "name": "GEOID",
+      "type": "string",
+      "description": "Geographic Identifier - FIPS Code (source field `GEOID`)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Tract Name (source field `NAME`)."
+    },
+    {
+      "name": "ALAND",
+      "type": "integer",
+      "description": "Area of Land (Square Meters) (source field `ALAND`)."
+    },
+    {
+      "name": "AWATER",
+      "type": "integer",
+      "description": "Area of Water (Square Meters) (source field `AWATER`)."
+    },
+    {
+      "name": "State",
+      "type": "string",
+      "description": "State Name (source field `State`)."
+    },
+    {
+      "name": "County",
+      "type": "string",
+      "description": "County Name (source field `County`)."
+    },
+    {
+      "name": "B01001_001E",
+      "type": "integer",
+      "description": "Total Population (source field `B01001_001E`)."
+    },
+    {
+      "name": "B01001_001M",
+      "type": "integer",
+      "description": "Total Population - Margin of Error (source field `B01001_001M`)."
+    },
+    {
+      "name": "B01001_calc_numLT18E",
+      "type": "integer",
+      "description": "Population Less Than 18 Years (source field `B01001_calc_numLT18E`)."
+    },
+    {
+      "name": "B01001_calc_numLT18M",
+      "type": "integer",
+      "description": "Population Less Than 18 Years - Margin of Error (source field `B01001_calc_numLT18M`)."
+    },
+    {
+      "name": "B01001_calc_pctLT18E",
+      "type": "double",
+      "description": "Percent of Population that is Less Than 18 Years (source field `B01001_calc_pctLT18E`)."
+    },
+    {
+      "name": "B01001_calc_pctLT18M",
+      "type": "double",
+      "description": "Percent of Population that is Less Than 18 Years - Margin of Error (source field `B01001_calc_pctLT18M`)."
+    },
+    {
+      "name": "B01001_calc_numGE65E",
+      "type": "integer",
+      "description": "Population 65 Years and Over (source field `B01001_calc_numGE65E`)."
+    },
+    {
+      "name": "B01001_calc_numGE65M",
+      "type": "integer",
+      "description": "Population 65 Years and Over - Margin of Error (source field `B01001_calc_numGE65M`)."
+    },
+    {
+      "name": "B01001_calc_pctGE65E",
+      "type": "double",
+      "description": "Percent of Population that is 65 Years and Over (source field `B01001_calc_pctGE65E`)."
+    },
+    {
+      "name": "B01001_calc_pctGE65M",
+      "type": "double",
+      "description": "Percent of Population that is 65 Years and Over - Margin of Error (source field `B01001_calc_pctGE65M`)."
+    },
+    {
+      "name": "B01001_calc_numDependE",
+      "type": "integer",
+      "description": "Population in Dependent Age Groups (under 18 and 65+) (source field `B01001_calc_numDependE`)."
+    },
+    {
+      "name": "B01001_calc_numDependM",
+      "type": "integer",
+      "description": "Population in Dependent Age Groups (under 18 and 65+) - Margin of Error (source field `B01001_calc_numDependM`)."
+    },
+    {
+      "name": "B01001_calc_pctDependE",
+      "type": "double",
+      "description": "Percent of Population in Dependent Age Groups (under 18 and 65+) (source field `B01001_calc_pctDependE`)."
+    },
+    {
+      "name": "B01001_calc_pctDependM",
+      "type": "double",
+      "description": "Percent of Population in Dependent Age Groups (under 18 and 65+) - Margin of Error (source field `B01001_calc_pctDependM`)."
+    },
+    {
+      "name": "B01002_001E",
+      "type": "double",
+      "description": "Median Age of Total Population (source field `B01002_001E`)."
+    },
+    {
+      "name": "B01002_001M",
+      "type": "double",
+      "description": "Median Age of Total Population - Margin of Error (source field `B01002_001M`)."
+    },
+    {
+      "name": "B03002_003E",
+      "type": "integer",
+      "description": "White alone, not Hispanic or Latino Population (source field `B03002_003E`)."
+    },
+    {
+      "name": "B03002_003M",
+      "type": "integer",
+      "description": "White alone, not Hispanic or Latino Population - Margin of Error (source field `B03002_003M`)."
+    },
+    {
+      "name": "B03002_004E",
+      "type": "integer",
+      "description": "Black or African American Alone, Not Hispanic or Latino Population (source field `B03002_004E`)."
+    },
+    {
+      "name": "B03002_004M",
+      "type": "integer",
+      "description": "Black or African American Alone, Not Hispanic or Latino Population - Margin of Error (source field `B03002_004M`)."
+    },
+    {
+      "name": "B03002_005E",
+      "type": "integer",
+      "description": "American Indian and Alaska Native Alone, Not Hispanic or Latino Population (source field `B03002_005E`)."
+    },
+    {
+      "name": "B03002_005M",
+      "type": "integer",
+      "description": "American Indian and Alaska Native Alone, Not Hispanic or Latino Population - Margin of Error (source field `B03002_005M`)."
+    },
+    {
+      "name": "B03002_006E",
+      "type": "integer",
+      "description": "Asian Alone, Not Hispanic or Latino Population (source field `B03002_006E`)."
+    },
+    {
+      "name": "B03002_006M",
+      "type": "integer",
+      "description": "Asian Alone, Not Hispanic or Latino Population - Margin of Error (source field `B03002_006M`)."
+    },
+    {
+      "name": "B03002_007E",
+      "type": "integer",
+      "description": "Native Hawaiian and Other Pacific Islander Alone, Not Hispanic or Latino Population (source field `B03002_007E`)."
+    },
+    {
+      "name": "B03002_007M",
+      "type": "integer",
+      "description": "Native Hawaiian and Other Pacific Islander Alone, Not Hispanic or Latino Population - Margin of Error (source field `B03002_007M`)."
+    },
+    {
+      "name": "B03002_008E",
+      "type": "integer",
+      "description": "Some Other Race Alone, Not Hispanic or Latino Population (source field `B03002_008E`)."
+    },
+    {
+      "name": "B03002_008M",
+      "type": "integer",
+      "description": "Some Other Race Alone, Not Hispanic or Latino Population - Margin of Error (source field `B03002_008M`)."
+    },
+    {
+      "name": "B03002_009E",
+      "type": "integer",
+      "description": "Two or More Races, Not Hispanic or Latino Population (source field `B03002_009E`)."
+    },
+    {
+      "name": "B03002_009M",
+      "type": "integer",
+      "description": "Two or More Races, Not Hispanic or Latino Population - Margin of Error (source field `B03002_009M`)."
+    },
+    {
+      "name": "B03002_012E",
+      "type": "integer",
+      "description": "Hispanic or Latino Population (source field `B03002_012E`)."
+    },
+    {
+      "name": "B03002_012M",
+      "type": "integer",
+      "description": "Hispanic or Latino Population - Margin of Error (source field `B03002_012M`)."
+    },
+    {
+      "name": "B03002_calc_pctNHWhiteE",
+      "type": "double",
+      "description": "Percent of Population that is White alone, not Hispanic or Latino (source field `B03002_calc_pctNHWhiteE`)."
+    },
+    {
+      "name": "B03002_calc_pctNHWhiteM",
+      "type": "double",
+      "description": "Percent of Population that is White alone, not Hispanic or Latino - Margin of Error (source field `B03002_calc_pctNHWhiteM`)."
+    },
+    {
+      "name": "B03002_calc_pctBlackE",
+      "type": "double",
+      "description": "Percent of Population that is Black or African American Alone, Not Hispanic or Latino (source field `B03002_calc_pctBlackE`)."
+    },
+    {
+      "name": "B03002_calc_pctBlackM",
+      "type": "double",
+      "description": "Percent of Population that is Black or African American Alone, Not Hispanic or Latino - Margin of Error (source field `B03002_calc_pctBlackM`)."
+    },
+    {
+      "name": "B03002_calc_pctAIANE",
+      "type": "double",
+      "description": "Percent of Population that is American Indian and Alaska Native Alone, Not Hispanic or Latino (source field `B03002_calc_pctAIANE`)."
+    },
+    {
+      "name": "B03002_calc_pctAIANM",
+      "type": "double",
+      "description": "Percent of Population that is American Indian and Alaska Native Alone, Not Hispanic or Latino - Margin of Error (source field `B03002_calc_pctAIANM`)."
+    },
+    {
+      "name": "B03002_calc_pctAsianE",
+      "type": "double",
+      "description": "Percent of Population that is Asian Alone, Not Hispanic or Latino (source field `B03002_calc_pctAsianE`)."
+    },
+    {
+      "name": "B03002_calc_pctAsianM",
+      "type": "double",
+      "description": "Percent of Population that is Asian Alone, Not Hispanic or Latino - Margin of Error (source field `B03002_calc_pctAsianM`)."
+    },
+    {
+      "name": "B03002_calc_pctNHOPIE",
+      "type": "double",
+      "description": "Percent of Population that is Native Hawaiian and Other Pacific Islander Alone, Not Hispanic or Latino (source field `B03002_calc_pctNHOPIE`)."
+    },
+    {
+      "name": "B03002_calc_pctNHOPIM",
+      "type": "double",
+      "description": "Percent of Population that is Native Hawaiian and Other Pacific Islander Alone, Not Hispanic or Latino - Margin of Error (source field `B03002_calc_pctNHOPIM`)."
+    },
+    {
+      "name": "B03002_calc_pctOtherE",
+      "type": "double",
+      "description": "Percent of Population that is Some Other Race Alone, Not Hispanic or Latino (source field `B03002_calc_pctOtherE`)."
+    },
+    {
+      "name": "B03002_calc_pctOtherM",
+      "type": "double",
+      "description": "Percent of Population that is Some Other Race Alone, Not Hispanic or Latino - Margin of Error (source field `B03002_calc_pctOtherM`)."
+    },
+    {
+      "name": "B03002_calc_pct2OrMoreE",
+      "type": "double",
+      "description": "Percent of Population that is Two or More Races, Not Hispanic or Latino (source field `B03002_calc_pct2OrMoreE`)."
+    },
+    {
+      "name": "B03002_calc_pct2OrMoreM",
+      "type": "double",
+      "description": "Percent of Population that is Two or More Races, Not Hispanic or Latino - Margin of Error (source field `B03002_calc_pct2OrMoreM`)."
+    },
+    {
+      "name": "B03002_calc_pctHispLatE",
+      "type": "double",
+      "description": "Percent of Population that is Hispanic or Latino (source field `B03002_calc_pctHispLatE`)."
+    },
+    {
+      "name": "B03002_calc_pctHispLatM",
+      "type": "double",
+      "description": "Percent of Population that is Hispanic or Latino - Margin of Error (source field `B03002_calc_pctHispLatM`)."
+    },
+    {
+      "name": "B05011_001E",
+      "type": "integer",
+      "description": "Foreign-Born Population (source field `B05011_001E`)."
+    },
+    {
+      "name": "B05011_001M",
+      "type": "integer",
+      "description": "Foreign-Born Population - Margin of Error (source field `B05011_001M`)."
+    },
+    {
+      "name": "B05003_calc_pctFBE",
+      "type": "double",
+      "description": "Percent of Population that is Foreign Born (source field `B05003_calc_pctFBE`)."
+    },
+    {
+      "name": "B05003_calc_pctFBM",
+      "type": "double",
+      "description": "Percent of Population that is Foreign Born - Margin of Error (source field `B05003_calc_pctFBM`)."
+    },
+    {
+      "name": "B19049_001E",
+      "type": "double",
+      "description": "Median Household Income in past 12 months (inflation-adjusted dollars to last year of 5-year range) (source field `B19049_001E`)."
+    },
+    {
+      "name": "B19049_001M",
+      "type": "double",
+      "description": "Median Household Income in past 12 months (inflation-adjusted dollars to last year of 5-year range) - Margin of Error (source field `B19049_001M`)."
+    },
+    {
+      "name": "B25002_001E",
+      "type": "integer",
+      "description": "Total Housing Units (source field `B25002_001E`)."
+    },
+    {
+      "name": "B25002_001M",
+      "type": "integer",
+      "description": "Total Housing Units - Margin of Error (source field `B25002_001M`)."
+    },
+    {
+      "name": "B25002_002E",
+      "type": "integer",
+      "description": "Occupied Housing Units (source field `B25002_002E`)."
+    },
+    {
+      "name": "B25002_002M",
+      "type": "integer",
+      "description": "Occupied Housing Units - Margin of Error (source field `B25002_002M`)."
+    },
+    {
+      "name": "B25002_003E",
+      "type": "integer",
+      "description": "Vacant Housing Units (source field `B25002_003E`)."
+    },
+    {
+      "name": "B25002_003M",
+      "type": "integer",
+      "description": "Vacant Housing Units - Margin of Error (source field `B25002_003M`)."
+    },
+    {
+      "name": "B25003_001E",
+      "type": "integer",
+      "description": "Total Occupied Housing Units (source field `B25003_001E`)."
+    },
+    {
+      "name": "B25003_001M",
+      "type": "integer",
+      "description": "Total Occupied Housing Units - Margin of Error (source field `B25003_001M`)."
+    },
+    {
+      "name": "B25003_002E",
+      "type": "integer",
+      "description": "Owner-Occupied Housing Units (source field `B25003_002E`)."
+    },
+    {
+      "name": "B25003_002M",
+      "type": "integer",
+      "description": "Owner-Occupied Housing Units - Margin of Error (source field `B25003_002M`)."
+    },
+    {
+      "name": "B25003_003E",
+      "type": "integer",
+      "description": "Renter-Occupied Housing Units (source field `B25003_003E`)."
+    },
+    {
+      "name": "B25003_003M",
+      "type": "integer",
+      "description": "Renter-Occupied Housing Units - Margin of Error (source field `B25003_003M`)."
+    },
+    {
+      "name": "B25003_calc_pctOwnE",
+      "type": "double",
+      "description": "Homeownership Rate: Percent of Occupied Housing Units that are Owner-Occupied (source field `B25003_calc_pctOwnE`)."
+    },
+    {
+      "name": "B25003_calc_pctOwnM",
+      "type": "double",
+      "description": "Homeownership Rate: Percent of Occupied Housing Units that are Owner-Occupied - Margin of Error (source field `B25003_calc_pctOwnM`)."
+    },
+    {
+      "name": "B25058_001E",
+      "type": "double",
+      "description": "Median Contract Rent (Contract Rent for Renter-Occupied Housing Units Paying Cash Rent) (source field `B25058_001E`)."
+    },
+    {
+      "name": "B25058_001M",
+      "type": "double",
+      "description": "Median Contract Rent (Contract Rent for Renter-Occupied Housing Units Paying Cash Rent) - Margin of Error (source field `B25058_001M`)."
+    },
+    {
+      "name": "B25077_001E",
+      "type": "double",
+      "description": "Median Home Value (for Owner-Occupied Housing Units) (source field `B25077_001E`)."
+    },
+    {
+      "name": "B25077_001M",
+      "type": "double",
+      "description": "Median Home Value (for Owner-Occupied Housing Units) - Margin of Error (source field `B25077_001M`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "B19049_002E",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Householder under 25 years (source field `B19049_002E`)."
+    },
+    {
+      "name": "B19049_002M",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Householder under 25 years - Margin of Error (source field `B19049_002M`)."
+    },
+    {
+      "name": "B19049_003E",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Householder 25 to 44 years (source field `B19049_003E`)."
+    },
+    {
+      "name": "B19049_003M",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Householder 25 to 44 years - Margin of Error (source field `B19049_003M`)."
+    },
+    {
+      "name": "B19049_004E",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Householder 45 to 64 years (source field `B19049_004E`)."
+    },
+    {
+      "name": "B19049_004M",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Householder 45 to 64 years - Margin of Error (source field `B19049_004M`)."
+    },
+    {
+      "name": "B19049_005E",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Householder 65 years and over (source field `B19049_005E`)."
+    },
+    {
+      "name": "B19049_005M",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Householder 65 years and over - Margin of Error (source field `B19049_005M`)."
+    },
+    {
+      "name": "B19013B_001E",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Black or African American Alone Householder (source field `B19013B_001E`)."
+    },
+    {
+      "name": "B19013B_001M",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Black or African American Alone Householder - Margin of Error (source field `B19013B_001M`)."
+    },
+    {
+      "name": "B19013D_001E",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Asian Alone Householder (source field `B19013D_001E`)."
+    },
+    {
+      "name": "B19013D_001M",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Asian Alone Householder - Margin of Error (source field `B19013D_001M`)."
+    },
+    {
+      "name": "B19013F_001E",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Some Other Race Alone Householder (source field `B19013F_001E`)."
+    },
+    {
+      "name": "B19013F_001M",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Some Other Race Alone Householder - Margin of Error (source field `B19013F_001M`)."
+    },
+    {
+      "name": "B19013G_001E",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Two or More Races Householder (source field `B19013G_001E`)."
+    },
+    {
+      "name": "B19013G_001M",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Two or More Races Householder - Margin of Error (source field `B19013G_001M`)."
+    },
+    {
+      "name": "B19013H_001E",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, White alone, not Hispanic Householder (source field `B19013H_001E`)."
+    },
+    {
+      "name": "B19013H_001M",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, White alone, not Hispanic Householder - Margin of Error (source field `B19013H_001M`)."
+    },
+    {
+      "name": "B19013I_001E",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Hispanic or Latino Householder (source field `B19013I_001E`)."
+    },
+    {
+      "name": "B19013I_001M",
+      "type": "double",
+      "description": "Median Household Income in past 12 months, Hispanic or Latino Householder - Margin of Error (source field `B19013I_001M`)."
+    },
+    {
+      "name": "B19053_001E",
+      "type": "integer",
+      "description": "Total Households (source field `B19053_001E`)."
+    },
+    {
+      "name": "B19053_001M",
+      "type": "integer",
+      "description": "Total Households - Margin of Error (source field `B19053_001M`)."
+    },
+    {
+      "name": "B19053_002E",
+      "type": "integer",
+      "description": "Households with any self-employment income in past 12 months (source field `B19053_002E`)."
+    },
+    {
+      "name": "B19053_002M",
+      "type": "integer",
+      "description": "Households with any self-employment income in past 12 months - Margin of Error (source field `B19053_002M`)."
+    },
+    {
+      "name": "B19053_003E",
+      "type": "integer",
+      "description": "Households with no self-employment income in past 12 months (source field `B19053_003E`)."
+    },
+    {
+      "name": "B19053_003M",
+      "type": "integer",
+      "description": "Households with no self-employment income in past 12 months - Margin of Error (source field `B19053_003M`)."
+    },
+    {
+      "name": "B19053_calc_pctSelfempE",
+      "type": "double",
+      "description": "Percent of households with any self-employment income (source field `B19053_calc_pctSelfempE`)."
+    },
+    {
+      "name": "B19053_calc_pctSelfempM",
+      "type": "double",
+      "description": "Percent of households with any self-employment income - Margin of Error (source field `B19053_calc_pctSelfempM`)."
+    },
+    {
+      "name": "B01001_003E",
+      "type": "integer",
+      "description": "Males Under 5 Years (source field `B01001_003E`)."
+    },
+    {
+      "name": "B01001_003M",
+      "type": "integer",
+      "description": "Males Under 5 Years - Margin of Error (source field `B01001_003M`)."
+    },
+    {
+      "name": "B01001_004E",
+      "type": "integer",
+      "description": "Males 5 to 9 Years (source field `B01001_004E`)."
+    },
+    {
+      "name": "B01001_004M",
+      "type": "integer",
+      "description": "Males 5 to 9 Years - Margin of Error (source field `B01001_004M`)."
+    },
+    {
+      "name": "B01001_005E",
+      "type": "integer",
+      "description": "Males 10 to 14 Years (source field `B01001_005E`)."
+    },
+    {
+      "name": "B01001_005M",
+      "type": "integer",
+      "description": "Males 10 to 14 Years - Margin of Error (source field `B01001_005M`)."
+    },
+    {
+      "name": "B01001_006E",
+      "type": "integer",
+      "description": "Males 15 to 17 Years (source field `B01001_006E`)."
+    },
+    {
+      "name": "B01001_006M",
+      "type": "integer",
+      "description": "Males 15 to 17 Years - Margin of Error (source field `B01001_006M`)."
+    },
+    {
+      "name": "B01001_007E",
+      "type": "integer",
+      "description": "Males 18 to 19 Years (source field `B01001_007E`)."
+    },
+    {
+      "name": "B01001_007M",
+      "type": "integer",
+      "description": "Males 18 to 19 Years - Margin of Error (source field `B01001_007M`)."
+    },
+    {
+      "name": "B01001_027E",
+      "type": "integer",
+      "description": "Females Under 5 Years (source field `B01001_027E`)."
+    },
+    {
+      "name": "B01001_027M",
+      "type": "integer",
+      "description": "Females Under 5 Years - Margin of Error (source field `B01001_027M`)."
+    },
+    {
+      "name": "B01001_028E",
+      "type": "integer",
+      "description": "Females 5 to 9 Years (source field `B01001_028E`)."
+    },
+    {
+      "name": "B01001_028M",
+      "type": "integer",
+      "description": "Females 5 to 9 Years - Margin of Error (source field `B01001_028M`)."
+    },
+    {
+      "name": "B01001_029E",
+      "type": "integer",
+      "description": "Females 10 to 14 Years (source field `B01001_029E`)."
+    },
+    {
+      "name": "B01001_029M",
+      "type": "integer",
+      "description": "Females 10 to 14 Years - Margin of Error (source field `B01001_029M`)."
+    },
+    {
+      "name": "B01001_030E",
+      "type": "integer",
+      "description": "Females 15 to 17 Years (source field `B01001_030E`)."
+    },
+    {
+      "name": "B01001_030M",
+      "type": "integer",
+      "description": "Females 15 to 17 Years - Margin of Error (source field `B01001_030M`)."
+    },
+    {
+      "name": "B01001_031E",
+      "type": "integer",
+      "description": "Females 18 to 19 Years (source field `B01001_031E`)."
+    },
+    {
+      "name": "B01001_031M",
+      "type": "integer",
+      "description": "Females 18 to 19 Years - Margin of Error (source field `B01001_031M`)."
+    },
+    {
+      "name": "B05009_calc_numChildImmFE",
+      "type": "integer",
+      "description": "Children in Immigrant Families (children who are foreign born or live with at least one parent who is foreign born) (source field `B05009_calc_numChildImmFE`)."
+    },
+    {
+      "name": "B05009_calc_numChildImmFM",
+      "type": "integer",
+      "description": "Children in Immigrant Families (children who are foreign born or live with at least one parent who is foreign born) - Margin of Error (source field `B05009_calc_numChildImmFM`)."
+    },
+    {
+      "name": "B05009_calc_pctChildImmFE",
+      "type": "double",
+      "description": "Percent of Children in Immigrant Families (children who are foreign born or live with at least one parent who is foreign born) (source field `B05009_calc_pctChildImmFE`)."
+    },
+    {
+      "name": "B05009_calc_pctChildImmFM",
+      "type": "double",
+      "description": "Percent of Children in Immigrant Families (children who are foreign born or live with at least one parent who is foreign born) - Margin of Error (source field `B05009_calc_pctChildImmFM`)."
+    },
+    {
+      "name": "B09001_002E",
+      "type": "integer",
+      "description": "Total Population Under 18 in Households (source field `B09001_002E`)."
+    },
+    {
+      "name": "B09001_002M",
+      "type": "integer",
+      "description": "Total Population Under 18 in Households - Margin of Error (source field `B09001_002M`)."
+    },
+    {
+      "name": "B10002_002E",
+      "type": "integer",
+      "description": "Grandchildren Under 18 Living with Grandparent Householder whose Grandparent Householder is Responsible for Them (source field `B10002_002E`)."
+    },
+    {
+      "name": "B10002_002M",
+      "type": "integer",
+      "description": "Grandchildren Under 18 Living with Grandparent Householder whose Grandparent Householder is Responsible for Them - Margin of Error (source field `B10002_002M`)."
+    },
+    {
+      "name": "B10002_calc_pctCCGE",
+      "type": "double",
+      "description": "Percent of Children who are in the Care of Grandparents (source field `B10002_calc_pctCCGE`)."
+    },
+    {
+      "name": "B10002_calc_pctCCGM",
+      "type": "double",
+      "description": "Percent of Children who are in the Care of Grandparents - Margin of Error (source field `B10002_calc_pctCCGM`)."
+    },
+    {
+      "name": "B13016_003E",
+      "type": "integer",
+      "description": "Women 15 to 19 years old who had a birth in the past 12 months (source field `B13016_003E`)."
+    },
+    {
+      "name": "B13016_003M",
+      "type": "integer",
+      "description": "Women 15 to 19 years old who had a birth in the past 12 months - Margin of Error (source field `B13016_003M`)."
+    },
+    {
+      "name": "B13016_calc_num15to19E",
+      "type": "integer",
+      "description": "Women 15 to 19 (source field `B13016_calc_num15to19E`)."
+    },
+    {
+      "name": "B13016_calc_num15to19M",
+      "type": "integer",
+      "description": "Women 15 to 19 - Margin of Error (source field `B13016_calc_num15to19M`)."
+    },
+    {
+      "name": "B13016_calc_pct15to19E",
+      "type": "double",
+      "description": "Percent of women 15 to 19 who had a birth in the past 12 months (source field `B13016_calc_pct15to19E`)."
+    },
+    {
+      "name": "B13016_calc_pct15to19M",
+      "type": "double",
+      "description": "Percent of women 15 to 19 who had a birth in the past 12 months - Margin of Error (source field `B13016_calc_pct15to19M`)."
+    },
+    {
+      "name": "B14005_001E",
+      "type": "integer",
+      "description": "Total Population 16 to 19 Years (source field `B14005_001E`)."
+    },
+    {
+      "name": "B14005_001M",
+      "type": "integer",
+      "description": "Total Population 16 to 19 Years - Margin of Error (source field `B14005_001M`)."
+    },
+    {
+      "name": "B14005_002E",
+      "type": "integer",
+      "description": "Male Population 16 to 19 Years (source field `B14005_002E`)."
+    },
+    {
+      "name": "B14005_002M",
+      "type": "integer",
+      "description": "Male Population 16 to 19 Years - Margin of Error (source field `B14005_002M`)."
+    },
+    {
+      "name": "B14005_calc_numFYdcE",
+      "type": "integer",
+      "description": "Female Disconnected Youth 16 to 19 Years (not in school & not in labor force) (source field `B14005_calc_numFYdcE`)."
+    },
+    {
+      "name": "B14005_calc_numFYdcM",
+      "type": "integer",
+      "description": "Female Disconnected Youth 16 to 19 Years (not in school & not in labor force) - Margin of Error (source field `B14005_calc_numFYdcM`)."
+    },
+    {
+      "name": "B14005_calc_numFYempE",
+      "type": "integer",
+      "description": "Female Youth 16 to 19 Years who are Employed (source field `B14005_calc_numFYempE`)."
+    },
+    {
+      "name": "B14005_calc_numFYempM",
+      "type": "integer",
+      "description": "Female Youth 16 to 19 Years who are Employed - Margin of Error (source field `B14005_calc_numFYempM`)."
+    },
+    {
+      "name": "B14005_calc_numMYdcE",
+      "type": "integer",
+      "description": "Male Disconnected Youth 16 to 19 Years (not in school & not in labor force) (source field `B14005_calc_numMYdcE`)."
+    },
+    {
+      "name": "B14005_calc_numMYdcM",
+      "type": "integer",
+      "description": "Male Disconnected Youth 16 to 19 Years (not in school & not in labor force) - Margin of Error (source field `B14005_calc_numMYdcM`)."
+    },
+    {
+      "name": "B14005_calc_numMYempE",
+      "type": "integer",
+      "description": "Male Youth 16 to 19 Years who are Employed (source field `B14005_calc_numMYempE`)."
+    },
+    {
+      "name": "B14005_calc_numMYempM",
+      "type": "integer",
+      "description": "Male Youth 16 to 19 Years who are Employed - Margin of Error (source field `B14005_calc_numMYempM`)."
+    },
+    {
+      "name": "B14005_calc_numTYdcE",
+      "type": "integer",
+      "description": "Disconnected Youth 16 to 19 Years (not in school & not in labor force) (source field `B14005_calc_numTYdcE`)."
+    },
+    {
+      "name": "B14005_calc_numTYdcM",
+      "type": "integer",
+      "description": "Disconnected Youth 16 to 19 Years (not in school & not in labor force) - Margin of Error (source field `B14005_calc_numTYdcM`)."
+    },
+    {
+      "name": "B14005_calc_numTYempE",
+      "type": "integer",
+      "description": "Employed Youth 16 to 19 Years (source field `B14005_calc_numTYempE`)."
+    },
+    {
+      "name": "B14005_calc_numTYempM",
+      "type": "integer",
+      "description": "Employed Youth 16 to 19 Years - Margin of Error (source field `B14005_calc_numTYempM`)."
+    },
+    {
+      "name": "B14005_calc_pctFYdcE",
+      "type": "double",
+      "description": "Percent of Female Youth 16 to 19 Years who are Disconnected (not in school & not in labor force) (source field `B14005_calc_pctFYdcE`)."
+    },
+    {
+      "name": "B14005_calc_pctFYdcM",
+      "type": "double",
+      "description": "Percent of Female Youth 16 to 19 Years who are Disconnected (not in school & not in labor force) - Margin of Error (source field `B14005_calc_pctFYdcM`)."
+    },
+    {
+      "name": "B14005_calc_pctFYempE",
+      "type": "double",
+      "description": "Percent of Female Youth 16 to 19 Years who are Employed (source field `B14005_calc_pctFYempE`)."
+    },
+    {
+      "name": "B14005_calc_pctFYempM",
+      "type": "double",
+      "description": "Percent of Female Youth 16 to 19 Years who are Employed - Margin of Error (source field `B14005_calc_pctFYempM`)."
+    },
+    {
+      "name": "B14005_calc_pctMYdcE",
+      "type": "double",
+      "description": "Percent of Male Youth 16 to 19 Years who are Disconnected (not in school & not in labor force) (source field `B14005_calc_pctMYdcE`)."
+    },
+    {
+      "name": "B14005_calc_pctMYdcM",
+      "type": "double",
+      "description": "Percent of Male Youth 16 to 19 Years who are Disconnected (not in school & not in labor force) - Margin of Error (source field `B14005_calc_pctMYdcM`)."
+    },
+    {
+      "name": "B14005_calc_pctMYempE",
+      "type": "double",
+      "description": "Percent of Male Youth 16 to 19 Years who are Employed (source field `B14005_calc_pctMYempE`)."
+    },
+    {
+      "name": "B14005_calc_pctMYempM",
+      "type": "double",
+      "description": "Percent of Male Youth 16 to 19 Years who are Employed - Margin of Error (source field `B14005_calc_pctMYempM`)."
+    },
+    {
+      "name": "B14005_calc_pctTYdcE",
+      "type": "double",
+      "description": "Percent of Youth 16 to 19 Years who are Disconnected (not in school & not in labor force) (source field `B14005_calc_pctTYdcE`)."
+    },
+    {
+      "name": "B14005_calc_pctTYdcM",
+      "type": "double",
+      "description": "Percent of Youth 16 to 19 Years who are Disconnected (not in school & not in labor force) - Margin of Error (source field `B14005_calc_pctTYdcM`)."
+    },
+    {
+      "name": "B14005_calc_pctTYempE",
+      "type": "double",
+      "description": "Percent of Youth 16 to 19 Years who are Employed (source field `B14005_calc_pctTYempE`)."
+    },
+    {
+      "name": "B14005_calc_pctTYempM",
+      "type": "double",
+      "description": "Percent of Youth 16 to 19 Years who are Employed - Margin of Error (source field `B14005_calc_pctTYempM`)."
+    },
+    {
+      "name": "B16003_002E",
+      "type": "integer",
+      "description": "Population 5 to 17 years in limited English households (source field `B16003_002E`)."
+    },
+    {
+      "name": "B16003_002M",
+      "type": "integer",
+      "description": "Population 5 to 17 years in limited English households - Margin of Error (source field `B16003_002M`)."
+    },
+    {
+      "name": "B16003_calc_pctLE17LEHE",
+      "type": "double",
+      "description": "Percent of children 5 to 17 years in limited English households (source field `B16003_calc_pctLE17LEHE`)."
+    },
+    {
+      "name": "B16003_calc_pctLE17LEHM",
+      "type": "double",
+      "description": "Percent of children 5 to 17 years in limited English households - Margin of Error (source field `B16003_calc_pctLE17LEHM`)."
+    },
+    {
+      "name": "B17020_calc_numChildPovE",
+      "type": "integer",
+      "description": "Child Population (under 18 years) whose income in the past 12 months is below poverty level (source field `B17020_calc_numChildPovE`)."
+    },
+    {
+      "name": "B17020_calc_numChildPovM",
+      "type": "integer",
+      "description": "Child Population (under 18 years) whose income in the past 12 months is below poverty level - Margin of Error (source field `B17020_calc_numChildPovM`)."
+    },
+    {
+      "name": "B17020_calc_numTotChildE",
+      "type": "integer",
+      "description": "Child Population (under 18 years) for whom Poverty Status is Determined (source field `B17020_calc_numTotChildE`)."
+    },
+    {
+      "name": "B17020_calc_numTotChildM",
+      "type": "integer",
+      "description": "Child Population (under 18 years) for whom Poverty Status is Determined - Margin of Error (source field `B17020_calc_numTotChildM`)."
+    },
+    {
+      "name": "B17020_calc_pctChildPovE",
+      "type": "double",
+      "description": "Percent of Children (under 18 years) whose income in the past 12 months is below poverty level (source field `B17020_calc_pctChildPovE`)."
+    },
+    {
+      "name": "B17020_calc_pctChildPovM",
+      "type": "double",
+      "description": "Percent of Children (under 18 years) whose income in the past 12 months is below poverty level - Margin of Error (source field `B17020_calc_pctChildPovM`)."
+    },
+    {
+      "name": "B23008_calc_numAllInLFE",
+      "type": "integer",
+      "description": "Children with All Available Parents in Labor Force (source field `B23008_calc_numAllInLFE`)."
+    },
+    {
+      "name": "B23008_calc_numAllInLFM",
+      "type": "integer",
+      "description": "Children with All Available Parents in Labor Force - Margin of Error (source field `B23008_calc_numAllInLFM`)."
+    },
+    {
+      "name": "B23008_calc_pctAllInLFE",
+      "type": "double",
+      "description": "Percent of Children with All Available Parents in Labor Force (source field `B23008_calc_pctAllInLFE`)."
+    },
+    {
+      "name": "B23008_calc_pctAllInLFM",
+      "type": "double",
+      "description": "Percent of Children with All Available Parents in Labor Force - Margin of Error (source field `B23008_calc_pctAllInLFM`)."
+    },
+    {
+      "name": "B23008_calc_numNoneInLFE",
+      "type": "integer",
+      "description": "Children with No Available Parent in Labor Force (source field `B23008_calc_numNoneInLFE`)."
+    },
+    {
+      "name": "B23008_calc_numNoneInLFM",
+      "type": "integer",
+      "description": "Children with No Available Parent in Labor Force - Margin of Error (source field `B23008_calc_numNoneInLFM`)."
+    },
+    {
+      "name": "B23008_calc_pctNoneInLFE",
+      "type": "double",
+      "description": "Percent of Children with No Available Parent in Labor Force (source field `B23008_calc_pctNoneInLFE`)."
+    },
+    {
+      "name": "B23008_calc_pctNoneInLFM",
+      "type": "double",
+      "description": "Percent of Children with No Available Parent in Labor Force - Margin of Error (source field `B23008_calc_pctNoneInLFM`)."
+    },
+    {
+      "name": "B27010_017E",
+      "type": "integer",
+      "description": "Population Under 19 Years with no health insurance coverage (source field `B27010_017E`)."
+    },
+    {
+      "name": "B27010_017M",
+      "type": "integer",
+      "description": "Population Under 19 Years with no health insurance coverage - Margin of Error (source field `B27010_017M`)."
+    },
+    {
+      "name": "B27010_calc_pctNoInsLT19E",
+      "type": "double",
+      "description": "Percent of Population Under 19 with No Health Insurance Coverage (source field `B27010_calc_pctNoInsLT19E`)."
+    },
+    {
+      "name": "B27010_calc_pctNoInsLT19M",
+      "type": "double",
+      "description": "Percent of Population Under 19 with No Health Insurance Coverage - Margin of Error (source field `B27010_calc_pctNoInsLT19M`)."
+    },
+    {
+      "name": "B28005_007E",
+      "type": "integer",
+      "description": "Population Under 18 Years in Households that Have No Computer (source field `B28005_007E`)."
+    },
+    {
+      "name": "B28005_007M",
+      "type": "integer",
+      "description": "Population Under 18 Years in Households that Have No Computer - Margin of Error (source field `B28005_007M`)."
+    },
+    {
+      "name": "B28005_calc_numNoBBLT18E",
+      "type": "integer",
+      "description": "Population Under 18 Years in Households with No Broadband Internet Subscription (source field `B28005_calc_numNoBBLT18E`)."
+    },
+    {
+      "name": "B28005_calc_numNoBBLT18M",
+      "type": "integer",
+      "description": "Population Under 18 Years in Households with No Broadband Internet Subscription - Margin of Error (source field `B28005_calc_numNoBBLT18M`)."
+    },
+    {
+      "name": "B28005_calc_pctNoBBLT18E",
+      "type": "double",
+      "description": "Percent of Population Under 18 Years in Households with No Broadband Internet Subscription (source field `B28005_calc_pctNoBBLT18E`)."
+    },
+    {
+      "name": "B28005_calc_pctNoBBLT18M",
+      "type": "double",
+      "description": "Percent of Population Under 18 Years in Households with No Broadband Internet Subscription - Margin of Error (source field `B28005_calc_pctNoBBLT18M`)."
+    },
+    {
+      "name": "B28005_calc_pctNoCompLT18E",
+      "type": "double",
+      "description": "Percent of Population Under 18 in Households with No Computer (source field `B28005_calc_pctNoCompLT18E`)."
+    },
+    {
+      "name": "B28005_calc_pctNoCompLT18M",
+      "type": "double",
+      "description": "Percent of Population Under 18 in Households with No Computer - Margin of Error (source field `B28005_calc_pctNoCompLT18M`)."
+    },
+    {
+      "name": "B09005_001E",
+      "type": "integer",
+      "description": "Population Under 18 Years in Households (excluding Householders, Spouses, and Unmarried Partners) (source field `B09005_001E`)."
+    },
+    {
+      "name": "B09005_001M",
+      "type": "integer",
+      "description": "Population Under 18 Years in Households (excluding Householders, Spouses, and Unmarried Partners) - Margin of Error (source field `B09005_001M`)."
+    },
+    {
+      "name": "B09005_002E",
+      "type": "integer",
+      "description": "Population Under 18 Years in Married-Couple Households (source field `B09005_002E`)."
+    },
+    {
+      "name": "B09005_002M",
+      "type": "integer",
+      "description": "Population Under 18 Years in Married-Couple Households - Margin of Error (source field `B09005_002M`)."
+    },
+    {
+      "name": "B09005_003E",
+      "type": "integer",
+      "description": "Population Under 18 Years in Cohabiting Couple Households (source field `B09005_003E`)."
+    },
+    {
+      "name": "B09005_003M",
+      "type": "integer",
+      "description": "Population Under 18 Years in Cohabiting Couple Households - Margin of Error (source field `B09005_003M`)."
+    },
+    {
+      "name": "B09005_004E",
+      "type": "integer",
+      "description": "Population Under 18 Years in Male Householder, No Spouse/Partner Present Households (source field `B09005_004E`)."
+    },
+    {
+      "name": "B09005_004M",
+      "type": "integer",
+      "description": "Population Under 18 Years in Male Householder, No Spouse/Partner Present Households - Margin of Error (source field `B09005_004M`)."
+    },
+    {
+      "name": "B09005_005E",
+      "type": "integer",
+      "description": "Population Under 18 Years in Female Householder, No Spouse/Partner Present Households (source field `B09005_005E`)."
+    },
+    {
+      "name": "B09005_005M",
+      "type": "integer",
+      "description": "Population Under 18 Years in Female Householder, No Spouse/Partner Present Households - Margin of Error (source field `B09005_005M`)."
+    },
+    {
+      "name": "B09005_calc_pctMCHE",
+      "type": "double",
+      "description": "Percent of Children in Married-Couple Households (source field `B09005_calc_pctMCHE`)."
+    },
+    {
+      "name": "B09005_calc_pctMCHM",
+      "type": "double",
+      "description": "Percent of Children in Married-Couple Households - Margin of Error (source field `B09005_calc_pctMCHM`)."
+    },
+    {
+      "name": "B09005_calc_pctCCHE",
+      "type": "double",
+      "description": "Percent of Children in Cohabiting Couple Households (source field `B09005_calc_pctCCHE`)."
+    },
+    {
+      "name": "B09005_calc_pctCCHM",
+      "type": "double",
+      "description": "Percent of Children in Cohabiting Couple Households - Margin of Error (source field `B09005_calc_pctCCHM`)."
+    },
+    {
+      "name": "B09005_calc_pctMHHE",
+      "type": "double",
+      "description": "Percent of Children in Male Householder, No Spouse/Partner Present Households (source field `B09005_calc_pctMHHE`)."
+    },
+    {
+      "name": "B09005_calc_pctMHHM",
+      "type": "double",
+      "description": "Percent of Children in Male Householder, No Spouse/Partner Present Households - Margin of Error (source field `B09005_calc_pctMHHM`)."
+    },
+    {
+      "name": "B09005_calc_pctFHHE",
+      "type": "double",
+      "description": "Percent of Children in Female Householder, No Spouse/Partner Present Households (source field `B09005_calc_pctFHHE`)."
+    },
+    {
+      "name": "B09005_calc_pctFHHM",
+      "type": "double",
+      "description": "Percent of Children in Female Householder, No Spouse/Partner Present Households - Margin of Error (source field `B09005_calc_pctFHHM`)."
+    },
+    {
+      "name": "B01001_019E",
+      "type": "integer",
+      "description": "Males 62 to 64 Years (source field `B01001_019E`)."
+    },
+    {
+      "name": "B01001_019M",
+      "type": "integer",
+      "description": "Males 62 to 64 Years - Margin of Error (source field `B01001_019M`)."
+    },
+    {
+      "name": "B01001_020E",
+      "type": "integer",
+      "description": "Males 65 and 66 Years (source field `B01001_020E`)."
+    },
+    {
+      "name": "B01001_020M",
+      "type": "integer",
+      "description": "Males 65 and 66 Years - Margin of Error (source field `B01001_020M`)."
+    },
+    {
+      "name": "B01001_021E",
+      "type": "integer",
+      "description": "Males 67 to 69 Years (source field `B01001_021E`)."
+    },
+    {
+      "name": "B01001_021M",
+      "type": "integer",
+      "description": "Males 67 to 69 Years - Margin of Error (source field `B01001_021M`)."
+    },
+    {
+      "name": "B01001_022E",
+      "type": "integer",
+      "description": "Males 70 to 74 Years (source field `B01001_022E`)."
+    },
+    {
+      "name": "B01001_022M",
+      "type": "integer",
+      "description": "Males 70 to 74 Years - Margin of Error (source field `B01001_022M`)."
+    },
+    {
+      "name": "B01001_023E",
+      "type": "integer",
+      "description": "Males 75 to 79 Years (source field `B01001_023E`)."
+    },
+    {
+      "name": "B01001_023M",
+      "type": "integer",
+      "description": "Males 75 to 79 Years - Margin of Error (source field `B01001_023M`)."
+    },
+    {
+      "name": "B01001_024E",
+      "type": "integer",
+      "description": "Males 80 to 84 Years (source field `B01001_024E`)."
+    },
+    {
+      "name": "B01001_024M",
+      "type": "integer",
+      "description": "Males 80 to 84 Years - Margin of Error (source field `B01001_024M`)."
+    },
+    {
+      "name": "B01001_025E",
+      "type": "integer",
+      "description": "Males 85 Years and Over (source field `B01001_025E`)."
+    },
+    {
+      "name": "B01001_025M",
+      "type": "integer",
+      "description": "Males 85 Years and Over - Margin of Error (source field `B01001_025M`)."
+    },
+    {
+      "name": "B01001_043E",
+      "type": "integer",
+      "description": "Females 62 to 64 Years (source field `B01001_043E`)."
+    },
+    {
+      "name": "B01001_043M",
+      "type": "integer",
+      "description": "Females 62 to 64 Years - Margin of Error (source field `B01001_043M`)."
+    },
+    {
+      "name": "B01001_044E",
+      "type": "integer",
+      "description": "Females 65 and 66 Years (source field `B01001_044E`)."
+    },
+    {
+      "name": "B01001_044M",
+      "type": "integer",
+      "description": "Females 65 and 66 Years - Margin of Error (source field `B01001_044M`)."
+    },
+    {
+      "name": "B01001_045E",
+      "type": "integer",
+      "description": "Females 67 to 69 Years (source field `B01001_045E`)."
+    },
+    {
+      "name": "B01001_045M",
+      "type": "integer",
+      "description": "Females 67 to 69 Years - Margin of Error (source field `B01001_045M`)."
+    },
+    {
+      "name": "B01001_046E",
+      "type": "integer",
+      "description": "Females 70 to 74 Years (source field `B01001_046E`)."
+    },
+    {
+      "name": "B01001_046M",
+      "type": "integer",
+      "description": "Females 70 to 74 Years - Margin of Error (source field `B01001_046M`)."
+    },
+    {
+      "name": "B01001_047E",
+      "type": "integer",
+      "description": "Females 75 to 79 Years (source field `B01001_047E`)."
+    },
+    {
+      "name": "B01001_047M",
+      "type": "integer",
+      "description": "Females 75 to 79 Years - Margin of Error (source field `B01001_047M`)."
+    },
+    {
+      "name": "B01001_048E",
+      "type": "integer",
+      "description": "Females 80 to 84 Years (source field `B01001_048E`)."
+    },
+    {
+      "name": "B01001_048M",
+      "type": "integer",
+      "description": "Females 80 to 84 Years - Margin of Error (source field `B01001_048M`)."
+    },
+    {
+      "name": "B01001_049E",
+      "type": "integer",
+      "description": "Females 85 Years and Over (source field `B01001_049E`)."
+    },
+    {
+      "name": "B01001_049M",
+      "type": "integer",
+      "description": "Females 85 Years and Over - Margin of Error (source field `B01001_049M`)."
+    },
+    {
+      "name": "B09021_022E",
+      "type": "integer",
+      "description": "Total Population 65 Years and Over in Households (source field `B09021_022E`)."
+    },
+    {
+      "name": "B09021_022M",
+      "type": "integer",
+      "description": "Total Population 65 Years and Over in Households - Margin of Error (source field `B09021_022M`)."
+    },
+    {
+      "name": "B09021_023E",
+      "type": "integer",
+      "description": "Population 65 Years and Over who Lives Alone (source field `B09021_023E`)."
+    },
+    {
+      "name": "B09021_023M",
+      "type": "integer",
+      "description": "Population 65 Years and Over who Lives Alone - Margin of Error (source field `B09021_023M`)."
+    },
+    {
+      "name": "B09021_calc_pctLAGE65E",
+      "type": "double",
+      "description": "Percent of Population 65 Years and Over who Lives Alone (source field `B09021_calc_pctLAGE65E`)."
+    },
+    {
+      "name": "B09021_calc_pctLAGE65M",
+      "type": "double",
+      "description": "Percent of Population 65 Years and Over who Lives Alone - Margin of Error (source field `B09021_calc_pctLAGE65M`)."
+    },
+    {
+      "name": "B17020_calc_numSenPovE",
+      "type": "integer",
+      "description": "Senior Population (60 years and over) whose income in the past 12 months is below poverty level (source field `B17020_calc_numSenPovE`)."
+    },
+    {
+      "name": "B17020_calc_numSenPovM",
+      "type": "integer",
+      "description": "Senior Population (60 years and over) whose income in the past 12 months is below poverty level - Margin of Error (source field `B17020_calc_numSenPovM`)."
+    },
+    {
+      "name": "B17020_calc_numTotSenE",
+      "type": "integer",
+      "description": "Senior Population (60 years and over) for Whom Poverty Status is Determined (source field `B17020_calc_numTotSenE`)."
+    },
+    {
+      "name": "B17020_calc_numTotSenM",
+      "type": "integer",
+      "description": "Senior Population (60 years and over) for Whom Poverty Status is Determined - Margin of Error (source field `B17020_calc_numTotSenM`)."
+    },
+    {
+      "name": "B17020_calc_pctSenPovE",
+      "type": "double",
+      "description": "Percent of Seniors (60 years and over) whose income in the past 12 months is below poverty level (source field `B17020_calc_pctSenPovE`)."
+    },
+    {
+      "name": "B17020_calc_pctSenPovM",
+      "type": "double",
+      "description": "Percent of Seniors (60 years and over) whose income in the past 12 months is below poverty level - Margin of Error (source field `B17020_calc_pctSenPovM`)."
+    },
+    {
+      "name": "B18101_calc_numEldDE",
+      "type": "integer",
+      "description": "Population 65 Years and Over with a Disability (source field `B18101_calc_numEldDE`)."
+    },
+    {
+      "name": "B18101_calc_numEldDM",
+      "type": "integer",
+      "description": "Population 65 Years and Over with a Disability - Margin of Error (source field `B18101_calc_numEldDM`)."
+    },
+    {
+      "name": "B18101_calc_numTotEldE",
+      "type": "integer",
+      "description": "Population 65 Years and Over (Civilian Noninstitutionalized) (source field `B18101_calc_numTotEldE`)."
+    },
+    {
+      "name": "B18101_calc_numTotEldM",
+      "type": "integer",
+      "description": "Population 65 Years and Over (Civilian Noninstitutionalized) - Margin of Error (source field `B18101_calc_numTotEldM`)."
+    },
+    {
+      "name": "B18101_calc_pctEldDE",
+      "type": "double",
+      "description": "Percent of Population 65 Years and Over with a Disability (source field `B18101_calc_pctEldDE`)."
+    },
+    {
+      "name": "B18101_calc_pctEldDM",
+      "type": "double",
+      "description": "Percent of Population 65 Years and Over with a Disability - Margin of Error (source field `B18101_calc_pctEldDM`)."
+    },
+    {
+      "name": "B23027_027E",
+      "type": "integer",
+      "description": "Population age 65 to 69 years (source field `B23027_027E`)."
+    },
+    {
+      "name": "B23027_027M",
+      "type": "integer",
+      "description": "Population age 65 to 69 years  - Margin of Error (source field `B23027_027M`)."
+    },
+    {
+      "name": "B23027_028E",
+      "type": "integer",
+      "description": "Population age 65 to 69 years who worked in the past 12 months (source field `B23027_028E`)."
+    },
+    {
+      "name": "B23027_028M",
+      "type": "integer",
+      "description": "Population age 65 to 69 years who worked in the past 12 months - Margin of Error (source field `B23027_028M`)."
+    },
+    {
+      "name": "B23027_029E",
+      "type": "integer",
+      "description": "Population age 65 to 69 years who worked in the past 12 months, full-time, year-round (source field `B23027_029E`)."
+    },
+    {
+      "name": "B23027_029M",
+      "type": "integer",
+      "description": "Population age 65 to 69 years who worked in the past 12 months, full-time, year-round - Margin of Error (source field `B23027_029M`)."
+    },
+    {
+      "name": "B23027_030E",
+      "type": "integer",
+      "description": "Population age 65 to 69 years who worked in the past 12 months, less than full-time, year-round (source field `B23027_030E`)."
+    },
+    {
+      "name": "B23027_030M",
+      "type": "integer",
+      "description": "Population age 65 to 69 years who worked in the past 12 months, less than full-time, year-round - Margin of Error (source field `B23027_030M`)."
+    },
+    {
+      "name": "B23027_032E",
+      "type": "integer",
+      "description": "Population age 70 years and over (source field `B23027_032E`)."
+    },
+    {
+      "name": "B23027_032M",
+      "type": "integer",
+      "description": "Population age 70 years and over  - Margin of Error (source field `B23027_032M`)."
+    },
+    {
+      "name": "B23027_033E",
+      "type": "integer",
+      "description": "Population age 70 years and over who worked in the past 12 months (source field `B23027_033E`)."
+    },
+    {
+      "name": "B23027_033M",
+      "type": "integer",
+      "description": "Population age 70 years and over who worked in the past 12 months - Margin of Error (source field `B23027_033M`)."
+    },
+    {
+      "name": "B23027_034E",
+      "type": "integer",
+      "description": "Population age 70 years and over who worked in the past 12 months, full-time, year-round (source field `B23027_034E`)."
+    },
+    {
+      "name": "B23027_034M",
+      "type": "integer",
+      "description": "Population age 70 years and over who worked in the past 12 months, full-time, year-round - Margin of Error (source field `B23027_034M`)."
+    },
+    {
+      "name": "B23027_035E",
+      "type": "integer",
+      "description": "Population age 70 years and over who worked in the past 12 months, less than full-time, year-round (source field `B23027_035E`)."
+    },
+    {
+      "name": "B23027_035M",
+      "type": "integer",
+      "description": "Population age 70 years and over who worked in the past 12 months, less than full-time, year-round - Margin of Error (source field `B23027_035M`)."
+    },
+    {
+      "name": "B23027_calc_numEmpGE65E",
+      "type": "integer",
+      "description": "Population age 65 years and over who has worked in the past 12 months (source field `B23027_calc_numEmpGE65E`)."
+    },
+    {
+      "name": "B23027_calc_numEmpGE65M",
+      "type": "integer",
+      "description": "Population age 65 years and over who has worked in the past 12 months - Margin of Error (source field `B23027_calc_numEmpGE65M`)."
+    },
+    {
+      "name": "B23027_calc_pctEmp6569E",
+      "type": "double",
+      "description": "Percent of population age 65 to 69 years who worked in the past 12 months (source field `B23027_calc_pctEmp6569E`)."
+    },
+    {
+      "name": "B23027_calc_pctEmp6569M",
+      "type": "double",
+      "description": "Percent of population age 65 to 69 years who worked in the past 12 months - Margin of Error (source field `B23027_calc_pctEmp6569M`)."
+    },
+    {
+      "name": "B23027_calc_pctEmpGE65E",
+      "type": "double",
+      "description": "Percent of population age 65 years and over who has worked in the past 12 months (source field `B23027_calc_pctEmpGE65E`)."
+    },
+    {
+      "name": "B23027_calc_pctEmpGE65M",
+      "type": "double",
+      "description": "Percent of population age 65 years and over who has worked in the past 12 months - Margin of Error (source field `B23027_calc_pctEmpGE65M`)."
+    },
+    {
+      "name": "B23027_calc_pctEmpGE70E",
+      "type": "double",
+      "description": "Percent of population age 70 years and over who worked in the past 12 months (source field `B23027_calc_pctEmpGE70E`)."
+    },
+    {
+      "name": "B23027_calc_pctEmpGE70M",
+      "type": "double",
+      "description": "Percent of population age 70 years and over who worked in the past 12 months - Margin of Error (source field `B23027_calc_pctEmpGE70M`)."
+    },
+    {
+      "name": "B25072_023E",
+      "type": "integer",
+      "description": "Renter households whose householder is 65 years and over (source field `B25072_023E`)."
+    },
+    {
+      "name": "B25072_023M",
+      "type": "integer",
+      "description": "Renter households whose householder is 65 years and over - Margin of Error (source field `B25072_023M`)."
+    },
+    {
+      "name": "B25072_027E",
+      "type": "integer",
+      "description": "Renter households whose householder is 65 years and over for whom gross rent (contract rent plus tenant-paid utilities) is 30.0 to 34.9 percent of household income (source field `B25072_027E`)."
+    },
+    {
+      "name": "B25072_027M",
+      "type": "integer",
+      "description": "Renter households whose householder is 65 years and over for whom gross rent (contract rent plus tenant-paid utilities) is 30.0 to 34.9 percent of household income - Margin of Error (source field `B25072_027M`)."
+    },
+    {
+      "name": "B25072_028E",
+      "type": "integer",
+      "description": "Renter households whose householder is 65 years and over for whom gross rent (contract rent plus tenant-paid utilities) is 35.0 percent or more of household income (source field `B25072_028E`)."
+    },
+    {
+      "name": "B25072_028M",
+      "type": "integer",
+      "description": "Renter households whose householder is 65 years and over for whom gross rent (contract rent plus tenant-paid utilities) is 35.0 percent or more of household income - Margin of Error (source field `B25072_028M`)."
+    },
+    {
+      "name": "B25072_calc_numGE30pctGE65E",
+      "type": "integer",
+      "description": "Renter households whose householder is 65 years and over who spend at least 30 percent of their income on gross rent (contract rent plus tenant-paid utilities) (source field `B25072_calc_numGE30pctGE65E`)."
+    },
+    {
+      "name": "B25072_calc_numGE30pctGE65M",
+      "type": "integer",
+      "description": "Renter households whose householder is 65 years and over who spend at least 30 percent of their income on gross rent (contract rent plus tenant-paid utilities) - Margin of Error (source field `B25072_calc_numGE30pctGE65M`)."
+    },
+    {
+      "name": "B25072_calc_pctGE30pctGE65E",
+      "type": "double",
+      "description": "Percent of renter households whose householder is 65 years and over who spend at least 30 percent of their income on gross rent (contract rent plus tenant-paid utilities) (source field `B25072_calc_pctGE30pctGE65E`)."
+    },
+    {
+      "name": "B25072_calc_pctGE30pctGE65M",
+      "type": "double",
+      "description": "Percent of renter households whose householder is 65 years and over who spend at least 30 percent of their income on gross rent (contract rent plus tenant-paid utilities) - Margin of Error (source field `B25072_calc_pctGE30pctGE65M`)."
+    },
+    {
+      "name": "B25093_023E",
+      "type": "integer",
+      "description": "Owner households whose householder is 65 years and over (source field `B25093_023E`)."
+    },
+    {
+      "name": "B25093_023M",
+      "type": "integer",
+      "description": "Owner households whose householder is 65 years and over - Margin of Error (source field `B25093_023M`)."
+    },
+    {
+      "name": "B25093_027E",
+      "type": "integer",
+      "description": "Owner households whose householder is 65 years and over whose monthly owner costs are 30.0 to 34.9 percent of household income (source field `B25093_027E`)."
+    },
+    {
+      "name": "B25093_027M",
+      "type": "integer",
+      "description": "Owner households whose householder is 65 years and over whose monthly owner costs are 30.0 to 34.9 percent of household income - Margin of Error (source field `B25093_027M`)."
+    },
+    {
+      "name": "B25093_028E",
+      "type": "integer",
+      "description": "Owner households whose householder is 65 years and over whose monthly owner costs are 35.0 percent or more of household income (source field `B25093_028E`)."
+    },
+    {
+      "name": "B25093_028M",
+      "type": "integer",
+      "description": "Owner households whose householder is 65 years and over whose monthly owner costs are 35.0 percent or more of household income - Margin of Error (source field `B25093_028M`)."
+    },
+    {
+      "name": "B25093_calc_numGE30pctGE65E",
+      "type": "integer",
+      "description": "Owner households whose householder is 65 years and over who spend at least 30 percent of their income on monthly owner costs (source field `B25093_calc_numGE30pctGE65E`)."
+    },
+    {
+      "name": "B25093_calc_numGE30pctGE65M",
+      "type": "integer",
+      "description": "Owner households whose householder is 65 years and over who spend at least 30 percent of their income on monthly owner costs - Margin of Error (source field `B25093_calc_numGE30pctGE65M`)."
+    },
+    {
+      "name": "B25093_calc_pctGE30pctGE65E",
+      "type": "double",
+      "description": "Percent of owner households whose householder is 65 years and over who spend at least 30 percent of their income on monthly owner costs (source field `B25093_calc_pctGE30pctGE65E`)."
+    },
+    {
+      "name": "B25093_calc_pctGE30pctGE65M",
+      "type": "double",
+      "description": "Percent of owner households whose householder is 65 years and over who spend at least 30 percent of their income on monthly owner costs - Margin of Error (source field `B25093_calc_pctGE30pctGE65M`)."
+    },
+    {
+      "name": "B27010_066E",
+      "type": "integer",
+      "description": "Population 65 years and over with no health insurance coverage (source field `B27010_066E`)."
+    },
+    {
+      "name": "B27010_066M",
+      "type": "integer",
+      "description": "Population 65 years and over with no health insurance coverage - Margin of Error (source field `B27010_066M`)."
+    },
+    {
+      "name": "B27010_calc_pctNoInsGE65E",
+      "type": "double",
+      "description": "Percent of Population 65 and over with No Health Insurance Coverage (source field `B27010_calc_pctNoInsGE65E`)."
+    },
+    {
+      "name": "B27010_calc_pctNoInsGE65M",
+      "type": "double",
+      "description": "Percent of Population 65 and over with No Health Insurance Coverage - Margin of Error (source field `B27010_calc_pctNoInsGE65M`)."
+    },
+    {
+      "name": "B28005_019E",
+      "type": "integer",
+      "description": "Population 65 Years and Over in Households with No Computer (source field `B28005_019E`)."
+    },
+    {
+      "name": "B28005_019M",
+      "type": "integer",
+      "description": "Population 65 Years and Over in Households with No Computer - Margin of Error (source field `B28005_019M`)."
+    },
+    {
+      "name": "B28005_calc_numNoBBGE65E",
+      "type": "integer",
+      "description": "Population 65 Years and Over in Households with No Broadband Internet Subscription (source field `B28005_calc_numNoBBGE65E`)."
+    },
+    {
+      "name": "B28005_calc_numNoBBGE65M",
+      "type": "integer",
+      "description": "Population 65 Years and Over in Households with No Broadband Internet Subscription - Margin of Error (source field `B28005_calc_numNoBBGE65M`)."
+    },
+    {
+      "name": "B28005_calc_pctNoBBGE65E",
+      "type": "double",
+      "description": "Percent of Population 65 Years and Over in Households with No Broadband Internet Subscription (source field `B28005_calc_pctNoBBGE65E`)."
+    },
+    {
+      "name": "B28005_calc_pctNoBBGE65M",
+      "type": "double",
+      "description": "Percent of Population 65 Years and Over in Households with No Broadband Internet Subscription - Margin of Error (source field `B28005_calc_pctNoBBGE65M`)."
+    },
+    {
+      "name": "B28005_calc_pctNoCompGE65E",
+      "type": "double",
+      "description": "Percent of Population 65 Years and Over in Households with No Computer (source field `B28005_calc_pctNoCompGE65E`)."
+    },
+    {
+      "name": "B28005_calc_pctNoCompGE65M",
+      "type": "double",
+      "description": "Percent of Population 65 Years and Over in Households with No Computer - Margin of Error (source field `B28005_calc_pctNoCompGE65M`)."
+    },
+    {
+      "name": "C27001B_008E",
+      "type": "integer",
+      "description": "Black or African American Alone Population 65 Years and Over (Civilian Noninstitutionalized) (source field `C27001B_008E`)."
+    },
+    {
+      "name": "C27001B_008M",
+      "type": "integer",
+      "description": "Black or African American Alone Population 65 Years and Over (Civilian Noninstitutionalized) - Margin of Error (source field `C27001B_008M`)."
+    },
+    {
+      "name": "C27001C_008E",
+      "type": "integer",
+      "description": "American Indian and Alaska Native Alone Population 65 Years and Over (Civilian Noninstitutionalized) (source field `C27001C_008E`)."
+    },
+    {
+      "name": "C27001C_008M",
+      "type": "integer",
+      "description": "American Indian and Alaska Native Alone Population 65 Years and Over (Civilian Noninstitutionalized) - Margin of Error (source field `C27001C_008M`)."
+    },
+    {
+      "name": "C27001D_008E",
+      "type": "integer",
+      "description": "Asian Alone Population 65 Years and Over (Civilian Noninstitutionalized) (source field `C27001D_008E`)."
+    },
+    {
+      "name": "C27001D_008M",
+      "type": "integer",
+      "description": "Asian Alone Population 65 Years and Over (Civilian Noninstitutionalized) - Margin of Error (source field `C27001D_008M`)."
+    },
+    {
+      "name": "C27001E_008E",
+      "type": "integer",
+      "description": "Native Hawaiian and Other Pacific Islander Alone Population 65 Years and Over (Civilian Noninstitutionalized) (source field `C27001E_008E`)."
+    },
+    {
+      "name": "C27001E_008M",
+      "type": "integer",
+      "description": "Native Hawaiian and Other Pacific Islander Alone Population 65 Years and Over (Civilian Noninstitutionalized) - Margin of Error (source field `C27001E_008M`)."
+    },
+    {
+      "name": "C27001F_008E",
+      "type": "integer",
+      "description": "Some Other Race Alone Population 65 Years and Over (Civilian Noninstitutionalized) (source field `C27001F_008E`)."
+    },
+    {
+      "name": "C27001F_008M",
+      "type": "integer",
+      "description": "Some Other Race Alone Population 65 Years and Over (Civilian Noninstitutionalized) - Margin of Error (source field `C27001F_008M`)."
+    },
+    {
+      "name": "C27001G_008E",
+      "type": "integer",
+      "description": "Two or More Races Population 65 Years and Over (Civilian Noninstitutionalized) (source field `C27001G_008E`)."
+    },
+    {
+      "name": "C27001G_008M",
+      "type": "integer",
+      "description": "Two or More Races Population 65 Years and Over (Civilian Noninstitutionalized) - Margin of Error (source field `C27001G_008M`)."
+    },
+    {
+      "name": "C27001H_008E",
+      "type": "integer",
+      "description": "White alone, not Hispanic or Latino Population 65 Years and Over (Civilian Noninstitutionalized) (source field `C27001H_008E`)."
+    },
+    {
+      "name": "C27001H_008M",
+      "type": "integer",
+      "description": "White alone, not Hispanic or Latino Population 65 Years and Over (Civilian Noninstitutionalized) - Margin of Error (source field `C27001H_008M`)."
+    },
+    {
+      "name": "C27001I_008E",
+      "type": "integer",
+      "description": "Hispanic or Latino Population 65 Years and Over (Civilian Noninstitutionalized) (source field `C27001I_008E`)."
+    },
+    {
+      "name": "C27001I_008M",
+      "type": "integer",
+      "description": "Hispanic or Latino Population 65 Years and Over (Civilian Noninstitutionalized) - Margin of Error (source field `C27001I_008M`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 121,
+  "assets": {
+    "data": {
+      "href": "./census-acs5-cameron-2024.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "US Census ACS 5-Year Demographics, Income, Housing & Well-Being by Tract (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for US Census ACS 5-Year Demographics, Income, Housing & Well-Being by Tract (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 745762,
+      "file:checksum": "1220896d65138e2ca9036a2908d20823d0c2e67ec0c87d166401780ad82a6d6314f9"
+    },
+    "visual": {
+      "href": "./census-acs5-cameron-2024.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "US Census ACS 5-Year Demographics, Income, Housing & Well-Being by Tract (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of US Census ACS 5-Year Demographics, Income, Housing & Well-Being by Tract (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 611064,
+      "file:checksum": "122038222069325a4b0a6fa2b45a33fe533dd4c7dae37cb986492139a405f8d9f653"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for US Census ACS 5-Year Demographics, Income, Housing & Well-Being by Tract (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 788,
+      "file:checksum": "1220866eea492738f68f9dd0036f41dcad341eb0f16844f53a0c281d60e790473ee5"
+    },
+    "thumbnail": {
+      "href": "./census-acs5-cameron-2024.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "US Census ACS 5-Year Demographics, Income, Housing & Well-Being by Tract (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for US Census ACS 5-Year Demographics, Income, Housing & Well-Being by Tract (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 61020,
+      "file:checksum": "12209d74913e99bac012dcef5175e00fc48946720e1b5712cd3ef90da892b6ae1cd9"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "US Census ACS 5-Year Demographics, Income, Housing & Well-Being by Tract (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "US Census ACS 5-Year Demographics, Income, Housing & Well-Being by Tract (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.census.gov/programs-surveys/acs",
+      "type": "text/html",
+      "title": "Upstream US Census Bureau (via Esri Living Atlas) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.esri.com/en-us/legal/terms/full-master-agreement",
+      "type": "text/html",
+      "title": "US Census Bureau (via Esri Living Atlas) Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./census-acs5-cameron-2024.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "US Census ACS 5-Year Demographics, Income, Housing & Well-Being by Tract (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "census-acs5-cameron-2024"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/census-acs5-cameron-2024/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 121,
+  "proj:code": "EPSG:4326"
+}

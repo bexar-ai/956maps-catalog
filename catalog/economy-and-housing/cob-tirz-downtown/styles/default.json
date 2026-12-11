@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of Brownsville TIRZ #3 Downtown — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cob-tirz-downtown.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cob-tirz-downtown-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cob-tirz-downtown",
+      "paint": {
+        "fill-color": "#6B46C1",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cob-tirz-downtown-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cob-tirz-downtown",
+      "paint": {
+        "line-color": "#322659",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

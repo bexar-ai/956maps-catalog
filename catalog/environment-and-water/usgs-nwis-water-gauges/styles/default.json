@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "USGS NWIS Stream, Resaca & Groundwater Monitoring Stations (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../usgs-nwis-water-gauges.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "usgs-nwis-water-gauges-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "usgs-nwis-water-gauges",
+      "paint": {
+        "circle-color": "#0284C7",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

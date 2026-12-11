@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "Cameron County Hospitals & Acute Care Medical Centers — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-hospitals.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-hospitals-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "cameron-hospitals",
+      "paint": {
+        "circle-color": "#C53030",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

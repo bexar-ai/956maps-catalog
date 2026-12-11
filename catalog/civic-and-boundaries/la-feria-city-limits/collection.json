@@ -1,0 +1,199 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "la-feria-city-limits",
+  "title": "City of La Feria City Limits",
+  "description": "Official City of La Feria corporate boundary (updated Jan 2026). Mirrored from [City of La Feria GIS](https://services3.arcgis.com/xPqNkiqiM7mnZAQv/arcgis/rest/services/LA_FERIA_CITY_LIMITS_VIEW/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/la-feria-city-limits/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries"
+  ],
+  "providers": [
+    {
+      "name": "City of La Feria GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services3.arcgis.com/xPqNkiqiM7mnZAQv/arcgis/rest/services/LA_FERIA_CITY_LIMITS_VIEW/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.861819,
+          26.066443,
+          -97.801349,
+          26.177994
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CITY",
+      "type": "string",
+      "description": "Source attribute `CITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 1,
+  "geoparquet:feature_count": 1,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./la-feria-city-limits.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of La Feria City Limits (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for City of La Feria City Limits.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 9571,
+      "file:checksum": "1220cc8b972fe2741d92c1faacd8bbbcc69905022e752326b83c1ec7e5e1146080a9"
+    },
+    "visual": {
+      "href": "./la-feria-city-limits.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of La Feria City Limits Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of La Feria City Limits.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 2891,
+      "file:checksum": "12201210d51b39cc4af82528c668635ec7795b51b9f6c3bfeb815e70e4e02b1abd81"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of La Feria City Limits.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 707,
+      "file:checksum": "12208eb618975a505849a34b206516de5666ae4d4d324a298ec4e2334aaac0cda418"
+    },
+    "thumbnail": {
+      "href": "./la-feria-city-limits.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of La Feria City Limits Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of La Feria City Limits.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 26225,
+      "file:checksum": "122091082ff667b3cc740b8c13daafe7b216641cd70a43a149205aca65042bbf9fbb"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of La Feria City Limits README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of La Feria City Limits agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services3.arcgis.com/xPqNkiqiM7mnZAQv/arcgis/rest/services/LA_FERIA_CITY_LIMITS_VIEW/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of La Feria GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of La Feria GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./la-feria-city-limits.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of La Feria City Limits PMTiles",
+      "pmtiles:layers": [
+        "la-feria-city-limits"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/la-feria-city-limits/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

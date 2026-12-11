@@ -1,0 +1,214 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rgvmpo-thoroughfare-plan",
+  "title": "RGVMPO Regional Thoroughfare Plan (2024)",
+  "description": "Rio Grande Valley Metropolitan Planning Organization (RGVMPO) Metropolitan Thoroughfare Plan roadway corridor segments clipped to Cameron County, Texas (2,390 deduplicated corridor segments with functional classification and planned right-of-way attributes). Mirrored from [Rio Grande Valley Metropolitan Planning Organization](https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Thoroughfare_Plan_2024_10242024/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/rgvmpo-thoroughfare-plan/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "Rio Grande Valley Metropolitan Planning Organization",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Thoroughfare_Plan_2024_10242024/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.866221,
+          25.860279,
+          -97.150207,
+          26.347492
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Fin_Cat",
+      "type": "string",
+      "description": "Source attribute `Fin_Cat` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Year",
+      "type": "integer",
+      "description": "Source attribute `Year` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ROW",
+      "type": "string",
+      "description": "Source attribute `ROW` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NOTES",
+      "type": "string",
+      "description": "Source attribute `NOTES` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 2390,
+  "geoparquet:feature_count": 2390,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./rgvmpo-thoroughfare-plan.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "RGVMPO Regional Thoroughfare Plan (2024) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for RGVMPO Regional Thoroughfare Plan (2024).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 262241,
+      "file:checksum": "122007c369c9461347bc609bc0ab873b15cdb7f877d6f295ebed1f13b9653cfb1516"
+    },
+    "visual": {
+      "href": "./rgvmpo-thoroughfare-plan.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Regional Thoroughfare Plan (2024) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of RGVMPO Regional Thoroughfare Plan (2024).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1123894,
+      "file:checksum": "12203feea7cd140940eeebedeb4d1ee79dc73f17598e61c73e4b340406b88609c081"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for RGVMPO Regional Thoroughfare Plan (2024).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 675,
+      "file:checksum": "12200c18bae18f4e19e001b506a5d67a71d7556a497f31e1b6d182c1f74fa394d8cd"
+    },
+    "thumbnail": {
+      "href": "./rgvmpo-thoroughfare-plan.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "RGVMPO Regional Thoroughfare Plan (2024) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for RGVMPO Regional Thoroughfare Plan (2024).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 88234,
+      "file:checksum": "1220b16413ac6626409ab35c46768ccd6f6652529f14ff342697214d61753ab767e5"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Regional Thoroughfare Plan (2024) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Regional Thoroughfare Plan (2024) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Thoroughfare_Plan_2024_10242024/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Rio Grande Valley Metropolitan Planning Organization source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Rio Grande Valley Metropolitan Planning Organization Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgvmpo-thoroughfare-plan.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Regional Thoroughfare Plan (2024) PMTiles",
+      "pmtiles:layers": [
+        "rgvmpo-thoroughfare-plan"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/rgvmpo-thoroughfare-plan/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

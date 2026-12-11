@@ -1,0 +1,253 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "bts-ntm-transit-routes",
+  "title": "Cameron County GTFS Transit Routes (BTS National Transit Map: Valley Metro, BMetro, Island Metro, UTRGV)",
+  "description": "GTFS-derived fixed-route network in ArcGIS REST covering all 4 Cameron/RGV agencies (87 route records in Cameron bbox: Valley Metro NTD 60090, BMetro NTD 60014, SPI Island Metro NTD 60173, UTRGV VOLT NTD 60273). Use spatial filter to Cameron County. Mirrored from [U.S. DOT Bureau of Transportation Statistics / National Transit Map](https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Routes/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/bts-ntm-transit-routes/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "U.S. DOT Bureau of Transportation Statistics / National Transit Map",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Routes/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -98.24154,
+          25.86599,
+          -97.1604,
+          26.48289
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:17Z",
+  "table:columns": [
+    {
+      "name": "ntd_id",
+      "type": "string",
+      "description": "Source attribute `ntd_id` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "feed_id",
+      "type": "string",
+      "description": "Source attribute `feed_id` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "shape_id",
+      "type": "string",
+      "description": "Source attribute `shape_id` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "route_id",
+      "type": "string",
+      "description": "Source attribute `route_id` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "agency_id",
+      "type": "string",
+      "description": "Source attribute `agency_id` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "route_short_name",
+      "type": "string",
+      "description": "Source attribute `route_short_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "route_long_name",
+      "type": "string",
+      "description": "Source attribute `route_long_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "route_type",
+      "type": "string",
+      "description": "Source attribute `route_type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "route_type_text",
+      "type": "string",
+      "description": "Source attribute `route_type_text` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "route_url",
+      "type": "string",
+      "description": "Source attribute `route_url` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "route_color",
+      "type": "string",
+      "description": "Source attribute `route_color` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "route_text_color",
+      "type": "string",
+      "description": "Source attribute `route_text_color` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "download_date",
+      "type": "string",
+      "description": "Source attribute `download_date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OID",
+      "type": "integer",
+      "description": "Source attribute `OID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 87,
+  "geoparquet:feature_count": 87,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./bts-ntm-transit-routes.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County GTFS Transit Routes (BTS National Transit Map: Valley Metro, BMetro, Island Metro, UTRGV) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Cameron County GTFS Transit Routes (BTS National Transit Map: Valley Metro, BMetro, Island Metro, UTRGV).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 44455,
+      "file:checksum": "1220f481879590627348728508d363709cbd4ab8fd281c771adb6ed2c23642438444"
+    },
+    "visual": {
+      "href": "./bts-ntm-transit-routes.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County GTFS Transit Routes (BTS National Transit Map: Valley Metro, BMetro, Island Metro, UTRGV) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County GTFS Transit Routes (BTS National Transit Map: Valley Metro, BMetro, Island Metro, UTRGV).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 381809,
+      "file:checksum": "1220c3743eac703b3629b49342ddb6e3487a847558c1e76a2b4305fcaf621a943c9d"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Cameron County GTFS Transit Routes (BTS National Transit Map: Valley Metro, BMetro, Island Metro, UTRGV).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 733,
+      "file:checksum": "12203068b2ac3c640e6529e6cff778373e48fad72432a6678a7725e71671edd1c441"
+    },
+    "thumbnail": {
+      "href": "./bts-ntm-transit-routes.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County GTFS Transit Routes (BTS National Transit Map: Valley Metro, BMetro, Island Metro, UTRGV) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County GTFS Transit Routes (BTS National Transit Map: Valley Metro, BMetro, Island Metro, UTRGV).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 46153,
+      "file:checksum": "12208013e7c110f64b534f56b34297d6f9476f93413dee4ee33c6c408bd13bcd9e2e"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County GTFS Transit Routes (BTS National Transit Map: Valley Metro, BMetro, Island Metro, UTRGV) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County GTFS Transit Routes (BTS National Transit Map: Valley Metro, BMetro, Island Metro, UTRGV) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Routes/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream U.S. DOT Bureau of Transportation Statistics / National Transit Map source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./bts-ntm-transit-routes.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County GTFS Transit Routes (BTS National Transit Map: Valley Metro, BMetro, Island Metro, UTRGV) PMTiles",
+      "pmtiles:layers": [
+        "bts-ntm-transit-routes"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/bts-ntm-transit-routes/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

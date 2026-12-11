@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "TPWD State Park Trails (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../tpwd-state-park-trails.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "tpwd-state-park-trails-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "tpwd-state-park-trails",
+      "paint": {
+        "line-color": "#0891B2",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

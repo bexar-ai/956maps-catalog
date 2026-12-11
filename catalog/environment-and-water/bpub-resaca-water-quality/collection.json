@@ -1,0 +1,337 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "bpub-resaca-water-quality",
+  "title": "Brownsville PUB Resaca Water Quality Monitoring Samples",
+  "description": "250 resaca water quality monitoring samples with temperature, turbidity, DO, pH, TDS, chlorophyll, phosphorus, TKN, and E. coli. Mirrored from [Brownsville Public Utilities Board](https://services1.arcgis.com/RCeKzom3YjVSzLle/arcgis/rest/services/Resaca_Water_Quality_Samples_Final/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/bpub-resaca-water-quality/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details. WARNING — UPSTREAM COLUMN-HEADER SHIFT (BPUB shapefile 10-character truncation): Several water-quality field names in the upstream BPUB ArcGIS service do NOT match the physical values they contain: `Secchi_Dep` holds Specific Conductance (µS/cm, ~2400–3821) while `Secchi_D_1` holds actual Secchi depth (cm, ~32.5–52.5); `E_Coli__MP` holds Nitrate/Ammonia (mg/L, e.g. '<0.290') while `E_Coli___1` holds actual E. coli (MPN/100 mL, e.g. '1986.3', '>2419.6'); `DO` holds dissolved oxygen (mg/L) while `DO_1` holds % saturation; `VSS__mg_L_` holds actual TSS (mg/L) while `VSS__mg_L1` holds actual VSS (mg/L); `Alkalinity` holds Total Hardness while `Alkalini_1` holds Alkalinity; and `Date` holds month name while `Field5` holds day of month (2016–2018 samples).",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Brownsville PUB",
+    "Cameron County",
+    "Point",
+    "Rio Grande Valley",
+    "Texas",
+    "environment-and-water"
+  ],
+  "providers": [
+    {
+      "name": "Brownsville Public Utilities Board",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services1.arcgis.com/RCeKzom3YjVSzLle/arcgis/rest/services/Resaca_Water_Quality_Samples_Final/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.511089,
+          25.899822,
+          -97.459875,
+          25.943394
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:50Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 250,
+  "table:row_count": 250,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "Location",
+      "type": "string",
+      "description": "Source attribute `Location` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Site_Name",
+      "type": "string",
+      "description": "Source attribute `Site_Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Sample_ID",
+      "type": "string",
+      "description": "Source attribute `Sample_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Date",
+      "type": "string",
+      "description": "Sample month name (e.g., 'March'); combine with `Field5` (day) and `Year` (2016–2018)."
+    },
+    {
+      "name": "Field5",
+      "type": "integer",
+      "description": "Sample day of month (integer); combine with `Date` (month name) and `Year`."
+    },
+    {
+      "name": "Year",
+      "type": "integer",
+      "description": "Source attribute `Year` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Time",
+      "type": "string",
+      "description": "Source attribute `Time` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Temp__°C_",
+      "type": "double",
+      "description": "Source attribute `Temp__°C_` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Depth__m_",
+      "type": "double",
+      "description": "Source attribute `Depth__m_` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Secchi_Dep",
+      "type": "string",
+      "description": "UPSTREAM HEADER SHIFT: Holds Specific Conductance (µS/cm, ~2400–3821), NOT Secchi depth. Actual Secchi depth is in `Secchi_D_1`."
+    },
+    {
+      "name": "Secchi_D_1",
+      "type": "string",
+      "description": "UPSTREAM HEADER SHIFT: Holds actual Secchi disk depth (cm, ~32.5–52.5)."
+    },
+    {
+      "name": "Turbidity",
+      "type": "double",
+      "description": "Source attribute `Turbidity` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DO",
+      "type": "string",
+      "description": "Dissolved oxygen concentration (mg/L)."
+    },
+    {
+      "name": "DO_1",
+      "type": "string",
+      "description": "Dissolved oxygen percent saturation (%)."
+    },
+    {
+      "name": "pH",
+      "type": "double",
+      "description": "Source attribute `pH` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TDS",
+      "type": "integer",
+      "description": "Source attribute `TDS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Chlorophyl",
+      "type": "double",
+      "description": "Source attribute `Chlorophyl` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Carlson_s",
+      "type": "integer",
+      "description": "Source attribute `Carlson_s` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TSS__mg_L_",
+      "type": "string",
+      "description": "UPSTREAM HEADER SHIFT: Low-range nutrient/organic parameter (~0.66), NOT TSS. Actual TSS (mg/L) is in `VSS__mg_L_`."
+    },
+    {
+      "name": "VSS__mg_L_",
+      "type": "string",
+      "description": "UPSTREAM HEADER SHIFT: Holds actual Total Suspended Solids (TSS, mg/L)."
+    },
+    {
+      "name": "VSS__mg_L1",
+      "type": "string",
+      "description": "UPSTREAM HEADER SHIFT: Holds actual Volatile Suspended Solids (VSS, mg/L)."
+    },
+    {
+      "name": "Alkalinity",
+      "type": "string",
+      "description": "UPSTREAM HEADER SHIFT: Holds Total Hardness (~504 mg/L), NOT Alkalinity. Actual Alkalinity is in `Alkalini_1`."
+    },
+    {
+      "name": "Alkalini_1",
+      "type": "string",
+      "description": "UPSTREAM HEADER SHIFT: Holds actual Alkalinity (~144.5 mg/L)."
+    },
+    {
+      "name": "Total_Phos",
+      "type": "double",
+      "description": "Source attribute `Total_Phos` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TKN__mg_L_",
+      "type": "double",
+      "description": "Source attribute `TKN__mg_L_` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "E_Coli__MP",
+      "type": "string",
+      "description": "UPSTREAM HEADER SHIFT: Holds Nitrate/Ammonia (mg/L, e.g., '<0.290'), NOT E. coli. Actual E. coli (MPN/100 mL) is in `E_Coli___1`."
+    },
+    {
+      "name": "E_Coli___1",
+      "type": "string",
+      "description": "UPSTREAM HEADER SHIFT: Holds actual IDEXX Colilert E. coli concentration (MPN/100 mL, e.g., '1986.3', '>2419.6')."
+    },
+    {
+      "name": "x",
+      "type": "double",
+      "description": "Source attribute `x` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "y",
+      "type": "double",
+      "description": "Source attribute `y` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./bpub-resaca-water-quality.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Brownsville PUB Resaca Water Quality Monitoring Samples (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for Brownsville PUB Resaca Water Quality Monitoring Samples.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 25953,
+      "file:checksum": "1220d1fea8440f7e9d8d913aa527cb3c6ce7bac316452c8631268fcb4a0dfe5ef45b"
+    },
+    "visual": {
+      "href": "./bpub-resaca-water-quality.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Brownsville PUB Resaca Water Quality Monitoring Samples Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Brownsville PUB Resaca Water Quality Monitoring Samples.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 39455,
+      "file:checksum": "1220c34e50628b8c670595fc0b887013d4105eb54c0b266a1002187c473a4d38026c"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Brownsville PUB Resaca Water Quality Monitoring Samples.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 782,
+      "file:checksum": "1220a71c9f41bebaf12a11039aad428294cffd76c4ea3dae0ac46ba1098467af96ee"
+    },
+    "thumbnail": {
+      "href": "./bpub-resaca-water-quality.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Brownsville PUB Resaca Water Quality Monitoring Samples Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Brownsville PUB Resaca Water Quality Monitoring Samples.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 50931,
+      "file:checksum": "12207606c05ea0afbb709c3e78fd657233ab8241aa0273cea2cbe64fcdedf23349c2"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Brownsville PUB Resaca Water Quality Monitoring Samples README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Brownsville PUB Resaca Water Quality Monitoring Samples agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services1.arcgis.com/RCeKzom3YjVSzLle/arcgis/rest/services/Resaca_Water_Quality_Samples_Final/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Brownsville Public Utilities Board source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Brownsville Public Utilities Board Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./bpub-resaca-water-quality.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Brownsville PUB Resaca Water Quality Monitoring Samples PMTiles",
+      "pmtiles:layers": [
+        "bpub-resaca-water-quality"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/bpub-resaca-water-quality/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

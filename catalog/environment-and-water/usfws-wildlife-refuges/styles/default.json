@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "USFWS National Wildlife Refuges — Laguna Atascosa & Lower Rio Grande Valley NWR — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../usfws-wildlife-refuges.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "usfws-wildlife-refuges-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "usfws-wildlife-refuges",
+      "paint": {
+        "fill-color": "#0891B2",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "usfws-wildlife-refuges-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "usfws-wildlife-refuges",
+      "paint": {
+        "line-color": "#164E63",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

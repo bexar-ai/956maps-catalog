@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of Brownsville Medical Overlay District — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cob-medical-overlay.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cob-medical-overlay-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cob-medical-overlay",
+      "paint": {
+        "fill-color": "#D97706",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cob-medical-overlay-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cob-medical-overlay",
+      "paint": {
+        "line-color": "#7A2F17",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

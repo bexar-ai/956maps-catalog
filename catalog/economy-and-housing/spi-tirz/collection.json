@@ -1,0 +1,689 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "spi-tirz",
+  "title": "South Padre Island Tax Increment Reinvestment Zone (TIRZ) Parcels",
+  "description": "277 SPI TIRZ parcels with 2011-2024 market value growth fields. Mirrored from [Cameron County CCDOT / City of South Padre Island](https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/SPI_TIRZ_MASTER_WFL1/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/spi-tirz/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "economy-and-housing"
+  ],
+  "providers": [
+    {
+      "name": "Cameron County CCDOT / City of South Padre Island",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/SPI_TIRZ_MASTER_WFL1/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.182138,
+          26.079805,
+          -97.158805,
+          26.155417
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:49Z",
+  "table:columns": [
+    {
+      "name": "Join_Count",
+      "type": "integer",
+      "description": "Source attribute `Join_Count` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TARGET_FID",
+      "type": "integer",
+      "description": "Source attribute `TARGET_FID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GEO_ID",
+      "type": "string",
+      "description": "Source attribute `GEO_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PROP_ID",
+      "type": "integer",
+      "description": "Source attribute `PROP_ID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "pYear",
+      "type": "integer",
+      "description": "Source attribute `pYear` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "pRollCorr",
+      "type": "integer",
+      "description": "Source attribute `pRollCorr` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "propType",
+      "type": "string",
+      "description": "Source attribute `propType` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "sch",
+      "type": "string",
+      "description": "Source attribute `sch` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "description": "Source attribute `city` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "stateCd",
+      "type": "string",
+      "description": "Source attribute `stateCd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "pID",
+      "type": "integer",
+      "description": "Source attribute `pID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geoID",
+      "type": "string",
+      "description": "Source attribute `geoID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "multOwn",
+      "type": "string",
+      "description": "Source attribute `multOwn` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "situsNo",
+      "type": "string",
+      "description": "Source attribute `situsNo` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "sitPfx",
+      "type": "string",
+      "description": "Source attribute `sitPfx` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "sitStr",
+      "type": "string",
+      "description": "Source attribute `sitStr` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "sitSfx",
+      "type": "string",
+      "description": "Source attribute `sitSfx` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "sitCity",
+      "type": "string",
+      "description": "Source attribute `sitCity` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "sitZip",
+      "type": "string",
+      "description": "Source attribute `sitZip` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "situsDispl",
+      "type": "string",
+      "description": "Source attribute `situsDispl` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "exms",
+      "type": "string",
+      "description": "Source attribute `exms` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "entities",
+      "type": "string",
+      "description": "Source attribute `entities` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "subDesc",
+      "type": "string",
+      "description": "Source attribute `subDesc` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "subCode",
+      "type": "string",
+      "description": "Source attribute `subCode` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lot",
+      "type": "string",
+      "description": "Source attribute `lot` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "block",
+      "type": "string",
+      "description": "Source attribute `block` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lvgArea",
+      "type": "double",
+      "description": "Source attribute `lvgArea` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "acres",
+      "type": "double",
+      "description": "Source attribute `acres` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "sqFt",
+      "type": "double",
+      "description": "Source attribute `sqFt` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "legal1",
+      "type": "string",
+      "description": "Source attribute `legal1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "class",
+      "type": "string",
+      "description": "Source attribute `class` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "yrBuilt",
+      "type": "integer",
+      "description": "Source attribute `yrBuilt` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "deedRecDt",
+      "type": "string",
+      "description": "Source attribute `deedRecDt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "deedDt",
+      "type": "string",
+      "description": "Source attribute `deedDt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "deedType",
+      "type": "string",
+      "description": "Source attribute `deedType` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "volume",
+      "type": "string",
+      "description": "Source attribute `volume` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "page",
+      "type": "string",
+      "description": "Source attribute `page` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "docNum",
+      "type": "string",
+      "description": "Source attribute `docNum` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lndHS",
+      "type": "integer",
+      "description": "Source attribute `lndHS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lndNHS",
+      "type": "integer",
+      "description": "Source attribute `lndNHS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "agMkt",
+      "type": "integer",
+      "description": "Source attribute `agMkt` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "impHS",
+      "type": "integer",
+      "description": "Source attribute `impHS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "impNHS",
+      "type": "integer",
+      "description": "Source attribute `impNHS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "market",
+      "type": "integer",
+      "description": "Source attribute `market` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "agUse",
+      "type": "integer",
+      "description": "Source attribute `agUse` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "agLoss",
+      "type": "integer",
+      "description": "Source attribute `agLoss` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "appraised",
+      "type": "integer",
+      "description": "Source attribute `appraised` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "capLoss",
+      "type": "integer",
+      "description": "Source attribute `capLoss` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "assessed",
+      "type": "integer",
+      "description": "Source attribute `assessed` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "parcelsDt",
+      "type": "string",
+      "description": "Source attribute `parcelsDt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "exportDt",
+      "type": "string",
+      "description": "Source attribute `exportDt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "YEAR_TIRZ",
+      "type": "string",
+      "description": "Source attribute `YEAR_TIRZ` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NUM",
+      "type": "double",
+      "description": "Source attribute `NUM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMMENTS",
+      "type": "string",
+      "description": "Source attribute `COMMENTS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PID_NOTES",
+      "type": "string",
+      "description": "Source attribute `PID_NOTES` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Property_ID",
+      "type": "double",
+      "description": "Property ID (source field `Property_ID`)."
+    },
+    {
+      "name": "YEAR_ORD",
+      "type": "integer",
+      "description": "YEAR ORD (source field `YEAR_ORD`)."
+    },
+    {
+      "name": "F2011",
+      "type": "double",
+      "description": "2011 (source field `F2011`)."
+    },
+    {
+      "name": "F2014",
+      "type": "double",
+      "description": "2014 (source field `F2014`)."
+    },
+    {
+      "name": "F2015",
+      "type": "double",
+      "description": "2015 (source field `F2015`)."
+    },
+    {
+      "name": "F2024",
+      "type": "double",
+      "description": "2024 (source field `F2024`)."
+    },
+    {
+      "name": "Market_Value_2024",
+      "type": "double",
+      "description": "Market Value 2024 (source field `Market_Value_2024`)."
+    },
+    {
+      "name": "Difference_2014_Market_2024",
+      "type": "double",
+      "description": "Difference 2014_Market_2024 (source field `Difference_2014_Market_2024`)."
+    },
+    {
+      "name": "School_Code",
+      "type": "string",
+      "description": "School Code (source field `School_Code`)."
+    },
+    {
+      "name": "Map_ID",
+      "type": "string",
+      "description": "Map ID (source field `Map_ID`)."
+    },
+    {
+      "name": "Market_Area",
+      "type": "string",
+      "description": "Market Area (source field `Market_Area`)."
+    },
+    {
+      "name": "Street_Primary",
+      "type": "string",
+      "description": "Street Primary (source field `Street_Primary`)."
+    },
+    {
+      "name": "Legal_Description",
+      "type": "string",
+      "description": "Legal Description (source field `Legal_Description`)."
+    },
+    {
+      "name": "Market_Value",
+      "type": "double",
+      "description": "Market Value (source field `Market_Value`)."
+    },
+    {
+      "name": "Year",
+      "type": "double",
+      "description": "Source attribute `Year` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Subset",
+      "type": "string",
+      "description": "Source attribute `Subset` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Improvement_Classes",
+      "type": "string",
+      "description": "Improvement Classes (source field `Improvement_Classes`)."
+    },
+    {
+      "name": "Notice_Value",
+      "type": "double",
+      "description": "Notice Value (source field `Notice_Value`)."
+    },
+    {
+      "name": "State_Codes",
+      "type": "string",
+      "description": "State Codes (source field `State_Codes`)."
+    },
+    {
+      "name": "Appraised_Value",
+      "type": "double",
+      "description": "Appraised Value (source field `Appraised_Value`)."
+    },
+    {
+      "name": "Taxing_Units",
+      "type": "string",
+      "description": "Taxing Units (source field `Taxing_Units`)."
+    },
+    {
+      "name": "Property_Type",
+      "type": "string",
+      "description": "Property Type (source field `Property_Type`)."
+    },
+    {
+      "name": "Situs_Address",
+      "type": "string",
+      "description": "Situs Address (source field `Situs_Address`)."
+    },
+    {
+      "name": "AS_Code",
+      "type": "double",
+      "description": "AS Code (source field `AS_Code`)."
+    },
+    {
+      "name": "Active",
+      "type": "string",
+      "description": "Source attribute `Active` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Abstract_Subdivision_Name",
+      "type": "string",
+      "description": "Abstract Subdivision Name (source field `Abstract_Subdivision_Name`)."
+    },
+    {
+      "name": "Land_Acres",
+      "type": "double",
+      "description": "Land Acres (source field `Land_Acres`)."
+    },
+    {
+      "name": "Improvement_Type",
+      "type": "string",
+      "description": "Improvement Type (source field `Improvement_Type`)."
+    },
+    {
+      "name": "Property_Tags",
+      "type": "string",
+      "description": "Property Tags (source field `Property_Tags`)."
+    },
+    {
+      "name": "Inspection_Complete",
+      "type": "string",
+      "description": "Inspection Complete (source field `Inspection_Complete`)."
+    },
+    {
+      "name": "Improvement_Only",
+      "type": "string",
+      "description": "Improvement Only (source field `Improvement_Only`)."
+    },
+    {
+      "name": "Land_Only",
+      "type": "string",
+      "description": "Land Only (source field `Land_Only`)."
+    },
+    {
+      "name": "Appraiser",
+      "type": "string",
+      "description": "Source attribute `Appraiser` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Land_Model",
+      "type": "string",
+      "description": "Land Model (source field `Land_Model`)."
+    },
+    {
+      "name": "Zip",
+      "type": "string",
+      "description": "5-digit USPS ZIP code normalized from float (`78597.0` -> `'78597'`)."
+    },
+    {
+      "name": "Imp_Condition",
+      "type": "string",
+      "description": "Imp Condition (source field `Imp_Condition`)."
+    },
+    {
+      "name": "Land_Sqft",
+      "type": "double",
+      "description": "Land Sqft (source field `Land_Sqft`)."
+    },
+    {
+      "name": "Net_Appraised_Value",
+      "type": "double",
+      "description": "Net Appraised Value (source field `Net_Appraised_Value`)."
+    },
+    {
+      "name": "Valuation_Type",
+      "type": "string",
+      "description": "Valuation Type (source field `Valuation_Type`)."
+    },
+    {
+      "name": "Valuation_Source",
+      "type": "string",
+      "description": "Valuation Source (source field `Valuation_Source`)."
+    },
+    {
+      "name": "Special_Use_Reset_Flag",
+      "type": "string",
+      "description": "Special Use Reset Flag (source field `Special_Use_Reset_Flag`)."
+    },
+    {
+      "name": "Land_Value",
+      "type": "double",
+      "description": "Land Value (source field `Land_Value`)."
+    },
+    {
+      "name": "Improvement_Value",
+      "type": "double",
+      "description": "Improvement Value (source field `Improvement_Value`)."
+    },
+    {
+      "name": "Difference_2014_Market_2024_",
+      "type": "double",
+      "description": "Source attribute `Difference_2014_Market_2024_` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Label",
+      "type": "string",
+      "description": "Source attribute `Label` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 277,
+  "geoparquet:feature_count": 277,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./spi-tirz.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "South Padre Island Tax Increment Reinvestment Zone (TIRZ) Parcels (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for South Padre Island Tax Increment Reinvestment Zone (TIRZ) Parcels.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 129877,
+      "file:checksum": "12204db19482c9ee709eb22fd5424a40b4e1cc7d6050eaee4b06d59b551164dc7611"
+    },
+    "visual": {
+      "href": "./spi-tirz.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "South Padre Island Tax Increment Reinvestment Zone (TIRZ) Parcels Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of South Padre Island Tax Increment Reinvestment Zone (TIRZ) Parcels.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 402127,
+      "file:checksum": "1220083dd029f6121d0b99f16659cf7337b52b5604512cdf2b8a41b376e49907d1e6"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for South Padre Island Tax Increment Reinvestment Zone (TIRZ) Parcels.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 684,
+      "file:checksum": "1220dc68d57a0fa148e051ab825ef7c57b91e4d80ac2255b0a67bb17926a3183107d"
+    },
+    "thumbnail": {
+      "href": "./spi-tirz.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "South Padre Island Tax Increment Reinvestment Zone (TIRZ) Parcels Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for South Padre Island Tax Increment Reinvestment Zone (TIRZ) Parcels.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 19378,
+      "file:checksum": "1220935e3245ce5582757a252f9d8c2cd03bd1f04a23cad6c655a11a4ca1e359d595"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "South Padre Island Tax Increment Reinvestment Zone (TIRZ) Parcels README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "South Padre Island Tax Increment Reinvestment Zone (TIRZ) Parcels agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/SPI_TIRZ_MASTER_WFL1/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Cameron County CCDOT / City of South Padre Island source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Cameron County CCDOT / City of South Padre Island Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./spi-tirz.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "South Padre Island Tax Increment Reinvestment Zone (TIRZ) Parcels PMTiles",
+      "pmtiles:layers": [
+        "spi-tirz"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/spi-tirz/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

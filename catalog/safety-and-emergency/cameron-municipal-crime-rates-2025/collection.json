@@ -1,0 +1,376 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cameron-municipal-crime-rates-2025",
+  "title": "Cameron County Municipal & Unincorporated Crime Rates (2025)",
+  "description": "Interactive spatial choropleth joining 2025 Texas DPS 'Crime in Texas' agency-level Index Crime counts, crime rates per 100,000 residents, clearances, arrests, violent/property splits, Family Violence / Sexual Assault / Hate Crime counts, and 2025 TCOLE traffic stops onto all 20 Cameron County policing polygons: all 19 incorporated municipalities (Bayview, Brownsville, Combes, Harlingen, Indian Lake, La Feria, Laguna Vista, Los Fresnos, Los Indios, Palm Valley, Port Isabel, Primera, Rancho Viejo, Rangerville, Rio Hondo, San Benito, Santa Rosa, South Padre Island, and Starbase) plus Unincorporated Cameron County (Cameron County Sheriff's Office). Mirrored from [Texas Department of Public Safety / Cameron County GIS / US Census Bureau](https://www.dps.texas.gov/section/crime-records/crime-texas) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/cameron-municipal-crime-rates-2025/collection.json) or read [AGENTS.md](AGENTS.md) for DuckDB recipes and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "brownsville",
+    "choropleth",
+    "crime rates",
+    "dps",
+    "harlingen",
+    "municipalities",
+    "safety-and-emergency",
+    "san benito",
+    "south padre island",
+    "starbase",
+    "ucr"
+  ],
+  "providers": [
+    {
+      "name": "Texas Department of Public Safety / Cameron County GIS / US Census Bureau",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.dps.texas.gov/section/crime-records/crime-texas"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.862325,
+          25.837048,
+          -97.08934,
+          26.412715
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:14Z",
+  "table:row_count": 20,
+  "table:columns": [
+    {
+      "name": "municipality",
+      "type": "string",
+      "description": "Municipality name (19 Cameron County cities incl. Starbase, or `Unincorporated Cameron County`)."
+    },
+    {
+      "name": "jurisdiction_type",
+      "type": "string",
+      "description": "Jurisdiction tier (`Principal City`, `Municipality`, or `Unincorporated County`)."
+    },
+    {
+      "name": "ori",
+      "type": "string",
+      "description": "9-character FBI/DPS Originating Agency Identifier (null for Bayview, Rangerville, and Starbase which have no municipal ORI)."
+    },
+    {
+      "name": "agency_name",
+      "type": "string",
+      "description": "Primary police department or Cameron County Sheriff's Office serving the polygon."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Standardized county name (`Cameron`)."
+    },
+    {
+      "name": "year",
+      "type": "integer",
+      "description": "Reporting calendar year (`2025`)."
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "description": "2025 Texas DPS service population (or Cameron County GIS population for non-DPS municipalities)."
+    },
+    {
+      "name": "offenses",
+      "type": "double",
+      "description": "Total 2025 Index Crime offenses reported to Texas DPS."
+    },
+    {
+      "name": "rate_per_100k",
+      "type": "double",
+      "description": "2025 Index Crime rate per 100,000 residents (primary choropleth metric)."
+    },
+    {
+      "name": "clearances",
+      "type": "double",
+      "description": "Total 2025 Index Crime clearances."
+    },
+    {
+      "name": "clearance_pct",
+      "type": "double",
+      "description": "Percent of reported offenses cleared (`NULL` when `offenses = 0`, e.g., Indian Lake, to avoid divide-by-zero `0.0%`)."
+    },
+    {
+      "name": "arrests",
+      "type": "double",
+      "description": "Total 2025 Index Crime arrests."
+    },
+    {
+      "name": "months_reported",
+      "type": "double",
+      "description": "Months submitted to Texas DPS in 2025."
+    },
+    {
+      "name": "violent_offenses",
+      "type": "double",
+      "description": "2025 violent Index offenses (`murder + rape + robbery + aggravated_assault`)."
+    },
+    {
+      "name": "property_offenses",
+      "type": "double",
+      "description": "2025 property Index offenses (`burglary + larceny + auto_theft`)."
+    },
+    {
+      "name": "murder",
+      "type": "double",
+      "description": "2025 murder and non-negligent manslaughter offenses."
+    },
+    {
+      "name": "rape",
+      "type": "double",
+      "description": "2025 rape offenses."
+    },
+    {
+      "name": "robbery",
+      "type": "double",
+      "description": "2025 robbery offenses."
+    },
+    {
+      "name": "aggravated_assault",
+      "type": "double",
+      "description": "2025 aggravated assault offenses."
+    },
+    {
+      "name": "burglary",
+      "type": "double",
+      "description": "2025 burglary offenses."
+    },
+    {
+      "name": "larceny",
+      "type": "double",
+      "description": "2025 larceny-theft offenses."
+    },
+    {
+      "name": "auto_theft",
+      "type": "double",
+      "description": "2025 motor vehicle theft offenses."
+    },
+    {
+      "name": "arson",
+      "type": "double",
+      "description": "2025 arson offenses."
+    },
+    {
+      "name": "human_trafficking",
+      "type": "double",
+      "description": "2025 human trafficking offenses."
+    },
+    {
+      "name": "family_violence",
+      "type": "double",
+      "description": "2025 family violence incidents from DPS supplemental tab."
+    },
+    {
+      "name": "sexual_assault",
+      "type": "double",
+      "description": "2025 sexual assault incidents from DPS supplemental tab."
+    },
+    {
+      "name": "hate_crime",
+      "type": "double",
+      "description": "2025 hate crime incidents from DPS supplemental tab."
+    },
+    {
+      "name": "tcole_2025_stops",
+      "type": "double",
+      "description": "2025 total motor vehicle traffic stops reported to TCOLE."
+    },
+    {
+      "name": "area_sq_miles",
+      "type": "double",
+      "description": "Polygon area in square miles computed in Texas South State Plane (`EPSG:2279`)."
+    },
+    {
+      "name": "reporting_status",
+      "type": "string",
+      "description": "2025 reporting completeness (`Full 12-Month DPS UCR`, `Partial DPS UCR`, `TCOLE Only (Non-NIBRS)`, or `County Sheriff / No Municipal ORI`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (POLYGON) stored in WGS84 (`EPSG:4326`)."
+    },
+    {
+      "name": "rate_per_100k_annualized",
+      "type": "double",
+      "description": "Crime rate per 100,000 residents annualized to 12 months (`rate_per_100k * 12 / months_reported`) so partial-year reporters (Rancho Viejo 9 mo, Laguna Vista 11 mo, Indian Lake 11 mo) are comparable to 12-month reporters."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cameron-municipal-crime-rates-2025.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County Municipal & Unincorporated Crime Rates (2025) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (`ROW_GROUP_SIZE=8192`, ZSTD) with bbox covering column in EPSG:4326.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 134637,
+      "file:checksum": "12207ad0318bddaa495d51f59c84b82d2f78ca42b1437f86588f23f4666936138161"
+    },
+    "visual": {
+      "href": "./cameron-municipal-crime-rates-2025.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Municipal & Unincorporated Crime Rates (2025) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County Municipal & Unincorporated Crime Rates (2025).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 715888,
+      "file:checksum": "1220df77780b75206f44173acdfe14dba935b25c9f0d72ba72d88be1e1e368d07957"
+    },
+    "thumbnail": {
+      "href": "./cameron-municipal-crime-rates-2025.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County Municipal & Unincorporated Crime Rates (2025) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County Municipal & Unincorporated Crime Rates (2025).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 51473,
+      "file:checksum": "122002fb74b5f274dd043f327661d4c2c91dccd8fc0c7d8560cd418ab8b852c6e259"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "By Crime Rate per 100k (2025)",
+      "description": "Data-verified MapLibre GL v8 choropleth style colored by 2025 Index Crime rate per 100,000 residents.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 1324,
+      "file:checksum": "1220a52b0a233c7b68e2b6b3622d66e1863316a567566629a3e68edb2b47c49e1222"
+    },
+    "style-clearance-pct": {
+      "href": "./styles/clearance-pct.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "By Clearance Rate (%)",
+      "description": "Data-verified MapLibre GL v8 choropleth style colored by 2025 Index Crime clearance percentage.",
+      "roles": [
+        "style"
+      ],
+      "file:size": 1318,
+      "file:checksum": "122079d122f673ef374707f90a72c7a3c9cbb3d1a04eb114f6659061ddf09e1b6cda"
+    },
+    "style-offenses": {
+      "href": "./styles/offenses.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "By Total Index Offenses",
+      "description": "Data-verified MapLibre GL v8 choropleth style colored by total 2025 Index Crime offenses.",
+      "roles": [
+        "style"
+      ],
+      "file:size": 1312,
+      "file:checksum": "12202b727395e552798fcdc7022c1d77cb4963ae9427571947208b2c02ecf3daaa70"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County Municipal & Unincorporated Crime Rates (2025) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County Municipal & Unincorporated Crime Rates (2025) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.dps.texas.gov/section/crime-records/crime-texas",
+      "type": "text/html",
+      "title": "Upstream Texas Department of Public Safety / Cameron County GIS / US Census Bureau source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.dps.texas.gov/section/crime-records/crime-texas",
+      "type": "text/html",
+      "title": "Texas Public Government Statistical & Municipal GIS Data"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cameron-municipal-crime-rates-2025.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Municipal & Unincorporated Crime Rates (2025) PMTiles",
+      "pmtiles:layers": [
+        "cameron-municipal-crime-rates-2025"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/cameron-municipal-crime-rates-2025/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 20
+}

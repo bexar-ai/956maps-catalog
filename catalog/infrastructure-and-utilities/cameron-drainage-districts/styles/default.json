@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "Cameron County Drainage Districts — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-drainage-districts.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-drainage-districts-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cameron-drainage-districts",
+      "paint": {
+        "fill-color": "#388E3C",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cameron-drainage-districts-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cameron-drainage-districts",
+      "paint": {
+        "line-color": "#1C4532",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

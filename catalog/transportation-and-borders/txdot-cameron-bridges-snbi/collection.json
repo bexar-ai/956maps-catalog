@@ -1,0 +1,809 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "txdot-cameron-bridges-snbi",
+  "title": "TxDOT National Bridge Inventory — SNBI (Cameron County)",
+  "description": "Texas Department of Transportation (TxDOT) Specifications for the National Bridge Inventory (SNBI) structures across Cameron County, Texas (359 bridges including the Queen Isabella Memorial Causeway, Arroyo Colorado crossings, resaca/canal bridges, and international bridge approaches) with condition ratings and construction year. Mirrored from [Texas Department of Transportation (TxDOT)](https://gis-txdot.opendata.arcgis.com/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/txdot-cameron-bridges-snbi/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "bridges",
+    "infrastructure",
+    "snbi",
+    "transportation",
+    "transportation-and-borders",
+    "txdot"
+  ],
+  "providers": [
+    {
+      "name": "Texas Department of Transportation (TxDOT)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://gis-txdot.opendata.arcgis.com/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.861745,
+          25.873453,
+          -97.18005,
+          26.330278
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1992-12-31T00:00:00Z",
+          "2031-08-18T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "ID01_BRDG_NBR",
+      "type": "string",
+      "description": "Source attribute `ID01_BRDG_NBR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ID02_BRDG_NM",
+      "type": "string",
+      "description": "Source attribute `ID02_BRDG_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ID03_PREV_BRDG_NBR",
+      "type": "string",
+      "description": "Source attribute `ID03_PREV_BRDG_NBR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FACLTY_CARRD_BY_STRUC",
+      "type": "string",
+      "description": "Source attribute `FACLTY_CARRD_BY_STRUC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FEAT_CROSSED",
+      "type": "string",
+      "description": "Source attribute `FEAT_CROSSED` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BRDG_DESC",
+      "type": "string",
+      "description": "Source attribute `BRDG_DESC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TXDOT_CNTY_CD",
+      "type": "string",
+      "description": "Source attribute `TXDOT_CNTY_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TXDOT_CNTY_DESC",
+      "type": "string",
+      "description": "Source attribute `TXDOT_CNTY_DESC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "L03_PLC_CD",
+      "type": "string",
+      "description": "Source attribute `L03_PLC_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "L04_HWY_AGCY_DIST_CD",
+      "type": "string",
+      "description": "Source attribute `L04_HWY_AGCY_DIST_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "L04_HWY_AGCY_DIST_DESC",
+      "type": "string",
+      "description": "Source attribute `L04_HWY_AGCY_DIST_DESC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "L07_BRDR_BRDG_NBR",
+      "type": "string",
+      "description": "Source attribute `L07_BRDR_BRDG_NBR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "L09_BRDR_BRDG_INSP_RSPNBL_CD",
+      "type": "string",
+      "description": "Source attribute `L09_BRDR_BRDG_INSP_RSPNBL_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "L10_BRDR_BRDG_DSGNAT_LD_ST_CD",
+      "type": "string",
+      "description": "Source attribute `L10_BRDR_BRDG_DSGNAT_LD_ST_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "L11_BRDG_LOCN",
+      "type": "string",
+      "description": "Source attribute `L11_BRDG_LOCN` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "L12_MPO_CD",
+      "type": "string",
+      "description": "Source attribute `L12_MPO_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "L12_MPO_DESC",
+      "type": "string",
+      "description": "Source attribute `L12_MPO_DESC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CSJ_WHEN_BLT",
+      "type": "string",
+      "description": "Source attribute `CSJ_WHEN_BLT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CL01_OWNR_CD",
+      "type": "string",
+      "description": "Source attribute `CL01_OWNR_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CL02_MAINT_RSPNBL_CD",
+      "type": "string",
+      "description": "Source attribute `CL02_MAINT_RSPNBL_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MAINT_SECT_NBR",
+      "type": "string",
+      "description": "Source attribute `MAINT_SECT_NBR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CL03_FED_TRIBAL_LND_ACCESS_CD",
+      "type": "string",
+      "description": "Source attribute `CL03_FED_TRIBAL_LND_ACCESS_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CL04_HIST_SIG_CD",
+      "type": "string",
+      "description": "Source attribute `CL04_HIST_SIG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CL05_TOLL_CD",
+      "type": "string",
+      "description": "Source attribute `CL05_TOLL_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CL06_EMRG_EVAC_DSGNAT_CD",
+      "type": "string",
+      "description": "Source attribute `CL06_EMRG_EVAC_DSGNAT_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LAND_LOCKED",
+      "type": "string",
+      "description": "Source attribute `LAND_LOCKED` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SYS_DSGNAT_CD",
+      "type": "string",
+      "description": "Source attribute `SYS_DSGNAT_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PS011_LD_POST_STAT_STRUC_CD",
+      "type": "string",
+      "description": "Source attribute `PS011_LD_POST_STAT_STRUC_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PS012_LD_POST_STAT_RSTRNCN_CD",
+      "type": "string",
+      "description": "Source attribute `PS012_LD_POST_STAT_RSTRNCN_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PS01_LD_POST_STAT_CURR_CD",
+      "type": "string",
+      "description": "Source attribute `PS01_LD_POST_STAT_CURR_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PS02_POST_STAT_CHNG_DT",
+      "type": "datetime",
+      "description": "Source attribute `PS02_POST_STAT_CHNG_DT` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RH01_BRDG_RLG_CD",
+      "type": "string",
+      "description": "Source attribute `RH01_BRDG_RLG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RH02_TRNS_CD",
+      "type": "string",
+      "description": "Source attribute `RH02_TRNS_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "G01_NBIS_BRDG_LNGTH",
+      "type": "double",
+      "description": "Source attribute `G01_NBIS_BRDG_LNGTH` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "G02_TOT_BRDG_LNGTH",
+      "type": "double",
+      "description": "Total bridge length in **feet** (FHWA SNBI)."
+    },
+    {
+      "name": "G03_MAX_SPAN_LNGTH",
+      "type": "double",
+      "description": "Source attribute `G03_MAX_SPAN_LNGTH` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "G04_MIN_SPAN_LNGTH",
+      "type": "double",
+      "description": "Source attribute `G04_MIN_SPAN_LNGTH` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "G05_BRDG_WDTH_OUT_OUT",
+      "type": "double",
+      "description": "Out-to-out bridge deck width in **feet** (`999.0` = SNBI max-code cap)."
+    },
+    {
+      "name": "G06_BRDG_WDTH_CURB_CURB",
+      "type": "double",
+      "description": "Curb-to-curb roadway width in **feet** (FHWA SNBI)."
+    },
+    {
+      "name": "G07_LT_CURB_SDWALK_WDTH",
+      "type": "double",
+      "description": "Source attribute `G07_LT_CURB_SDWALK_WDTH` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "G08_RT_CURB_SDWALK_WDTH",
+      "type": "double",
+      "description": "Source attribute `G08_RT_CURB_SDWALK_WDTH` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "G09_APRCH_RDWAY_WIDTH",
+      "type": "double",
+      "description": "Source attribute `G09_APRCH_RDWAY_WIDTH` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "G10_BRDG_MDN",
+      "type": "string",
+      "description": "Source attribute `G10_BRDG_MDN` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "G11_SKEW",
+      "type": "double",
+      "description": "Source attribute `G11_SKEW` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "G12_CURVED_BRDG_CD",
+      "type": "string",
+      "description": "Source attribute `G12_CURVED_BRDG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "G13_MAX_BRDG_HGHT",
+      "type": "double",
+      "description": "Maximum bridge height in **feet** (`99.0` = SNBI max-code cap)."
+    },
+    {
+      "name": "G14_SIDEHILL_BRDG_CD",
+      "type": "string",
+      "description": "Source attribute `G14_SIDEHILL_BRDG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "G15_IRREG_DECK_AREA",
+      "type": "double",
+      "description": "Source attribute `G15_IRREG_DECK_AREA` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "G16_CALC_DECK_AREA",
+      "type": "double",
+      "description": "Source attribute `G16_CALC_DECK_AREA` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LR01_DESGN_LD_CD",
+      "type": "string",
+      "description": "Source attribute `LR01_DESGN_LD_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LR02_DESGN_MTHD_CD",
+      "type": "string",
+      "description": "Source attribute `LR02_DESGN_MTHD_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LR03_LD_RTNG_DT",
+      "type": "datetime",
+      "description": "Source attribute `LR03_LD_RTNG_DT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LR04_LD_RTNG_MTHD_CD",
+      "type": "string",
+      "description": "Source attribute `LR04_LD_RTNG_MTHD_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LR05_INV_LD_RTNG_FCTR",
+      "type": "double",
+      "description": "Source attribute `LR05_INV_LD_RTNG_FCTR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LR06_OPRTG_LD_RTNG_FCTR",
+      "type": "double",
+      "description": "Source attribute `LR06_OPRTG_LD_RTNG_FCTR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LR07_CTRL_LEGL_LD_FCTR",
+      "type": "double",
+      "description": "Source attribute `LR07_CTRL_LEGL_LD_FCTR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LR08_RTN_PRMT_LDS_CD",
+      "type": "string",
+      "description": "Source attribute `LR08_RTN_PRMT_LDS_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IR01_NTSM_INSP_RQRD_CD",
+      "type": "string",
+      "description": "Source attribute `IR01_NTSM_INSP_RQRD_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IR02_FATIGUE_DTLS_CD",
+      "type": "string",
+      "description": "Source attribute `IR02_FATIGUE_DTLS_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IR03_UW_INSP_RQRD_CD",
+      "type": "string",
+      "description": "Source attribute `IR03_UW_INSP_RQRD_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IR04_CMPLX_FEAT_CD",
+      "type": "string",
+      "description": "Source attribute `IR04_CMPLX_FEAT_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE02_INSP_BEGIN_DT_INIT",
+      "type": "datetime",
+      "description": "Source attribute `IE02_INSP_BEGIN_DT_INIT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE03_INSP_CMPLT_DT_INIT",
+      "type": "datetime",
+      "description": "Source attribute `IE03_INSP_CMPLT_DT_INIT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE05_INSP_INTVL_INIT",
+      "type": "double",
+      "description": "Source attribute `IE05_INSP_INTVL_INIT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE02_INSP_BEGIN_DT_RTN",
+      "type": "datetime",
+      "description": "Source attribute `IE02_INSP_BEGIN_DT_RTN` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE03_INSP_CMPLT_DT_RTN",
+      "type": "datetime",
+      "description": "Source attribute `IE03_INSP_CMPLT_DT_RTN` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE05_INSP_INTVL_RTN",
+      "type": "integer",
+      "description": "Source attribute `IE05_INSP_INTVL_RTN` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE06_INSP_DUE_DT_RTN",
+      "type": "datetime",
+      "description": "Source attribute `IE06_INSP_DUE_DT_RTN` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE02_INSP_BEGIN_DT_UW",
+      "type": "datetime",
+      "description": "Source attribute `IE02_INSP_BEGIN_DT_UW` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE03_INSP_CMPLT_DT_UW",
+      "type": "datetime",
+      "description": "Source attribute `IE03_INSP_CMPLT_DT_UW` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE05_INSP_INTVL_UW",
+      "type": "double",
+      "description": "Source attribute `IE05_INSP_INTVL_UW` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE06_INSP_DUE_DT_UW",
+      "type": "datetime",
+      "description": "Source attribute `IE06_INSP_DUE_DT_UW` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE02_INSP_BEGIN_DT_NSTM",
+      "type": "datetime",
+      "description": "Source attribute `IE02_INSP_BEGIN_DT_NSTM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE03_INSP_CMPLT_DT_NSTM",
+      "type": "datetime",
+      "description": "Source attribute `IE03_INSP_CMPLT_DT_NSTM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE05_INSP_INTVL_NSTM",
+      "type": "double",
+      "description": "Source attribute `IE05_INSP_INTVL_NSTM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IE06_INSP_DUE_DT_NSTM",
+      "type": "datetime",
+      "description": "Source attribute `IE06_INSP_DUE_DT_NSTM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C01_DECK_COND_RTNG_CD",
+      "type": "string",
+      "description": "Source attribute `C01_DECK_COND_RTNG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C02_SUPRSTRUC_COND_RTNG_CD",
+      "type": "string",
+      "description": "Source attribute `C02_SUPRSTRUC_COND_RTNG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C03_SUBSTRUC_COND_RTNG_CD",
+      "type": "string",
+      "description": "Source attribute `C03_SUBSTRUC_COND_RTNG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C04_CULV_COND_RTNG_CD",
+      "type": "string",
+      "description": "Source attribute `C04_CULV_COND_RTNG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C05_RLG_COND_RTNG_CD",
+      "type": "string",
+      "description": "Source attribute `C05_RLG_COND_RTNG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C06_RLG_TRANS_COND_RTNG_CD",
+      "type": "string",
+      "description": "Source attribute `C06_RLG_TRANS_COND_RTNG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C07_BEARING_COND_RTNG_CD",
+      "type": "string",
+      "description": "Source attribute `C07_BEARING_COND_RTNG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C08_JOINT_COND_RTNG_CD",
+      "type": "string",
+      "description": "Source attribute `C08_JOINT_COND_RTNG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C09_CHNL_COND_RTNG_CD",
+      "type": "string",
+      "description": "Source attribute `C09_CHNL_COND_RTNG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C10_CHNL_PROT_COND_RTNG_CD",
+      "type": "string",
+      "description": "Source attribute `C10_CHNL_PROT_COND_RTNG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C11_SCOUR_COND_RTNG_CD",
+      "type": "string",
+      "description": "Source attribute `C11_SCOUR_COND_RTNG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C12_BRDG_COND_CLASS_CD",
+      "type": "string",
+      "description": "Source attribute `C12_BRDG_COND_CLASS_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C13_LWST_COND_RTNG_CD",
+      "type": "string",
+      "description": "Source attribute `C13_LWST_COND_RTNG_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C14_NSTM_INSP_COND_CD",
+      "type": "string",
+      "description": "Source attribute `C14_NSTM_INSP_COND_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C15_UW_INSP_COND_CD",
+      "type": "string",
+      "description": "Source attribute `C15_UW_INSP_COND_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RDWY_APRCH_COND_RTNG",
+      "type": "string",
+      "description": "Source attribute `RDWY_APRCH_COND_RTNG` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "F011_FEAT_TYP_SLCTN_CD",
+      "type": "string",
+      "description": "Source attribute `F011_FEAT_TYP_SLCTN_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "F01_FEAT_TYP",
+      "type": "string",
+      "description": "Source attribute `F01_FEAT_TYP` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "F02_FEAT_LOC_CD",
+      "type": "string",
+      "description": "Source attribute `F02_FEAT_LOC_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "F03_FEAT_NM",
+      "type": "string",
+      "description": "Source attribute `F03_FEAT_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H01_FUNCL_CLASS_CD",
+      "type": "string",
+      "description": "Source attribute `H01_FUNCL_CLASS_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H02_URB_CD",
+      "type": "string",
+      "description": "Source attribute `H02_URB_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H03_NHS_DSGNAT_CD",
+      "type": "string",
+      "description": "Source attribute `H03_NHS_DSGNAT_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H04_NATL_HWY_FRGHT_NTWK_CD",
+      "type": "string",
+      "description": "Source attribute `H04_NATL_HWY_FRGHT_NTWK_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H05_STRAHNET_DSGNAT_CD",
+      "type": "string",
+      "description": "Source attribute `H05_STRAHNET_DSGNAT_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H06_LRS_RTE_ID",
+      "type": "string",
+      "description": "Source attribute `H06_LRS_RTE_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H07_LRS_MILE_PNT",
+      "type": "double",
+      "description": "Source attribute `H07_LRS_MILE_PNT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H08_LN_ON_HWY",
+      "type": "double",
+      "description": "Source attribute `H08_LN_ON_HWY` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H09_AADT",
+      "type": "double",
+      "description": "Source attribute `H09_AADT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H10_AADTT",
+      "type": "double",
+      "description": "Source attribute `H10_AADTT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H11_YR_OF_AADT",
+      "type": "double",
+      "description": "Source attribute `H11_YR_OF_AADT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H12_HWY_MAX_USBL_VERT_CLRNC",
+      "type": "double",
+      "description": "Source attribute `H12_HWY_MAX_USBL_VERT_CLRNC` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H13_HWY_MIN_VERT_CLRNC",
+      "type": "double",
+      "description": "Source attribute `H13_HWY_MIN_VERT_CLRNC` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H14_HWY_MIN_HRZNTL_CLRNC_LT",
+      "type": "double",
+      "description": "Source attribute `H14_HWY_MIN_HRZNTL_CLRNC_LT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H15_HWY_MIN_HRZNTL_CLRNC_RT",
+      "type": "double",
+      "description": "Source attribute `H15_HWY_MIN_HRZNTL_CLRNC_RT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H16_HWY_MAX_USBL_SRFC_WDTH",
+      "type": "double",
+      "description": "Source attribute `H16_HWY_MAX_USBL_SRFC_WDTH` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H17_BYPASS_DETOUR_LNGTH",
+      "type": "double",
+      "description": "Source attribute `H17_BYPASS_DETOUR_LNGTH` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H18_XING_BRDG_NBR",
+      "type": "string",
+      "description": "Source attribute `H18_XING_BRDG_NBR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AP01_APRCH_RDWAY_ALGN_CD",
+      "type": "string",
+      "description": "Source attribute `AP01_APRCH_RDWAY_ALGN_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AP02_OVRTOP_LIKELIHOOD_CD",
+      "type": "string",
+      "description": "Source attribute `AP02_OVRTOP_LIKELIHOOD_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AP03_SCOUR_VULN_CD",
+      "type": "string",
+      "description": "Source attribute `AP03_SCOUR_VULN_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AP04_SCOUR_PLAN_ACTN_CD",
+      "type": "string",
+      "description": "Source attribute `AP04_SCOUR_PLAN_ACTN_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AP05_SEISMIC_VULN_CD",
+      "type": "string",
+      "description": "Source attribute `AP05_SEISMIC_VULN_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "W01_YR_BLT",
+      "type": "double",
+      "description": "Source attribute `W01_YR_BLT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "L05_LAT_DD",
+      "type": "string",
+      "description": "Source attribute `L05_LAT_DD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "L06_LONG_DD",
+      "type": "string",
+      "description": "Source attribute `L06_LONG_DD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GOOGLE_MAPS",
+      "type": "string",
+      "description": "Source attribute `GOOGLE_MAPS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 359,
+  "assets": {
+    "data": {
+      "href": "./txdot-cameron-bridges-snbi.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TxDOT National Bridge Inventory — SNBI (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for TxDOT National Bridge Inventory — SNBI (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 98701,
+      "file:checksum": "1220056ee70550b19688e6d0e7ce90a10a188721d4ba4c99caa6a1967934423c9937"
+    },
+    "visual": {
+      "href": "./txdot-cameron-bridges-snbi.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT National Bridge Inventory — SNBI (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TxDOT National Bridge Inventory — SNBI (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 631104,
+      "file:checksum": "1220ec6eebc27204b2a38be5f24ac1842355c297745d71a5d0d9059f0edaff4b1788"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TxDOT National Bridge Inventory — SNBI (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 787,
+      "file:checksum": "1220c85133b1ad468a9f170bfbf5a88e95c19de7796df31fbd4ec52ac92a04fc4601"
+    },
+    "thumbnail": {
+      "href": "./txdot-cameron-bridges-snbi.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TxDOT National Bridge Inventory — SNBI (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TxDOT National Bridge Inventory — SNBI (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 44308,
+      "file:checksum": "1220b3bbc2437b9b06e0035e31e37f20a63b695e8c729bc63c4fe02e49ba4d722013"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TxDOT National Bridge Inventory — SNBI (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TxDOT National Bridge Inventory — SNBI (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://gis-txdot.opendata.arcgis.com/",
+      "type": "text/html",
+      "title": "Upstream Texas Department of Transportation (TxDOT) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.txdot.gov/",
+      "type": "text/html",
+      "title": "Texas Department of Transportation (TxDOT) Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./txdot-cameron-bridges-snbi.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT National Bridge Inventory — SNBI (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "txdot-cameron-bridges-snbi"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/txdot-cameron-bridges-snbi/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 359,
+  "proj:code": "EPSG:4326"
+}

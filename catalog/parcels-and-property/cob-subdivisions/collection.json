@@ -1,0 +1,291 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-subdivisions",
+  "title": "City of Brownsville Subdivisions",
+  "description": "2,257 platted subdivisions with approval/recording dates, utility service status, and plat links. Mirrored from [City of Brownsville GIS](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/SUBDIVISIONS_view/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/parcels-and-property/cob-subdivisions/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "parcels-and-property"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/SUBDIVISIONS_view/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.644236,
+          25.858727,
+          -97.34126,
+          26.139551
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:59Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 2256,
+  "table:row_count": 2256,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "SUBNAME",
+      "type": "string",
+      "description": "Source attribute `SUBNAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DATE_APPVD",
+      "type": "string",
+      "description": "Source attribute `DATE_APPVD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DATE_AACPT",
+      "type": "string",
+      "description": "Source attribute `DATE_AACPT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "E_SERVED",
+      "type": "string",
+      "description": "Source attribute `E_SERVED` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "W_SERVED",
+      "type": "string",
+      "description": "Source attribute `W_SERVED` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WW_SERVED",
+      "type": "string",
+      "description": "Source attribute `WW_SERVED` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FP_STATUS",
+      "type": "string",
+      "description": "Source attribute `FP_STATUS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ADJUSTED",
+      "type": "string",
+      "description": "Source attribute `ADJUSTED` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "E_CERTIF",
+      "type": "string",
+      "description": "Source attribute `E_CERTIF` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "W_CERTIF",
+      "type": "string",
+      "description": "Source attribute `W_CERTIF` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WW_CERTIF",
+      "type": "string",
+      "description": "Source attribute `WW_CERTIF` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "T_ADDRESS",
+      "type": "double",
+      "description": "Source attribute `T_ADDRESS` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "T_E_SERVE",
+      "type": "double",
+      "description": "Source attribute `T_E_SERVE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "T_W_SERVE",
+      "type": "double",
+      "description": "Source attribute `T_W_SERVE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "T_S_SERVE",
+      "type": "double",
+      "description": "Source attribute `T_S_SERVE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLAT_LINK",
+      "type": "string",
+      "description": "Source attribute `PLAT_LINK` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "T_IMAGES",
+      "type": "double",
+      "description": "Source attribute `T_IMAGES` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IMP_FEES",
+      "type": "string",
+      "description": "Source attribute `IMP_FEES` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Sub_Code",
+      "type": "string",
+      "description": "Source attribute `Sub_Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DATE_RECRD",
+      "type": "string",
+      "description": "Source attribute `DATE_RECRD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-subdivisions.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Brownsville Subdivisions (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Brownsville Subdivisions.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 573059,
+      "file:checksum": "1220c24b7283120d28789b403d4cdd6d666eeb51cd854a3ea79aefecc71046841b56"
+    },
+    "visual": {
+      "href": "./cob-subdivisions.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Subdivisions Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Brownsville Subdivisions.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1970024,
+      "file:checksum": "1220a530804c81a8106af69c6c1a4a5d8b8b2e6fb7ec92e665fad5347f8a11b46797"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Brownsville Subdivisions.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 691,
+      "file:checksum": "12207e7c5235bec3c996f9a5986db0690e002bf1c882a70a8f01401b57475e49cca1"
+    },
+    "thumbnail": {
+      "href": "./cob-subdivisions.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Brownsville Subdivisions Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Brownsville Subdivisions.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 77634,
+      "file:checksum": "12201d5f1f3ff2969c62ddfdc5452580867e0257d1d88644c513271afb606c7d4034"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Subdivisions README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Subdivisions agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/SUBDIVISIONS_view/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-subdivisions.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Subdivisions PMTiles",
+      "pmtiles:layers": [
+        "cob-subdivisions"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/parcels-and-property/cob-subdivisions/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

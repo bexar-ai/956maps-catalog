@@ -1,0 +1,218 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "hud-hcv-tracts-cameron",
+  "title": "HUD Housing Choice Vouchers (Section 8) by Census Tract (Cameron County)",
+  "description": "US HUD Housing Choice Voucher (Section 8) household counts and share of renter-occupied units across 121 Census tracts in Cameron County, Texas. Mirrored from [US Department of Housing and Urban Development (HUD)](https://hudgis-hud.opendata.arcgis.com/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/hud-hcv-tracts-cameron/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "economy-and-housing",
+    "housing",
+    "hud",
+    "section-8",
+    "tracts",
+    "vouchers"
+  ],
+  "providers": [
+    {
+      "name": "US Department of Housing and Urban Development (HUD)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://hudgis-hud.opendata.arcgis.com/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.862294,
+          25.837164,
+          -97.146704,
+          26.411234
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:49Z",
+  "table:columns": [
+    {
+      "name": "GEOID",
+      "type": "string",
+      "description": "Source attribute `GEOID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE",
+      "type": "string",
+      "description": "Source attribute `STATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTY",
+      "type": "string",
+      "description": "Source attribute `COUNTY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRACT",
+      "type": "string",
+      "description": "Source attribute `TRACT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HCV_PUBLIC",
+      "type": "double",
+      "description": "Source attribute `HCV_PUBLIC` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HCV_PUBLIC_PCT",
+      "type": "double",
+      "description": "Source attribute `HCV_PUBLIC_PCT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 121,
+  "assets": {
+    "data": {
+      "href": "./hud-hcv-tracts-cameron.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "HUD Housing Choice Vouchers (Section 8) by Census Tract (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for HUD Housing Choice Vouchers (Section 8) by Census Tract (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 221438,
+      "file:checksum": "1220b1cb6a1cf12c80410e685a1d98c746def7461a0b02c64708f59c0eb2b1b37f4d"
+    },
+    "visual": {
+      "href": "./hud-hcv-tracts-cameron.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HUD Housing Choice Vouchers (Section 8) by Census Tract (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of HUD Housing Choice Vouchers (Section 8) by Census Tract (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 489733,
+      "file:checksum": "122067e49fb4308eb565f1dbc2d41211685325e33cf98b77f20c6edf02f0a9ce8a47"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for HUD Housing Choice Vouchers (Section 8) by Census Tract (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 761,
+      "file:checksum": "1220833b9d676996dd3777d7581efd57f0124ac39121bd858aab1c4352ae9bc70135"
+    },
+    "thumbnail": {
+      "href": "./hud-hcv-tracts-cameron.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "HUD Housing Choice Vouchers (Section 8) by Census Tract (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for HUD Housing Choice Vouchers (Section 8) by Census Tract (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 55840,
+      "file:checksum": "1220796b450ee97928f8da754937b98fde2ff15246c1fe96211fbc20eaeb5239695c"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "HUD Housing Choice Vouchers (Section 8) by Census Tract (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "HUD Housing Choice Vouchers (Section 8) by Census Tract (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://hudgis-hud.opendata.arcgis.com/",
+      "type": "text/html",
+      "title": "Upstream US Department of Housing and Urban Development (HUD) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./hud-hcv-tracts-cameron.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HUD Housing Choice Vouchers (Section 8) by Census Tract (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "hud-hcv-tracts-cameron"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/hud-hcv-tracts-cameron/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 121,
+  "proj:code": "EPSG:4326"
+}

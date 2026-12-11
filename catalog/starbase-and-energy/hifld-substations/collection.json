@@ -1,0 +1,303 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "hifld-substations",
+  "title": "HIFLD Electric Power Substations (Cameron County ERCOT Grid Nodes)",
+  "description": "Electric power transmission and distribution substations across Cameron County for ERCOT grid interconnection, utility reliability, and industrial/data center power siting analysis. Mirrored from [DHS HIFLD (Public Open Data Mirror)](https://services6.arcgis.com/OO2s4OoyCZkYJ6oE/arcgis/rest/services/Substations/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/hifld-substations/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "ERCOT",
+    "HIFLD",
+    "Rio Grande Valley",
+    "Texas",
+    "electric grid",
+    "power",
+    "starbase-and-energy",
+    "substations"
+  ],
+  "providers": [
+    {
+      "name": "DHS HIFLD (Public Open Data Mirror)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services6.arcgis.com/OO2s4OoyCZkYJ6oE/arcgis/rest/services/Substations/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.942266,
+          25.888472,
+          -97.165309,
+          26.476026
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2017-02-14T00:00:00Z",
+          "2019-02-12T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "ID",
+      "type": "string",
+      "description": "Source attribute `ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CITY",
+      "type": "string",
+      "description": "Source attribute `CITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE",
+      "type": "string",
+      "description": "Source attribute `STATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ZIP",
+      "type": "string",
+      "description": "Source attribute `ZIP` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TYPE",
+      "type": "string",
+      "description": "Source attribute `TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATUS",
+      "type": "string",
+      "description": "Source attribute `STATUS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTY",
+      "type": "string",
+      "description": "Source attribute `COUNTY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTYFIPS",
+      "type": "string",
+      "description": "Source attribute `COUNTYFIPS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTRY",
+      "type": "string",
+      "description": "Source attribute `COUNTRY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double",
+      "description": "Source attribute `LATITUDE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double",
+      "description": "Source attribute `LONGITUDE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAICS_CODE",
+      "type": "string",
+      "description": "Source attribute `NAICS_CODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAICS_DESC",
+      "type": "string",
+      "description": "Source attribute `NAICS_DESC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SOURCE",
+      "type": "string",
+      "description": "Source attribute `SOURCE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SOURCEDATE",
+      "type": "datetime",
+      "description": "Source attribute `SOURCEDATE` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "VAL_METHOD",
+      "type": "string",
+      "description": "Source attribute `VAL_METHOD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "VAL_DATE",
+      "type": "datetime",
+      "description": "Source attribute `VAL_DATE` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LINES",
+      "type": "integer",
+      "description": "Source attribute `LINES` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MAX_VOLT",
+      "type": "integer",
+      "description": "Source attribute `MAX_VOLT` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MIN_VOLT",
+      "type": "integer",
+      "description": "Source attribute `MIN_VOLT` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MAX_INFER",
+      "type": "string",
+      "description": "Source attribute `MAX_INFER` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MIN_INFER",
+      "type": "string",
+      "description": "Source attribute `MIN_INFER` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 58,
+  "assets": {
+    "data": {
+      "href": "./hifld-substations.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "HIFLD Electric Power Substations (Cameron County ERCOT Grid Nodes) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for HIFLD Electric Power Substations (Cameron County ERCOT Grid Nodes).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 13307,
+      "file:checksum": "12204dc209a22788f3433af8b6f12d5481b0227cac5cb8b40d221bca296ec322c0e1"
+    },
+    "visual": {
+      "href": "./hifld-substations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HIFLD Electric Power Substations (Cameron County ERCOT Grid Nodes) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of HIFLD Electric Power Substations (Cameron County ERCOT Grid Nodes).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 85591,
+      "file:checksum": "1220cab6f10a7bfa3207c4b8420c7673f58e0e628620a668287ae6e7e9a49f522033"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for HIFLD Electric Power Substations (Cameron County ERCOT Grid Nodes).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 769,
+      "file:checksum": "12206637c6de14f1ca10fd1ed880debfee9dd9aafe816a4d98ebdbda86d934ceb0eb"
+    },
+    "thumbnail": {
+      "href": "./hifld-substations.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "HIFLD Electric Power Substations (Cameron County ERCOT Grid Nodes) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for HIFLD Electric Power Substations (Cameron County ERCOT Grid Nodes).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 30116,
+      "file:checksum": "1220d909f21124c269f36ed24a5d538ef22aec25d6a3b3c974e9961e84dd4dad50a9"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "HIFLD Electric Power Substations (Cameron County ERCOT Grid Nodes) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "HIFLD Electric Power Substations (Cameron County ERCOT Grid Nodes) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services6.arcgis.com/OO2s4OoyCZkYJ6oE/arcgis/rest/services/Substations/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream DHS HIFLD (Public Open Data Mirror) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./hifld-substations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HIFLD Electric Power Substations (Cameron County ERCOT Grid Nodes) PMTiles",
+      "pmtiles:layers": [
+        "hifld-substations"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/hifld-substations/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 58,
+  "proj:code": "EPSG:4326"
+}

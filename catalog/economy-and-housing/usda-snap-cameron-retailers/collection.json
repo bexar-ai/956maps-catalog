@@ -1,0 +1,253 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "usda-snap-cameron-retailers",
+  "title": "USDA FNS SNAP-Authorized Food Retailers (Cameron County)",
+  "description": "Active USDA Food and Nutrition Service (FNS) SNAP-authorized grocery stores, superstores, markets, and convenience food retailers in Cameron County, Texas (373 locations). Mirrored from [USDA Food and Nutrition Service](https://www.fns.usda.gov/snap/retailer-locator) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/usda-snap-cameron-retailers/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "economy-and-housing",
+    "food-access",
+    "grocery",
+    "retail",
+    "snap",
+    "usda"
+  ],
+  "providers": [
+    {
+      "name": "USDA Food and Nutrition Service",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.fns.usda.gov/snap/retailer-locator"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.85997,
+          25.86598,
+          -97.165512,
+          26.33873
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:50Z",
+  "table:columns": [
+    {
+      "name": "Record_ID",
+      "type": "integer",
+      "description": "Record ID (source field `Record_ID`)."
+    },
+    {
+      "name": "Store_Name",
+      "type": "string",
+      "description": "Store Name (source field `Store_Name`)."
+    },
+    {
+      "name": "Store_Street_Address",
+      "type": "string",
+      "description": "Store Street Address (source field `Store_Street_Address`)."
+    },
+    {
+      "name": "Additonal_Address",
+      "type": "string",
+      "description": "Additonal Address (source field `Additonal_Address`)."
+    },
+    {
+      "name": "City",
+      "type": "string",
+      "description": "Source attribute `City` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State",
+      "type": "string",
+      "description": "Source attribute `State` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Zip_Code",
+      "type": "string",
+      "description": "Zip Code (source field `Zip_Code`)."
+    },
+    {
+      "name": "Zip4",
+      "type": "string",
+      "description": "Source attribute `Zip4` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "County",
+      "type": "string",
+      "description": "Source attribute `County` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Store_Type",
+      "type": "string",
+      "description": "Store Type (source field `Store_Type`)."
+    },
+    {
+      "name": "Latitude",
+      "type": "double",
+      "description": "Source attribute `Latitude` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Longitude",
+      "type": "double",
+      "description": "Source attribute `Longitude` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Grantee_Name",
+      "type": "string",
+      "description": "Grantee Name (source field `Grantee_Name`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 373,
+  "assets": {
+    "data": {
+      "href": "./usda-snap-cameron-retailers.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USDA FNS SNAP-Authorized Food Retailers (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for USDA FNS SNAP-Authorized Food Retailers (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 32953,
+      "file:checksum": "1220203efcf08acca6d8f752b9bd5aa3d7ef5aaa81100ea364d1de93dddc789fe4b4"
+    },
+    "visual": {
+      "href": "./usda-snap-cameron-retailers.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USDA FNS SNAP-Authorized Food Retailers (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USDA FNS SNAP-Authorized Food Retailers (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 115721,
+      "file:checksum": "12201bd53cfc21ea7f7abebdaa3d8776b26e374dc96afe89666fe486926445a6541d"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USDA FNS SNAP-Authorized Food Retailers (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 789,
+      "file:checksum": "1220d2bee498ecc5793ec239c84ad4d2baa88794616e3187eb066f41805e26756939"
+    },
+    "thumbnail": {
+      "href": "./usda-snap-cameron-retailers.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USDA FNS SNAP-Authorized Food Retailers (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USDA FNS SNAP-Authorized Food Retailers (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 39659,
+      "file:checksum": "1220a42cd63a844608331e31f802a43b267381ef0e70c048f50ace1a7cec9e2ee8cd"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USDA FNS SNAP-Authorized Food Retailers (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USDA FNS SNAP-Authorized Food Retailers (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.fns.usda.gov/snap/retailer-locator",
+      "type": "text/html",
+      "title": "Upstream USDA Food and Nutrition Service source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./usda-snap-cameron-retailers.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USDA FNS SNAP-Authorized Food Retailers (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "usda-snap-cameron-retailers"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/usda-snap-cameron-retailers/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 373,
+  "proj:code": "EPSG:4326"
+}

@@ -1,0 +1,297 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "tceq-emergency-spills",
+  "title": "TCEQ Emergency Response & Industrial Spill Incidents (Cameron County)",
+  "description": "Complete TCEQ Emergency Response and industrial/chemical spill incident reports in Cameron County (stored as tabular Parquet so all records—including both geocoded and non-geocoded historical incidents—are preserved without dropping rows). Use `lat_dec_coord_num` and `long_dec_coord_num` with DuckDB `ST_Point` for spatial analysis of geocoded spills. Mirrored from [Texas Commission on Environmental Quality (TCEQ) via data.texas.gov](https://data.texas.gov/resource/xagr-a3x2) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/tceq-emergency-spills/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "TCEQ",
+    "Texas",
+    "environment",
+    "environment-and-water",
+    "hazmat",
+    "industrial",
+    "spills"
+  ],
+  "providers": [
+    {
+      "name": "Texas Commission on Environmental Quality (TCEQ) via data.texas.gov",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://data.texas.gov/resource/xagr-a3x2"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:18Z",
+  "table:columns": [
+    {
+      "name": "cn",
+      "type": "string",
+      "description": "Source attribute `cn` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "princ_name",
+      "type": "string",
+      "description": "Source attribute `princ_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "rn",
+      "type": "string",
+      "description": "Source attribute `rn` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "reg_ent_name",
+      "type": "string",
+      "description": "Source attribute `reg_ent_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "phys_loc_desc_txt",
+      "type": "string",
+      "description": "Source attribute `phys_loc_desc_txt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "loc_cnty_name",
+      "type": "string",
+      "description": "Source attribute `loc_cnty_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "incid_track_num",
+      "type": "string",
+      "description": "Source attribute `incid_track_num` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "status_cd",
+      "type": "string",
+      "description": "Source attribute `status_cd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "start_dt",
+      "type": "string",
+      "description": "Source attribute `start_dt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "rcvd_dt",
+      "type": "string",
+      "description": "Source attribute `rcvd_dt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "status_dt",
+      "type": "string",
+      "description": "Source attribute `status_dt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "media_name",
+      "type": "string",
+      "description": "Source attribute `media_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "source",
+      "type": "string",
+      "description": "Source attribute `source` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "material_name",
+      "type": "string",
+      "description": "Source attribute `material_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "amt_num",
+      "type": "double",
+      "description": "Source attribute `amt_num` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "uom_cd",
+      "type": "string",
+      "description": "Source attribute `uom_cd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "clas_cd",
+      "type": "string",
+      "description": "Source attribute `clas_cd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "incident_effect",
+      "type": "string",
+      "description": "Source attribute `incident_effect` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "incident_nature",
+      "type": "string",
+      "description": "Source attribute `incident_nature` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "comments",
+      "type": "string",
+      "description": "Source attribute `comments` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "action",
+      "type": "string",
+      "description": "Source attribute `action` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "description",
+      "type": "string",
+      "description": "Source attribute `description` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "inv_num",
+      "type": "string",
+      "description": "Source attribute `inv_num` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "tnrcc_region_name",
+      "type": "string",
+      "description": "Source attribute `tnrcc_region_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "loc_zip_txt",
+      "type": "string",
+      "description": "Source attribute `loc_zip_txt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "deliv_txt",
+      "type": "string",
+      "description": "Source attribute `deliv_txt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "usps_state_cd",
+      "type": "string",
+      "description": "Source attribute `usps_state_cd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "zip_plus4_cd",
+      "type": "string",
+      "description": "Source attribute `zip_plus4_cd` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "rcv_wtr_body_txt",
+      "type": "string",
+      "description": "Source attribute `rcv_wtr_body_txt` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "near_city_name",
+      "type": "string",
+      "description": "Source attribute `near_city_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lat_dec_coord_num",
+      "type": "double",
+      "description": "Source attribute `lat_dec_coord_num` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "long_dec_coord_num",
+      "type": "double",
+      "description": "Source attribute `long_dec_coord_num` (DOUBLE; publisher has not released a separate field definition)."
+    }
+  ],
+  "table:row_count": 416,
+  "assets": {
+    "data": {
+      "href": "./tceq-emergency-spills.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TCEQ Emergency Response & Industrial Spill Incidents (Cameron County) (Parquet)",
+      "description": "Primary ZSTD-compressed Parquet table for TCEQ Emergency Response & Industrial Spill Incidents (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 172537,
+      "file:checksum": "12201fb5a4e8bfb72f04affaa290da672e907af40e05199b62e995157fa493c2898e"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TCEQ Emergency Response & Industrial Spill Incidents (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TCEQ Emergency Response & Industrial Spill Incidents (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.texas.gov/resource/xagr-a3x2",
+      "type": "text/html",
+      "title": "Upstream Texas Commission on Environmental Quality (TCEQ) via data.texas.gov source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://data.texas.gov/",
+      "type": "text/html",
+      "title": "Texas Commission on Environmental Quality (TCEQ) via data.texas.gov Terms of Use"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/tceq-emergency-spills/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

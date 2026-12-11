@@ -1,0 +1,439 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cameron-cad-parcels-2026",
+  "title": "Cameron County Appraisal District (CCAD) Parcels (Sept 2026)",
+  "description": "Complete countywide 188,017 parcel polygon layer (Sept 2026 release) covering all 19 cities + unincorporated Cameron County with situs address, market/appraised/assessed values, year built, living area, land/imp breakdown, legal description, and taxing entities. Mirrored from [Cameron Appraisal District / City of Brownsville Enterprise GIS](https://cobgis.brownsvilletx.gov/arcgis/rest/services/Hosted/CameronCAD_Parcels_Sep2026/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/parcels-and-property/cameron-cad-parcels-2026/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "parcels-and-property"
+  ],
+  "providers": [
+    {
+      "name": "Cameron Appraisal District / City of Brownsville Enterprise GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://cobgis.brownsvilletx.gov/arcgis/rest/services/Hosted/CameronCAD_Parcels_Sep2026/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.863556,
+          25.837215,
+          -97.145582,
+          26.412069
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:55Z",
+  "table:columns": [
+    {
+      "name": "multown",
+      "type": "string",
+      "description": "multOwn (source field `multown`)."
+    },
+    {
+      "name": "lndhs",
+      "type": "integer",
+      "description": "lndHS (source field `lndhs`)."
+    },
+    {
+      "name": "pid",
+      "type": "integer",
+      "description": "pID (source field `pid`)."
+    },
+    {
+      "name": "subcode",
+      "type": "string",
+      "description": "subCode (source field `subcode`)."
+    },
+    {
+      "name": "situsno",
+      "type": "string",
+      "description": "situsNo (source field `situsno`)."
+    },
+    {
+      "name": "legal1",
+      "type": "string",
+      "description": "Source attribute `legal1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "deeddt",
+      "type": "string",
+      "description": "deedDt (source field `deeddt`)."
+    },
+    {
+      "name": "sch",
+      "type": "string",
+      "description": "Source attribute `sch` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "sqft",
+      "type": "double",
+      "description": "sqFt (source field `sqft`)."
+    },
+    {
+      "name": "caploss",
+      "type": "integer",
+      "description": "capLoss (source field `caploss`)."
+    },
+    {
+      "name": "block",
+      "type": "string",
+      "description": "Source attribute `block` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "sitpfx",
+      "type": "string",
+      "description": "sitPfx (source field `sitpfx`)."
+    },
+    {
+      "name": "lndnhs",
+      "type": "integer",
+      "description": "lndNHS (source field `lndnhs`)."
+    },
+    {
+      "name": "docnum",
+      "type": "string",
+      "description": "docNum (source field `docnum`)."
+    },
+    {
+      "name": "aguse",
+      "type": "integer",
+      "description": "agUse (source field `aguse`)."
+    },
+    {
+      "name": "sitstr",
+      "type": "string",
+      "description": "sitStr (source field `sitstr`)."
+    },
+    {
+      "name": "imphs",
+      "type": "integer",
+      "description": "impHS (source field `imphs`)."
+    },
+    {
+      "name": "agloss",
+      "type": "integer",
+      "description": "agLoss (source field `agloss`)."
+    },
+    {
+      "name": "volume",
+      "type": "string",
+      "description": "Source attribute `volume` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "market",
+      "type": "integer",
+      "description": "Source attribute `market` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "exms",
+      "type": "string",
+      "description": "Source attribute `exms` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "agmkt",
+      "type": "integer",
+      "description": "agMkt (source field `agmkt`)."
+    },
+    {
+      "name": "sitzip",
+      "type": "string",
+      "description": "sitZip (source field `sitzip`)."
+    },
+    {
+      "name": "acres",
+      "type": "double",
+      "description": "Source attribute `acres` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "page",
+      "type": "string",
+      "description": "Source attribute `page` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "deedrecdt",
+      "type": "string",
+      "description": "deedRecDt (source field `deedrecdt`)."
+    },
+    {
+      "name": "assessed",
+      "type": "integer",
+      "description": "Source attribute `assessed` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "tract",
+      "type": "string",
+      "description": "Source attribute `tract` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "description": "Source attribute `city` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "deedtype",
+      "type": "string",
+      "description": "deedType (source field `deedtype`)."
+    },
+    {
+      "name": "proptype",
+      "type": "string",
+      "description": "propType (source field `proptype`)."
+    },
+    {
+      "name": "impnhs",
+      "type": "integer",
+      "description": "impNHS (source field `impnhs`)."
+    },
+    {
+      "name": "situsdispl",
+      "type": "string",
+      "description": "situsDispl (source field `situsdispl`)."
+    },
+    {
+      "name": "geo_id",
+      "type": "string",
+      "description": "GEO_ID (source field `geo_id`)."
+    },
+    {
+      "name": "pyear",
+      "type": "integer",
+      "description": "pYear (source field `pyear`)."
+    },
+    {
+      "name": "lot",
+      "type": "string",
+      "description": "Source attribute `lot` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "statecd",
+      "type": "string",
+      "description": "stateCd (source field `statecd`)."
+    },
+    {
+      "name": "sitsfx",
+      "type": "string",
+      "description": "sitSfx (source field `sitsfx`)."
+    },
+    {
+      "name": "class",
+      "type": "string",
+      "description": "Source attribute `class` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "parcelsdt",
+      "type": "string",
+      "description": "parcelsDt (source field `parcelsdt`)."
+    },
+    {
+      "name": "sitcity",
+      "type": "string",
+      "description": "sitCity (source field `sitcity`)."
+    },
+    {
+      "name": "prop_id",
+      "type": "integer",
+      "description": "PROP_ID (source field `prop_id`)."
+    },
+    {
+      "name": "appraised",
+      "type": "integer",
+      "description": "Source attribute `appraised` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "prollcorr",
+      "type": "integer",
+      "description": "pRollCorr (source field `prollcorr`)."
+    },
+    {
+      "name": "yrbuilt",
+      "type": "integer",
+      "description": "yrBuilt (source field `yrbuilt`)."
+    },
+    {
+      "name": "entities",
+      "type": "string",
+      "description": "Source attribute `entities` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "subdesc",
+      "type": "string",
+      "description": "subDesc (source field `subdesc`)."
+    },
+    {
+      "name": "geoid",
+      "type": "string",
+      "description": "geoID (source field `geoid`)."
+    },
+    {
+      "name": "exportdt",
+      "type": "string",
+      "description": "exportDt (source field `exportdt`)."
+    },
+    {
+      "name": "lvgarea",
+      "type": "double",
+      "description": "lvgArea (source field `lvgarea`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 188017,
+  "geoparquet:feature_count": 188017,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./cameron-cad-parcels-2026.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County Appraisal District (CCAD) Parcels (Sept 2026) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Cameron County Appraisal District (CCAD) Parcels (Sept 2026).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 30598272,
+      "file:checksum": "12202127eee39108aecb6e6d057e6a74f01492915efc17071b4497f0ae60b7229796"
+    },
+    "visual": {
+      "href": "./cameron-cad-parcels-2026.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Appraisal District (CCAD) Parcels (Sept 2026) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County Appraisal District (CCAD) Parcels (Sept 2026).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 28187479,
+      "file:checksum": "122088719c8e0413b0f4e26f9b67a1b2d526033fe99ab5cdbdd69fe72de405526f8d"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Cameron County Appraisal District (CCAD) Parcels (Sept 2026).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 759,
+      "file:checksum": "1220879f60cc27669f6d58b054bc64ea4d9aee4dd04dfa8063f20d4121d2a0909a57"
+    },
+    "thumbnail": {
+      "href": "./cameron-cad-parcels-2026.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County Appraisal District (CCAD) Parcels (Sept 2026) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County Appraisal District (CCAD) Parcels (Sept 2026).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 110726,
+      "file:checksum": "12200da7401b559f8bdd7dd7bb4f83dbc9c1edf567f37c49a89c25fc13cf6b05a70b"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County Appraisal District (CCAD) Parcels (Sept 2026) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County Appraisal District (CCAD) Parcels (Sept 2026) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://cobgis.brownsvilletx.gov/arcgis/rest/services/Hosted/CameronCAD_Parcels_Sep2026/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Cameron Appraisal District / City of Brownsville Enterprise GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Cameron Appraisal District / City of Brownsville Enterprise GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cameron-cad-parcels-2026.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Appraisal District (CCAD) Parcels (Sept 2026) PMTiles",
+      "pmtiles:layers": [
+        "cameron-cad-parcels-2026"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/parcels-and-property/cameron-cad-parcels-2026/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

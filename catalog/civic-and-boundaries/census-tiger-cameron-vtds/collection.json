@@ -1,0 +1,283 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "census-tiger-cameron-vtds",
+  "title": "US Census 2020 Voting Tabulation Districts (VTDs — Cameron County)",
+  "description": "Official US Census Bureau 2020 Voting Tabulation District (VTD) polygons for Cameron County, Texas (103 VTDs, FIPS 48061). Mirrored from [US Census Bureau](https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_restmapservice.html) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/census-tiger-cameron-vtds/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "boundaries",
+    "census",
+    "civic-and-boundaries",
+    "elections",
+    "voting",
+    "vtd"
+  ],
+  "providers": [
+    {
+      "name": "US Census Bureau",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_restmapservice.html"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.862325,
+          25.837048,
+          -97.08934,
+          26.412715
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:45Z",
+  "table:columns": [
+    {
+      "name": "AREALAND",
+      "type": "integer",
+      "description": "Source attribute `AREALAND` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AREAWATER",
+      "type": "integer",
+      "description": "Source attribute `AREAWATER` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BASENAME",
+      "type": "string",
+      "description": "Source attribute `BASENAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CENTLAT",
+      "type": "string",
+      "description": "Source attribute `CENTLAT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CENTLON",
+      "type": "string",
+      "description": "Source attribute `CENTLON` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTY",
+      "type": "string",
+      "description": "Source attribute `COUNTY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FUNCSTAT",
+      "type": "string",
+      "description": "Source attribute `FUNCSTAT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GEOID",
+      "type": "string",
+      "description": "Source attribute `GEOID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HU100",
+      "type": "integer",
+      "description": "Source attribute `HU100` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "INTPTLAT",
+      "type": "string",
+      "description": "Source attribute `INTPTLAT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "INTPTLON",
+      "type": "string",
+      "description": "Source attribute `INTPTLON` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LSADC",
+      "type": "string",
+      "description": "Source attribute `LSADC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MTFCC",
+      "type": "string",
+      "description": "Source attribute `MTFCC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OID",
+      "type": "string",
+      "description": "Source attribute `OID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "POP100",
+      "type": "integer",
+      "description": "Source attribute `POP100` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE",
+      "type": "string",
+      "description": "Source attribute `STATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "VTD",
+      "type": "string",
+      "description": "Source attribute `VTD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "VTDI",
+      "type": "string",
+      "description": "Source attribute `VTDI` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 103,
+  "assets": {
+    "data": {
+      "href": "./census-tiger-cameron-vtds.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "US Census 2020 Voting Tabulation Districts (VTDs — Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for US Census 2020 Voting Tabulation Districts (VTDs — Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 211449,
+      "file:checksum": "1220b906bc8c1e9ae315e3fdba1704cd24afd996a144babdcd48cb8f72a80095acbe"
+    },
+    "visual": {
+      "href": "./census-tiger-cameron-vtds.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "US Census 2020 Voting Tabulation Districts (VTDs — Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of US Census 2020 Voting Tabulation Districts (VTDs — Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 650145,
+      "file:checksum": "12202fa6df6de6c26cf646767149240b9faa2573ee2d3e7016c4a215ed173df099da"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for US Census 2020 Voting Tabulation Districts (VTDs — Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 772,
+      "file:checksum": "1220292040b1394a9f091a9ab2763de6a6637a5698eadd8964cf1896d0f1c02559b6"
+    },
+    "thumbnail": {
+      "href": "./census-tiger-cameron-vtds.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "US Census 2020 Voting Tabulation Districts (VTDs — Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for US Census 2020 Voting Tabulation Districts (VTDs — Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 48643,
+      "file:checksum": "1220b4ba87b180b1ad48dc1a2a150cd5b71a03d1980af32cf1cfdb9619adc9843d6b"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "US Census 2020 Voting Tabulation Districts (VTDs — Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "US Census 2020 Voting Tabulation Districts (VTDs — Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://tigerweb.geo.census.gov/tigerwebmain/TIGERweb_restmapservice.html",
+      "type": "text/html",
+      "title": "Upstream US Census Bureau source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./census-tiger-cameron-vtds.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "US Census 2020 Voting Tabulation Districts (VTDs — Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "census-tiger-cameron-vtds"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/census-tiger-cameron-vtds/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 103,
+  "proj:code": "EPSG:4326"
+}

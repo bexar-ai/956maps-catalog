@@ -1,0 +1,1348 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "epa-ejscreen-v232",
+  "title": "EPA EJScreen v2.32 Environmental Justice Indicators by Block Group (Cameron County)",
+  "description": "EPA EJScreen v2.32 U.S. percentile environmental justice and demographic screening indicators strictly for Cameron County Census block groups (`ID LIKE '48061%'`), covering PM2.5, ozone, diesel PM, hazardous waste/Superfund/RMP proximity, wastewater discharge, low-income share, and linguistic isolation. Mirrored from [U.S. Environmental Protection Agency (EPA EJScreen v2.32)](https://services2.arcgis.com/w4yiQqB14ZaAGzJq/arcgis/rest/services/EJScreen_US_Percentiles_Block_Group_gdb_V_2.32_(Parent)_view/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/epa-ejscreen-v232/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "EJScreen",
+    "EPA",
+    "Rio Grande Valley",
+    "Texas",
+    "air quality",
+    "block groups",
+    "environment-and-water",
+    "environmental justice"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Environmental Protection Agency (EPA EJScreen v2.32)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/w4yiQqB14ZaAGzJq/arcgis/rest/services/EJScreen_US_Percentiles_Block_Group_gdb_V_2.32_(Parent)_view/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.862298,
+          25.837168,
+          -97.089348,
+          26.412716
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:12Z",
+  "table:columns": [
+    {
+      "name": "ID",
+      "type": "string",
+      "description": "Census FIPS code for block group (source field `ID`)."
+    },
+    {
+      "name": "STATE_NAME",
+      "type": "string",
+      "description": "Name of state (source field `STATE_NAME`)."
+    },
+    {
+      "name": "ST_ABBREV",
+      "type": "string",
+      "description": "Two-letter abbreviation for state (source field `ST_ABBREV`)."
+    },
+    {
+      "name": "CNTY_NAME",
+      "type": "string",
+      "description": "County Name (source field `CNTY_NAME`)."
+    },
+    {
+      "name": "REGION",
+      "type": "integer",
+      "description": "US EPA region number (source field `REGION`)."
+    },
+    {
+      "name": "ACSTOTPOP",
+      "type": "integer",
+      "description": "Total population (source field `ACSTOTPOP`)."
+    },
+    {
+      "name": "ACSIPOVBAS",
+      "type": "integer",
+      "description": "Population for whom poverty status is determined (source field `ACSIPOVBAS`)."
+    },
+    {
+      "name": "ACSEDUCBAS",
+      "type": "integer",
+      "description": "Population 25 years and over (source field `ACSEDUCBAS`)."
+    },
+    {
+      "name": "ACSTOTHH",
+      "type": "integer",
+      "description": "Households (for limited English speaking) (source field `ACSTOTHH`)."
+    },
+    {
+      "name": "ACSTOTHU",
+      "type": "integer",
+      "description": "Housing units (for % built pre-1960) (source field `ACSTOTHU`)."
+    },
+    {
+      "name": "ACSUNEMPBAS",
+      "type": "integer",
+      "description": "Unemployment base--persons in civilian labor force (unemployment rate) (source field `ACSUNEMPBAS`)."
+    },
+    {
+      "name": "ACSDISABBAS",
+      "type": "integer",
+      "description": "Disability base--civilian non-institutionalized population (source field `ACSDISABBAS`)."
+    },
+    {
+      "name": "DEMOGIDX_2",
+      "type": "double",
+      "description": "Demographic Index  (source field `DEMOGIDX_2`)."
+    },
+    {
+      "name": "DEMOGIDX_5",
+      "type": "double",
+      "description": "Supplemental Demographic Index (source field `DEMOGIDX_5`)."
+    },
+    {
+      "name": "PEOPCOLOR",
+      "type": "integer",
+      "description": "People of color (source field `PEOPCOLOR`)."
+    },
+    {
+      "name": "PEOPCOLORPCT",
+      "type": "double",
+      "description": "% people of color (source field `PEOPCOLORPCT`)."
+    },
+    {
+      "name": "LOWINCOME",
+      "type": "integer",
+      "description": "Low income (source field `LOWINCOME`)."
+    },
+    {
+      "name": "LOWINCPCT",
+      "type": "double",
+      "description": "% low income (source field `LOWINCPCT`)."
+    },
+    {
+      "name": "UNEMPLOYED",
+      "type": "integer",
+      "description": "Unemployed in civilian labor force (source field `UNEMPLOYED`)."
+    },
+    {
+      "name": "UNEMPPCT",
+      "type": "double",
+      "description": "% unemployed (source field `UNEMPPCT`)."
+    },
+    {
+      "name": "DISABILITY",
+      "type": "integer",
+      "description": "Persons with disabilities (source field `DISABILITY`)."
+    },
+    {
+      "name": "DISABILITYPCT",
+      "type": "double",
+      "description": "% persons with disabilities (source field `DISABILITYPCT`)."
+    },
+    {
+      "name": "LINGISO",
+      "type": "integer",
+      "description": "Limited English speaking households (source field `LINGISO`)."
+    },
+    {
+      "name": "LINGISOPCT",
+      "type": "double",
+      "description": "% Limited English speaking households (source field `LINGISOPCT`)."
+    },
+    {
+      "name": "LESSHS",
+      "type": "integer",
+      "description": "Less than high school education (source field `LESSHS`)."
+    },
+    {
+      "name": "LESSHSPCT",
+      "type": "double",
+      "description": "% less than high school education (source field `LESSHSPCT`)."
+    },
+    {
+      "name": "UNDER5",
+      "type": "integer",
+      "description": "Under age 5 (source field `UNDER5`)."
+    },
+    {
+      "name": "UNDER5PCT",
+      "type": "double",
+      "description": "% under age 5 (source field `UNDER5PCT`)."
+    },
+    {
+      "name": "OVER64",
+      "type": "integer",
+      "description": "Over age 64 (source field `OVER64`)."
+    },
+    {
+      "name": "OVER64PCT",
+      "type": "double",
+      "description": "% over age 64 (source field `OVER64PCT`)."
+    },
+    {
+      "name": "LIFEEXPPCT",
+      "type": "double",
+      "description": "% low life expectancy (source field `LIFEEXPPCT`)."
+    },
+    {
+      "name": "PM25",
+      "type": "double",
+      "description": "Particulate Matter 2.5 (source field `PM25`)."
+    },
+    {
+      "name": "OZONE",
+      "type": "double",
+      "description": "Ozone (source field `OZONE`)."
+    },
+    {
+      "name": "DSLPM",
+      "type": "double",
+      "description": "Diesel particulate matter (source field `DSLPM`)."
+    },
+    {
+      "name": "RSEI_AIR",
+      "type": "double",
+      "description": "Toxic Releases to Air (source field `RSEI_AIR`)."
+    },
+    {
+      "name": "PTRAF",
+      "type": "double",
+      "description": "Traffic proximity (source field `PTRAF`)."
+    },
+    {
+      "name": "PRE1960",
+      "type": "integer",
+      "description": "Housing units built before 1960 (source field `PRE1960`)."
+    },
+    {
+      "name": "PRE1960PCT",
+      "type": "double",
+      "description": "Lead Paint (source field `PRE1960PCT`)."
+    },
+    {
+      "name": "PNPL",
+      "type": "double",
+      "description": "Superfund proximity (source field `PNPL`)."
+    },
+    {
+      "name": "PRMP",
+      "type": "double",
+      "description": "RMP facility proximity (source field `PRMP`)."
+    },
+    {
+      "name": "PTSDF",
+      "type": "double",
+      "description": "Hazardous waste proximity (source field `PTSDF`)."
+    },
+    {
+      "name": "UST",
+      "type": "double",
+      "description": "Underground storage tanks (source field `UST`)."
+    },
+    {
+      "name": "PWDIS",
+      "type": "double",
+      "description": "Wastewater discharge (source field `PWDIS`)."
+    },
+    {
+      "name": "NO2",
+      "type": "double",
+      "description": "Nitrogen Dioxide (NO2) (source field `NO2`)."
+    },
+    {
+      "name": "DWATER",
+      "type": "double",
+      "description": "Drinking Water Non-Compliance (source field `DWATER`)."
+    },
+    {
+      "name": "D2_PM25",
+      "type": "double",
+      "description": "Particulate Matter 2.5 EJ Index (source field `D2_PM25`)."
+    },
+    {
+      "name": "D5_PM25",
+      "type": "double",
+      "description": "Particulate Matter 2.5 Supplemental Index (source field `D5_PM25`)."
+    },
+    {
+      "name": "D2_OZONE",
+      "type": "double",
+      "description": "Ozone EJ Index (source field `D2_OZONE`)."
+    },
+    {
+      "name": "D5_OZONE",
+      "type": "double",
+      "description": "Ozone Supplemental Index (source field `D5_OZONE`)."
+    },
+    {
+      "name": "D2_DSLPM",
+      "type": "double",
+      "description": "Diesel particulate matter EJ Index (source field `D2_DSLPM`)."
+    },
+    {
+      "name": "D5_DSLPM",
+      "type": "double",
+      "description": "Diesel particulate matter Supplemental Index (source field `D5_DSLPM`)."
+    },
+    {
+      "name": "D2_RSEI_AIR",
+      "type": "double",
+      "description": "Toxic Releases to Air EJ Index (source field `D2_RSEI_AIR`)."
+    },
+    {
+      "name": "D5_RSEI_AIR",
+      "type": "double",
+      "description": "Toxic Releases to Air Supplemental Index (source field `D5_RSEI_AIR`)."
+    },
+    {
+      "name": "D2_PTRAF",
+      "type": "double",
+      "description": "Traffic proximity EJ Index (source field `D2_PTRAF`)."
+    },
+    {
+      "name": "D5_PTRAF",
+      "type": "double",
+      "description": "Traffic proximity Supplemental Index (source field `D5_PTRAF`)."
+    },
+    {
+      "name": "D2_LDPNT",
+      "type": "double",
+      "description": "Lead paint EJ Index (source field `D2_LDPNT`)."
+    },
+    {
+      "name": "D5_LDPNT",
+      "type": "double",
+      "description": "Lead paint Supplemental Index (source field `D5_LDPNT`)."
+    },
+    {
+      "name": "D2_PNPL",
+      "type": "double",
+      "description": "Superfund Proximity EJ Index (source field `D2_PNPL`)."
+    },
+    {
+      "name": "D5_PNPL",
+      "type": "double",
+      "description": "Superfund Proximity Supplemental Index (source field `D5_PNPL`)."
+    },
+    {
+      "name": "D2_PRMP",
+      "type": "double",
+      "description": "RMP Facility Proximity EJ Index (source field `D2_PRMP`)."
+    },
+    {
+      "name": "D5_PRMP",
+      "type": "double",
+      "description": "RMP Facility Proximity Supplemental Index (source field `D5_PRMP`)."
+    },
+    {
+      "name": "D2_PTSDF",
+      "type": "double",
+      "description": "Hazardous waste proximity EJ Index (source field `D2_PTSDF`)."
+    },
+    {
+      "name": "D5_PTSDF",
+      "type": "double",
+      "description": "Hazardous waste proximity Supplemental Index (source field `D5_PTSDF`)."
+    },
+    {
+      "name": "D2_UST",
+      "type": "double",
+      "description": "Underground storage tanks EJ Index (source field `D2_UST`)."
+    },
+    {
+      "name": "D5_UST",
+      "type": "double",
+      "description": "Underground storage tanks Supplemental Index (source field `D5_UST`)."
+    },
+    {
+      "name": "D2_PWDIS",
+      "type": "double",
+      "description": "Wastewater discharge EJ Index (source field `D2_PWDIS`)."
+    },
+    {
+      "name": "D5_PWDIS",
+      "type": "double",
+      "description": "Wastewater discharge Supplemental Index (source field `D5_PWDIS`)."
+    },
+    {
+      "name": "D2_NO2",
+      "type": "double",
+      "description": "Nitrogen Dioxide (NO2) EJ Index (source field `D2_NO2`)."
+    },
+    {
+      "name": "D5_NO2",
+      "type": "double",
+      "description": "Nitrogen Dioxide (NO2) Supplemental Index (source field `D5_NO2`)."
+    },
+    {
+      "name": "D2_DWATER",
+      "type": "double",
+      "description": "Drinking Water Non-Compliance EJ Index (source field `D2_DWATER`)."
+    },
+    {
+      "name": "D5_DWATER",
+      "type": "double",
+      "description": "Drinking Water Non-Compliance Supplemental Index (source field `D5_DWATER`)."
+    },
+    {
+      "name": "P_DEMOGIDX_2",
+      "type": "integer",
+      "description": "Percentile for Demographic Index (source field `P_DEMOGIDX_2`)."
+    },
+    {
+      "name": "P_DEMOGIDX_5",
+      "type": "integer",
+      "description": "Percentile for Supplemental Demographic Index (source field `P_DEMOGIDX_5`)."
+    },
+    {
+      "name": "P_PEOPCOLORPCT",
+      "type": "integer",
+      "description": "Percentile for % people of color (source field `P_PEOPCOLORPCT`)."
+    },
+    {
+      "name": "P_LOWINCPCT",
+      "type": "integer",
+      "description": "Percentile for % low income (source field `P_LOWINCPCT`)."
+    },
+    {
+      "name": "P_UNEMPPCT",
+      "type": "double",
+      "description": "Percentile for % unemployed (source field `P_UNEMPPCT`)."
+    },
+    {
+      "name": "P_DISABILITYPCT",
+      "type": "integer",
+      "description": "Percentile for % persons with disabilities (source field `P_DISABILITYPCT`)."
+    },
+    {
+      "name": "P_LINGISOPCT",
+      "type": "integer",
+      "description": "Percentile for % limited English speaking (source field `P_LINGISOPCT`)."
+    },
+    {
+      "name": "P_LESSHSPCT",
+      "type": "integer",
+      "description": "Percentile for % less than high school education (source field `P_LESSHSPCT`)."
+    },
+    {
+      "name": "P_UNDER5PCT",
+      "type": "integer",
+      "description": "Percentile for % under age 5 (source field `P_UNDER5PCT`)."
+    },
+    {
+      "name": "P_OVER64PCT",
+      "type": "integer",
+      "description": "Percentile for % over age 64 (source field `P_OVER64PCT`)."
+    },
+    {
+      "name": "P_LIFEEXPPCT",
+      "type": "double",
+      "description": "Percentile for Low Life Expectancy (source field `P_LIFEEXPPCT`)."
+    },
+    {
+      "name": "P_PM25",
+      "type": "integer",
+      "description": "Percentile for Particulate Matter 2.5 (source field `P_PM25`)."
+    },
+    {
+      "name": "P_OZONE",
+      "type": "integer",
+      "description": "Percentile for Ozone (source field `P_OZONE`)."
+    },
+    {
+      "name": "P_DSLPM",
+      "type": "double",
+      "description": "Percentile for  Diesel particulate matter (source field `P_DSLPM`)."
+    },
+    {
+      "name": "P_RSEI_AIR",
+      "type": "double",
+      "description": "Percentile for Toxic Releases to Air (source field `P_RSEI_AIR`)."
+    },
+    {
+      "name": "P_PTRAF",
+      "type": "double",
+      "description": "Percentile for Traffic proximity (source field `P_PTRAF`)."
+    },
+    {
+      "name": "P_LDPNT",
+      "type": "integer",
+      "description": "Percentile for Lead paint (source field `P_LDPNT`)."
+    },
+    {
+      "name": "P_PNPL",
+      "type": "double",
+      "description": "Percentile for Superfund proximity (source field `P_PNPL`)."
+    },
+    {
+      "name": "P_PRMP",
+      "type": "double",
+      "description": "Percentile for RMP facility proximity (source field `P_PRMP`)."
+    },
+    {
+      "name": "P_PTSDF",
+      "type": "double",
+      "description": "Percentile for Hazardous waste proximity (source field `P_PTSDF`)."
+    },
+    {
+      "name": "P_UST",
+      "type": "double",
+      "description": "Percentile for Underground storage tanks (source field `P_UST`)."
+    },
+    {
+      "name": "P_PWDIS",
+      "type": "double",
+      "description": "Percentile for Wastewater discharge (source field `P_PWDIS`)."
+    },
+    {
+      "name": "P_NO2",
+      "type": "double",
+      "description": "Percentile for Nitrogen Dioxide (NO2) (source field `P_NO2`)."
+    },
+    {
+      "name": "P_DWATER",
+      "type": "double",
+      "description": "Percentile for Drinking Water Non-Compliance (source field `P_DWATER`)."
+    },
+    {
+      "name": "P_D2_PM25",
+      "type": "integer",
+      "description": "Percentile for Particulate Matter 2.5 EJ Index (source field `P_D2_PM25`)."
+    },
+    {
+      "name": "P_D5_PM25",
+      "type": "integer",
+      "description": "Percentile for Particulate Matter 2.5 Supplemental Index (source field `P_D5_PM25`)."
+    },
+    {
+      "name": "P_D2_OZONE",
+      "type": "integer",
+      "description": "Percentile for Ozone EJ Index (source field `P_D2_OZONE`)."
+    },
+    {
+      "name": "P_D5_OZONE",
+      "type": "integer",
+      "description": "Percentile for Ozone Supplemental Index (source field `P_D5_OZONE`)."
+    },
+    {
+      "name": "P_D2_DSLPM",
+      "type": "double",
+      "description": "Percentile for Diesel particulate matter EJ Index (source field `P_D2_DSLPM`)."
+    },
+    {
+      "name": "P_D5_DSLPM",
+      "type": "double",
+      "description": "Percentile for Diesel particulate matter Supplemental Index (source field `P_D5_DSLPM`)."
+    },
+    {
+      "name": "P_D2_RSEI_AIR",
+      "type": "double",
+      "description": "Percentile for Toxic Releases to Air EJ Index (source field `P_D2_RSEI_AIR`)."
+    },
+    {
+      "name": "P_D5_RSEI_AIR",
+      "type": "double",
+      "description": "Percentile for Toxic Releases to Air Supplemental Index (source field `P_D5_RSEI_AIR`)."
+    },
+    {
+      "name": "P_D2_PTRAF",
+      "type": "double",
+      "description": "Percentile for Traffic proximity EJ Index (source field `P_D2_PTRAF`)."
+    },
+    {
+      "name": "P_D5_PTRAF",
+      "type": "double",
+      "description": "Percentile for Traffic proximity Supplemental Index (source field `P_D5_PTRAF`)."
+    },
+    {
+      "name": "P_D2_LDPNT",
+      "type": "integer",
+      "description": "Percentile for Lead paint EJ Index (source field `P_D2_LDPNT`)."
+    },
+    {
+      "name": "P_D5_LDPNT",
+      "type": "integer",
+      "description": "Percentile for Lead paint Supplemental Index (source field `P_D5_LDPNT`)."
+    },
+    {
+      "name": "P_D2_PNPL",
+      "type": "double",
+      "description": "Percentile for Superfund proximity EJ Index (source field `P_D2_PNPL`)."
+    },
+    {
+      "name": "P_D5_PNPL",
+      "type": "double",
+      "description": "Percentile for Superfund proximity Supplemental Index (source field `P_D5_PNPL`)."
+    },
+    {
+      "name": "P_D2_PRMP",
+      "type": "double",
+      "description": "Percentile for RMP Facility Proximity EJ Index (source field `P_D2_PRMP`)."
+    },
+    {
+      "name": "P_D5_PRMP",
+      "type": "double",
+      "description": "Percentile for RMP Facility Proximity Supplemental Index (source field `P_D5_PRMP`)."
+    },
+    {
+      "name": "P_D2_PTSDF",
+      "type": "double",
+      "description": "Percentile for Hazardous waste proximity EJ Index (source field `P_D2_PTSDF`)."
+    },
+    {
+      "name": "P_D5_PTSDF",
+      "type": "double",
+      "description": "Percentile for Hazardous waste proximity Supplemental Index (source field `P_D5_PTSDF`)."
+    },
+    {
+      "name": "P_D2_UST",
+      "type": "double",
+      "description": "Percentile for Underground storage tanks EJ Index (source field `P_D2_UST`)."
+    },
+    {
+      "name": "P_D5_UST",
+      "type": "double",
+      "description": "Percentile for Underground storage tanks Supplemental Index (source field `P_D5_UST`)."
+    },
+    {
+      "name": "P_D2_PWDIS",
+      "type": "double",
+      "description": "Percentile for Wastewater discharge EJ Index (source field `P_D2_PWDIS`)."
+    },
+    {
+      "name": "P_D5_PWDIS",
+      "type": "double",
+      "description": "Percentile for Wastewater discharge Supplemental Index (source field `P_D5_PWDIS`)."
+    },
+    {
+      "name": "P_D2_NO2",
+      "type": "double",
+      "description": "Percentile for Nitrogen Dioxide (NO2) EJ Index (source field `P_D2_NO2`)."
+    },
+    {
+      "name": "P_D5_NO2",
+      "type": "double",
+      "description": "Percentile for Nitrogen Dioxide (NO2) Supplemental Index (source field `P_D5_NO2`)."
+    },
+    {
+      "name": "P_D2_DWATER",
+      "type": "double",
+      "description": "Percentile for Drinking Water Non-Compliance EJ Index (source field `P_D2_DWATER`)."
+    },
+    {
+      "name": "P_D5_DWATER",
+      "type": "double",
+      "description": "Percentile for Drinking Water Non-Compliance Supplemental Index (source field `P_D5_DWATER`)."
+    },
+    {
+      "name": "B_DEMOGIDX_2",
+      "type": "integer",
+      "description": "Map color bin for Demographic Index (source field `B_DEMOGIDX_2`)."
+    },
+    {
+      "name": "B_DEMOGIDX_5",
+      "type": "integer",
+      "description": "Map color bin for Supplemental Demographic Index (source field `B_DEMOGIDX_5`)."
+    },
+    {
+      "name": "B_PEOPCOLORPCT",
+      "type": "integer",
+      "description": "Map color bin for % people of color (source field `B_PEOPCOLORPCT`)."
+    },
+    {
+      "name": "B_LOWINCPCT",
+      "type": "integer",
+      "description": "Map color bin for % low income (source field `B_LOWINCPCT`)."
+    },
+    {
+      "name": "B_UNEMPPCT",
+      "type": "double",
+      "description": "Map color bin for % unemployed (source field `B_UNEMPPCT`)."
+    },
+    {
+      "name": "B_DISABILITYPCT",
+      "type": "integer",
+      "description": "Map color bin for % persons with disabilities (source field `B_DISABILITYPCT`)."
+    },
+    {
+      "name": "B_LINGISOPCT",
+      "type": "integer",
+      "description": "Map color bin for % limited English speaking (source field `B_LINGISOPCT`)."
+    },
+    {
+      "name": "B_LESSHSPCT",
+      "type": "integer",
+      "description": "Map color bin for % less than high school education (source field `B_LESSHSPCT`)."
+    },
+    {
+      "name": "B_UNDER5PCT",
+      "type": "integer",
+      "description": "Map color bin for % under age 5 (source field `B_UNDER5PCT`)."
+    },
+    {
+      "name": "B_OVER64PCT",
+      "type": "integer",
+      "description": "Map color bin for % over age 64 (source field `B_OVER64PCT`)."
+    },
+    {
+      "name": "B_LIFEEXPPCT",
+      "type": "double",
+      "description": "Map color bin for Low Life Expectancy (source field `B_LIFEEXPPCT`)."
+    },
+    {
+      "name": "B_PM25",
+      "type": "integer",
+      "description": "Map color bin for Particulate Matter 2.5 (source field `B_PM25`)."
+    },
+    {
+      "name": "B_OZONE",
+      "type": "integer",
+      "description": "Map color bin for Ozone (source field `B_OZONE`)."
+    },
+    {
+      "name": "B_DSLPM",
+      "type": "double",
+      "description": "Map color bin for  Diesel particulate matter (source field `B_DSLPM`)."
+    },
+    {
+      "name": "B_RSEI_AIR",
+      "type": "double",
+      "description": "Map color bin for Toxic Releases to Air (source field `B_RSEI_AIR`)."
+    },
+    {
+      "name": "B_PTRAF",
+      "type": "double",
+      "description": "Map color bin for Traffic proximity (source field `B_PTRAF`)."
+    },
+    {
+      "name": "B_LDPNT",
+      "type": "integer",
+      "description": "Map color bin for Lead paint (source field `B_LDPNT`)."
+    },
+    {
+      "name": "B_PNPL",
+      "type": "double",
+      "description": "Map color bin for Superfund proximity (source field `B_PNPL`)."
+    },
+    {
+      "name": "B_PRMP",
+      "type": "double",
+      "description": "Map color bin for RMP facility proximity (source field `B_PRMP`)."
+    },
+    {
+      "name": "B_PTSDF",
+      "type": "double",
+      "description": "Map color bin for Hazardous waste proximity (source field `B_PTSDF`)."
+    },
+    {
+      "name": "B_UST",
+      "type": "double",
+      "description": "Map color bin for Underground storage tanks (source field `B_UST`)."
+    },
+    {
+      "name": "B_PWDIS",
+      "type": "double",
+      "description": "Map color bin for Wastewater discharge (source field `B_PWDIS`)."
+    },
+    {
+      "name": "B_NO2",
+      "type": "double",
+      "description": "Map color bin for Nitrogen Dioxide (NO2) (source field `B_NO2`)."
+    },
+    {
+      "name": "B_DWATER",
+      "type": "double",
+      "description": "Map color bin for Drinking Water Non-Compliance (source field `B_DWATER`)."
+    },
+    {
+      "name": "B_D2_PM25",
+      "type": "integer",
+      "description": "Map color bin for Particulate Matter 2.5 EJ Index (source field `B_D2_PM25`)."
+    },
+    {
+      "name": "B_D5_PM25",
+      "type": "integer",
+      "description": "Map color bin for Particulate Matter 2.5 Supplemental Index (source field `B_D5_PM25`)."
+    },
+    {
+      "name": "B_D2_OZONE",
+      "type": "integer",
+      "description": "Map color bin for Ozone EJ Index (source field `B_D2_OZONE`)."
+    },
+    {
+      "name": "B_D5_OZONE",
+      "type": "integer",
+      "description": "Map color bin for Ozone Supplemental Index (source field `B_D5_OZONE`)."
+    },
+    {
+      "name": "B_D2_DSLPM",
+      "type": "double",
+      "description": "Map color bin for  Diesel particulate matter EJ Index (source field `B_D2_DSLPM`)."
+    },
+    {
+      "name": "B_D5_DSLPM",
+      "type": "double",
+      "description": "Map color bin for  Diesel particulate matter Supplemental Index (source field `B_D5_DSLPM`)."
+    },
+    {
+      "name": "B_D2_RSEI_AIR",
+      "type": "double",
+      "description": "Map color bin for Toxic Releases to Air EJ Index (source field `B_D2_RSEI_AIR`)."
+    },
+    {
+      "name": "B_D5_RSEI_AIR",
+      "type": "double",
+      "description": "Map color bin for Toxic Releases to Air Supplemental Index (source field `B_D5_RSEI_AIR`)."
+    },
+    {
+      "name": "B_D2_PTRAF",
+      "type": "double",
+      "description": "Map color bin for Traffic proximity EJ Index (source field `B_D2_PTRAF`)."
+    },
+    {
+      "name": "B_D5_PTRAF",
+      "type": "double",
+      "description": "Map color bin for Traffic proximity Supplemental Index (source field `B_D5_PTRAF`)."
+    },
+    {
+      "name": "B_D2_LDPNT",
+      "type": "integer",
+      "description": "Map color bin for Lead paint EJ Index (source field `B_D2_LDPNT`)."
+    },
+    {
+      "name": "B_D5_LDPNT",
+      "type": "integer",
+      "description": "Map color bin for Lead paint Supplemental Index (source field `B_D5_LDPNT`)."
+    },
+    {
+      "name": "B_D2_PNPL",
+      "type": "double",
+      "description": "Map color bin for Superfund proximity EJ Index (source field `B_D2_PNPL`)."
+    },
+    {
+      "name": "B_D5_PNPL",
+      "type": "double",
+      "description": "Map color bin for Superfund proximity Supplemental Index (source field `B_D5_PNPL`)."
+    },
+    {
+      "name": "B_D2_PRMP",
+      "type": "double",
+      "description": "Map color bin for RMP Facility Proximity EJ Index (source field `B_D2_PRMP`)."
+    },
+    {
+      "name": "B_D5_PRMP",
+      "type": "double",
+      "description": "Map color bin for RMP Facility Proximity Supplemental Index (source field `B_D5_PRMP`)."
+    },
+    {
+      "name": "B_D2_PTSDF",
+      "type": "double",
+      "description": "Map color bin for Hazardous waste proximity EJ Index (source field `B_D2_PTSDF`)."
+    },
+    {
+      "name": "B_D5_PTSDF",
+      "type": "double",
+      "description": "Map color bin for Hazardous waste proximity Supplemental Index (source field `B_D5_PTSDF`)."
+    },
+    {
+      "name": "B_D2_UST",
+      "type": "double",
+      "description": "Map color bin for Underground storage tanks EJ Index (source field `B_D2_UST`)."
+    },
+    {
+      "name": "B_D5_UST",
+      "type": "double",
+      "description": "Map color bin for Underground storage tanks Supplemental Index (source field `B_D5_UST`)."
+    },
+    {
+      "name": "B_D2_PWDIS",
+      "type": "double",
+      "description": "Map color bin for Wastewater discharge EJ Index (source field `B_D2_PWDIS`)."
+    },
+    {
+      "name": "B_D5_PWDIS",
+      "type": "double",
+      "description": "Map color bin for Wastewater discharge Supplemental Index (source field `B_D5_PWDIS`)."
+    },
+    {
+      "name": "B_D2_NO2",
+      "type": "double",
+      "description": "Map color bin for Nitrogen Dioxide (NO2) EJ Index (source field `B_D2_NO2`)."
+    },
+    {
+      "name": "B_D5_NO2",
+      "type": "double",
+      "description": "Map color bin for Nitrogen Dioxide (NO2) Supplemental Index (source field `B_D5_NO2`)."
+    },
+    {
+      "name": "B_D2_DWATER",
+      "type": "double",
+      "description": "Map color bin for Drinking Water Non-Compliance EJ Index (source field `B_D2_DWATER`)."
+    },
+    {
+      "name": "B_D5_DWATER",
+      "type": "double",
+      "description": "Map color bin for Drinking Water Non-Compliance Supplemental Index (source field `B_D5_DWATER`)."
+    },
+    {
+      "name": "T_DEMOGIDX_2",
+      "type": "string",
+      "description": "Map popup text for Demographic Index (source field `T_DEMOGIDX_2`)."
+    },
+    {
+      "name": "T_DEMOGIDX_5",
+      "type": "string",
+      "description": "Map popup text for Supplemental Demographic Index (source field `T_DEMOGIDX_5`)."
+    },
+    {
+      "name": "T_PEOPCOLORPCT",
+      "type": "string",
+      "description": "Map popup text for % people of color (source field `T_PEOPCOLORPCT`)."
+    },
+    {
+      "name": "T_LOWINCPCT",
+      "type": "string",
+      "description": "Map popup text for % low income (source field `T_LOWINCPCT`)."
+    },
+    {
+      "name": "T_UNEMPPCT",
+      "type": "string",
+      "description": "Map popup text for % unemployed (source field `T_UNEMPPCT`)."
+    },
+    {
+      "name": "T_DISABILITYPCT",
+      "type": "string",
+      "description": "Map popup text for % persons with disabilities (source field `T_DISABILITYPCT`)."
+    },
+    {
+      "name": "T_LINGISOPCT",
+      "type": "string",
+      "description": "Map popup text for % limited English speaking (source field `T_LINGISOPCT`)."
+    },
+    {
+      "name": "T_LESSHSPCT",
+      "type": "string",
+      "description": "Map popup text for % less than high school education (source field `T_LESSHSPCT`)."
+    },
+    {
+      "name": "T_UNDER5PCT",
+      "type": "string",
+      "description": "Map popup text for % under age 5 (source field `T_UNDER5PCT`)."
+    },
+    {
+      "name": "T_OVER64PCT",
+      "type": "string",
+      "description": "Map popup text for % over age 64 (source field `T_OVER64PCT`)."
+    },
+    {
+      "name": "T_LIFEEXPPCT",
+      "type": "string",
+      "description": "Map popup text for Low Life Expectancy (source field `T_LIFEEXPPCT`)."
+    },
+    {
+      "name": "T_PM25",
+      "type": "string",
+      "description": "Map popup text for Particulate Matter 2.5 (source field `T_PM25`)."
+    },
+    {
+      "name": "T_OZONE",
+      "type": "string",
+      "description": "Map popup text for Ozone (source field `T_OZONE`)."
+    },
+    {
+      "name": "T_DSLPM",
+      "type": "string",
+      "description": "Map popup text for  Diesel particulate matter (source field `T_DSLPM`)."
+    },
+    {
+      "name": "T_RSEI_AIR",
+      "type": "string",
+      "description": "Map popup text for Toxic Releases to Air (source field `T_RSEI_AIR`)."
+    },
+    {
+      "name": "T_PTRAF",
+      "type": "string",
+      "description": "Map popup text for Traffic proximity (source field `T_PTRAF`)."
+    },
+    {
+      "name": "T_LDPNT",
+      "type": "string",
+      "description": "Map popup text for Lead paint (source field `T_LDPNT`)."
+    },
+    {
+      "name": "T_PNPL",
+      "type": "string",
+      "description": "Map popup text for Superfund proximity (source field `T_PNPL`)."
+    },
+    {
+      "name": "T_PRMP",
+      "type": "string",
+      "description": "Map popup text for RMP facility proximity (source field `T_PRMP`)."
+    },
+    {
+      "name": "T_PTSDF",
+      "type": "string",
+      "description": "Map popup text for Hazardous waste proximity (source field `T_PTSDF`)."
+    },
+    {
+      "name": "T_UST",
+      "type": "string",
+      "description": "Map popup text for Underground storage tanks (source field `T_UST`)."
+    },
+    {
+      "name": "T_PWDIS",
+      "type": "string",
+      "description": "Map popup text for Wastewater discharge (source field `T_PWDIS`)."
+    },
+    {
+      "name": "T_NO2",
+      "type": "string",
+      "description": "Map popup text for Nitrogen Dioxide (NO2) (source field `T_NO2`)."
+    },
+    {
+      "name": "T_DWATER",
+      "type": "string",
+      "description": "Map popup text for Drinking Water Non-Compliance (source field `T_DWATER`)."
+    },
+    {
+      "name": "T_D2_PM25",
+      "type": "string",
+      "description": "Map popup text for Particulate Matter 2.5 EJ Index (source field `T_D2_PM25`)."
+    },
+    {
+      "name": "T_D5_PM25",
+      "type": "string",
+      "description": "Map popup text for Particulate Matter 2.5 Supplemental Index (source field `T_D5_PM25`)."
+    },
+    {
+      "name": "T_D2_OZONE",
+      "type": "string",
+      "description": "Map popup text for Ozone EJ Index (source field `T_D2_OZONE`)."
+    },
+    {
+      "name": "T_D5_OZONE",
+      "type": "string",
+      "description": "Map popup text for Ozone Supplemental Index (source field `T_D5_OZONE`)."
+    },
+    {
+      "name": "T_D2_DSLPM",
+      "type": "string",
+      "description": "Map popup text for  Diesel particulate matter EJ Index (source field `T_D2_DSLPM`)."
+    },
+    {
+      "name": "T_D5_DSLPM",
+      "type": "string",
+      "description": "Map popup text for  Diesel particulate matter Supplemental Index (source field `T_D5_DSLPM`)."
+    },
+    {
+      "name": "T_D2_RSEI_AIR",
+      "type": "string",
+      "description": "Map popup text for Toxic Releases to Air EJ Index (source field `T_D2_RSEI_AIR`)."
+    },
+    {
+      "name": "T_D5_RSEI_AIR",
+      "type": "string",
+      "description": "Map popup text for Toxic Releases to Air Supplemental Index (source field `T_D5_RSEI_AIR`)."
+    },
+    {
+      "name": "T_D2_PTRAF",
+      "type": "string",
+      "description": "Map popup text for Traffic proximity EJ Index (source field `T_D2_PTRAF`)."
+    },
+    {
+      "name": "T_D5_PTRAF",
+      "type": "string",
+      "description": "Map popup text for Traffic proximity Supplemental Index (source field `T_D5_PTRAF`)."
+    },
+    {
+      "name": "T_D2_LDPNT",
+      "type": "string",
+      "description": "Map popup text for Lead paint EJ Index (source field `T_D2_LDPNT`)."
+    },
+    {
+      "name": "T_D5_LDPNT",
+      "type": "string",
+      "description": "Map popup text for Lead paint Supplemental Index (source field `T_D5_LDPNT`)."
+    },
+    {
+      "name": "T_D2_PNPL",
+      "type": "string",
+      "description": "Map popup text for Superfund proximity EJ Index (source field `T_D2_PNPL`)."
+    },
+    {
+      "name": "T_D5_PNPL",
+      "type": "string",
+      "description": "Map popup text for Superfund proximity Supplemental Index (source field `T_D5_PNPL`)."
+    },
+    {
+      "name": "T_D2_PRMP",
+      "type": "string",
+      "description": "Map popup text for RMP Facility Proximity EJ Index (source field `T_D2_PRMP`)."
+    },
+    {
+      "name": "T_D5_PRMP",
+      "type": "string",
+      "description": "Map popup text for RMP Facility Proximity Supplemental Index (source field `T_D5_PRMP`)."
+    },
+    {
+      "name": "T_D2_PTSDF",
+      "type": "string",
+      "description": "Map popup text for Hazardous waste proximity EJ Index (source field `T_D2_PTSDF`)."
+    },
+    {
+      "name": "T_D5_PTSDF",
+      "type": "string",
+      "description": "Map popup text for Hazardous waste proximity Supplemental Index (source field `T_D5_PTSDF`)."
+    },
+    {
+      "name": "T_D2_UST",
+      "type": "string",
+      "description": "Map popup text for Underground storage tanks EJ Index (source field `T_D2_UST`)."
+    },
+    {
+      "name": "T_D5_UST",
+      "type": "string",
+      "description": "Map popup text for Underground storage tanks Supplemental Index (source field `T_D5_UST`)."
+    },
+    {
+      "name": "T_D2_PWDIS",
+      "type": "string",
+      "description": "Map popup text for Wastewater discharge EJ Index (source field `T_D2_PWDIS`)."
+    },
+    {
+      "name": "T_D5_PWDIS",
+      "type": "string",
+      "description": "Map popup text for Wastewater discharge Supplemental Index (source field `T_D5_PWDIS`)."
+    },
+    {
+      "name": "T_D2_NO2",
+      "type": "string",
+      "description": "Map popup text for Nitrogen Dioxide (NO2) EJ Index (source field `T_D2_NO2`)."
+    },
+    {
+      "name": "T_D5_NO2",
+      "type": "string",
+      "description": "Map popup text for Nitrogen Dioxide (NO2) Supplemental Index (source field `T_D5_NO2`)."
+    },
+    {
+      "name": "T_D2_DWATER",
+      "type": "string",
+      "description": "Map popup text for Drinking Water Non-Compliance EJ Index (source field `T_D2_DWATER`)."
+    },
+    {
+      "name": "T_D5_DWATER",
+      "type": "string",
+      "description": "Map popup text for Drinking Water Non-Compliance Supplemental Index (source field `T_D5_DWATER`)."
+    },
+    {
+      "name": "AREALAND",
+      "type": "integer",
+      "description": "Land area in square meters (source field `AREALAND`)."
+    },
+    {
+      "name": "AREAWATER",
+      "type": "integer",
+      "description": "Water area in square meters (source field `AREAWATER`)."
+    },
+    {
+      "name": "NPL_CNT",
+      "type": "integer",
+      "description": "Number of Superfund facilities in the block group (source field `NPL_CNT`)."
+    },
+    {
+      "name": "TSDF_CNT",
+      "type": "integer",
+      "description": "Number of Hazardous waste facilities in the block group (source field `TSDF_CNT`)."
+    },
+    {
+      "name": "EXCEED_COUNT_80",
+      "type": "integer",
+      "description": "EJ Indexes Over 80 Percentile (source field `EXCEED_COUNT_80`)."
+    },
+    {
+      "name": "EXCEED_COUNT_80_SUP",
+      "type": "integer",
+      "description": "Supplemental Indexes Over 80 Percentile (source field `EXCEED_COUNT_80_SUP`)."
+    },
+    {
+      "name": "DEMOGIDX_2ST",
+      "type": "double",
+      "description": "State Demographic Index (source field `DEMOGIDX_2ST`)."
+    },
+    {
+      "name": "DEMOGIDX_5ST",
+      "type": "double",
+      "description": "State Supplemental Demographic Index (source field `DEMOGIDX_5ST`)."
+    },
+    {
+      "name": "EXCEED_COUNT_90",
+      "type": "integer",
+      "description": "Source attribute `EXCEED_COUNT_90` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "EXCEED_COUNT_90_SUP",
+      "type": "integer",
+      "description": "Source attribute `EXCEED_COUNT_90_SUP` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SYMBOLOGY_EXCEED_COUNT_80",
+      "type": "string",
+      "description": "Source attribute `SYMBOLOGY_EXCEED_COUNT_80` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 327,
+  "assets": {
+    "data": {
+      "href": "./epa-ejscreen-v232.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "EPA EJScreen v2.32 Environmental Justice Indicators by Block Group (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for EPA EJScreen v2.32 Environmental Justice Indicators by Block Group (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 536870,
+      "file:checksum": "12204cbe8a2091d0b6c2d6fa3a1aa0264065973d1ffb2f3e31fb520de1f338f3c414"
+    },
+    "visual": {
+      "href": "./epa-ejscreen-v232.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EPA EJScreen v2.32 Environmental Justice Indicators by Block Group (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of EPA EJScreen v2.32 Environmental Justice Indicators by Block Group (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 719197,
+      "file:checksum": "12200ade56e83b37f8d8e8c83804e34b22b60af4af380b6ed4561792490ca79fd263"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for EPA EJScreen v2.32 Environmental Justice Indicators by Block Group (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 747,
+      "file:checksum": "1220d798020b59cc73fbd9e8efab3e028002e8857ac09de748341f2baa008bd6ad54"
+    },
+    "thumbnail": {
+      "href": "./epa-ejscreen-v232.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "EPA EJScreen v2.32 Environmental Justice Indicators by Block Group (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for EPA EJScreen v2.32 Environmental Justice Indicators by Block Group (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 57968,
+      "file:checksum": "12208a177db0aafc4bc9c293b4b072203a046a4a74b1b6335786a02eb489059a3220"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "EPA EJScreen v2.32 Environmental Justice Indicators by Block Group (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "EPA EJScreen v2.32 Environmental Justice Indicators by Block Group (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/w4yiQqB14ZaAGzJq/arcgis/rest/services/EJScreen_US_Percentiles_Block_Group_gdb_V_2.32_(Parent)_view/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream U.S. Environmental Protection Agency (EPA EJScreen v2.32) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./epa-ejscreen-v232.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EPA EJScreen v2.32 Environmental Justice Indicators by Block Group (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "epa-ejscreen-v232"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/epa-ejscreen-v232/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 327,
+  "proj:code": "EPSG:4326"
+}

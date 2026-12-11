@@ -1,0 +1,277 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "fema-nfhl-levees",
+  "title": "FEMA NFHL General Flood Control Structures & Levees (Cameron County)",
+  "description": "FEMA National Flood Hazard Layer (NFHL) mapped flood control structures and levee alignments for Cameron County (DFIRM 48061C), complementing USACE National Levee Database (NLD) routes. Mirrored from [Federal Emergency Management Agency (FEMA)](https://msc.fema.gov/portal/home) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/fema-nfhl-levees/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "FEMA",
+    "NFHL",
+    "Rio Grande Valley",
+    "Texas",
+    "environment-and-water",
+    "flood control",
+    "levees"
+  ],
+  "providers": [
+    {
+      "name": "Federal Emergency Management Agency (FEMA)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://msc.fema.gov/portal/home"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.861931,
+          25.85455,
+          -97.372582,
+          26.327967
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:13Z",
+  "table:row_count": 22,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "DFIRM_ID",
+      "type": "string",
+      "description": "Source attribute `DFIRM_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "VERSION_ID",
+      "type": "string",
+      "description": "Source attribute `VERSION_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LEVEE_ID",
+      "type": "string",
+      "description": "Source attribute `LEVEE_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FC_SYS_ID",
+      "type": "string",
+      "description": "Source attribute `FC_SYS_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LEVEE_NM",
+      "type": "string",
+      "description": "Source attribute `LEVEE_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LEVEE_TYP",
+      "type": "string",
+      "description": "Source attribute `LEVEE_TYP` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WTR_NM",
+      "type": "string",
+      "description": "Source attribute `WTR_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BANK_LOC",
+      "type": "string",
+      "description": "Source attribute `BANK_LOC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "USACE_LEV",
+      "type": "string",
+      "description": "Source attribute `USACE_LEV` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PL84_99TF",
+      "type": "string",
+      "description": "Source attribute `PL84_99TF` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DGN_FREQ",
+      "type": "string",
+      "description": "Source attribute `DGN_FREQ` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FREEBOARD",
+      "type": "integer",
+      "description": "Source attribute `FREEBOARD` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LEVEE_STAT",
+      "type": "string",
+      "description": "Source attribute `LEVEE_STAT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LEV_AN_TYP",
+      "type": "string",
+      "description": "Source attribute `LEV_AN_TYP` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OWNER",
+      "type": "string",
+      "description": "Source attribute `OWNER` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LEN_UNIT",
+      "type": "string",
+      "description": "Source attribute `LEN_UNIT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SOURCE_CIT",
+      "type": "string",
+      "description": "Source attribute `SOURCE_CIT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GFID",
+      "type": "string",
+      "description": "Source attribute `GFID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./fema-nfhl-levees.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "FEMA NFHL General Flood Control Structures & Levees (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for FEMA NFHL General Flood Control Structures & Levees (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 56311,
+      "file:checksum": "12208f7a707e6b7637642d075159917645a02284b8ca893025a368767c79c1bc1332"
+    },
+    "visual": {
+      "href": "./fema-nfhl-levees.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FEMA NFHL General Flood Control Structures & Levees (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of FEMA NFHL General Flood Control Structures & Levees (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 20754,
+      "file:checksum": "1220f23580e5d8f7fca3025639a50a499b753b93faff0108d5f696d4f222452d5f33"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for FEMA NFHL General Flood Control Structures & Levees (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 679,
+      "file:checksum": "1220969f249ead41c5e26b102157492a2fd8e5a2cf48e975fd51bf9c44b7b8b27bed"
+    },
+    "thumbnail": {
+      "href": "./fema-nfhl-levees.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "FEMA NFHL General Flood Control Structures & Levees (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for FEMA NFHL General Flood Control Structures & Levees (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 34597,
+      "file:checksum": "12209e26d89513be5f560ef024326e153c75dc2f89d541cef553f8f554e96b080878"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "FEMA NFHL General Flood Control Structures & Levees (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "FEMA NFHL General Flood Control Structures & Levees (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://msc.fema.gov/portal/home",
+      "type": "text/html",
+      "title": "Upstream Federal Emergency Management Agency (FEMA) source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./fema-nfhl-levees.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FEMA NFHL General Flood Control Structures & Levees (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "fema-nfhl-levees"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/fema-nfhl-levees/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 22
+}

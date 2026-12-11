@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "TCEQ Industrial & Municipal Wastewater Permits (SpaceX Starbase, Rio Grande LNG & WWTPs) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../tceq-wastewater-permits.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "tceq-wastewater-permits-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "tceq-wastewater-permits",
+      "paint": {
+        "circle-color": "#B45309",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

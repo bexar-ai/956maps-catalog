@@ -1,0 +1,265 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rrc-oil-gas-wells",
+  "title": "Texas RRC Oil & Gas Wells (Cameron County — with Orphan & Injection Flags)",
+  "description": "Railroad Commission of Texas (RRC) oil and gas well surface locations strictly in Cameron County (`API LIKE '061%'`), enriched with boolean `is_orphan_well` (RRC Layer 2) and `is_injection_disposal` (RRC Layer 4) regulatory flags. Mirrored from [Railroad Commission of Texas (RRC)](https://gis.rrc.texas.gov/server/rest/services/rrc_public/RRC_Public_Viewer_Srvs/MapServer/1) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/rrc-oil-gas-wells/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "RRC",
+    "Rio Grande Valley",
+    "Texas",
+    "energy",
+    "injection wells",
+    "oil and gas",
+    "orphan wells",
+    "starbase-and-energy",
+    "wells"
+  ],
+  "providers": [
+    {
+      "name": "Railroad Commission of Texas (RRC)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://gis.rrc.texas.gov/server/rest/services/rrc_public/RRC_Public_Viewer_Srvs/MapServer/1"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.861375,
+          25.85653,
+          -97.138226,
+          26.388317
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:17Z",
+  "table:columns": [
+    {
+      "name": "UNIQID",
+      "type": "integer",
+      "description": "Source attribute `UNIQID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "API",
+      "type": "string",
+      "description": "Texas RRC 8-digit county+well API number (`061` prefix = Cameron County)."
+    },
+    {
+      "name": "GIS_API5",
+      "type": "string",
+      "description": "Source attribute `GIS_API5` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GIS_WELL_NUMBER",
+      "type": "string",
+      "description": "Source attribute `GIS_WELL_NUMBER` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SYMNUM",
+      "type": "integer",
+      "description": "Source attribute `SYMNUM` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GIS_SYMBOL_DESCRIPTION",
+      "type": "string",
+      "description": "Well status and type description (Gas Well, Dry Hole, Plugged, Injection, etc.)."
+    },
+    {
+      "name": "RELIAB",
+      "type": "string",
+      "description": "Source attribute `RELIAB` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GIS_LOCATION_SOURCE",
+      "type": "string",
+      "description": "Source attribute `GIS_LOCATION_SOURCE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GIS_LAT27",
+      "type": "double",
+      "description": "Source attribute `GIS_LAT27` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GIS_LONG27",
+      "type": "double",
+      "description": "Source attribute `GIS_LONG27` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GIS_LAT83",
+      "type": "double",
+      "description": "Source attribute `GIS_LAT83` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GIS_LONG83",
+      "type": "double",
+      "description": "Source attribute `GIS_LONG83` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "is_orphan_well",
+      "type": "boolean",
+      "description": "Boolean flag: `true` if well API appears in RRC Orphan Wells (Layer 2)."
+    },
+    {
+      "name": "is_injection_disposal",
+      "type": "boolean",
+      "description": "Boolean flag: `true` if well API appears in RRC Injection/Disposal Wells (Layer 4)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 460,
+  "assets": {
+    "data": {
+      "href": "./rrc-oil-gas-wells.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Texas RRC Oil & Gas Wells (Cameron County — with Orphan & Injection Flags) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Texas RRC Oil & Gas Wells (Cameron County — with Orphan & Injection Flags).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 38055,
+      "file:checksum": "1220841f9b2894865d084518f2b182769c7a0a3de7aa90936ee1e12dc0bb698449f5"
+    },
+    "visual": {
+      "href": "./rrc-oil-gas-wells.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Texas RRC Oil & Gas Wells (Cameron County — with Orphan & Injection Flags) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Texas RRC Oil & Gas Wells (Cameron County — with Orphan & Injection Flags).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 210104,
+      "file:checksum": "1220ad40db9105a8d3a6f607d05256f54907dcd2379c569862a3c4392f4700387f3a"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Texas RRC Oil & Gas Wells (Cameron County — with Orphan & Injection Flags).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 779,
+      "file:checksum": "1220d789055d5cde537de17d56bda67737a65f2b6b0c42e5caf3a4a8e81790a0c05c"
+    },
+    "thumbnail": {
+      "href": "./rrc-oil-gas-wells.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Texas RRC Oil & Gas Wells (Cameron County — with Orphan & Injection Flags) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Texas RRC Oil & Gas Wells (Cameron County — with Orphan & Injection Flags).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 49723,
+      "file:checksum": "1220767bb6a38ac08d0f125732d98d5579141b66a9b70902e380784fbee5e9b59c7c"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Texas RRC Oil & Gas Wells (Cameron County — with Orphan & Injection Flags) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Texas RRC Oil & Gas Wells (Cameron County — with Orphan & Injection Flags) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://gis.rrc.texas.gov/server/rest/services/rrc_public/RRC_Public_Viewer_Srvs/MapServer/1",
+      "type": "text/html",
+      "title": "Upstream Railroad Commission of Texas (RRC) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.rrc.texas.gov/",
+      "type": "text/html",
+      "title": "Railroad Commission of Texas (RRC) Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rrc-oil-gas-wells.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Texas RRC Oil & Gas Wells (Cameron County — with Orphan & Injection Flags) PMTiles",
+      "pmtiles:layers": [
+        "rrc-oil-gas-wells"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/rrc-oil-gas-wells/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 460,
+  "proj:code": "EPSG:4326"
+}

@@ -1,0 +1,216 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-resacas",
+  "title": "City of Brownsville Resacas",
+  "description": "1,413 Brownsville resaca (oxbow lake) polygons with type, depth, potable supply, and storm intake attributes. Mirrored from [City of Brownsville GIS](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Resacas/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/cob-resacas/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "environment-and-water"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Resacas/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.587304,
+          25.836901,
+          -97.305476,
+          26.083546
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:11Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 1413,
+  "table:row_count": 1413,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Name",
+      "type": "string",
+      "description": "Source attribute `Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Type",
+      "type": "integer",
+      "description": "Source attribute `Type` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Depth",
+      "type": "integer",
+      "description": "Source attribute `Depth` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Potable_su",
+      "type": "string",
+      "description": "Source attribute `Potable_su` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-resacas.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Brownsville Resacas (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Brownsville Resacas.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 806118,
+      "file:checksum": "12200b68d51104b41ead01931465b57a139cb4a86e2c2f91a4fdd43913cc287f3b07"
+    },
+    "visual": {
+      "href": "./cob-resacas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Resacas Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Brownsville Resacas.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 876628,
+      "file:checksum": "12202eb34f21f027ee7d92b5f9db0f999f54b815612ed03f585192ed3f127c7d0a4c"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Brownsville Resacas.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 661,
+      "file:checksum": "1220a4272aaf52493f21096882e53201dbc3a5584b8ed2e2dfd21e9d9f5d165e2af0"
+    },
+    "thumbnail": {
+      "href": "./cob-resacas.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Brownsville Resacas Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Brownsville Resacas.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 84176,
+      "file:checksum": "12200282630f7a2910333f3191807e03ea97cc58727b5a2199557f47f8702b9332c6"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Resacas README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Resacas agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Resacas/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-resacas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Resacas PMTiles",
+      "pmtiles:layers": [
+        "cob-resacas"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/cob-resacas/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

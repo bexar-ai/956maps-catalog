@@ -1,0 +1,271 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-opportunity-zones",
+  "title": "Cameron County Federal Opportunity Zones",
+  "description": "20 designated Opportunity Zone census tracts across Cameron County. Mirrored from [City of Brownsville GIS / U.S. Treasury CDFI](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Cameron_County_Opportunity_Zones_2/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/cob-opportunity-zones/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "economy-and-housing"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville GIS / U.S. Treasury CDFI",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Cameron_County_Opportunity_Zones_2/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.862073,
+          25.879669,
+          -97.225485,
+          26.41061
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:48Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 20,
+  "table:row_count": 20,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "STATE_ABBR",
+      "type": "string",
+      "description": "State Abbreviation (source field `STATE_ABBR`)."
+    },
+    {
+      "name": "STATE_FIPS",
+      "type": "string",
+      "description": "State FIPS Code (source field `STATE_FIPS`)."
+    },
+    {
+      "name": "COUNTY_FIPS",
+      "type": "string",
+      "description": "County FIPS Code (source field `COUNTY_FIPS`)."
+    },
+    {
+      "name": "STCOFIPS",
+      "type": "string",
+      "description": "State and County FIPS Code (source field `STCOFIPS`)."
+    },
+    {
+      "name": "TRACT_FIPS",
+      "type": "string",
+      "description": "Tract FIPS Code (source field `TRACT_FIPS`)."
+    },
+    {
+      "name": "FIPS",
+      "type": "string",
+      "description": "FIPS Code (source field `FIPS`)."
+    },
+    {
+      "name": "POPULATION",
+      "type": "integer",
+      "description": "2023 Total Population (source field `POPULATION`)."
+    },
+    {
+      "name": "POP_SQMI",
+      "type": "double",
+      "description": "Persons per square mile (source field `POP_SQMI`)."
+    },
+    {
+      "name": "SQMI",
+      "type": "double",
+      "description": "Area in square miles (source field `SQMI`)."
+    },
+    {
+      "name": "POPULATION_2020",
+      "type": "integer",
+      "description": "2020 Total Population (source field `POPULATION_2020`)."
+    },
+    {
+      "name": "POP20_SQMI",
+      "type": "double",
+      "description": "2020 Population Density (source field `POP20_SQMI`)."
+    },
+    {
+      "name": "Census_Tract_Number",
+      "type": "string",
+      "description": "Census Tract Number (source field `Census_Tract_Number`)."
+    },
+    {
+      "name": "QOZID",
+      "type": "string",
+      "description": "Source attribute `QOZID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State_or_Territory",
+      "type": "string",
+      "description": "State or Territory (source field `State_or_Territory`)."
+    },
+    {
+      "name": "County_or_County_Equivalent_Ent",
+      "type": "string",
+      "description": "County or County-Equivalent Entity (source field `County_or_County_Equivalent_Ent`)."
+    },
+    {
+      "name": "Rural_QOZ",
+      "type": "string",
+      "description": "Rural QOZ (source field `Rural_QOZ`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-opportunity-zones.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County Federal Opportunity Zones (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for Cameron County Federal Opportunity Zones.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 96434,
+      "file:checksum": "1220c7decd6ca0400eb5e7348ca389938bea4aa30e441d2422e826a5f277cb1dc4d3"
+    },
+    "visual": {
+      "href": "./cob-opportunity-zones.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Federal Opportunity Zones Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County Federal Opportunity Zones.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 40202,
+      "file:checksum": "12209d0658746f663661ce0256ff718c66b46095643a2d4cf6ec0f68a9c0bdee71bc"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Cameron County Federal Opportunity Zones.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 724,
+      "file:checksum": "12208c6d94f8227e96873aeadfda2f4fbe7c4bf518fcecab065a3ebefbae3b5e4730"
+    },
+    "thumbnail": {
+      "href": "./cob-opportunity-zones.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County Federal Opportunity Zones Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County Federal Opportunity Zones.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 40245,
+      "file:checksum": "12208f9c809106f0834121f9d8d99857c054008454b2e6d99995194ea2a40be63af6"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County Federal Opportunity Zones README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County Federal Opportunity Zones agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Cameron_County_Opportunity_Zones_2/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville GIS / U.S. Treasury CDFI source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville GIS / U.S. Treasury CDFI Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-opportunity-zones.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Federal Opportunity Zones PMTiles",
+      "pmtiles:layers": [
+        "cob-opportunity-zones"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/cob-opportunity-zones/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

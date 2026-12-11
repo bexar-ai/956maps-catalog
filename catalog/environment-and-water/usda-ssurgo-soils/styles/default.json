@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "USDA NRCS SSURGO Soil Survey (Cameron County TX061) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../usda-ssurgo-soils.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "usda-ssurgo-soils-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "usda-ssurgo-soils",
+      "paint": {
+        "fill-color": "#0284C7",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "usda-ssurgo-soils-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "usda-ssurgo-soils",
+      "paint": {
+        "line-color": "#164E63",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

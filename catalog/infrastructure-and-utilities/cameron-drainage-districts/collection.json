@@ -1,0 +1,229 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cameron-drainage-districts",
+  "title": "Cameron County Drainage Districts",
+  "description": "5 statutory Cameron County Drainage District polygons (CCDD #1, #3, #4, #5, #6) with acreage and website metadata (layer 1). Mirrored from [Cameron County CCDOT GIS](https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/DRAINAGE_DISTRICTS_CAMERON/FeatureServer/1) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/infrastructure-and-utilities/cameron-drainage-districts/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "infrastructure-and-utilities"
+  ],
+  "providers": [
+    {
+      "name": "Cameron County CCDOT GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/DRAINAGE_DISTRICTS_CAMERON/FeatureServer/1"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.855006,
+          25.854557,
+          -97.367123,
+          26.33719
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:37Z",
+  "table:columns": [
+    {
+      "name": "Drain_Dist",
+      "type": "string",
+      "description": "Source attribute `Drain_Dist` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "District_N",
+      "type": "integer",
+      "description": "Source attribute `District_N` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Acreage",
+      "type": "integer",
+      "description": "Source attribute `Acreage` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Acreage_2",
+      "type": "double",
+      "description": "Source attribute `Acreage_2` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WEBSITE",
+      "type": "string",
+      "description": "Source attribute `WEBSITE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OTHER",
+      "type": "string",
+      "description": "Source attribute `OTHER` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ADDRESS",
+      "type": "string",
+      "description": "Source attribute `ADDRESS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ENG_PERMITS",
+      "type": "string",
+      "description": "Source attribute `ENG_PERMITS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 5,
+  "geoparquet:feature_count": 5,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./cameron-drainage-districts.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County Drainage Districts (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Cameron County Drainage Districts.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 57017,
+      "file:checksum": "12207f21fee4f3662ebeb823a3c0ea36c754a43d626a4ad59ca1cf6902c86f5635f3"
+    },
+    "visual": {
+      "href": "./cameron-drainage-districts.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Drainage Districts Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County Drainage Districts.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 186779,
+      "file:checksum": "12201e1f7cedc18dd22193ce7e1ec31634709ec35108b5299c8cba099e2240a3c54b"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Cameron County Drainage Districts.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 742,
+      "file:checksum": "1220e0ff927ed6961a79602e01c7505d59833c41852940d991104bb7dd39070ac8bd"
+    },
+    "thumbnail": {
+      "href": "./cameron-drainage-districts.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County Drainage Districts Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County Drainage Districts.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 39907,
+      "file:checksum": "12200375f1bc934d4ac111bfb4b68a46ea9f8b34553eec38067b48d79ac3fff4c731"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County Drainage Districts README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County Drainage Districts agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/DRAINAGE_DISTRICTS_CAMERON/FeatureServer/1",
+      "type": "text/html",
+      "title": "Upstream Cameron County CCDOT GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Cameron County CCDOT GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cameron-drainage-districts.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Drainage Districts PMTiles",
+      "pmtiles:layers": [
+        "cameron-drainage-districts"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/infrastructure-and-utilities/cameron-drainage-districts/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

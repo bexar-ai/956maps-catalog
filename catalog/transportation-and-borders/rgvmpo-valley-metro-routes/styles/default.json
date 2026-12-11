@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "LRGVDC Valley Metro Regional Transit Routes — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rgvmpo-valley-metro-routes.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "rgvmpo-valley-metro-routes-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "rgvmpo-valley-metro-routes",
+      "paint": {
+        "line-color": "#2C5282",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

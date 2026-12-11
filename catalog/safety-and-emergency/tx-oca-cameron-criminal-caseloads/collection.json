@@ -1,0 +1,215 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "tx-oca-cameron-criminal-caseloads",
+  "title": "Texas OCA District & County Criminal Court Caseloads — Cameron County (2018–2026)",
+  "description": "Texas Office of Court Administration (OCA) felony (District Court) and misdemeanor (County Court) criminal docket activity for Cameron County combining annual 2018–2022 records (`bxc4-y9ux`) and monthly 2023–2026 records (`hp5g-u8vi`), with derived clearance rate and net backlog change. Mirrored from [Texas Office of Court Administration (via data.texas.gov)](https://data.texas.gov/dataset/hp5g-u8vi) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/tx-oca-cameron-criminal-caseloads/collection.json) or read [AGENTS.md](AGENTS.md) for DuckDB recipes and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "backlog",
+    "cameron county",
+    "courts",
+    "criminal caseloads",
+    "felony",
+    "misdemeanor",
+    "safety-and-emergency",
+    "tx oca"
+  ],
+  "providers": [
+    {
+      "name": "Texas Office of Court Administration (via data.texas.gov)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.txcourts.gov/oca/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:row_count": 96,
+  "table:columns": [
+    {
+      "name": "period_granularity",
+      "type": "string",
+      "description": "Reporting cadence (`annual` for 2018–2022, `monthly` for 2023–2026)."
+    },
+    {
+      "name": "court",
+      "type": "string",
+      "description": "Court tier (`District` for felony courts, `County` for misdemeanor courts)."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Standardized county name (`Cameron`)."
+    },
+    {
+      "name": "year",
+      "type": "integer",
+      "description": "Calendar year."
+    },
+    {
+      "name": "month",
+      "type": "double",
+      "description": "Calendar month (1–12 for monthly rows; null for annual rows)."
+    },
+    {
+      "name": "period_start_date",
+      "type": "string",
+      "description": "Start date of reporting period (`YYYY-MM-DD`)."
+    },
+    {
+      "name": "population",
+      "type": "integer",
+      "description": "Cameron County population figure reported by Texas OCA."
+    },
+    {
+      "name": "pending_beginning",
+      "type": "double",
+      "description": "Active pending criminal cases at period start."
+    },
+    {
+      "name": "cases_added",
+      "type": "double",
+      "description": "New criminal cases filed or added during period."
+    },
+    {
+      "name": "cases_disposed",
+      "type": "double",
+      "description": "Criminal cases disposed during period."
+    },
+    {
+      "name": "pending_end",
+      "type": "double",
+      "description": "Active pending criminal cases at period end."
+    },
+    {
+      "name": "clearance_rate_pct",
+      "type": "double",
+      "description": "Court clearance rate (`cases_disposed / cases_added * 100`)."
+    },
+    {
+      "name": "net_backlog_change",
+      "type": "double",
+      "description": "Net change in pending docket (`pending_end - pending_beginning`)."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./tx-oca-cameron-criminal-caseloads.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Texas OCA District & County Criminal Court Caseloads — Cameron County (2018–2026) (Parquet)",
+      "description": "Primary ZSTD-compressed tabular Parquet dataset (`ROW_GROUP_SIZE=16384`), sorted by `(period_granularity, court, period_start_date)`.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 6479,
+      "file:checksum": "1220cf74c7a688ce2bc614e438ab69b12752710a1d49b8386594835c426b8bd8850a"
+    },
+    "thumbnail": {
+      "href": "./tx-oca-cameron-criminal-caseloads.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Texas OCA District & County Criminal Court Caseloads — Cameron County (2018–2026) Area of Interest Preview",
+      "description": "3:2 (900x600) Cameron County area-of-interest preview for Texas OCA District & County Criminal Court Caseloads — Cameron County (2018–2026).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 30464,
+      "file:checksum": "122026fd369476616f3ab780b51934c1bfe8df4d8bcf4951e76f4c54abcbdd037b20"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Texas OCA District & County Criminal Court Caseloads — Cameron County (2018–2026) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Texas OCA District & County Criminal Court Caseloads — Cameron County (2018–2026) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.texas.gov/dataset/hp5g-u8vi",
+      "type": "text/html",
+      "title": "Upstream Texas Office of Court Administration (via data.texas.gov) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://data.texas.gov/",
+      "type": "text/html",
+      "title": "Texas Public Information (data.texas.gov)"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/tx-oca-cameron-criminal-caseloads/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

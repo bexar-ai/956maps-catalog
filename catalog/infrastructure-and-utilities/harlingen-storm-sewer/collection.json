@@ -1,0 +1,271 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "harlingen-storm-sewer",
+  "title": "City of Harlingen Storm Sewer Lines",
+  "description": "6,965 storm sewer pipe segments with pipe material, diameter/size, length, and install year (Storm_Drain layer 7; layers 1, 2, 4, 6, 9 provide inlets, manholes, outfalls, ditches, detention ponds). Mirrored from [City of Harlingen Engineering / GIS](https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Storm_Drain/FeatureServer/7) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/infrastructure-and-utilities/harlingen-storm-sewer/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Harlingen",
+    "LineString",
+    "Rio Grande Valley",
+    "Texas",
+    "infrastructure-and-utilities"
+  ],
+  "providers": [
+    {
+      "name": "City of Harlingen Engineering / GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Storm_Drain/FeatureServer/7"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.801635,
+          26.116426,
+          -97.630408,
+          26.237296
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:38Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 6965,
+  "table:row_count": 6965,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "PIPE_ID",
+      "type": "integer",
+      "description": "Source attribute `PIPE_ID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LINK",
+      "type": "integer",
+      "description": "Source attribute `LINK` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "INLET_NODE",
+      "type": "integer",
+      "description": "Source attribute `INLET_NODE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OUTLET_NOD",
+      "type": "integer",
+      "description": "Source attribute `OUTLET_NOD` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SHAPE_1",
+      "type": "string",
+      "description": "Source attribute `SHAPE_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GEOM1",
+      "type": "integer",
+      "description": "Source attribute `GEOM1` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GEOM2",
+      "type": "integer",
+      "description": "Source attribute `GEOM2` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BARRELS",
+      "type": "integer",
+      "description": "Source attribute `BARRELS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MATERIAL",
+      "type": "string",
+      "description": "Source attribute `MATERIAL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LENGTH",
+      "type": "integer",
+      "description": "Source attribute `LENGTH` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SIZE",
+      "type": "string",
+      "description": "Source attribute `SIZE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Revised",
+      "type": "string",
+      "description": "Source attribute `Revised` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Easement",
+      "type": "string",
+      "description": "Source attribute `Easement` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Abanddoned",
+      "type": "string",
+      "description": "Source attribute `Abanddoned` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Owner",
+      "type": "string",
+      "description": "Source attribute `Owner` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Yr_Install",
+      "type": "string",
+      "description": "Source attribute `Yr_Install` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./harlingen-storm-sewer.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Harlingen Storm Sewer Lines (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Harlingen Storm Sewer Lines.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 240260,
+      "file:checksum": "1220ae6d3b873e8fd88a58a2f618a64e4fd2ea692bbd9546e88e4876ac9db16d0cfb"
+    },
+    "visual": {
+      "href": "./harlingen-storm-sewer.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Storm Sewer Lines Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Harlingen Storm Sewer Lines.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1282686,
+      "file:checksum": "1220a8af2ed8bdb424c668bfe9598e3eb05e2f52ec4b653788358fd45faf3930bf3a"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Harlingen Storm Sewer Lines.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 661,
+      "file:checksum": "12202bfa1b7c0eb3152820d18125d635547ec08e64a1ad06d04fba374edd0ea94b8a"
+    },
+    "thumbnail": {
+      "href": "./harlingen-storm-sewer.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Harlingen Storm Sewer Lines Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Harlingen Storm Sewer Lines.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 62566,
+      "file:checksum": "1220c9d18f242b0d3d1851715c978ac27ef8d11867ef291121d80ea315c28cb86a0e"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Storm Sewer Lines README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Storm Sewer Lines agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Storm_Drain/FeatureServer/7",
+      "type": "text/html",
+      "title": "Upstream City of Harlingen Engineering / GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Harlingen Engineering / GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./harlingen-storm-sewer.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Storm Sewer Lines PMTiles",
+      "pmtiles:layers": [
+        "harlingen-storm-sewer"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/infrastructure-and-utilities/harlingen-storm-sewer/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

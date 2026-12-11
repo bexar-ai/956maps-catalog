@@ -1,0 +1,208 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "twdb-gulf-coast-aquifer",
+  "title": "TWDB Major Aquifers — Gulf Coast Aquifer (Cameron County)",
+  "description": "Texas Water Development Board (TWDB) Major Aquifer boundary for the Gulf Coast Aquifer system clipped to Cameron County. Mirrored from [Texas Water Development Board (TWDB)](https://www.twdb.texas.gov/mapping/gisdata.asp) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/twdb-gulf-coast-aquifer/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Gulf Coast Aquifer",
+    "Rio Grande Valley",
+    "TWDB",
+    "Texas",
+    "environment-and-water",
+    "groundwater",
+    "major aquifers"
+  ],
+  "providers": [
+    {
+      "name": "Texas Water Development Board (TWDB)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.twdb.texas.gov/mapping/gisdata.asp"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.96,
+          25.914648,
+          -97.482704,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:29Z",
+  "table:row_count": 1,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "AquiferName",
+      "type": "string",
+      "description": "Source attribute `AquiferName` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MajorAquiferId",
+      "type": "integer",
+      "description": "Source attribute `MajorAquiferId` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AquiferNumName",
+      "type": "string",
+      "description": "Source attribute `AquiferNumName` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./twdb-gulf-coast-aquifer.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TWDB Major Aquifers — Gulf Coast Aquifer (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for TWDB Major Aquifers — Gulf Coast Aquifer (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 15266,
+      "file:checksum": "1220835a07c9b5e8561e7b357466b4d0e18241953b4c2db0637e53beaa486c17c09e"
+    },
+    "visual": {
+      "href": "./twdb-gulf-coast-aquifer.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TWDB Major Aquifers — Gulf Coast Aquifer (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TWDB Major Aquifers — Gulf Coast Aquifer (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 3099,
+      "file:checksum": "122081884c1f258947951c0ecfb2d5dadc62cef26ff025a5b012b70792de4aa7aaa6"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TWDB Major Aquifers — Gulf Coast Aquifer (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 753,
+      "file:checksum": "122069499fba17e22e24f8fa1f4327c931a9e1ea6ab168c3a48ad77d9066ace6ad0e"
+    },
+    "thumbnail": {
+      "href": "./twdb-gulf-coast-aquifer.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TWDB Major Aquifers — Gulf Coast Aquifer (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TWDB Major Aquifers — Gulf Coast Aquifer (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 32942,
+      "file:checksum": "12200de13ad688389f93e9322dd44752be67274550d0cbdeab5cb6397706c153d1d9"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TWDB Major Aquifers — Gulf Coast Aquifer (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TWDB Major Aquifers — Gulf Coast Aquifer (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.twdb.texas.gov/mapping/gisdata.asp",
+      "type": "text/html",
+      "title": "Upstream Texas Water Development Board (TWDB) source"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.twdb.texas.gov/mapping/gisdata.asp",
+      "type": "text/html",
+      "title": "Texas Water Development Board (TWDB) Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./twdb-gulf-coast-aquifer.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TWDB Major Aquifers — Gulf Coast Aquifer (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "twdb-gulf-coast-aquifer"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/twdb-gulf-coast-aquifer/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 1
+}

@@ -1,0 +1,294 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "txdot-seaports",
+  "title": "TxDOT Commercial Seaports (Port of Brownsville & Port Isabel)",
+  "description": "37 statewide seaport facility points (4 in Cameron County covering Port of Brownsville / Brownsville Navigation District and Port Isabel-San Benito Navigation District). Mirrored from [Texas Department of Transportation Maritime Division](https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Seaports/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/txdot-seaports/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "Texas Department of Transportation Maritime Division",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Seaports/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.59992,
+          25.950956,
+          -97.164127,
+          26.201785
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:23Z",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PORT_NM",
+      "type": "string",
+      "description": "Source attribute `PORT_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PORT_TYPE",
+      "type": "string",
+      "description": "Source attribute `PORT_TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MRD_Facilities",
+      "type": "string",
+      "description": "Maritime Facilities (source field `MRD_Facilities`)."
+    },
+    {
+      "name": "Current_Channel_Depth",
+      "type": "double",
+      "description": "Current Channel Minimum Depth (source field `Current_Channel_Depth`)."
+    },
+    {
+      "name": "Authorized_Channel_Depth",
+      "type": "double",
+      "description": "Authorized Channel Minimum Depth (source field `Authorized_Channel_Depth`)."
+    },
+    {
+      "name": "Channel_Depth_UOM",
+      "type": "string",
+      "description": "Channel Depth Unit off Measure (source field `Channel_Depth_UOM`)."
+    },
+    {
+      "name": "Current_Channel_Depth_Max",
+      "type": "double",
+      "description": "Current Channel Maximum Depth (source field `Current_Channel_Depth_Max`)."
+    },
+    {
+      "name": "Authorized_Channel_Depth_Max",
+      "type": "double",
+      "description": "Authorized Channel Maximum Depth (source field `Authorized_Channel_Depth_Max`)."
+    },
+    {
+      "name": "Port_Profiles",
+      "type": "string",
+      "description": "Port Profiles (source field `Port_Profiles`)."
+    },
+    {
+      "name": "Is_Break_Bulk_Port",
+      "type": "string",
+      "description": "Break Bulk Port (source field `Is_Break_Bulk_Port`)."
+    },
+    {
+      "name": "Is_Bulk_Port",
+      "type": "string",
+      "description": "Bulk Port (source field `Is_Bulk_Port`)."
+    },
+    {
+      "name": "Is_Container_Port",
+      "type": "string",
+      "description": "Container Port (source field `Is_Container_Port`)."
+    },
+    {
+      "name": "Has_Cruise_Terminals",
+      "type": "string",
+      "description": "Cruise Terminals (source field `Has_Cruise_Terminals`)."
+    },
+    {
+      "name": "Is_Energy_Port",
+      "type": "string",
+      "description": "Energy Port (source field `Is_Energy_Port`)."
+    },
+    {
+      "name": "Is_Fishing_Port",
+      "type": "string",
+      "description": "Fishing Port (source field `Is_Fishing_Port`)."
+    },
+    {
+      "name": "Is_RoRo_Port",
+      "type": "string",
+      "description": "Roll-on/Roll-off Port (source field `Is_RoRo_Port`)."
+    },
+    {
+      "name": "Primary_Port_Function",
+      "type": "string",
+      "description": "Primary Port Function (source field `Primary_Port_Function`)."
+    },
+    {
+      "name": "LAT_DD",
+      "type": "double",
+      "description": "Latitude (source field `LAT_DD`)."
+    },
+    {
+      "name": "LONG_DD",
+      "type": "double",
+      "description": "Longitude (source field `LONG_DD`)."
+    },
+    {
+      "name": "Google_Maps_URL",
+      "type": "string",
+      "description": "Google Maps (source field `Google_Maps_URL`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 4,
+  "geoparquet:feature_count": 4,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./txdot-seaports.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TxDOT Commercial Seaports (Port of Brownsville & Port Isabel) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for TxDOT Commercial Seaports (Port of Brownsville & Port Isabel).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 11333,
+      "file:checksum": "1220bb373c92599860e953cb3192341fe8b99c63bf477fc1e7cfd07768d627c2f480"
+    },
+    "visual": {
+      "href": "./txdot-seaports.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT Commercial Seaports (Port of Brownsville & Port Isabel) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TxDOT Commercial Seaports (Port of Brownsville & Port Isabel).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 2806,
+      "file:checksum": "122019fb4a750f8f0c656a823e3ffbe98ec1bb4eaefc7ccec7b9992e2b114a9e43a8"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TxDOT Commercial Seaports (Port of Brownsville & Port Isabel).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 755,
+      "file:checksum": "12209695d40473f38ebd7423d88285d67b26ed9f8f580cb9ce0ab51ab478d140b208"
+    },
+    "thumbnail": {
+      "href": "./txdot-seaports.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TxDOT Commercial Seaports (Port of Brownsville & Port Isabel) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TxDOT Commercial Seaports (Port of Brownsville & Port Isabel).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 29483,
+      "file:checksum": "1220a47c7d417a1fc547a875a32794e67992a6a335db0e48da24f4924f5fea0c03dd"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TxDOT Commercial Seaports (Port of Brownsville & Port Isabel) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TxDOT Commercial Seaports (Port of Brownsville & Port Isabel) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Seaports/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Texas Department of Transportation Maritime Division source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Texas Department of Transportation Maritime Division Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./txdot-seaports.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT Commercial Seaports (Port of Brownsville & Port Isabel) PMTiles",
+      "pmtiles:layers": [
+        "txdot-seaports"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/txdot-seaports/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

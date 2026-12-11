@@ -1,0 +1,348 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "bts-intermodal-pipeline-terminals",
+  "title": "BTS NTAD Intermodal Pipeline Terminals (Cameron County Energy Logistics)",
+  "description": "USDOT BTS petroleum and refined-product pipeline distribution terminals serving Cameron County and cross-border Mexico fuel trade. Mirrored from [USDOT Bureau of Transportation Statistics (NTAD)](https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Intermodal_Freight_Facilities_Pipeline_Terminals/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/bts-intermodal-pipeline-terminals/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "BTS",
+    "Cameron County",
+    "Port of Brownsville",
+    "Rio Grande Valley",
+    "Texas",
+    "energy",
+    "freight",
+    "pipeline terminals",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "USDOT Bureau of Transportation Statistics (NTAD)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Intermodal_Freight_Facilities_Pipeline_Terminals/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.5996,
+          25.9572,
+          -97.3725,
+          26.2053
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:17Z",
+  "table:columns": [
+    {
+      "name": "TERM_ID",
+      "type": "string",
+      "description": "Source attribute `TERM_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IRS_ID",
+      "type": "string",
+      "description": "Source attribute `IRS_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HIFLD_ID",
+      "type": "string",
+      "description": "Source attribute `HIFLD_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMP_NAME",
+      "type": "string",
+      "description": "Source attribute `COMP_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TERM_NAME",
+      "type": "string",
+      "description": "Source attribute `TERM_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ADDRESS",
+      "type": "string",
+      "description": "Source attribute `ADDRESS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CITY",
+      "type": "string",
+      "description": "Source attribute `CITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE",
+      "type": "string",
+      "description": "Source attribute `STATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE_FIPS",
+      "type": "string",
+      "description": "Source attribute `STATE_FIPS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTY",
+      "type": "string",
+      "description": "Source attribute `COUNTY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNTY_FIPS",
+      "type": "string",
+      "description": "Source attribute `CNTY_FIPS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRUCK",
+      "type": "string",
+      "description": "Source attribute `TRUCK` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RAIL",
+      "type": "string",
+      "description": "Source attribute `RAIL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WATER",
+      "type": "string",
+      "description": "Source attribute `WATER` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CAPACITY",
+      "type": "integer",
+      "description": "Terminal shell storage capacity in **barrels** (BTS/EIA)."
+    },
+    {
+      "name": "CRUDE_OIL",
+      "type": "string",
+      "description": "Source attribute `CRUDE_OIL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "REFINED",
+      "type": "string",
+      "description": "Source attribute `REFINED` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PET_CHEM",
+      "type": "string",
+      "description": "Source attribute `PET_CHEM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NGL",
+      "type": "string",
+      "description": "Source attribute `NGL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GASOLINE",
+      "type": "string",
+      "description": "Source attribute `GASOLINE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DISTILLATE",
+      "type": "string",
+      "description": "Source attribute `DISTILLATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BIODIESEL",
+      "type": "string",
+      "description": "Source attribute `BIODIESEL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "JETFUEL",
+      "type": "string",
+      "description": "Source attribute `JETFUEL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ETHANOL",
+      "type": "string",
+      "description": "Source attribute `ETHANOL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WEBSITE",
+      "type": "string",
+      "description": "Source attribute `WEBSITE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GOOGLE",
+      "type": "string",
+      "description": "Source attribute `GOOGLE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BING",
+      "type": "string",
+      "description": "Source attribute `BING` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ZOOMEARTH",
+      "type": "string",
+      "description": "Source attribute `ZOOMEARTH` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "VAL_DATE",
+      "type": "string",
+      "description": "Source attribute `VAL_DATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SOURCE",
+      "type": "string",
+      "description": "Source attribute `SOURCE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double",
+      "description": "Source attribute `LATITUDE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double",
+      "description": "Source attribute `LONGITUDE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 5,
+  "assets": {
+    "data": {
+      "href": "./bts-intermodal-pipeline-terminals.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "BTS NTAD Intermodal Pipeline Terminals (Cameron County Energy Logistics) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for BTS NTAD Intermodal Pipeline Terminals (Cameron County Energy Logistics).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 12695,
+      "file:checksum": "1220ed22f1a0454a6ecceb052325e012568f898cdc1954a29f83e08cf256fffc49aa"
+    },
+    "visual": {
+      "href": "./bts-intermodal-pipeline-terminals.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "BTS NTAD Intermodal Pipeline Terminals (Cameron County Energy Logistics) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of BTS NTAD Intermodal Pipeline Terminals (Cameron County Energy Logistics).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 19124,
+      "file:checksum": "12201dd355aa6d3ebd6fde7f134ab7a71a470ae9146fc99fd740a0737b4f31bdaff4"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for BTS NTAD Intermodal Pipeline Terminals (Cameron County Energy Logistics).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 823,
+      "file:checksum": "12205641814017c091dc165aa9264cdcacee67e35a8593464b7e79fc2ab362ae89de"
+    },
+    "thumbnail": {
+      "href": "./bts-intermodal-pipeline-terminals.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "BTS NTAD Intermodal Pipeline Terminals (Cameron County Energy Logistics) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for BTS NTAD Intermodal Pipeline Terminals (Cameron County Energy Logistics).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 26516,
+      "file:checksum": "1220fbb0618868bf51aa11c2496eac84150e89cf0c9b0c5a9f96a64046b3a43cb4ec"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "BTS NTAD Intermodal Pipeline Terminals (Cameron County Energy Logistics) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "BTS NTAD Intermodal Pipeline Terminals (Cameron County Energy Logistics) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Intermodal_Freight_Facilities_Pipeline_Terminals/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream USDOT Bureau of Transportation Statistics (NTAD) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./bts-intermodal-pipeline-terminals.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "BTS NTAD Intermodal Pipeline Terminals (Cameron County Energy Logistics) PMTiles",
+      "pmtiles:layers": [
+        "bts-intermodal-pipeline-terminals"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/bts-intermodal-pipeline-terminals/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 5,
+  "proj:code": "EPSG:4326"
+}

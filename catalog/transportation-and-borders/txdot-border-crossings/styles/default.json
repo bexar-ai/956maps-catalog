@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "TxDOT International Border Crossings (Cameron County Ports of Entry) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../txdot-border-crossings.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "txdot-border-crossings-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "txdot-border-crossings",
+      "paint": {
+        "circle-color": "#0369A1",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

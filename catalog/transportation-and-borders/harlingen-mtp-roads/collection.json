@@ -1,0 +1,321 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "harlingen-mtp-roads",
+  "title": "City of Harlingen Proposed Master Thoroughfare Plan Roads",
+  "description": "114 proposed thoroughfare corridors from Harlingen Master Thoroughfare Plan. Mirrored from [City of Harlingen GIS](https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Proposed_MTP/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/harlingen-mtp-roads/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Harlingen",
+    "LineString",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "City of Harlingen GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Proposed_MTP/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.830082,
+          26.087384,
+          -97.564922,
+          26.327136
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 114,
+  "table:row_count": 114,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "FNODE_",
+      "type": "integer",
+      "description": "Source attribute `FNODE_` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TNODE_",
+      "type": "integer",
+      "description": "Source attribute `TNODE_` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LPOLY_",
+      "type": "integer",
+      "description": "Source attribute `LPOLY_` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RPOLY_",
+      "type": "integer",
+      "description": "Source attribute `RPOLY_` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LENGTH",
+      "type": "double",
+      "description": "Source attribute `LENGTH` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UR31STREET",
+      "type": "integer",
+      "description": "Source attribute `UR31STREET` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IGDS_LAYER",
+      "type": "string",
+      "description": "Source attribute `IGDS_LAYER` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IGDS_TYPE",
+      "type": "integer",
+      "description": "Source attribute `IGDS_TYPE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IGDS_LEVEL",
+      "type": "integer",
+      "description": "Source attribute `IGDS_LEVEL` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IGDS_GGNO",
+      "type": "integer",
+      "description": "Source attribute `IGDS_GGNO` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IGDS_CLASS",
+      "type": "integer",
+      "description": "Source attribute `IGDS_CLASS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IGDS_PROPS",
+      "type": "string",
+      "description": "Source attribute `IGDS_PROPS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IGDS_COLOR",
+      "type": "integer",
+      "description": "Source attribute `IGDS_COLOR` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IGDS_STYLE",
+      "type": "integer",
+      "description": "Source attribute `IGDS_STYLE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IGDS_WEIGH",
+      "type": "integer",
+      "description": "Source attribute `IGDS_WEIGH` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IGDS_FONT",
+      "type": "integer",
+      "description": "Source attribute `IGDS_FONT` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IGDS_CPXID",
+      "type": "integer",
+      "description": "Source attribute `IGDS_CPXID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IGDS_CPXTY",
+      "type": "integer",
+      "description": "Source attribute `IGDS_CPXTY` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IGDS_OFFSE",
+      "type": "integer",
+      "description": "Source attribute `IGDS_OFFSE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FEATURE",
+      "type": "string",
+      "description": "Source attribute `FEATURE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FEATURE_GE",
+      "type": "string",
+      "description": "Source attribute `FEATURE_GE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TEXT",
+      "type": "string",
+      "description": "Source attribute `TEXT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "EXISTING",
+      "type": "string",
+      "description": "Source attribute `EXISTING` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LENGTH2",
+      "type": "integer",
+      "description": "Source attribute `LENGTH2` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HAZARD",
+      "type": "string",
+      "description": "Source attribute `HAZARD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Unique_ID",
+      "type": "integer",
+      "description": "Source attribute `Unique_ID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./harlingen-mtp-roads.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Harlingen Proposed Master Thoroughfare Plan Roads (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Harlingen Proposed Master Thoroughfare Plan Roads.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 24325,
+      "file:checksum": "1220bc78a3c81c14ce434b3d23e06bd61240dd8d914c5ce7a47bf1ae4e8202da39a3"
+    },
+    "visual": {
+      "href": "./harlingen-mtp-roads.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Proposed Master Thoroughfare Plan Roads Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Harlingen Proposed Master Thoroughfare Plan Roads.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 95029,
+      "file:checksum": "1220237632e3058167c7ebf3649121e9be2ea52deb156046c859bc3b756962672100"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Harlingen Proposed Master Thoroughfare Plan Roads.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 677,
+      "file:checksum": "12208e9e3503ca2693bfcb68e7c0b1f8d873d25692c80bf097b7d1a4649f0e493364"
+    },
+    "thumbnail": {
+      "href": "./harlingen-mtp-roads.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Harlingen Proposed Master Thoroughfare Plan Roads Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Harlingen Proposed Master Thoroughfare Plan Roads.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 38523,
+      "file:checksum": "1220c22661e4a23c7cb1ba8ae036546c3332328428ddca757aa0f9005647b4b0a2dd"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Proposed Master Thoroughfare Plan Roads README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Proposed Master Thoroughfare Plan Roads agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Proposed_MTP/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Harlingen GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Harlingen GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./harlingen-mtp-roads.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Proposed Master Thoroughfare Plan Roads PMTiles",
+      "pmtiles:layers": [
+        "harlingen-mtp-roads"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/harlingen-mtp-roads/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

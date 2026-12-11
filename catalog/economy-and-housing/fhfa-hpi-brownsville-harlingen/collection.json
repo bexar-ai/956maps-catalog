@@ -1,0 +1,192 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "fhfa-hpi-brownsville-harlingen",
+  "title": "FHFA House Price Index (HPI) — Brownsville-Harlingen, TX MSA (15180)",
+  "description": "Federal Housing Finance Agency (FHFA) quarterly House Price Index (all-transactions and purchase-only, seasonally adjusted and non-seasonally adjusted) for the Brownsville-Harlingen, TX Metropolitan Statistical Area (CBSA 15180). Mirrored from [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/data/hpi/datasets) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/fhfa-hpi-brownsville-harlingen/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "economy-and-housing",
+    "fhfa",
+    "house-price-index",
+    "housing",
+    "msa-15180",
+    "real-estate",
+    "tabular"
+  ],
+  "providers": [
+    {
+      "name": "Federal Housing Finance Agency (FHFA)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.fhfa.gov/data/hpi/datasets"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:48Z",
+  "table:columns": [
+    {
+      "name": "hpi_type",
+      "type": "string",
+      "description": "Source attribute `hpi_type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "hpi_flavor",
+      "type": "string",
+      "description": "Source attribute `hpi_flavor` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "frequency",
+      "type": "string",
+      "description": "Source attribute `frequency` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "level",
+      "type": "string",
+      "description": "Source attribute `level` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "place_name",
+      "type": "string",
+      "description": "Source attribute `place_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "place_id",
+      "type": "string",
+      "description": "Source attribute `place_id` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "yr",
+      "type": "integer",
+      "description": "Source attribute `yr` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "period",
+      "type": "integer",
+      "description": "Source attribute `period` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "index_nsa",
+      "type": "double",
+      "description": "Source attribute `index_nsa` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "index_sa",
+      "type": "double",
+      "description": "Source attribute `index_sa` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "rstderr",
+      "type": "double",
+      "description": "Source attribute `rstderr` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "note",
+      "type": "string",
+      "description": "Source attribute `note` (VARCHAR; publisher has not released a separate field definition)."
+    }
+  ],
+  "table:row_count": 297,
+  "assets": {
+    "data": {
+      "href": "./fhfa-hpi-brownsville-harlingen.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "FHFA House Price Index (HPI) — Brownsville-Harlingen, TX MSA (15180) (Parquet)",
+      "description": "Primary ZSTD-compressed Parquet table for FHFA House Price Index (HPI) — Brownsville-Harlingen, TX MSA (15180).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 10447,
+      "file:checksum": "1220072804987aa0c489ede5d9820551d62334b4f5cb103ef67a028663e07bc3b89e"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "FHFA House Price Index (HPI) — Brownsville-Harlingen, TX MSA (15180) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "FHFA House Price Index (HPI) — Brownsville-Harlingen, TX MSA (15180) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.fhfa.gov/data/hpi/datasets",
+      "type": "text/html",
+      "title": "Upstream Federal Housing Finance Agency (FHFA) source page"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/fhfa-hpi-brownsville-harlingen/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

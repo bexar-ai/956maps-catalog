@@ -1,0 +1,224 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "usfws-cbrs-units",
+  "title": "USFWS Coastal Barrier Resources System (CBRS) — Boca Chica & South Padre Island",
+  "description": "USFWS Coastal Barrier Resources System (CBRS) System Units and Otherwise Protected Areas (OPAs) in Cameron County (Boca Chica T12/T12P, South Padre Island T11/T11P, and Andy Bowie TX-22P), designating coastal barriers ineligible for most new federal flood insurance (NFIP) and federal development subsidies. Mirrored from [U.S. Fish and Wildlife Service (USFWS CBRS)](https://www.fws.gov/program/coastal-barrier-resources-act) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/usfws-cbrs-units/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Boca Chica",
+    "CBRS",
+    "Cameron County",
+    "Coastal Barrier Resources",
+    "NFIP",
+    "Rio Grande Valley",
+    "South Padre Island",
+    "Texas",
+    "USFWS",
+    "environment-and-water"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Fish and Wildlife Service (USFWS CBRS)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.fws.gov/program/coastal-barrier-resources-act"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.3781,
+          25.94937,
+          -97.133052,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:31Z",
+  "table:row_count": 5,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Unit",
+      "type": "string",
+      "description": "Source attribute `Unit` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Name",
+      "type": "string",
+      "description": "Source attribute `Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Unit_Type",
+      "type": "string",
+      "description": "Source attribute `Unit_Type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Fast_Acres",
+      "type": "integer",
+      "description": "Source attribute `Fast_Acres` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Wet_Acres",
+      "type": "integer",
+      "description": "Source attribute `Wet_Acres` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Shore_Mile",
+      "type": "double",
+      "description": "Source attribute `Shore_Mile` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./usfws-cbrs-units.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USFWS Coastal Barrier Resources System (CBRS) — Boca Chica & South Padre Island (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for USFWS Coastal Barrier Resources System (CBRS) — Boca Chica & South Padre Island.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 16580,
+      "file:checksum": "12208f722366737a24f10d7bb3b2f139f710934ce61250db95944fd136557707899a"
+    },
+    "visual": {
+      "href": "./usfws-cbrs-units.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USFWS Coastal Barrier Resources System (CBRS) — Boca Chica & South Padre Island Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USFWS Coastal Barrier Resources System (CBRS) — Boca Chica & South Padre Island.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 6677,
+      "file:checksum": "122034610d54e372945d59b79313ac4a7be5901efe9d1e498694bdc3bdc486be1bb4"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USFWS Coastal Barrier Resources System (CBRS) — Boca Chica & South Padre Island.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 740,
+      "file:checksum": "1220516756b2a714739538764a45fedad708bb4442ba2993ea037a57e91d279a7cb9"
+    },
+    "thumbnail": {
+      "href": "./usfws-cbrs-units.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USFWS Coastal Barrier Resources System (CBRS) — Boca Chica & South Padre Island Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USFWS Coastal Barrier Resources System (CBRS) — Boca Chica & South Padre Island.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 25538,
+      "file:checksum": "1220e2f19aa0a36ffb5a38fc417aee1238ff6d8b5cfb93908102ff75f08489e0bc61"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USFWS Coastal Barrier Resources System (CBRS) — Boca Chica & South Padre Island README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USFWS Coastal Barrier Resources System (CBRS) — Boca Chica & South Padre Island agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.fws.gov/program/coastal-barrier-resources-act",
+      "type": "text/html",
+      "title": "Upstream U.S. Fish and Wildlife Service (USFWS CBRS) source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./usfws-cbrs-units.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USFWS Coastal Barrier Resources System (CBRS) — Boca Chica & South Padre Island PMTiles",
+      "pmtiles:layers": [
+        "usfws-cbrs-units"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/usfws-cbrs-units/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 5
+}

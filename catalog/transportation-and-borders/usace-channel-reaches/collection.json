@@ -1,0 +1,248 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "usace-channel-reaches",
+  "title": "USACE National Channel Framework — Brownsville Ship Channel, Brazos Santiago Pass & GIWW Lines",
+  "description": "U.S. Army Corps of Engineers (USACE) National Channel Framework navigation channel lines covering the 17-mile Brownsville Ship Channel (being deepened from 42 ft to 52 ft for Rio Grande LNG), Brazos Santiago Pass adjacent to Starbase/Boca Chica, Port Isabel Channel, Harlingen Channel, and Gulf Intracoastal Waterway (GIWW). Mirrored from [U.S. Army Corps of Engineers (USACE eHydro)](https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/National_Channel_Framework/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/usace-channel-reaches/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Brazos Santiago Pass",
+    "Brownsville Ship Channel",
+    "Cameron County",
+    "GIWW",
+    "Rio Grande Valley",
+    "Texas",
+    "USACE",
+    "maritime",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Army Corps of Engineers (USACE eHydro)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/National_Channel_Framework/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.598904,
+          25.949407,
+          -97.110828,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-10-20T00:00:00Z",
+          "2026-10-20T13:31:43Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:24Z",
+  "table:columns": [
+    {
+      "name": "channellineidpk",
+      "type": "string",
+      "description": "channelLineIDPK (source field `channellineidpk`)."
+    },
+    {
+      "name": "channellinetype",
+      "type": "string",
+      "description": "channelLineType (source field `channellinetype`)."
+    },
+    {
+      "name": "mediaidfk",
+      "type": "string",
+      "description": "mediaIDFK (source field `mediaidfk`)."
+    },
+    {
+      "name": "sdsfeaturedescription",
+      "type": "string",
+      "description": "sdsFeatureDescription (source field `sdsfeaturedescription`)."
+    },
+    {
+      "name": "sdsfeaturename",
+      "type": "string",
+      "description": "sdsFeatureName (source field `sdsfeaturename`)."
+    },
+    {
+      "name": "sdsid",
+      "type": "string",
+      "description": "sdsID (source field `sdsid`)."
+    },
+    {
+      "name": "sdsmetadataid",
+      "type": "string",
+      "description": "sdsMetadataID (source field `sdsmetadataid`)."
+    },
+    {
+      "name": "sourceagency",
+      "type": "string",
+      "description": "Source attribute `sourceagency` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "sourceprojection",
+      "type": "string",
+      "description": "SOURCEPROJECTION (source field `sourceprojection`)."
+    },
+    {
+      "name": "dateuploaded",
+      "type": "datetime",
+      "description": "Source attribute `dateuploaded` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "usacedistrictcode",
+      "type": "string",
+      "description": "Source attribute `usacedistrictcode` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "dateloadedenterprise",
+      "type": "datetime",
+      "description": "Source attribute `dateloadedenterprise` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 496,
+  "assets": {
+    "data": {
+      "href": "./usace-channel-reaches.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USACE National Channel Framework — Brownsville Ship Channel, Brazos Santiago Pass & GIWW Lines (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for USACE National Channel Framework — Brownsville Ship Channel, Brazos Santiago Pass & GIWW Lines.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 96085,
+      "file:checksum": "12208ef13f4b861d7da2e2ff197c3445f82da744cb6d5fc8fe68b9c5bccde2baa14d"
+    },
+    "visual": {
+      "href": "./usace-channel-reaches.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USACE National Channel Framework — Brownsville Ship Channel, Brazos Santiago Pass & GIWW Lines Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USACE National Channel Framework — Brownsville Ship Channel, Brazos Santiago Pass & GIWW Lines.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 312042,
+      "file:checksum": "12207813f0064942939fbe397f45160a075c06997ba53d6e20e919fb8b2330b6ed24"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USACE National Channel Framework — Brownsville Ship Channel, Brazos Santiago Pass & GIWW Lines.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 722,
+      "file:checksum": "12202be9ab2ac81d30262e34b5aba2f9bee8c6e12ce89b6b9becea6a00ae59fa1057"
+    },
+    "thumbnail": {
+      "href": "./usace-channel-reaches.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USACE National Channel Framework — Brownsville Ship Channel, Brazos Santiago Pass & GIWW Lines Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USACE National Channel Framework — Brownsville Ship Channel, Brazos Santiago Pass & GIWW Lines.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 29966,
+      "file:checksum": "12205a9f2673fc6c810342b7c9081e01146d0996e1d48f332c5752ebef541748cbb9"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USACE National Channel Framework — Brownsville Ship Channel, Brazos Santiago Pass & GIWW Lines README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USACE National Channel Framework — Brownsville Ship Channel, Brazos Santiago Pass & GIWW Lines agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/National_Channel_Framework/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream U.S. Army Corps of Engineers (USACE eHydro) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./usace-channel-reaches.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USACE National Channel Framework — Brownsville Ship Channel, Brazos Santiago Pass & GIWW Lines PMTiles",
+      "pmtiles:layers": [
+        "usace-channel-reaches"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/usace-channel-reaches/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 496,
+  "proj:code": "EPSG:4326"
+}

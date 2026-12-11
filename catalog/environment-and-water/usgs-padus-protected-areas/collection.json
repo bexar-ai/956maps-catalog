@@ -1,0 +1,274 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "usgs-padus-protected-areas",
+  "title": "USGS PAD-US Protected Areas Database (Cameron County)",
+  "description": "USGS Protected Areas Database of the United States (PAD-US) conservation and public land polygons in Cameron County, including USFWS refuges, Boca Chica & Brazos Island State Parks, Resaca de la Palma SP, Palo Alto Battlefield National Historical Park, Las Palomas WMA, Sabal Palm Sanctuary, and coastal county parks. Mirrored from [U.S. Geological Survey (USGS GAP)](https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/usgs-padus-protected-areas/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "GAP status",
+    "PAD-US",
+    "Rio Grande Valley",
+    "Texas",
+    "USGS",
+    "conservation",
+    "environment-and-water",
+    "parks",
+    "protected areas"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Geological Survey (USGS GAP)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.96,
+          25.837249,
+          -97.146138,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:35Z",
+  "table:row_count": 150,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "Category",
+      "type": "string",
+      "description": "Category of protection mechanism (source field `Category`)."
+    },
+    {
+      "name": "FeatClass",
+      "type": "string",
+      "description": "Feature Class (source field `FeatClass`)."
+    },
+    {
+      "name": "Unit_Nm",
+      "type": "string",
+      "description": "Unit Name (source field `Unit_Nm`)."
+    },
+    {
+      "name": "Pub_Access",
+      "type": "string",
+      "description": "Public Access (source field `Pub_Access`)."
+    },
+    {
+      "name": "GAP_Sts",
+      "type": "string",
+      "description": "GAP Status Code (source field `GAP_Sts`)."
+    },
+    {
+      "name": "IUCN_Cat",
+      "type": "string",
+      "description": "IUCN Category (source field `IUCN_Cat`)."
+    },
+    {
+      "name": "IUCN_Cat_Reclass",
+      "type": "string",
+      "description": "IUCN Category Reclass (source field `IUCN_Cat_Reclass`)."
+    },
+    {
+      "name": "MngTp_Desc",
+      "type": "string",
+      "description": "Manager Type Description (source field `MngTp_Desc`)."
+    },
+    {
+      "name": "MngTp_Reclass",
+      "type": "string",
+      "description": "Manager Type Description Reclass (source field `MngTp_Reclass`)."
+    },
+    {
+      "name": "MngNm_Desc",
+      "type": "string",
+      "description": "Manager Name Description (source field `MngNm_Desc`)."
+    },
+    {
+      "name": "DesTp_Desc",
+      "type": "string",
+      "description": "Designation Type Description (source field `DesTp_Desc`)."
+    },
+    {
+      "name": "BndryName",
+      "type": "string",
+      "description": "Boundary Name (source field `BndryName`)."
+    },
+    {
+      "name": "BndryExten",
+      "type": "string",
+      "description": "Boundary Extent (source field `BndryExten`)."
+    },
+    {
+      "name": "BndryID",
+      "type": "string",
+      "description": "Boundary ID (source field `BndryID`)."
+    },
+    {
+      "name": "GIS_AcrsDb",
+      "type": "double",
+      "description": "Total Acres (source field `GIS_AcrsDb`)."
+    },
+    {
+      "name": "GIS_Acres",
+      "type": "integer",
+      "description": "GIS Acres (source field `GIS_Acres`)."
+    },
+    {
+      "name": "ST_Name",
+      "type": "string",
+      "description": "State (source field `ST_Name`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./usgs-padus-protected-areas.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USGS PAD-US Protected Areas Database (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for USGS PAD-US Protected Areas Database (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 81969,
+      "file:checksum": "12204c77cbb50525f8a5339a3fb5b254603e0ac73dc96fc90da206cce7d2a6fc3a80"
+    },
+    "visual": {
+      "href": "./usgs-padus-protected-areas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USGS PAD-US Protected Areas Database (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USGS PAD-US Protected Areas Database (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 68996,
+      "file:checksum": "122025d5ee33a1fc231cdfaeff1f63ef261d92eb82956abd22b65f0d33608d7f68d6"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USGS PAD-US Protected Areas Database (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 762,
+      "file:checksum": "1220e2be86e2cd533b35f556bd83c9f34d94c2294077cb9a8cdf390e4d4e20e2e987"
+    },
+    "thumbnail": {
+      "href": "./usgs-padus-protected-areas.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USGS PAD-US Protected Areas Database (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USGS PAD-US Protected Areas Database (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 48003,
+      "file:checksum": "1220944a133a6ca2d3960ffad2869c14939918ca38d0feb8970069ff7fd630e1d47b"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USGS PAD-US Protected Areas Database (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USGS PAD-US Protected Areas Database (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.usgs.gov/programs/gap-analysis-project/science/pad-us-data-overview",
+      "type": "text/html",
+      "title": "Upstream U.S. Geological Survey (USGS GAP) source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./usgs-padus-protected-areas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USGS PAD-US Protected Areas Database (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "usgs-padus-protected-areas"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/usgs-padus-protected-areas/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 150
+}

@@ -1,0 +1,246 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-building-permits",
+  "title": "City of Brownsville Issued Building Permits",
+  "description": "Live Accela issued building permits (~19.8k records) with permit category, type, status, job value, submit/issue dates, and work description. Mirrored from [City of Brownsville Planning & Redevelopment / Accela](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Issued_Building_Permits_view/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/cob-building-permits/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "Point",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville Planning & Redevelopment / Accela",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Issued_Building_Permits_view/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.6135,
+          25.852355,
+          -97.342178,
+          26.132723
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 19335,
+  "table:row_count": 19335,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "PermitNumber",
+      "type": "string",
+      "description": "Permit Number (source field `PermitNumber`)."
+    },
+    {
+      "name": "PermitCategory",
+      "type": "string",
+      "description": "Permit Category (source field `PermitCategory`)."
+    },
+    {
+      "name": "PermitType",
+      "type": "string",
+      "description": "Permit Type (source field `PermitType`)."
+    },
+    {
+      "name": "Address",
+      "type": "string",
+      "description": "Source attribute `Address` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PermitStatus",
+      "type": "string",
+      "description": "Permit Status (source field `PermitStatus`)."
+    },
+    {
+      "name": "WorkDescription",
+      "type": "string",
+      "description": "Work Description (source field `WorkDescription`)."
+    },
+    {
+      "name": "ACAURL",
+      "type": "string",
+      "description": "ACA URL (source field `ACAURL`)."
+    },
+    {
+      "name": "JobValue",
+      "type": "double",
+      "description": "Job Value (source field `JobValue`)."
+    },
+    {
+      "name": "RecordType",
+      "type": "string",
+      "description": "Record Type (source field `RecordType`)."
+    },
+    {
+      "name": "SubmitDate",
+      "type": "string",
+      "description": "Date Submitted (source field `SubmitDate`)."
+    },
+    {
+      "name": "IssuedDate",
+      "type": "string",
+      "description": "Issued Date (source field `IssuedDate`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-building-permits.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Brownsville Issued Building Permits (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Brownsville Issued Building Permits.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 993973,
+      "file:checksum": "122033b8138231d6afc40d66034135a22ea40df0fe154164f26ec0ddb391e0f406ff"
+    },
+    "visual": {
+      "href": "./cob-building-permits.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Issued Building Permits Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Brownsville Issued Building Permits.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 746520,
+      "file:checksum": "1220ef213f94921141799ff622e4a40719e61ea5c2bed282a2540051eb88700275ed"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Brownsville Issued Building Permits.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 755,
+      "file:checksum": "12204d2670f53ca450d5223e8892c21d1e0d443cd725be2c1b6640ae3c93f7058587"
+    },
+    "thumbnail": {
+      "href": "./cob-building-permits.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Brownsville Issued Building Permits Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Brownsville Issued Building Permits.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 60031,
+      "file:checksum": "1220278adc63318f9298041f8d297a394a5e07be668a48d007d9c05d807ec3fa3347"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Issued Building Permits README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Issued Building Permits agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Issued_Building_Permits_view/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville Planning & Redevelopment / Accela source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville Planning & Redevelopment / Accela Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-building-permits.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Issued Building Permits PMTiles",
+      "pmtiles:layers": [
+        "cob-building-permits"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/cob-building-permits/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

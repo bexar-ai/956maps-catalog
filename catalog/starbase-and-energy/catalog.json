@@ -1,0 +1,191 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "starbase-and-energy",
+  "title": "Starbase & Energy",
+  "description": "Starbase / Boca Chica launch complex corridors, FAA airspace and temporary flight restriction zones, Port of Brownsville LNG and energy terminals, wind farms, pipelines, and industrial energy facilities. Browse collections in the [956maps data browser](https://956maps.com/#/starbase-and-energy/catalog.json) or read [AGENTS.md](AGENTS.md) for DuckDB query conventions.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Starbase & Energy README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Starbase & Energy agent guide"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/catalog.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    },
+    {
+      "rel": "child",
+      "href": "./brownsville-lng-terminals/collection.json",
+      "type": "application/json",
+      "title": "Port of Brownsville LNG Export Terminals (FERC / EIA)"
+    },
+    {
+      "rel": "child",
+      "href": "./bts-ntad-spaceports-starbase/collection.json",
+      "type": "application/json",
+      "title": "FAA / USDOT Commercial Spaceports — SpaceX Boca Chica (Starbase TX)"
+    },
+    {
+      "rel": "child",
+      "href": "./cameron-wind-turbines/collection.json",
+      "type": "application/json",
+      "title": "Cameron County Wind Turbines"
+    },
+    {
+      "rel": "child",
+      "href": "./census-starbase-boundary-2026/collection.json",
+      "type": "application/json",
+      "title": "City of Starbase, TX Official Census Boundary (TIGERweb BAS 2026)"
+    },
+    {
+      "rel": "child",
+      "href": "./eia-energy-border-crossings/collection.json",
+      "type": "application/json",
+      "title": "EIA Cross-Border Energy Liquids Pipeline Crossing (Cameron County / U.S.–Mexico)"
+    },
+    {
+      "rel": "child",
+      "href": "./eia-energy-pipelines/collection.json",
+      "type": "application/json",
+      "title": "EIA Interstate & Intrastate Natural Gas and Petroleum Pipelines (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./eia-power-plants/collection.json",
+      "type": "application/json",
+      "title": "EIA Utility-Scale Power Plants — Wind, Solar, Gas & Battery Storage (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./epa-npdes-permits/collection.json",
+      "type": "application/json",
+      "title": "EPA FRS NPDES Wastewater Permits & Outfalls — Starbase, SpaceX, LNG & Port of Brownsville"
+    },
+    {
+      "rel": "child",
+      "href": "./faa-class-airspace/collection.json",
+      "type": "application/json",
+      "title": "FAA Class Airspace Boundaries (Cameron County — BRO & HRL Controlled Airspace)"
+    },
+    {
+      "rel": "child",
+      "href": "./faa-digital-obstacles/collection.json",
+      "type": "application/json",
+      "title": "FAA Digital Obstacle File (DOF) — Starbase Launch Towers, Megabays & Wind Turbines"
+    },
+    {
+      "rel": "child",
+      "href": "./faa-navaids/collection.json",
+      "type": "application/json",
+      "title": "FAA Air Navigation Aids (NAVAIDs — Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./faa-uas-facility-maps/collection.json",
+      "type": "application/json",
+      "title": "FAA UAS (Drone) Facility Map LAANC Altitude Ceiling Grid (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./hifld-substations/collection.json",
+      "type": "application/json",
+      "title": "HIFLD Electric Power Substations (Cameron County ERCOT Grid Nodes)"
+    },
+    {
+      "rel": "child",
+      "href": "./hifld-transmission-lines/collection.json",
+      "type": "application/json",
+      "title": "HIFLD / ORNL Electric Power Transmission Lines (ERCOT Grid — Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./rrc-horizontal-well-paths/collection.json",
+      "type": "application/json",
+      "title": "Texas RRC Horizontal & Directional Oil/Gas Well Paths (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./rrc-lpgas-sites/collection.json",
+      "type": "application/json",
+      "title": "Texas RRC LP-Gas (Propane / Liquefied Petroleum Gas) Installations (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./rrc-ocp-cleanup-sites/collection.json",
+      "type": "application/json",
+      "title": "Texas RRC Operator Cleanup Program (OCP) Remediation Sites (Cameron County)"
+    },
+    {
+      "rel": "child",
+      "href": "./rrc-oil-gas-wells/collection.json",
+      "type": "application/json",
+      "title": "Texas RRC Oil & Gas Wells (Cameron County — with Orphan & Injection Flags)"
+    },
+    {
+      "rel": "child",
+      "href": "./rrc-regulated-pipelines/collection.json",
+      "type": "application/json",
+      "title": "Texas RRC Regulated Oil & Gas Pipelines (Cameron County — Valley Crossing & Whistler)"
+    },
+    {
+      "rel": "child",
+      "href": "./starbase-city-limits/collection.json",
+      "type": "application/json",
+      "title": "City of Starbase, TX Municipal Boundary (Incorporated May 2025)"
+    },
+    {
+      "rel": "child",
+      "href": "./tceq-wastewater-permits/collection.json",
+      "type": "application/json",
+      "title": "TCEQ Industrial & Municipal Wastewater Permits (SpaceX Starbase, Rio Grande LNG & WWTPs)"
+    },
+    {
+      "rel": "child",
+      "href": "./uswtdb-wind-turbines/collection.json",
+      "type": "application/json",
+      "title": "USGS U.S. Wind Turbine Database (USWTDB) — Cameron County & Border Wind Corridor"
+    }
+  ],
+  "updated": "2026-12-07T18:25:17Z"
+}

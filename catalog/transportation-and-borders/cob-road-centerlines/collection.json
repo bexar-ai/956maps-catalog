@@ -1,0 +1,276 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-road-centerlines",
+  "title": "City of Brownsville Road Centerlines",
+  "description": "8,579 Brownsville street centerlines (updated Nov 2026). Mirrored from [City of Brownsville GIS](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Brownsville_Road_Centerlines_view/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/cob-road-centerlines/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "LineString",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Brownsville_Road_Centerlines_view/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.647655,
+          25.853388,
+          -97.305408,
+          26.138598
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:20Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 8579,
+  "table:row_count": 8579,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "FID",
+      "type": "integer",
+      "description": "Source attribute `FID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SPECIAL_NM",
+      "type": "string",
+      "description": "Source attribute `SPECIAL_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DIR",
+      "type": "string",
+      "description": "Source attribute `DIR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UNIQUE_NM",
+      "type": "string",
+      "description": "Source attribute `UNIQUE_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUFFIX",
+      "type": "string",
+      "description": "Source attribute `SUFFIX` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LEFT_LOW",
+      "type": "integer",
+      "description": "Source attribute `LEFT_LOW` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LEFT_HIGH",
+      "type": "integer",
+      "description": "Source attribute `LEFT_HIGH` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RIGHT_LOW",
+      "type": "integer",
+      "description": "Source attribute `RIGHT_LOW` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RIGHT_HIGH",
+      "type": "integer",
+      "description": "Source attribute `RIGHT_HIGH` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FP_STATUS",
+      "type": "string",
+      "description": "Source attribute `FP_STATUS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATUS",
+      "type": "string",
+      "description": "Source attribute `STATUS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ADJUSTED",
+      "type": "string",
+      "description": "Source attribute `ADJUSTED` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LENGTH",
+      "type": "double",
+      "description": "Source attribute `LENGTH` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "T_ADDRESS",
+      "type": "integer",
+      "description": "Source attribute `T_ADDRESS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STREET_USE",
+      "type": "string",
+      "description": "Source attribute `STREET_USE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ALIAS",
+      "type": "string",
+      "description": "Source attribute `ALIAS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-road-centerlines.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Brownsville Road Centerlines (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Brownsville Road Centerlines.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 1397576,
+      "file:checksum": "1220590a5693d36ef4f8d4cb63f2fdc036e32906ea390b965204fd2af1e486813234"
+    },
+    "visual": {
+      "href": "./cob-road-centerlines.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Road Centerlines Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Brownsville Road Centerlines.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1185434,
+      "file:checksum": "12204cbcc23c2eafd9850711a8f5346f11ef4433872072f1fee2a9c2e87ee0633604"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Brownsville Road Centerlines.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 659,
+      "file:checksum": "12200cbb9e9f42a1582e91cc807f29b39313c25e6add5333c105a23731fb80e7ac5d"
+    },
+    "thumbnail": {
+      "href": "./cob-road-centerlines.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Brownsville Road Centerlines Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Brownsville Road Centerlines.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 87048,
+      "file:checksum": "1220d82cc58315437c55fa42003d46180386531247d9ff66712d111c58c16393db90"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Road Centerlines README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Road Centerlines agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Brownsville_Road_Centerlines_view/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-road-centerlines.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Road Centerlines PMTiles",
+      "pmtiles:layers": [
+        "cob-road-centerlines"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/cob-road-centerlines/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

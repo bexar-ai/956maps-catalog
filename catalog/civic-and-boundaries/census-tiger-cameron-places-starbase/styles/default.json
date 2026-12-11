@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "Cameron County Incorporated Municipalities (incl. Starbase, TX) — Census TIGERweb BAS 2026 — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../census-tiger-cameron-places-starbase.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "census-tiger-cameron-places-starbase-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "census-tiger-cameron-places-starbase",
+      "paint": {
+        "fill-color": "#19647E",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "census-tiger-cameron-places-starbase-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "census-tiger-cameron-places-starbase",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

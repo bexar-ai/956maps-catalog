@@ -1,0 +1,272 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cameron-police-stations",
+  "title": "Cameron County Police Stations, Law Enforcement Agencies & Courthouses",
+  "description": "Countywide police stations, sheriff offices, constable offices, ISD/port/campus police locations, and courthouses across Cameron County, Texas (35 deduplicated facilities combining FEMA RAPT/HIFLD Local Law Enforcement, USGS National Map Structures L18 & L5, and City of Harlingen GIS), with all phone numbers stripped. Mirrored from [FEMA RAPT / HIFLD, USGS National Map Structures & City of Harlingen GIS](https://services.arcgis.com/XG15cJAlne2vxtgt/arcgis/rest/services/Local_Law_Enforcement_Locations_RAPT/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/cameron-police-stations/collection.json) or read [AGENTS.md](AGENTS.md) for DuckDB recipes and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "cameron county",
+    "courthouses",
+    "fema",
+    "law enforcement",
+    "police stations",
+    "public safety",
+    "safety-and-emergency",
+    "sheriff",
+    "usgs"
+  ],
+  "providers": [
+    {
+      "name": "FEMA RAPT / HIFLD, USGS National Map Structures & City of Harlingen GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.fema.gov/emergency-managers/practitioners/resilience-analysis-and-planning-tool"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.845209,
+          25.896157,
+          -97.170693,
+          26.258154
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:14Z",
+  "table:row_count": 35,
+  "table:columns": [
+    {
+      "name": "name",
+      "type": "string",
+      "description": "Law enforcement facility or courthouse name."
+    },
+    {
+      "name": "facility_type",
+      "type": "string",
+      "description": "Facility classification (e.g., `LOCAL`, `COUNTY`, `Police Station`, `Courthouse`)."
+    },
+    {
+      "name": "ori",
+      "type": "string",
+      "description": "Mapped 9-character FBI ORI where matched to a Cameron County agency."
+    },
+    {
+      "name": "address",
+      "type": "string",
+      "description": "Facility street address."
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "description": "Municipality or community."
+    },
+    {
+      "name": "state",
+      "type": "string",
+      "description": "Two-letter state code (`TX`)."
+    },
+    {
+      "name": "zip_code",
+      "type": "string",
+      "description": "5-digit ZIP code."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Standardized county name (`Cameron`)."
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "description": "Operational status from FEMA RAPT/HIFLD where available."
+    },
+    {
+      "name": "naics_desc",
+      "type": "string",
+      "description": "NAICS industry classification."
+    },
+    {
+      "name": "ft_sworn",
+      "type": "double",
+      "description": "Full-time sworn officer headcount from legacy HIFLD/CSLLEA where available (use `fbi-cameron-police-staffing` for current 2025 counts)."
+    },
+    {
+      "name": "ft_civilian",
+      "type": "double",
+      "description": "Full-time civilian headcount from legacy HIFLD/CSLLEA where available."
+    },
+    {
+      "name": "source_dataset",
+      "type": "string",
+      "description": "Upstream federal or municipal source layer."
+    },
+    {
+      "name": "latitude",
+      "type": "double",
+      "description": "WGS84 latitude (decimal degrees)."
+    },
+    {
+      "name": "longitude",
+      "type": "double",
+      "description": "WGS84 longitude (decimal degrees)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (POINT) stored in WGS84 (`EPSG:4326`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cameron-police-stations.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County Police Stations, Law Enforcement Agencies & Courthouses (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (`ROW_GROUP_SIZE=8192`, ZSTD) with bbox covering column in EPSG:4326.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 10801,
+      "file:checksum": "1220867a2c3bf06537c8402c70bfcd0fc36d0b069072efbac387407a3d18cfb1f6a7"
+    },
+    "visual": {
+      "href": "./cameron-police-stations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Police Stations, Law Enforcement Agencies & Courthouses Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County Police Stations, Law Enforcement Agencies & Courthouses.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 40099,
+      "file:checksum": "12206935926c396b6b775268a0f9e5818333214171e4cffaa880f93f49f3d9edd007"
+    },
+    "thumbnail": {
+      "href": "./cameron-police-stations.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County Police Stations, Law Enforcement Agencies & Courthouses Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County Police Stations, Law Enforcement Agencies & Courthouses.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 29624,
+      "file:checksum": "1220229586f7e5ae5d35e7fe92ab11a30a8511bf0f32e5b2f05b1c7ea74379df1d11"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Cameron County Police Stations, Law Enforcement Agencies & Courthouses.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 791,
+      "file:checksum": "1220e12a2f60e55fc0a24e3a5e86924a3bd1f0a76c6c5e8199cae40f74b75bf3c4ed"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County Police Stations, Law Enforcement Agencies & Courthouses README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County Police Stations, Law Enforcement Agencies & Courthouses agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/XG15cJAlne2vxtgt/arcgis/rest/services/Local_Law_Enforcement_Locations_RAPT/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream FEMA RAPT / HIFLD, USGS National Map Structures & City of Harlingen GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.usa.gov/government-copyright",
+      "type": "text/html",
+      "title": "U.S. Federal Public Domain (FEMA/USGS) & Municipal Public GIS"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cameron-police-stations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Police Stations, Law Enforcement Agencies & Courthouses PMTiles",
+      "pmtiles:layers": [
+        "cameron-police-stations"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/cameron-police-stations/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 35
+}

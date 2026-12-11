@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "Cameron County Government & Public Buildings — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-county-buildings.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-county-buildings-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "cameron-county-buildings",
+      "paint": {
+        "circle-color": "#19647E",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

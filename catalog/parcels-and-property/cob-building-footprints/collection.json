@@ -1,0 +1,236 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-building-footprints",
+  "title": "City of Brownsville Building Footprints",
+  "description": "98,209 municipal building footprint polygons with address count, electric meter count, and use type. Mirrored from [City of Brownsville GIS](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Building_Footprints_view/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/parcels-and-property/cob-building-footprints/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "parcels-and-property"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Building_Footprints_view/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.647654,
+          25.850501,
+          -97.310972,
+          26.11177
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:58Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 98209,
+  "table:row_count": 98209,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "objectid",
+      "type": "double",
+      "description": "OBJECTID (source field `objectid`)."
+    },
+    {
+      "name": "total_add",
+      "type": "double",
+      "description": "TOTAL_ADD (source field `total_add`)."
+    },
+    {
+      "name": "t_e_meters",
+      "type": "double",
+      "description": "T_E_METERS (source field `t_e_meters`)."
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "description": "STATUS (source field `status`)."
+    },
+    {
+      "name": "type",
+      "type": "string",
+      "description": "TYPE (source field `type`)."
+    },
+    {
+      "name": "perimeter",
+      "type": "double",
+      "description": "PERIMETER (source field `perimeter`)."
+    },
+    {
+      "name": "source",
+      "type": "double",
+      "description": "SOURCE (source field `source`)."
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "description": "NAME (source field `name`)."
+    },
+    {
+      "name": "shape_le_1",
+      "type": "double",
+      "description": "SHAPE_LE_1 (source field `shape_le_1`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-building-footprints.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Brownsville Building Footprints (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=2048) with bbox covering column in EPSG:4326 for City of Brownsville Building Footprints.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 13762777,
+      "file:checksum": "122024c96ce115738189a6a2df970d0767e8f5ef66c88546d7a01b18a0cc30ada48e"
+    },
+    "visual": {
+      "href": "./cob-building-footprints.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Building Footprints Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Brownsville Building Footprints.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 5980975,
+      "file:checksum": "12209a13e320e17e0e1d3309cc05fa4caa2df0e81dbc95c555f79ad153f8b6188f7d"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Brownsville Building Footprints.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 733,
+      "file:checksum": "12205cdc99904b0da1a79b4edecd3e6d276f4cb09be62ba99d3c1aa69bfaed36e478"
+    },
+    "thumbnail": {
+      "href": "./cob-building-footprints.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Brownsville Building Footprints Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Brownsville Building Footprints.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 84381,
+      "file:checksum": "1220eb8c71d03a656fa50028f6c71d2960b538d98545bea75a696b1bd7ecc0285043"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Building Footprints README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Building Footprints agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Building_Footprints_view/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-building-footprints.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Building Footprints PMTiles",
+      "pmtiles:layers": [
+        "cob-building-footprints"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/parcels-and-property/cob-building-footprints/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

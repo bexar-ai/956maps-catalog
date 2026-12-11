@@ -1,0 +1,263 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "hifld-transmission-lines",
+  "title": "HIFLD / ORNL Electric Power Transmission Lines (ERCOT Grid — Cameron County)",
+  "description": "High-voltage electric power transmission lines (69 kV to 345 kV) across Cameron County connecting ERCOT wind/solar farms, Silas Ray plant, Brownsville Public Utilities Board, AEP Texas, Harlingen, and Port of Brownsville/LNG industrial corridors. Mirrored from [DHS HIFLD / Oak Ridge National Laboratory (ORNL)](https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/US_Electric_Power_Transmission_Lines/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/hifld-transmission-lines/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "ERCOT",
+    "HIFLD",
+    "Rio Grande Valley",
+    "Texas",
+    "electric grid",
+    "power",
+    "starbase-and-energy",
+    "transmission lines"
+  ],
+  "providers": [
+    {
+      "name": "DHS HIFLD / Oak Ridge National Laboratory (ORNL)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/US_Electric_Power_Transmission_Lines/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.96,
+          25.887708,
+          -97.164903,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2017-02-15T00:00:00Z",
+          "2019-04-30T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "ID",
+      "type": "string",
+      "description": "Transmission Line Unique Identifier (source field `ID`)."
+    },
+    {
+      "name": "TYPE",
+      "type": "string",
+      "description": "Line Type (source field `TYPE`)."
+    },
+    {
+      "name": "STATUS",
+      "type": "string",
+      "description": "Operational Status of Line (source field `STATUS`)."
+    },
+    {
+      "name": "NAICS_CODE",
+      "type": "string",
+      "description": "North American Industry Classification System (NAICS) Code (source field `NAICS_CODE`)."
+    },
+    {
+      "name": "NAICS_DESC",
+      "type": "string",
+      "description": "North American Industry Classification System (NAICS) Description (source field `NAICS_DESC`)."
+    },
+    {
+      "name": "SOURCE",
+      "type": "string",
+      "description": "Data Source Reference (source field `SOURCE`)."
+    },
+    {
+      "name": "SOURCEDATE",
+      "type": "datetime",
+      "description": "Data Source Publication Date (source field `SOURCEDATE`)."
+    },
+    {
+      "name": "VAL_METHOD",
+      "type": "string",
+      "description": "Validation Method (source field `VAL_METHOD`)."
+    },
+    {
+      "name": "VAL_DATE",
+      "type": "datetime",
+      "description": "Validation Date (source field `VAL_DATE`)."
+    },
+    {
+      "name": "OWNER",
+      "type": "string",
+      "description": "Operating electric utility or transmission service provider (corporate entity)."
+    },
+    {
+      "name": "VOLTAGE",
+      "type": "integer",
+      "description": "Operating transmission line voltage in **kilovolts (kV)** (`-999999` = unknown)."
+    },
+    {
+      "name": "VOLT_CLASS",
+      "type": "string",
+      "description": "Voltage Class (source field `VOLT_CLASS`)."
+    },
+    {
+      "name": "INFERRED",
+      "type": "string",
+      "description": "Attribute Inference Indicator (source field `INFERRED`)."
+    },
+    {
+      "name": "SUB_1",
+      "type": "string",
+      "description": "Originating substation name."
+    },
+    {
+      "name": "SUB_2",
+      "type": "string",
+      "description": "Terminating substation name."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 81,
+  "assets": {
+    "data": {
+      "href": "./hifld-transmission-lines.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "HIFLD / ORNL Electric Power Transmission Lines (ERCOT Grid — Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for HIFLD / ORNL Electric Power Transmission Lines (ERCOT Grid — Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 37171,
+      "file:checksum": "1220de698825cd4400392767f18d591d76e0e564e3180b0df98f60c5a059ea8de1b4"
+    },
+    "visual": {
+      "href": "./hifld-transmission-lines.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HIFLD / ORNL Electric Power Transmission Lines (ERCOT Grid — Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of HIFLD / ORNL Electric Power Transmission Lines (ERCOT Grid — Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 279165,
+      "file:checksum": "1220ea8767da5b2b32963e3b3ee2ff8d5bed78fb2dd226716fff4dbc5c3db11ac289"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for HIFLD / ORNL Electric Power Transmission Lines (ERCOT Grid — Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 713,
+      "file:checksum": "12204e7b05c630562087db8ddfdc2dfdeb5f720d23ff5877effb2f515adea29d236d"
+    },
+    "thumbnail": {
+      "href": "./hifld-transmission-lines.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "HIFLD / ORNL Electric Power Transmission Lines (ERCOT Grid — Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for HIFLD / ORNL Electric Power Transmission Lines (ERCOT Grid — Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 45891,
+      "file:checksum": "12202ef8ebbdaf6d757527034b9a0ebd5de17f9e2c6bf8dd9376f0ecc3ca66461a74"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "HIFLD / ORNL Electric Power Transmission Lines (ERCOT Grid — Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "HIFLD / ORNL Electric Power Transmission Lines (ERCOT Grid — Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/US_Electric_Power_Transmission_Lines/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream DHS HIFLD / Oak Ridge National Laboratory (ORNL) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./hifld-transmission-lines.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HIFLD / ORNL Electric Power Transmission Lines (ERCOT Grid — Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "hifld-transmission-lines"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/hifld-transmission-lines/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 81,
+  "proj:code": "EPSG:4326"
+}

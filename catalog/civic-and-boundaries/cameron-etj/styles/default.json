@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "Cameron County Municipal Extraterritorial Jurisdictions (ETJs) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-etj.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-etj-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cameron-etj",
+      "paint": {
+        "fill-color": "#3D8B8E",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cameron-etj-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cameron-etj",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

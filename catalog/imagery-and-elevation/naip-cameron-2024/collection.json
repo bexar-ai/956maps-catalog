@@ -1,0 +1,269 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/raster/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/render/v2.0.0/schema.json"
+  ],
+  "id": "naip-cameron-2024",
+  "title": "USDA NAIP 2024 Aerial Imagery Mosaic (Cameron County)",
+  "description": "Countywide 2024 true-color aerial orthoimagery mosaic covering Cameron County, Texas (FIPS 48061), built from 93 USDA Farm Service Agency (FSA) National Agriculture Imagery Program (NAIP) 60cm tiles acquired October 14–15, 2024 — one to two days after SpaceX Starship Flight 5's first Mechazilla booster catch at Starbase TX. Resampled to a browser-ready 2.4-meter ground resolution (`2.70 m` Web Mercator `EPSG:3857`) Cloud-Optimized GeoTIFF with RGBA `WEBP` (quality 85) compression, `512×512` internal tiles, and a full `LANCZOS` overview pyramid for instant HTTP Range zoom streaming. Explore on the [956maps data browser](https://956maps.com/#/imagery-and-elevation/naip-cameron-2024/collection.json) or read [AGENTS.md](AGENTS.md) for rasterio, rioxarray, and GDAL HTTP streaming recipes.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Brownsville",
+    "Harlingen",
+    "South Padre Island",
+    "Starbase",
+    "USDA NAIP",
+    "aerial imagery",
+    "orthoimagery",
+    "2024",
+    "RGB",
+    "COG",
+    "WEBP"
+  ],
+  "providers": [
+    {
+      "name": "USDA Farm Service Agency (FSA) / Microsoft Planetary Computer",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://planetarycomputer.microsoft.com/dataset/naip"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.862326,
+          25.837027,
+          -97.089335,
+          26.412731
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2024-10-14T16:00:00Z",
+          "2024-10-15T16:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:15:54Z",
+  "proj:code": "EPSG:3857",
+  "proj:shape": [
+    26437,
+    31870
+  ],
+  "proj:transform": [
+    2.7,
+    0.0,
+    -10893984.3,
+    0.0,
+    -2.7,
+    3050289.9000000004
+  ],
+  "renders": {
+    "rgb": {
+      "title": "True Color Aerial Imagery (2024 NAIP RGB)",
+      "assets": [
+        "data"
+      ],
+      "bidx": [
+        1,
+        2,
+        3
+      ],
+      "rescale": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    }
+  },
+  "assets": {
+    "data": {
+      "href": "./naip-cameron-2024.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "USDA NAIP 2024 Aerial Imagery Mosaic (Cameron County) (RGBA WEBP COG)",
+      "description": "4-band 8-bit RGBA Cloud-Optimized GeoTIFF (2.4m ground / 2.7m EPSG:3857 Web Mercator, WEBP quality 85, 512x512 internal tiles, full LANCZOS overview pyramid).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 105153178,
+      "file:checksum": "12208802a3fc032bd58c42bdeab805767eaae8176679f6da07431346471bc6253cff",
+      "proj:code": "EPSG:3857",
+      "proj:shape": [
+        26437,
+        31870
+      ],
+      "proj:transform": [
+        2.7,
+        0.0,
+        -10893984.3,
+        0.0,
+        -2.7,
+        3050289.9000000004
+      ],
+      "data_type": "uint8",
+      "bands": [
+        {
+          "name": "red",
+          "description": "NAIP Band 1 — Red reflectance (8-bit unsigned integer, 0–255).",
+          "data_type": "uint8",
+          "raster:sampling": "area",
+          "raster:spatial_resolution": 2.4,
+          "statistics": {
+            "minimum": 0.0,
+            "maximum": 255.0,
+            "mean": 134.665,
+            "stddev": 47.83,
+            "valid_percent": 65.41
+          }
+        },
+        {
+          "name": "green",
+          "description": "NAIP Band 2 — Green reflectance (8-bit unsigned integer, 0–255).",
+          "data_type": "uint8",
+          "raster:sampling": "area",
+          "raster:spatial_resolution": 2.4,
+          "statistics": {
+            "minimum": 0.0,
+            "maximum": 255.0,
+            "mean": 138.804,
+            "stddev": 36.5,
+            "valid_percent": 65.41
+          }
+        },
+        {
+          "name": "blue",
+          "description": "NAIP Band 3 — Blue reflectance (8-bit unsigned integer, 0–255).",
+          "data_type": "uint8",
+          "raster:sampling": "area",
+          "raster:spatial_resolution": 2.4,
+          "statistics": {
+            "minimum": 0.0,
+            "maximum": 255.0,
+            "mean": 112.388,
+            "stddev": 33.094,
+            "valid_percent": 65.41
+          }
+        },
+        {
+          "name": "alpha",
+          "description": "Coverage alpha mask (255 inside coverage area, 0 outside).",
+          "data_type": "uint8",
+          "raster:sampling": "area",
+          "raster:spatial_resolution": 2.4,
+          "statistics": {
+            "minimum": 0.0,
+            "maximum": 255.0,
+            "mean": 166.785,
+            "stddev": 121.297,
+            "valid_percent": 100.0
+          }
+        }
+      ]
+    },
+    "thumbnail": {
+      "href": "./naip-cameron-2024.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USDA NAIP 2024 Aerial Imagery Mosaic (Cameron County) Preview",
+      "description": "3:2 aerial imagery preview of USDA NAIP 2024 Aerial Imagery Mosaic (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 83437,
+      "file:checksum": "122074f2166df8b05c626c5c8a5e9bfd3238a5de303f795ba97cc32481915e49580c"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USDA NAIP 2024 Aerial Imagery Mosaic (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USDA NAIP 2024 Aerial Imagery Mosaic (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip",
+      "type": "application/json",
+      "title": "USDA FSA NAIP STAC source mirror (Planetary Computer 2024 60cm COGs)"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.geographic.texas.gov/collection/?c=7e795b90-d89d-42a0-8bc9-4a7ef9b99e93",
+      "type": "text/html",
+      "title": "TxGIO DataHub — 2024 Texas NAIP 60cm Imagery"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "type": "text/html",
+      "title": "CC0 1.0 Universal Public Domain Dedication (U.S. Federal Public Domain)"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/imagery-and-elevation/naip-cameron-2024/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

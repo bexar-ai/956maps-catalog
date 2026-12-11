@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "Brownsville Metro (BMetro) Bus Routes — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cob-bmetro-routes.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cob-bmetro-routes-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cob-bmetro-routes",
+      "paint": {
+        "line-color": "#2B6CB0",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

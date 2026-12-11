@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "FHWA Alternative Fuel Corridors (I-69E / US-77 & I-2 — Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../fhwa-alt-fuel-corridors.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "fhwa-alt-fuel-corridors-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "fhwa-alt-fuel-corridors",
+      "paint": {
+        "line-color": "#2C5282",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

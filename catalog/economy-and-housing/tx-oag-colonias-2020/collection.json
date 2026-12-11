@@ -1,0 +1,860 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "tx-oag-colonias-2020",
+  "title": "Texas OAG / TWDB Colonias Boundaries & Infrastructure Classification (2020, Cameron County)",
+  "description": "172 Texas Office of the Attorney General (OAG) / TWDB colonias boundary polygons in Cameron County (2020 inventory) with statutory infrastructure classification (`COLOR_CLAS`: Red=40, Yellow=41, Green=91), water/wastewater service indicators, and subdivision plat dates. Mirrored from [Texas Office of the Attorney General / TWDB](https://www.texasattorneygeneral.gov/divisions/colonias-prevention) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/tx-oag-colonias-2020/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "colonias",
+    "economy-and-housing",
+    "housing",
+    "infrastructure",
+    "rgv",
+    "wastewater",
+    "water"
+  ],
+  "providers": [
+    {
+      "name": "Texas Office of the Attorney General / TWDB",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.texasattorneygeneral.gov/divisions/colonias-prevention"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.871345,
+          25.858765,
+          -97.248489,
+          26.347043
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1950-10-04T00:00:00Z",
+          "1996-08-30T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:50Z",
+  "table:columns": [
+    {
+      "name": "AREA",
+      "type": "double",
+      "description": "Source attribute `AREA` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PERIMETER",
+      "type": "double",
+      "description": "Source attribute `PERIMETER` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COL_ALL2_",
+      "type": "integer",
+      "description": "Source attribute `COL_ALL2_` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COL_ALL2_I",
+      "type": "integer",
+      "description": "Source attribute `COL_ALL2_I` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MNUMBER",
+      "type": "string",
+      "description": "Source attribute `MNUMBER` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MNUMBER_1",
+      "type": "string",
+      "description": "Source attribute `MNUMBER_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUBD_ID",
+      "type": "string",
+      "description": "Source attribute `SUBD_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMM_NM",
+      "type": "string",
+      "description": "Source attribute `COMM_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ALTERNATEN",
+      "type": "string",
+      "description": "Source attribute `ALTERNATEN` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTYNAME",
+      "type": "string",
+      "description": "Source attribute `COUNTYNAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ESTIMATEDP",
+      "type": "integer",
+      "description": "Source attribute `ESTIMATEDP` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NEARESTCIT",
+      "type": "string",
+      "description": "Source attribute `NEARESTCIT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "INCORPORAT",
+      "type": "string",
+      "description": "Source attribute `INCORPORAT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LOCATION",
+      "type": "string",
+      "description": "Source attribute `LOCATION` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AREA_ACRES",
+      "type": "integer",
+      "description": "Source attribute `AREA_ACRES` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PROJECTEDP",
+      "type": "integer",
+      "description": "Source attribute `PROJECTEDP` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TWDB_ID",
+      "type": "string",
+      "description": "Source attribute `TWDB_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DATASOURCE",
+      "type": "string",
+      "description": "Source attribute `DATASOURCE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUBDMAPPED",
+      "type": "integer",
+      "description": "Source attribute `SUBDMAPPED` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUBDPLATTE",
+      "type": "integer",
+      "description": "Source attribute `SUBDPLATTE` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUBDPLATRE",
+      "type": "integer",
+      "description": "Source attribute `SUBDPLATRE` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLATDATERE",
+      "type": "string",
+      "description": "Source attribute `PLATDATERE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLATVOLUME",
+      "type": "string",
+      "description": "Source attribute `PLATVOLUME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLATPAGE",
+      "type": "string",
+      "description": "Source attribute `PLATPAGE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NUMLOTS",
+      "type": "integer",
+      "description": "Source attribute `NUMLOTS` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NUMOCCUPIE",
+      "type": "integer",
+      "description": "Source attribute `NUMOCCUPIE` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "N_COMM_WL",
+      "type": "integer",
+      "description": "Source attribute `N_COMM_WL` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NUMWATERWE",
+      "type": "integer",
+      "description": "Source attribute `NUMWATERWE` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "N_COMM_WWL",
+      "type": "integer",
+      "description": "Source attribute `N_COMM_WWL` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NUMSEPTICL",
+      "type": "integer",
+      "description": "Source attribute `NUMSEPTICL` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NUMUNOCCUP",
+      "type": "integer",
+      "description": "Source attribute `NUMUNOCCUP` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUBDDRAINA",
+      "type": "integer",
+      "description": "Source attribute `SUBDDRAINA` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUBDUNPAVE",
+      "type": "integer",
+      "description": "Source attribute `SUBDUNPAVE` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUBDBADROA",
+      "type": "integer",
+      "description": "Source attribute `SUBDBADROA` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUBDELECTR",
+      "type": "integer",
+      "description": "Source attribute `SUBDELECTR` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUBDNOTES",
+      "type": "string",
+      "description": "Source attribute `SUBDNOTES` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUBD_DATAS",
+      "type": "string",
+      "description": "Source attribute `SUBD_DATAS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMM_WATER",
+      "type": "integer",
+      "description": "Source attribute `COMM_WATER` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PRIV_WELLW",
+      "type": "integer",
+      "description": "Source attribute `PRIV_WELLW` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OTHERSUPPL",
+      "type": "string",
+      "description": "Source attribute `OTHERSUPPL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WATERCOMMU",
+      "type": "string",
+      "description": "Source attribute `WATERCOMMU` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NHEAD_SW",
+      "type": "integer",
+      "description": "Source attribute `NHEAD_SW` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NHEAD_NSW",
+      "type": "integer",
+      "description": "Source attribute `NHEAD_NSW` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NHEAD_SWO",
+      "type": "integer",
+      "description": "Source attribute `NHEAD_SWO` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NHEAD_NSWO",
+      "type": "integer",
+      "description": "Source attribute `NHEAD_NSWO` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NEARESTWAT",
+      "type": "string",
+      "description": "Source attribute `NEARESTWAT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NOWATERPRO",
+      "type": "integer",
+      "description": "Source attribute `NOWATERPRO` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H2OPOORQTY",
+      "type": "integer",
+      "description": "Source attribute `H2OPOORQTY` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H2OPOORTST",
+      "type": "integer",
+      "description": "Source attribute `H2OPOORTST` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NOWATERAVA",
+      "type": "integer",
+      "description": "Source attribute `NOWATERAVA` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H2OPOORODR",
+      "type": "integer",
+      "description": "Source attribute `H2OPOORODR` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NOT_ENG_W",
+      "type": "integer",
+      "description": "Source attribute `NOT_ENG_W` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WATERCOMME",
+      "type": "string",
+      "description": "Source attribute `WATERCOMME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H2OPROJ",
+      "type": "integer",
+      "description": "Source attribute `H2OPROJ` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "H2OPROJBLD",
+      "type": "string",
+      "description": "Source attribute `H2OPROJBLD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WATER_DATA",
+      "type": "string",
+      "description": "Source attribute `WATER_DATA` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WW_PUBLIC",
+      "type": "integer",
+      "description": "Source attribute `WW_PUBLIC` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WW_PRIVATE",
+      "type": "integer",
+      "description": "Source attribute `WW_PRIVATE` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WW_OTHER",
+      "type": "string",
+      "description": "Source attribute `WW_OTHER` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WWCOMMUNIT",
+      "type": "string",
+      "description": "Source attribute `WWCOMMUNIT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NHEADSWW",
+      "type": "integer",
+      "description": "Source attribute `NHEADSWW` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NHEADNSWW",
+      "type": "integer",
+      "description": "Source attribute `NHEADNSWW` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NHEADSWWO",
+      "type": "integer",
+      "description": "Source attribute `NHEADSWWO` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NHEADNSWWO",
+      "type": "integer",
+      "description": "Source attribute `NHEADNSWWO` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NOWWPROBLE",
+      "type": "integer",
+      "description": "Source attribute `NOWWPROBLE` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMM_WW",
+      "type": "integer",
+      "description": "Source attribute `COMM_WW` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PRIVATEWWD",
+      "type": "integer",
+      "description": "Source attribute `PRIVATEWWD` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WWVERYHAZA",
+      "type": "integer",
+      "description": "Source attribute `WWVERYHAZA` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WWSEVERE",
+      "type": "integer",
+      "description": "Source attribute `WWSEVERE` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WWOCCASION",
+      "type": "integer",
+      "description": "Source attribute `WWOCCASION` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WWCOMMENTS",
+      "type": "string",
+      "description": "Source attribute `WWCOMMENTS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WWPROJECT",
+      "type": "integer",
+      "description": "Source attribute `WWPROJECT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WWPROJECTB",
+      "type": "string",
+      "description": "Source attribute `WWPROJECTB` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WWDONTKNOW",
+      "type": "integer",
+      "description": "Source attribute `WWDONTKNOW` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WWNEWTREAT",
+      "type": "integer",
+      "description": "Source attribute `WWNEWTREAT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WWUPGRADEP",
+      "type": "integer",
+      "description": "Source attribute `WWUPGRADEP` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WW_COL_BY",
+      "type": "integer",
+      "description": "Source attribute `WW_COL_BY` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WW_DATASOU",
+      "type": "string",
+      "description": "Source attribute `WW_DATASOU` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SD_PLAT",
+      "type": "string",
+      "description": "Source attribute `SD_PLAT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SD_RECORD",
+      "type": "string",
+      "description": "Source attribute `SD_RECORD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SD_DATE",
+      "type": "datetime",
+      "description": "Subdivision plat date parsed from upstream ArcGIS Unix epoch-ms into ISO `DATE` (109 non-null rows; source field `SD_DATE`)."
+    },
+    {
+      "name": "SD_VOLUME",
+      "type": "string",
+      "description": "Source attribute `SD_VOLUME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SD_PAGE",
+      "type": "string",
+      "description": "Source attribute `SD_PAGE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SD_OAGACRE",
+      "type": "double",
+      "description": "Source attribute `SD_OAGACRE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SD_DRIVES",
+      "type": "integer",
+      "description": "Source attribute `SD_DRIVES` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COLOR_CLAS",
+      "type": "string",
+      "description": "Source attribute `COLOR_CLAS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUBID",
+      "type": "integer",
+      "description": "Source attribute `SUBID` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPACRES",
+      "type": "integer",
+      "description": "Source attribute `ELPACRES` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPLOTS",
+      "type": "integer",
+      "description": "Source attribute `ELPLOTS` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPAVG_SIZ",
+      "type": "integer",
+      "description": "Source attribute `ELPAVG_SIZ` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPOCC_LOT",
+      "type": "integer",
+      "description": "Source attribute `ELPOCC_LOT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPPCTOCCL",
+      "type": "integer",
+      "description": "Source attribute `ELPPCTOCCL` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPPOPULAT",
+      "type": "integer",
+      "description": "Source attribute `ELPPOPULAT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPDWELLIN",
+      "type": "integer",
+      "description": "Source attribute `ELPDWELLIN` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPDWELL_A",
+      "type": "integer",
+      "description": "Source attribute `ELPDWELL_A` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPDET_DWE",
+      "type": "integer",
+      "description": "Source attribute `ELPDET_DWE` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPDET_COS",
+      "type": "integer",
+      "description": "Source attribute `ELPDET_COS` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPDET_PCT",
+      "type": "integer",
+      "description": "Source attribute `ELPDET_PCT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPDIL_DWE",
+      "type": "integer",
+      "description": "Source attribute `ELPDIL_DWE` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPDIL_COS",
+      "type": "integer",
+      "description": "Source attribute `ELPDIL_COS` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPDIL_PCT",
+      "type": "integer",
+      "description": "Source attribute `ELPDIL_PCT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPTOT_COS",
+      "type": "integer",
+      "description": "Source attribute `ELPTOT_COS` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPWATER",
+      "type": "integer",
+      "description": "Source attribute `ELPWATER` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPWATER_C",
+      "type": "integer",
+      "description": "Source attribute `ELPWATER_C` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPSEWER",
+      "type": "integer",
+      "description": "Source attribute `ELPSEWER` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPSEWER_C",
+      "type": "integer",
+      "description": "Source attribute `ELPSEWER_C` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPPAVING",
+      "type": "integer",
+      "description": "Source attribute `ELPPAVING` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPOVERLAY",
+      "type": "integer",
+      "description": "Source attribute `ELPOVERLAY` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPENG_COS",
+      "type": "integer",
+      "description": "Source attribute `ELPENG_COS` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPCST_BEI",
+      "type": "integer",
+      "description": "Source attribute `ELPCST_BEI` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPCST_BEA",
+      "type": "integer",
+      "description": "Source attribute `ELPCST_BEA` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ELPNEEDS_S",
+      "type": "integer",
+      "description": "Source attribute `ELPNEEDS_S` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COLONIA_NM",
+      "type": "string",
+      "description": "Source attribute `COLONIA_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTY",
+      "type": "string",
+      "description": "Source attribute `COUNTY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "EST_POP",
+      "type": "integer",
+      "description": "Source attribute `EST_POP` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IS_PLATTED",
+      "type": "string",
+      "description": "Source attribute `IS_PLATTED` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLATTING_C",
+      "type": "string",
+      "description": "Source attribute `PLATTING_C` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PROMOTORAS",
+      "type": "string",
+      "description": "Source attribute `PROMOTORAS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HEALTH_SHO",
+      "type": "string",
+      "description": "Source attribute `HEALTH_SHO` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HEALTH_CAR",
+      "type": "string",
+      "description": "Source attribute `HEALTH_CAR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AM_CLINIC_",
+      "type": "string",
+      "description": "Source attribute `AM_CLINIC_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PUBLIC_DIS",
+      "type": "string",
+      "description": "Source attribute `PUBLIC_DIS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ALL_LOTS_P",
+      "type": "string",
+      "description": "Source attribute `ALL_LOTS_P` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PRIV_WELL",
+      "type": "string",
+      "description": "Source attribute `PRIV_WELL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HAULED_IN",
+      "type": "string",
+      "description": "Source attribute `HAULED_IN` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WW_COLLECT",
+      "type": "string",
+      "description": "Source attribute `WW_COLLECT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "INADEQUATE",
+      "type": "string",
+      "description": "Source attribute `INADEQUATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRASH_COLL",
+      "type": "string",
+      "description": "Source attribute `TRASH_COLL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RAINFALL_F",
+      "type": "string",
+      "description": "Source attribute `RAINFALL_F` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IN_FLOODPL",
+      "type": "string",
+      "description": "Source attribute `IN_FLOODPL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RDS_PASSAB",
+      "type": "string",
+      "description": "Source attribute `RDS_PASSAB` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RDS_PAVED",
+      "type": "string",
+      "description": "Source attribute `RDS_PAVED` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "INFRASTRUC",
+      "type": "string",
+      "description": "Source attribute `INFRASTRUC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 172,
+  "assets": {
+    "data": {
+      "href": "./tx-oag-colonias-2020.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Texas OAG / TWDB Colonias Boundaries & Infrastructure Classification (2020, Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Texas OAG / TWDB Colonias Boundaries & Infrastructure Classification (2020, Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 89837,
+      "file:checksum": "1220461c979abf6f28489760a71bca3dca7ef51f37afa99d9eebbbbdfdb861b976af"
+    },
+    "visual": {
+      "href": "./tx-oag-colonias-2020.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Texas OAG / TWDB Colonias Boundaries & Infrastructure Classification (2020, Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Texas OAG / TWDB Colonias Boundaries & Infrastructure Classification (2020, Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 765791,
+      "file:checksum": "1220283dd489cd29a313fd06f2abbcecfbc8e60947a016eb38f7f2cb4a1b6deae1fd"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Texas OAG / TWDB Colonias Boundaries & Infrastructure Classification (2020, Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 770,
+      "file:checksum": "1220de63ac26558f41d972d7c860a91382f5bb52c7795fb92f2348ec03c8469e9014"
+    },
+    "thumbnail": {
+      "href": "./tx-oag-colonias-2020.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Texas OAG / TWDB Colonias Boundaries & Infrastructure Classification (2020, Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Texas OAG / TWDB Colonias Boundaries & Infrastructure Classification (2020, Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 41474,
+      "file:checksum": "122063b91c5ca90c6f03148378d2772cbdd1f6919ce0fcfff0e9bf969a2cd343aa25"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Texas OAG / TWDB Colonias Boundaries & Infrastructure Classification (2020, Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Texas OAG / TWDB Colonias Boundaries & Infrastructure Classification (2020, Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.texasattorneygeneral.gov/divisions/colonias-prevention",
+      "type": "text/html",
+      "title": "Upstream Texas Office of the Attorney General / TWDB source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.texasattorneygeneral.gov/",
+      "type": "text/html",
+      "title": "Texas Office of the Attorney General / TWDB Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./tx-oag-colonias-2020.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Texas OAG / TWDB Colonias Boundaries & Infrastructure Classification (2020, Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "tx-oag-colonias-2020"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/tx-oag-colonias-2020/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 172,
+  "proj:code": "EPSG:4326"
+}

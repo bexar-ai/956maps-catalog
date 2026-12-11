@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "BTS NTAD North American Rail Network (Union Pacific, CPKC & Port of Brownsville BRG) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../bts-rail-network.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "bts-rail-network-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "bts-rail-network",
+      "paint": {
+        "line-color": "#2B6CB0",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

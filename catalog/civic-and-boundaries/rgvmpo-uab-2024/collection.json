@@ -1,0 +1,224 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rgvmpo-uab-2024",
+  "title": "RGVMPO 2024 Adjusted Urbanized Area Boundaries (UAB)",
+  "description": "6 adjusted urbanized area polygons across RGV (5 intersecting Cameron County: Brownsville, Harlingen, etc., layer 27). Mirrored from [RGVMPO / U.S. Census / TxDOT](https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/2024_RGV_UAB/FeatureServer/27) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/rgvmpo-uab-2024/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries"
+  ],
+  "providers": [
+    {
+      "name": "RGVMPO / U.S. Census / TxDOT",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/2024_RGV_UAB/FeatureServer/27"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -98.573768,
+          25.840142,
+          -97.15576,
+          26.452307
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "table:columns": [
+    {
+      "name": "UZA_NM",
+      "type": "string",
+      "description": "Source attribute `UZA_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UZA_NBR",
+      "type": "integer",
+      "description": "Source attribute `UZA_NBR` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FIPS_UZA_C",
+      "type": "string",
+      "description": "Source attribute `FIPS_UZA_C` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UZA_TYPE",
+      "type": "string",
+      "description": "Source attribute `UZA_TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "POP2020",
+      "type": "integer",
+      "description": "Source attribute `POP2020` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GID",
+      "type": "string",
+      "description": "Source attribute `GID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UZA_TYPE_C",
+      "type": "string",
+      "description": "Source attribute `UZA_TYPE_C` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 5,
+  "geoparquet:feature_count": 5,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./rgvmpo-uab-2024.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "RGVMPO 2024 Adjusted Urbanized Area Boundaries (UAB) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for RGVMPO 2024 Adjusted Urbanized Area Boundaries (UAB).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 61475,
+      "file:checksum": "12208cbbec4b78608c4a340d35e265e4aa2e90371c35799b48a15ebbaa40fc2cadd7"
+    },
+    "visual": {
+      "href": "./rgvmpo-uab-2024.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO 2024 Adjusted Urbanized Area Boundaries (UAB) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of RGVMPO 2024 Adjusted Urbanized Area Boundaries (UAB).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 17149,
+      "file:checksum": "122086861f98ebbcab7ad757845d42a7cdf24cd20fd95815ea433b39c88f3cdfcbed"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for RGVMPO 2024 Adjusted Urbanized Area Boundaries (UAB).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 706,
+      "file:checksum": "1220b36477f760d848d81d8ec11e2f016a44621b7501ba82dbdf62cc2806b7d35aa8"
+    },
+    "thumbnail": {
+      "href": "./rgvmpo-uab-2024.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "RGVMPO 2024 Adjusted Urbanized Area Boundaries (UAB) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for RGVMPO 2024 Adjusted Urbanized Area Boundaries (UAB).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 30214,
+      "file:checksum": "1220166882a156176f2cafd57c212bf16c7387cccb477fd8dce4b10b106bc99c69fd"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "RGVMPO 2024 Adjusted Urbanized Area Boundaries (UAB) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "RGVMPO 2024 Adjusted Urbanized Area Boundaries (UAB) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/2024_RGV_UAB/FeatureServer/27",
+      "type": "text/html",
+      "title": "Upstream RGVMPO / U.S. Census / TxDOT source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "RGVMPO / U.S. Census / TxDOT Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgvmpo-uab-2024.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO 2024 Adjusted Urbanized Area Boundaries (UAB) PMTiles",
+      "pmtiles:layers": [
+        "rgvmpo-uab-2024"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/rgvmpo-uab-2024/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

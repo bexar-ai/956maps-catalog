@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "USGS NHDPlus High-Res Waterbodies & Resacas (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../nhdplus-waterbodies.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "nhdplus-waterbodies-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "nhdplus-waterbodies",
+      "paint": {
+        "fill-color": "#0891B2",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "nhdplus-waterbodies-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "nhdplus-waterbodies",
+      "paint": {
+        "line-color": "#164E63",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

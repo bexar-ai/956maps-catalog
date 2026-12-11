@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "USGS Watershed Boundary Dataset (WBD) HUC-12 Subwatersheds (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../usgs-wbd-watersheds.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "usgs-wbd-watersheds-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "usgs-wbd-watersheds",
+      "paint": {
+        "fill-color": "#0E7490",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "usgs-wbd-watersheds-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "usgs-wbd-watersheds",
+      "paint": {
+        "line-color": "#164E63",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

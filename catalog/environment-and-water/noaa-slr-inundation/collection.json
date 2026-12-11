@@ -1,0 +1,233 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "noaa-slr-inundation",
+  "title": "NOAA Sea Level Rise (SLR) Low-Lying Inundation Areas (1–10 ft, Cameron County)",
+  "description": "Hydrologically-connected coastal sea level rise (SLR) inundation extent polygons for +1 ft, +3 ft, +6 ft, and +10 ft above Mean Higher High Water (MHHW) in Cameron County, Texas (South Padre Island, Laguna Madre, Port Isabel, Boca Chica / Starbase, and Lower Rio Grande coastal plain). Derived at 10 m resolution from the catalog's USGS 3DEP 5 m bare-earth LiDAR DEM calibrated to NOAA CO-OPS Port Isabel tide gauge 8779770 (MHHW = +0.159 m NAVD88), using 8-connected hydrological connectivity to the Gulf of Mexico and Laguna Madre (replacing NOAA OCM's dissolved MapServer layer 0, which returned a single unclipped 4,327 km2 polygon across all 4 scenario endpoints). Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/noaa-slr-inundation/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "NOAA",
+    "Rio Grande Valley",
+    "SLR",
+    "Texas",
+    "climate",
+    "coastal inundation",
+    "environment-and-water",
+    "sea level rise"
+  ],
+  "providers": [
+    {
+      "name": "NOAA Office for Coastal Management (Digital Coast)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://coast.noaa.gov/slr/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.730754,
+          25.837048,
+          -97.1229,
+          26.41175
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:17Z",
+  "table:row_count": 4,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "slr_ft",
+      "type": "integer",
+      "description": "Sea level rise scenario height in feet above Mean Higher High Water (1, 3, 6, or 10)."
+    },
+    {
+      "name": "slr_m",
+      "type": "double",
+      "description": "Sea level rise scenario height in meters above MHHW (0.3048, 0.9144, 1.8288, or 3.0480)."
+    },
+    {
+      "name": "threshold_navd88_m",
+      "type": "double",
+      "description": "Water-surface elevation threshold in NAVD88 meters (MHHW + slr_m)."
+    },
+    {
+      "name": "mhhw_navd88_m",
+      "type": "double",
+      "description": "Baseline Mean Higher High Water datum in NAVD88 meters (+0.159 m at NOAA Port Isabel 8779770)."
+    },
+    {
+      "name": "area_km2",
+      "type": "double",
+      "description": "Hydrologically connected inundated area inside Cameron County in square kilometers (EPSG:26914)."
+    },
+    {
+      "name": "area_sq_miles",
+      "type": "double",
+      "description": "Hydrologically connected inundated area inside Cameron County in square miles (EPSG:26914)."
+    },
+    {
+      "name": "scenario_label",
+      "type": "string",
+      "description": "Human-readable SLR scenario label with height above MHHW and NAVD88 threshold."
+    },
+    {
+      "name": "datum_station",
+      "type": "string",
+      "description": "Authoritative NOAA CO-OPS tidal benchmark station used for MHHW-to-NAVD88 conversion."
+    },
+    {
+      "name": "method",
+      "type": "string",
+      "description": "Inundation modeling method summary."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./noaa-slr-inundation.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "NOAA Sea Level Rise (SLR) Low-Lying Inundation Areas (1–10 ft, Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for NOAA Sea Level Rise (SLR) Low-Lying Inundation Areas (1–10 ft, Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 1236781,
+      "file:checksum": "12206716462356b0364bd7fc4a871751961da259d4990781178237bb5cb4a6f4650f"
+    },
+    "visual": {
+      "href": "./noaa-slr-inundation.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "NOAA Sea Level Rise (SLR) Low-Lying Inundation Areas (1–10 ft, Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of NOAA Sea Level Rise (SLR) Low-Lying Inundation Areas (1–10 ft, Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1986510,
+      "file:checksum": "122042ef7cabd255e75509dcd7bd5dec23635e1c2180e5fd0e229025799c1f67e7d4"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for NOAA Sea Level Rise (SLR) Low-Lying Inundation Areas (1–10 ft, Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 754,
+      "file:checksum": "1220fa20a3e4d86c216536e7f0e8120f93800856993a961afe9b2739593195566f4d"
+    },
+    "thumbnail": {
+      "href": "./noaa-slr-inundation.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "NOAA Sea Level Rise (SLR) Low-Lying Inundation Areas (1–10 ft, Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for NOAA Sea Level Rise (SLR) Low-Lying Inundation Areas (1–10 ft, Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 26063,
+      "file:checksum": "122064d5b010af9e6956a9ecc280161912e9ca836a2a534d158755fa988dd1ca6f4c"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "NOAA Sea Level Rise (SLR) Low-Lying Inundation Areas (1–10 ft, Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "NOAA Sea Level Rise (SLR) Low-Lying Inundation Areas (1–10 ft, Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://coast.noaa.gov/slr/",
+      "type": "text/html",
+      "title": "Upstream NOAA Office for Coastal Management (Digital Coast) source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./noaa-slr-inundation.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "NOAA Sea Level Rise (SLR) Low-Lying Inundation Areas (1–10 ft, Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "noaa-slr-inundation"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/noaa-slr-inundation/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 4
+}

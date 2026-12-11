@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "Cameron County Official Voting Precincts (2024 — 101 Precincts) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-voting-precincts-2024.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-voting-precincts-2024-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cameron-voting-precincts-2024",
+      "paint": {
+        "fill-color": "#3D8B8E",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cameron-voting-precincts-2024-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cameron-voting-precincts-2024",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

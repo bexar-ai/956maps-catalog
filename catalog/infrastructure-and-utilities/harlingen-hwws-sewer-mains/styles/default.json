@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "Harlingen WaterWorks System (HWWS) Sanitary Sewer Gravity Mains — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../harlingen-hwws-sewer-mains.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "harlingen-hwws-sewer-mains-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "harlingen-hwws-sewer-mains",
+      "paint": {
+        "line-color": "#2F6F4E",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

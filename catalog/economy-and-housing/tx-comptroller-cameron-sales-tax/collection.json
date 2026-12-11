@@ -1,0 +1,197 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "tx-comptroller-cameron-sales-tax",
+  "title": "Texas Comptroller Active Sales Tax Permit Holders (Cameron County)",
+  "description": "Active sales and use tax permitted commercial outlets in Cameron County, Texas (county code 031) published by the Texas Comptroller of Public Accounts, with outlet name, street address, city, ZIP, NAICS code, and first sales date. Taxpayer personal identifiers and mailing addresses stripped. Mirrored from [Texas Comptroller of Public Accounts](https://data.texas.gov/dataset/Active-Sales-Tax-Permit-Holders/jrea-zgmq) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/tx-comptroller-cameron-sales-tax/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "businesses",
+    "comptroller",
+    "economy",
+    "economy-and-housing",
+    "naics",
+    "sales-tax",
+    "tabular"
+  ],
+  "providers": [
+    {
+      "name": "Texas Comptroller of Public Accounts",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://data.texas.gov/dataset/Active-Sales-Tax-Permit-Holders/jrea-zgmq"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1961-09-01T00:00:00Z",
+          "2027-03-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:50Z",
+  "table:columns": [
+    {
+      "name": "taxpayer_county_code",
+      "type": "string",
+      "description": "Source attribute `taxpayer_county_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "taxpayer_organization_type",
+      "type": "string",
+      "description": "Source attribute `taxpayer_organization_type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "outlet_number",
+      "type": "string",
+      "description": "Source attribute `outlet_number` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "outlet_name",
+      "type": "string",
+      "description": "Source attribute `outlet_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "outlet_address",
+      "type": "string",
+      "description": "Source attribute `outlet_address` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "outlet_city",
+      "type": "string",
+      "description": "Source attribute `outlet_city` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "outlet_state",
+      "type": "string",
+      "description": "Source attribute `outlet_state` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "outlet_zip_code",
+      "type": "string",
+      "description": "Source attribute `outlet_zip_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "outlet_county_code",
+      "type": "string",
+      "description": "Source attribute `outlet_county_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "outlet_naics_code",
+      "type": "string",
+      "description": "Source attribute `outlet_naics_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "outlet_inside_outside_city_limits_indicator",
+      "type": "string",
+      "description": "Source attribute `outlet_inside_outside_city_limits_indicator` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "outlet_permit_issue_date",
+      "type": "datetime",
+      "description": "Source attribute `outlet_permit_issue_date` (TIMESTAMP; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "outlet_first_sales_date",
+      "type": "datetime",
+      "description": "Source attribute `outlet_first_sales_date` (TIMESTAMP; publisher has not released a separate field definition)."
+    }
+  ],
+  "table:row_count": 12472,
+  "assets": {
+    "data": {
+      "href": "./tx-comptroller-cameron-sales-tax.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Texas Comptroller Active Sales Tax Permit Holders (Cameron County) (Parquet)",
+      "description": "Primary ZSTD-compressed Parquet table for Texas Comptroller Active Sales Tax Permit Holders (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 326120,
+      "file:checksum": "1220b607a4b584a9b471be40b2c31e518e5f8aadf69113ca6eedc1c6ccf9f1efa64e"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Texas Comptroller Active Sales Tax Permit Holders (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Texas Comptroller Active Sales Tax Permit Holders (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.texas.gov/dataset/Active-Sales-Tax-Permit-Holders/jrea-zgmq",
+      "type": "text/html",
+      "title": "Upstream Texas Comptroller of Public Accounts source page"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/tx-comptroller-cameron-sales-tax/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

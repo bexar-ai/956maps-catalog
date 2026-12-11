@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "FEMA National Flood Hazard Layer (NFHL) Flood Zones (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../fema-nfhl-flood-zones.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "fema-nfhl-flood-zones-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "fema-nfhl-flood-zones",
+      "paint": {
+        "fill-color": "#0F766E",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "fema-nfhl-flood-zones-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "fema-nfhl-flood-zones",
+      "paint": {
+        "line-color": "#164E63",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

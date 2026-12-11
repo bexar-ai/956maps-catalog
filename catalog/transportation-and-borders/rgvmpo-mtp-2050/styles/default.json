@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "RGVMPO 2050 Metropolitan Transportation Plan (MTP) Projects — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rgvmpo-mtp-2050.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "rgvmpo-mtp-2050-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "rgvmpo-mtp-2050",
+      "paint": {
+        "line-color": "#2C5282",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

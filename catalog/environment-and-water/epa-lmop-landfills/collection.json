@@ -1,0 +1,273 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "epa-lmop-landfills",
+  "title": "EPA LMOP Municipal Solid Waste Landfills (Cameron County)",
+  "description": "U.S. EPA Landfill Methane Outreach Program (LMOP) municipal solid waste landfill inventory for Cameron County (City of Brownsville Municipal Landfill) with waste-in-place tonnage and landfill gas attributes. Mirrored from [U.S. EPA Landfill Methane Outreach Program (LMOP)](https://www.epa.gov/lmop) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/epa-lmop-landfills/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "EPA",
+    "LMOP",
+    "Rio Grande Valley",
+    "Texas",
+    "environment-and-water",
+    "landfills",
+    "methane",
+    "solid waste"
+  ],
+  "providers": [
+    {
+      "name": "U.S. EPA Landfill Methane Outreach Program (LMOP)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.epa.gov/lmop"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.385,
+          25.936,
+          -97.385,
+          25.936
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:12Z",
+  "table:columns": [
+    {
+      "name": "category",
+      "type": "string",
+      "description": "Source attribute `category` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ghgrp_id",
+      "type": "integer",
+      "description": "Source attribute `ghgrp_id` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "landfill_name",
+      "type": "string",
+      "description": "Source attribute `landfill_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "county_state",
+      "type": "string",
+      "description": "Source attribute `county_state` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "landfill_owner_org",
+      "type": "string",
+      "description": "Source attribute `landfill_owner_org` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "year_landfill_opened",
+      "type": "integer",
+      "description": "Source attribute `year_landfill_opened` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "landfill_closure_year",
+      "type": "integer",
+      "description": "Source attribute `landfill_closure_year` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "current_landfill_status",
+      "type": "string",
+      "description": "Source attribute `current_landfill_status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "landfill_design_cap",
+      "type": "integer",
+      "description": "Source attribute `landfill_design_cap` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "waste_in_place_tons",
+      "type": "integer",
+      "description": "Source attribute `waste_in_place_tons` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "waste_in_place_year",
+      "type": "integer",
+      "description": "Source attribute `waste_in_place_year` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lfg_collection_system",
+      "type": "string",
+      "description": "Source attribute `lfg_collection_system` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lfg_collected_mmscfd",
+      "type": "double",
+      "description": "Source attribute `lfg_collected_mmscfd` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lfg_collected_year",
+      "type": "integer",
+      "description": "Source attribute `lfg_collected_year` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "latitude",
+      "type": "double",
+      "description": "Source attribute `latitude` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "longitude",
+      "type": "double",
+      "description": "Source attribute `longitude` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "layer",
+      "type": "string",
+      "description": "Source attribute `layer` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 1,
+  "assets": {
+    "data": {
+      "href": "./epa-lmop-landfills.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "EPA LMOP Municipal Solid Waste Landfills (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for EPA LMOP Municipal Solid Waste Landfills (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 8248,
+      "file:checksum": "122051b36126e7c9a28308aa19658c9481d2c9bc88af5cf01d125a92e2b2fea8e03f"
+    },
+    "visual": {
+      "href": "./epa-lmop-landfills.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EPA LMOP Municipal Solid Waste Landfills (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of EPA LMOP Municipal Solid Waste Landfills (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 5180,
+      "file:checksum": "12208876466a22694321d4c6f49cda0a0aaa6348d5ff60a67d4bdb2b1c0e726577aa"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for EPA LMOP Municipal Solid Waste Landfills (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 763,
+      "file:checksum": "1220b61155ce7e8361d1bc2d1a32c8c1fe5a4e2b0ce26d397983f6951c8b37a106a3"
+    },
+    "thumbnail": {
+      "href": "./epa-lmop-landfills.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "EPA LMOP Municipal Solid Waste Landfills (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for EPA LMOP Municipal Solid Waste Landfills (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 15364,
+      "file:checksum": "1220fcb66e09b9bd8b36a264dd9f49cc8a5f034c8766d7d400bf7b5c370273625a9e"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "EPA LMOP Municipal Solid Waste Landfills (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "EPA LMOP Municipal Solid Waste Landfills (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.epa.gov/lmop",
+      "type": "text/html",
+      "title": "Upstream U.S. EPA Landfill Methane Outreach Program (LMOP) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./epa-lmop-landfills.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EPA LMOP Municipal Solid Waste Landfills (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "epa-lmop-landfills"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/epa-lmop-landfills/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 1,
+  "proj:code": "EPSG:4326"
+}

@@ -1,0 +1,205 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "usfws-nwi-wetlands",
+  "title": "USFWS National Wetlands Inventory (NWI) — Cameron County",
+  "description": "USFWS National Wetlands Inventory (NWI) Cowardin-classified wetland and deepwater habitat polygons across Cameron County, mapping Boca Chica wind-tidal flats, Bahia Grande estuarine wetlands, Laguna Madre, South Bay, coastal marshes, clay lomas, and inland resacas. Mirrored from [U.S. Fish and Wildlife Service (USFWS) / USGS](https://www.fws.gov/program/national-wetlands-inventory) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/usfws-nwi-wetlands/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Bahia Grande",
+    "Cameron County",
+    "NWI",
+    "Rio Grande Valley",
+    "Texas",
+    "USFWS",
+    "environment-and-water",
+    "marshes",
+    "resacas",
+    "tidal flats",
+    "wetlands"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Fish and Wildlife Service (USFWS) / USGS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.fws.gov/program/national-wetlands-inventory"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.96,
+          25.836857,
+          -97.089251,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:35Z",
+  "table:row_count": 11453,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "ATTRIBUTE",
+      "type": "string",
+      "description": "Source attribute `ATTRIBUTE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WETLAND_TYPE",
+      "type": "string",
+      "description": "Source attribute `WETLAND_TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACRES",
+      "type": "double",
+      "description": "Source attribute `ACRES` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./usfws-nwi-wetlands.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USFWS National Wetlands Inventory (NWI) — Cameron County (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for USFWS National Wetlands Inventory (NWI) — Cameron County.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 6408400,
+      "file:checksum": "1220eaff55c56a25dc2a0101a9a3704edb0a4cf35dc82db68b157f0a758f9cf4cf17"
+    },
+    "visual": {
+      "href": "./usfws-nwi-wetlands.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USFWS National Wetlands Inventory (NWI) — Cameron County Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USFWS National Wetlands Inventory (NWI) — Cameron County.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 4973044,
+      "file:checksum": "1220134bcc3350dfb165f1b2756b09deaddfd0d7f473c7af442caa7f3d4da37fa40a"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USFWS National Wetlands Inventory (NWI) — Cameron County.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 727,
+      "file:checksum": "122039c5c2667f46f19e745fe9a923dcae31d2a80b98b2cbc6fff893d7109ae4871f"
+    },
+    "thumbnail": {
+      "href": "./usfws-nwi-wetlands.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USFWS National Wetlands Inventory (NWI) — Cameron County Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USFWS National Wetlands Inventory (NWI) — Cameron County.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 136531,
+      "file:checksum": "1220b4151345cc9614c10d89c0cd216ec21e031d1966d81f4fb936df0e2e6fd70a2b"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USFWS National Wetlands Inventory (NWI) — Cameron County README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USFWS National Wetlands Inventory (NWI) — Cameron County agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.fws.gov/program/national-wetlands-inventory",
+      "type": "text/html",
+      "title": "Upstream U.S. Fish and Wildlife Service (USFWS) / USGS source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./usfws-nwi-wetlands.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USFWS National Wetlands Inventory (NWI) — Cameron County PMTiles",
+      "pmtiles:layers": [
+        "usfws-nwi-wetlands"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/usfws-nwi-wetlands/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 11453
+}

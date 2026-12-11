@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "Brownsville PUB Electric Utility CCN Boundaries — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../bpub-utility-ccn-electric.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "bpub-utility-ccn-electric-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "bpub-utility-ccn-electric",
+      "paint": {
+        "fill-color": "#2F6F4E",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "bpub-utility-ccn-electric-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "bpub-utility-ccn-electric",
+      "paint": {
+        "line-color": "#1C4532",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

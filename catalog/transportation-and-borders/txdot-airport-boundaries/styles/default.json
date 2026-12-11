@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "TxDOT Airport Boundaries (BRO, HRL Valley International, PIL) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../txdot-airport-boundaries.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "txdot-airport-boundaries-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "txdot-airport-boundaries",
+      "paint": {
+        "fill-color": "#2C5282",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "txdot-airport-boundaries-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "txdot-airport-boundaries",
+      "paint": {
+        "line-color": "#1A365D",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

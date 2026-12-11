@@ -1,0 +1,224 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "bts-ntad-spaceports-starbase",
+  "title": "FAA / USDOT Commercial Spaceports — SpaceX Boca Chica (Starbase TX)",
+  "description": "Official USDOT Bureau of Transportation Statistics (NTAD) and FAA Office of Commercial Space Transportation (AST) commercial spaceport location for SpaceX Starbase (`Boca Chica | SpaceX`, Private Exclusive Use launch site). Mirrored from [USDOT Bureau of Transportation Statistics (NTAD) / FAA AST](https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Spaceports/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/bts-ntad-spaceports-starbase/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "BTS",
+    "Boca Chica",
+    "Cameron County",
+    "FAA",
+    "Rio Grande Valley",
+    "SpaceX",
+    "Starbase",
+    "Texas",
+    "spaceport",
+    "starbase-and-energy"
+  ],
+  "providers": [
+    {
+      "name": "USDOT Bureau of Transportation Statistics (NTAD) / FAA AST",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Spaceports/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.15731,
+          25.997297,
+          -97.15731,
+          25.997297
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "Name",
+      "type": "string",
+      "description": "Source attribute `Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Address",
+      "type": "string",
+      "description": "Source attribute `Address` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State",
+      "type": "string",
+      "description": "Source attribute `State` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "License",
+      "type": "string",
+      "description": "Source attribute `License` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Launch_Type",
+      "type": "string",
+      "description": "Source attribute `Launch_Type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "X",
+      "type": "double",
+      "description": "Source attribute `X` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Y",
+      "type": "double",
+      "description": "Source attribute `Y` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 1,
+  "assets": {
+    "data": {
+      "href": "./bts-ntad-spaceports-starbase.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "FAA / USDOT Commercial Spaceports — SpaceX Boca Chica (Starbase TX) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for FAA / USDOT Commercial Spaceports — SpaceX Boca Chica (Starbase TX).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 4881,
+      "file:checksum": "1220130b74a458fde9e2c2ebb8e7355b3ee80af4af9b8557d6ce3f09686c2df36dcb"
+    },
+    "visual": {
+      "href": "./bts-ntad-spaceports-starbase.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FAA / USDOT Commercial Spaceports — SpaceX Boca Chica (Starbase TX) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of FAA / USDOT Commercial Spaceports — SpaceX Boca Chica (Starbase TX).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 3495,
+      "file:checksum": "1220c6f34700de55281c1abca9722f9e70e6ce6e01ea7a11112c47f3d00b96071cf5"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for FAA / USDOT Commercial Spaceports — SpaceX Boca Chica (Starbase TX).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 805,
+      "file:checksum": "12209a89efb9f75f5a595d2688464696d4c1f44b6f6230a06f9972ea75e032466d99"
+    },
+    "thumbnail": {
+      "href": "./bts-ntad-spaceports-starbase.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "FAA / USDOT Commercial Spaceports — SpaceX Boca Chica (Starbase TX) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for FAA / USDOT Commercial Spaceports — SpaceX Boca Chica (Starbase TX).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 14882,
+      "file:checksum": "1220d222cac16f2e261e0fe8d3934fb0a7c7fbc18610a704f30f9c5712632d582019"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "FAA / USDOT Commercial Spaceports — SpaceX Boca Chica (Starbase TX) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "FAA / USDOT Commercial Spaceports — SpaceX Boca Chica (Starbase TX) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Spaceports/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream USDOT Bureau of Transportation Statistics (NTAD) / FAA AST source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./bts-ntad-spaceports-starbase.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FAA / USDOT Commercial Spaceports — SpaceX Boca Chica (Starbase TX) PMTiles",
+      "pmtiles:layers": [
+        "bts-ntad-spaceports-starbase"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/bts-ntad-spaceports-starbase/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 1,
+  "proj:code": "EPSG:4326"
+}

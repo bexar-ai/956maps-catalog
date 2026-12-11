@@ -1,0 +1,231 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-thoroughfare-plan",
+  "title": "City of Brownsville Thoroughfare Plan (2026)",
+  "description": "595 planned and existing thoroughfare segments per Resolution 2023-115 / 2026 update. Mirrored from [City of Brownsville GIS](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/BTX_Thoroughfare_Plan_2026___3October2023__Res2023_115_WFL1/FeatureServer/2) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/cob-thoroughfare-plan/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "LineString",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/BTX_Thoroughfare_Plan_2026___3October2023__Res2023_115_WFL1/FeatureServer/2"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.665982,
+          25.860236,
+          -97.150699,
+          26.230685
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:21Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 595,
+  "table:row_count": 595,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "FID",
+      "type": "integer",
+      "description": "Source attribute `FID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "StudyArea",
+      "type": "integer",
+      "description": "Source attribute `StudyArea` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ATG_PPug",
+      "type": "integer",
+      "description": "Source attribute `ATG_PPug` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Class",
+      "type": "string",
+      "description": "Source attribute `Class` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PropROW",
+      "type": "string",
+      "description": "Source attribute `PropROW` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PropLanes",
+      "type": "string",
+      "description": "Source attribute `PropLanes` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Context",
+      "type": "string",
+      "description": "Source attribute `Context` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-thoroughfare-plan.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Brownsville Thoroughfare Plan (2026) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Brownsville Thoroughfare Plan (2026).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 116011,
+      "file:checksum": "1220af0d112a7fab5d52541780c8850d49525bebf69eefbdfefdd1c84e36e3c14c02"
+    },
+    "visual": {
+      "href": "./cob-thoroughfare-plan.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Thoroughfare Plan (2026) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Brownsville Thoroughfare Plan (2026).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 336655,
+      "file:checksum": "1220466bfb55660c288582f3ec1c16c942617e3c8a93ddf8cd97f78c585dc8fba6a0"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Brownsville Thoroughfare Plan (2026).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 670,
+      "file:checksum": "12207b5bf8e5c809938583097b064f9320ecd80d1df768bddb8324cc171a78c0a8f7"
+    },
+    "thumbnail": {
+      "href": "./cob-thoroughfare-plan.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Brownsville Thoroughfare Plan (2026) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Brownsville Thoroughfare Plan (2026).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 85463,
+      "file:checksum": "1220bfb5df8b6bea6caa929274a560a36ef0f0dd1c886f2ec278a247b9d990870fa6"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Thoroughfare Plan (2026) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Thoroughfare Plan (2026) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/BTX_Thoroughfare_Plan_2026___3October2023__Res2023_115_WFL1/FeatureServer/2",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-thoroughfare-plan.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Thoroughfare Plan (2026) PMTiles",
+      "pmtiles:layers": [
+        "cob-thoroughfare-plan"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/cob-thoroughfare-plan/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

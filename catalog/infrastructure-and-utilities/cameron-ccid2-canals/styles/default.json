@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "Cameron County Irrigation District No. 2 (CCID2) Canal Infrastructure — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-ccid2-canals.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-ccid2-canals-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cameron-ccid2-canals",
+      "paint": {
+        "line-color": "#388E3C",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

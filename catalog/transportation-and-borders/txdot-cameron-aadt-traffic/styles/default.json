@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "TxDOT Annual Average Daily Traffic (AADT) Counts (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../txdot-cameron-aadt-traffic.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "txdot-cameron-aadt-traffic-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "txdot-cameron-aadt-traffic",
+      "paint": {
+        "circle-color": "#0369A1",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

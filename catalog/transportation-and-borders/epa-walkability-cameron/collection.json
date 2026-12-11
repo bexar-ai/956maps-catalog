@@ -1,0 +1,1033 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "epa-walkability-cameron",
+  "title": "EPA National Walkability Index by Block Group (Cameron County)",
+  "description": "US EPA Smart Location Database National Walkability Index (1–20 score) across 224 Census 2010 block groups in Cameron County, Texas, incorporating intersection density, proximity to transit stops, and employment/household land-use mix. Mirrored from [US Environmental Protection Agency (EPA)](https://www.epa.gov/smartgrowth/smart-location-mapping) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/epa-walkability-cameron/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "epa",
+    "pedestrian",
+    "transportation",
+    "transportation-and-borders",
+    "urban-design",
+    "walkability"
+  ],
+  "providers": [
+    {
+      "name": "US Environmental Protection Agency (EPA)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.epa.gov/smartgrowth/smart-location-mapping"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.862302,
+          25.837168,
+          -97.142887,
+          26.411238
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:21Z",
+  "table:columns": [
+    {
+      "name": "GEOID10",
+      "type": "string",
+      "description": "Census block group 12-digit FIPS code (2010) (source field `GEOID10`)."
+    },
+    {
+      "name": "GEOID20",
+      "type": "string",
+      "description": "Census block group 12-digit FIPS code (2018) (source field `GEOID20`)."
+    },
+    {
+      "name": "STATEFP",
+      "type": "string",
+      "description": "State FIPS code (source field `STATEFP`)."
+    },
+    {
+      "name": "COUNTYFP",
+      "type": "string",
+      "description": "County FIPS code (source field `COUNTYFP`)."
+    },
+    {
+      "name": "TRACTCE",
+      "type": "string",
+      "description": "Census tract FIPS code in which CBG resides (source field `TRACTCE`)."
+    },
+    {
+      "name": "BLKGRPCE",
+      "type": "string",
+      "description": "Census block group FIPS code in which CBG resides (source field `BLKGRPCE`)."
+    },
+    {
+      "name": "CSA",
+      "type": "string",
+      "description": "Combined Statistical Area (CSA) Code (source field `CSA`)."
+    },
+    {
+      "name": "CSA_Name",
+      "type": "string",
+      "description": "Name of CSA in which CBG resides (source field `CSA_Name`)."
+    },
+    {
+      "name": "CBSA",
+      "type": "string",
+      "description": "FIPS for Core-Based Statistical Area (CBSA) in which CBG resides (source field `CBSA`)."
+    },
+    {
+      "name": "CBSA_Name",
+      "type": "string",
+      "description": "Name of CBSA in which CBG resides (source field `CBSA_Name`)."
+    },
+    {
+      "name": "CBSA_POP",
+      "type": "integer",
+      "description": "Total population in CBSA (source field `CBSA_POP`)."
+    },
+    {
+      "name": "CBSA_EMP",
+      "type": "integer",
+      "description": "Total employment in CBSA (source field `CBSA_EMP`)."
+    },
+    {
+      "name": "CBSA_WRK",
+      "type": "integer",
+      "description": "Total number of workers that live in CBSA (source field `CBSA_WRK`)."
+    },
+    {
+      "name": "Ac_Total",
+      "type": "double",
+      "description": "Total geometric area (acres) of the CBG (source field `Ac_Total`)."
+    },
+    {
+      "name": "Ac_Water",
+      "type": "double",
+      "description": "Total water area (acres) (source field `Ac_Water`)."
+    },
+    {
+      "name": "Ac_Land",
+      "type": "double",
+      "description": "Total land area (acres) (source field `Ac_Land`)."
+    },
+    {
+      "name": "Ac_Unpr",
+      "type": "double",
+      "description": "Total land area (acres) that is not protected from development (i.e., not a park, natural area or conservation area) (source field `Ac_Unpr`)."
+    },
+    {
+      "name": "TotPop",
+      "type": "integer",
+      "description": "Population, 2018 (source field `TotPop`)."
+    },
+    {
+      "name": "CountHU",
+      "type": "integer",
+      "description": "Housing units, 2018 (source field `CountHU`)."
+    },
+    {
+      "name": "HH",
+      "type": "integer",
+      "description": "Households (occupied housing units), 2018 (source field `HH`)."
+    },
+    {
+      "name": "P_WrkAge",
+      "type": "double",
+      "description": "Percent of population that is working aged 18 to 64 years, 2018 (source field `P_WrkAge`)."
+    },
+    {
+      "name": "AutoOwn0",
+      "type": "integer",
+      "description": "Number of households in CBG that own zero automobiles, 2018 (source field `AutoOwn0`)."
+    },
+    {
+      "name": "Pct_AO0",
+      "type": "double",
+      "description": "Percent of zero-car households in CBG, 2018 (source field `Pct_AO0`)."
+    },
+    {
+      "name": "AutoOwn1",
+      "type": "integer",
+      "description": "Number of households in CBG that own one automobile, 2018 (source field `AutoOwn1`)."
+    },
+    {
+      "name": "Pct_AO1",
+      "type": "double",
+      "description": "Percent of one-car households in CBG, 2018 (source field `Pct_AO1`)."
+    },
+    {
+      "name": "AutoOwn2p",
+      "type": "integer",
+      "description": "Number of households in CBG that own two or more automobiles, 2018 (source field `AutoOwn2p`)."
+    },
+    {
+      "name": "Pct_AO2p",
+      "type": "double",
+      "description": "Percent of two-plus-car households in CBG, 2018 (source field `Pct_AO2p`)."
+    },
+    {
+      "name": "Workers",
+      "type": "integer",
+      "description": "Count of workers in CBG (home location), 2017 (source field `Workers`)."
+    },
+    {
+      "name": "R_LowWageWk",
+      "type": "integer",
+      "description": "Count of workers earning $1250/month or less (home location), 2017 (source field `R_LowWageWk`)."
+    },
+    {
+      "name": "R_MedWageWk",
+      "type": "integer",
+      "description": "Count of workers earning more than $1250/month but less than $3333/month (home location), 2017 (source field `R_MedWageWk`)."
+    },
+    {
+      "name": "R_HiWageWk",
+      "type": "integer",
+      "description": "Count of workers earning $3333/month or more (home location), 2017 (source field `R_HiWageWk`)."
+    },
+    {
+      "name": "R_PCTLOWWAGE",
+      "type": "double",
+      "description": "Percent of low wage workers in a CBG (home location), 2017 (source field `R_PCTLOWWAGE`)."
+    },
+    {
+      "name": "TotEmp",
+      "type": "integer",
+      "description": "Total employment, 2017 (source field `TotEmp`)."
+    },
+    {
+      "name": "E5_Ret",
+      "type": "integer",
+      "description": "Retail jobs within a 5-tier employment classification scheme  (source field `E5_Ret`)."
+    },
+    {
+      "name": "E5_Off",
+      "type": "integer",
+      "description": "Office jobs within a 5-tier employment classification scheme (source field `E5_Off`)."
+    },
+    {
+      "name": "E5_Ind",
+      "type": "integer",
+      "description": "Industrial jobs within a 5-tier employment classification scheme  (source field `E5_Ind`)."
+    },
+    {
+      "name": "E5_Svc",
+      "type": "integer",
+      "description": "Service jobs within a 5-tier employment classification scheme  (source field `E5_Svc`)."
+    },
+    {
+      "name": "E5_Ent",
+      "type": "integer",
+      "description": "Entertainment jobs within a 5-tier employment classification scheme  (source field `E5_Ent`)."
+    },
+    {
+      "name": "E8_Ret",
+      "type": "integer",
+      "description": "Retail jobs within an 8-tier employment classification scheme  (source field `E8_Ret`)."
+    },
+    {
+      "name": "E8_off",
+      "type": "integer",
+      "description": "Office jobs within an 8-tier employment classification scheme  (source field `E8_off`)."
+    },
+    {
+      "name": "E8_Ind",
+      "type": "integer",
+      "description": "Industrial jobs within an 8-tier employment classification scheme  (source field `E8_Ind`)."
+    },
+    {
+      "name": "E8_Svc",
+      "type": "integer",
+      "description": "Service jobs within an 8-tier employment classification scheme  (source field `E8_Svc`)."
+    },
+    {
+      "name": "E8_Ent",
+      "type": "integer",
+      "description": "Entertainment jobs within an 8-tier employment classification scheme  (source field `E8_Ent`)."
+    },
+    {
+      "name": "E8_Ed",
+      "type": "integer",
+      "description": "Education jobs within an 8-tier employment classification scheme  (source field `E8_Ed`)."
+    },
+    {
+      "name": "E8_Hlth",
+      "type": "integer",
+      "description": "Health care jobs within an 8-tier employment classification scheme  (source field `E8_Hlth`)."
+    },
+    {
+      "name": "E8_Pub",
+      "type": "integer",
+      "description": "Public administration jobs within an 8-tier employment classification scheme  (source field `E8_Pub`)."
+    },
+    {
+      "name": "E_LowWageWk",
+      "type": "integer",
+      "description": "Number of workers earning $1250/month or less (work location), 2017 (source field `E_LowWageWk`)."
+    },
+    {
+      "name": "E_MedWageWk",
+      "type": "integer",
+      "description": "Number of workers earning more than $1250/month but less than $3333/month (work location), 2017 (source field `E_MedWageWk`)."
+    },
+    {
+      "name": "E_HiWageWk",
+      "type": "integer",
+      "description": "Numberof workers earning $3333/month or more (work location), 2017 (source field `E_HiWageWk`)."
+    },
+    {
+      "name": "E_PctLowWage",
+      "type": "double",
+      "description": "Percent LowWageWk of total #workers in a CBG (work location), 2017 (source field `E_PctLowWage`)."
+    },
+    {
+      "name": "D1A",
+      "type": "double",
+      "description": "Gross residential density (HU/acre) on unprotected land (source field `D1A`)."
+    },
+    {
+      "name": "D1B",
+      "type": "double",
+      "description": "Gross population density (people/acre) on unprotected land (source field `D1B`)."
+    },
+    {
+      "name": "D1C",
+      "type": "double",
+      "description": "Gross employment density (jobs/acre) on unprotected land (source field `D1C`)."
+    },
+    {
+      "name": "D1C5_RET",
+      "type": "double",
+      "description": "Gross retail (5-tier) employment density (jobs/acre) on unprotected land (source field `D1C5_RET`)."
+    },
+    {
+      "name": "D1C5_OFF",
+      "type": "double",
+      "description": "Gross office (5-tier) employment density (jobs/acre) on unprotected land (source field `D1C5_OFF`)."
+    },
+    {
+      "name": "D1C5_IND",
+      "type": "double",
+      "description": "Gross industrial (5-tier) employment density (jobs/acre) on unprotected land (source field `D1C5_IND`)."
+    },
+    {
+      "name": "D1C5_SVC",
+      "type": "double",
+      "description": "Gross service (5-tier) employment density (jobs/acre) on unprotected land (source field `D1C5_SVC`)."
+    },
+    {
+      "name": "D1C5_ENT",
+      "type": "double",
+      "description": "Gross entertainment (5-tier) employment density (jobs/acre) on unprotected land (source field `D1C5_ENT`)."
+    },
+    {
+      "name": "D1C8_RET",
+      "type": "double",
+      "description": "Gross retail (8-tier) employment density (jobs/acre) on unprotected land (source field `D1C8_RET`)."
+    },
+    {
+      "name": "D1C8_OFF",
+      "type": "double",
+      "description": "Gross office (8-tier) employment density (jobs/acre) on unprotected land (source field `D1C8_OFF`)."
+    },
+    {
+      "name": "D1C8_IND",
+      "type": "double",
+      "description": "Gross industrial (8-tier) employment density (jobs/acre) on unprotected land (source field `D1C8_IND`)."
+    },
+    {
+      "name": "D1C8_SVC",
+      "type": "double",
+      "description": "Gross service (8-tier) employment density (jobs/acre) on unprotected land (source field `D1C8_SVC`)."
+    },
+    {
+      "name": "D1C8_ENT",
+      "type": "double",
+      "description": "Gross entertainment (8-tier) employment density (jobs/acre) on unprotected land (source field `D1C8_ENT`)."
+    },
+    {
+      "name": "D1C8_ED",
+      "type": "double",
+      "description": "Gross education(8-tier) employment density (jobs/acre) on unprotected land (source field `D1C8_ED`)."
+    },
+    {
+      "name": "D1C8_HLTH",
+      "type": "double",
+      "description": "Gross health care (8-tier) employment density (jobs/acre) on unprotected land (source field `D1C8_HLTH`)."
+    },
+    {
+      "name": "D1C8_PUB",
+      "type": "double",
+      "description": "Gross retail (8-tier) employment density (jobs/acre) on unprotected land (source field `D1C8_PUB`)."
+    },
+    {
+      "name": "D1D",
+      "type": "double",
+      "description": "Gross activity density (employment + HUs) on unprotected land (source field `D1D`)."
+    },
+    {
+      "name": "D1_FLAG",
+      "type": "integer",
+      "description": "Flag indicating that density metrics are based on total CBG land acreage rather than unprotected acreage (source field `D1_FLAG`)."
+    },
+    {
+      "name": "D2A_JPHH",
+      "type": "double",
+      "description": "Jobs per household (source field `D2A_JPHH`)."
+    },
+    {
+      "name": "D2B_E5MIX",
+      "type": "double",
+      "description": "5-tier employment entropy (denominator set to observed employment types in the CBG) (source field `D2B_E5MIX`)."
+    },
+    {
+      "name": "D2B_E5MIXA",
+      "type": "double",
+      "description": "5-tier employment entropy (denominator set to the static 5 employment types in the CBG) (source field `D2B_E5MIXA`)."
+    },
+    {
+      "name": "D2B_E8MIX",
+      "type": "double",
+      "description": "8-tier employment entropy (denominator set to observed employment types in the CBG) (source field `D2B_E8MIX`)."
+    },
+    {
+      "name": "D2B_E8MIXA",
+      "type": "double",
+      "description": "8-tier employment entropy (denominator set to the static 8 employment types in the CBG) (source field `D2B_E8MIXA`)."
+    },
+    {
+      "name": "D2A_EPHHM",
+      "type": "double",
+      "description": "Employment and household entropy (source field `D2A_EPHHM`)."
+    },
+    {
+      "name": "D2C_TRPMX1",
+      "type": "double",
+      "description": "Employment and Household entropy (based on vehicle trip production and trip attractions including all 5 employment categories) (source field `D2C_TRPMX1`)."
+    },
+    {
+      "name": "D2C_TRPMX2",
+      "type": "double",
+      "description": "Employment and Household Entropy calculations, based on trips production and trip attractions including 4 of the 5 employment categories (excluding industrial) (source field `D2C_TRPMX2`)."
+    },
+    {
+      "name": "D2C_TRIPEQ",
+      "type": "double",
+      "description": "Trip productions and trip attractions equilibrium index; the closer to one, the more balanced the trip making (source field `D2C_TRIPEQ`)."
+    },
+    {
+      "name": "D2R_JOBPOP",
+      "type": "double",
+      "description": "Regional Diversity. Standard calculation based on population and total employment: Deviation of CBG ratio of jobs/pop from the regional average ratio of jobs/pop (source field `D2R_JOBPOP`)."
+    },
+    {
+      "name": "D2R_WRKEMP",
+      "type": "double",
+      "description": "Household Workers per Job, as compared to the region: Deviation of CBG ratio of household workers/job from regional average ratio of household workers/job (source field `D2R_WRKEMP`)."
+    },
+    {
+      "name": "D2A_WRKEMP",
+      "type": "double",
+      "description": "Household Workers per Job, by CBG (source field `D2A_WRKEMP`)."
+    },
+    {
+      "name": "D2C_WREMLX",
+      "type": "double",
+      "description": "Household Workers per Job Equilibrium Index; the closer to one the more balanced the resident workers and jobs in the CBG. (source field `D2C_WREMLX`)."
+    },
+    {
+      "name": "D3A",
+      "type": "double",
+      "description": "Total road network density (source field `D3A`)."
+    },
+    {
+      "name": "D3AAO",
+      "type": "double",
+      "description": "Network density in terms of facility miles of auto-oriented links per square mile (source field `D3AAO`)."
+    },
+    {
+      "name": "D3AMM",
+      "type": "double",
+      "description": "Network density in terms of facility miles of multi-modal links per square mile (source field `D3AMM`)."
+    },
+    {
+      "name": "D3APO",
+      "type": "double",
+      "description": "Network density in terms of facility miles of pedestrian-oriented links per square mile (source field `D3APO`)."
+    },
+    {
+      "name": "D3B",
+      "type": "double",
+      "description": "Street intersection density (weighted, auto-oriented intersections eliminated) (source field `D3B`)."
+    },
+    {
+      "name": "D3BAO",
+      "type": "double",
+      "description": "Intersection density in terms of auto-oriented intersections per square mile (source field `D3BAO`)."
+    },
+    {
+      "name": "D3BMM3",
+      "type": "double",
+      "description": "Intersection density in terms of multi-modal intersections having three legs per square mile (source field `D3BMM3`)."
+    },
+    {
+      "name": "D3BMM4",
+      "type": "double",
+      "description": "Intersection density in terms of multi-modal intersections having four or more legs per square mile (source field `D3BMM4`)."
+    },
+    {
+      "name": "D3BPO3",
+      "type": "double",
+      "description": "Intersection density in terms of pedestrian-oriented intersections having three legs per square mile (source field `D3BPO3`)."
+    },
+    {
+      "name": "D3BPO4",
+      "type": "double",
+      "description": "Intersection density in terms of pedestrian-oriented intersections having four or more legs per square mile (source field `D3BPO4`)."
+    },
+    {
+      "name": "D4B025",
+      "type": "integer",
+      "description": "Proportion of CBG employment within ¼ mile of fixed-guideway transit stop (source field `D4B025`)."
+    },
+    {
+      "name": "D4B050",
+      "type": "integer",
+      "description": "Proportion of CBG employment within ½ mile of fixed-guideway transit stop (source field `D4B050`)."
+    },
+    {
+      "name": "D5AR",
+      "type": "integer",
+      "description": "Jobs within 45 minutes auto travel time, time- decay (network travel time) weighted (source field `D5AR`)."
+    },
+    {
+      "name": "D5AE",
+      "type": "integer",
+      "description": "Working age population within 45 minutes auto travel time, time-decay (network travel time) weighted (source field `D5AE`)."
+    },
+    {
+      "name": "D5CR",
+      "type": "double",
+      "description": "Proportional Accessibility to Regional Destinations - Auto: Employment accessibility expressed as a ratio of total CBSA accessibility (source field `D5CR`)."
+    },
+    {
+      "name": "D5CRI",
+      "type": "double",
+      "description": "Regional Centrality Index – Auto: CBG [D5cr] score relative to max CBSA [D5cr] score (source field `D5CRI`)."
+    },
+    {
+      "name": "D5CE",
+      "type": "double",
+      "description": "Proportional Accessibility to Regional Destinations - Auto: Working age population accessibility expressed as a ratio of total CBSA accessibility (source field `D5CE`)."
+    },
+    {
+      "name": "D5CEI",
+      "type": "double",
+      "description": "Regional Centrality Index – Auto: CBG [D5ce] score relative to max CBSA [D5ce] score (source field `D5CEI`)."
+    },
+    {
+      "name": "D2A_Ranked",
+      "type": "integer",
+      "description": "Quantile ranked order (1-20) of [D2a_EpHHm] from lowest to highest (source field `D2A_Ranked`)."
+    },
+    {
+      "name": "D2B_Ranked",
+      "type": "integer",
+      "description": "Quantile ranked order (1-20) of [D2b_E8MixA] from lowest to highest (source field `D2B_Ranked`)."
+    },
+    {
+      "name": "D3B_Ranked",
+      "type": "integer",
+      "description": "Quantile ranked order (1-20) of [D3b] from lowest to highest (source field `D3B_Ranked`)."
+    },
+    {
+      "name": "D4A_Ranked",
+      "type": "integer",
+      "description": "Quantile ranked order (1,13-20)  of [D4a] from lowest to highest (source field `D4A_Ranked`)."
+    },
+    {
+      "name": "NatWalkInd",
+      "type": "double",
+      "description": "Walkability Index (source field `NatWalkInd`)."
+    },
+    {
+      "name": "Region",
+      "type": "string",
+      "description": "Region used to normalize vehicle miles traveled (source field `Region`)."
+    },
+    {
+      "name": "Households",
+      "type": "integer",
+      "description": "Number of households (source field `Households`)."
+    },
+    {
+      "name": "Workers_1",
+      "type": "integer",
+      "description": "Number of workers (source field `Workers_1`)."
+    },
+    {
+      "name": "Residents",
+      "type": "integer",
+      "description": "Number of residents (source field `Residents`)."
+    },
+    {
+      "name": "Drivers",
+      "type": "double",
+      "description": "Number of drivers (source field `Drivers`)."
+    },
+    {
+      "name": "Vehicles",
+      "type": "double",
+      "description": "Number of vehicles available (source field `Vehicles`)."
+    },
+    {
+      "name": "White",
+      "type": "integer",
+      "description": "Number of white residents (source field `White`)."
+    },
+    {
+      "name": "Male",
+      "type": "integer",
+      "description": "Number of male residents (source field `Male`)."
+    },
+    {
+      "name": "Lowwage",
+      "type": "integer",
+      "description": "Number of of low wage residents (source field `Lowwage`)."
+    },
+    {
+      "name": "Medwage",
+      "type": "integer",
+      "description": "Number of medium wage residents (source field `Medwage`)."
+    },
+    {
+      "name": "Highwage",
+      "type": "integer",
+      "description": "Number of high wage residents (source field `Highwage`)."
+    },
+    {
+      "name": "W_P_Lowwage",
+      "type": "double",
+      "description": "Percent low wage workers (workplace) (source field `W_P_Lowwage`)."
+    },
+    {
+      "name": "W_P_Medwage",
+      "type": "double",
+      "description": "Percent medium wage workers (workplace) (source field `W_P_Medwage`)."
+    },
+    {
+      "name": "W_P_Highwage",
+      "type": "double",
+      "description": "Percent of high wage workers (workplace) (source field `W_P_Highwage`)."
+    },
+    {
+      "name": "GasPrice",
+      "type": "integer",
+      "description": "2020 statewide average gas price (cents) (source field `GasPrice`)."
+    },
+    {
+      "name": "logd1a",
+      "type": "double",
+      "description": "Log of D1a (residential density) (source field `logd1a`)."
+    },
+    {
+      "name": "logd1c",
+      "type": "double",
+      "description": "Log of D1c (employment density) (source field `logd1c`)."
+    },
+    {
+      "name": "logd3aao",
+      "type": "double",
+      "description": "Log of D3aao (auto network density) (source field `logd3aao`)."
+    },
+    {
+      "name": "logd3apo",
+      "type": "double",
+      "description": "Log of D3apo (pedestrian network density) (source field `logd3apo`)."
+    },
+    {
+      "name": "d4bo25",
+      "type": "integer",
+      "description": "D4b025 (1/4 mile job accessibility to fixed guideway transit) (source field `d4bo25`)."
+    },
+    {
+      "name": "d5dei_1",
+      "type": "integer",
+      "description": "D5dei (Regional centrality index - transit) (source field `d5dei_1`)."
+    },
+    {
+      "name": "logd4d",
+      "type": "integer",
+      "description": "Log of D4d (frequency of transit service) (source field `logd4d`)."
+    },
+    {
+      "name": "UPTpercap",
+      "type": "integer",
+      "description": "Unlinked passenger trips per capita for the CBSA (source field `UPTpercap`)."
+    },
+    {
+      "name": "B_C_constant",
+      "type": "double",
+      "description": "Constant Beta value, commute VMT model (source field `B_C_constant`)."
+    },
+    {
+      "name": "B_C_male",
+      "type": "double",
+      "description": "Male Beta value, commute VMT model (source field `B_C_male`)."
+    },
+    {
+      "name": "B_C_ld1c",
+      "type": "double",
+      "description": "Logd1c Beta value, commute VMT model (source field `B_C_ld1c`)."
+    },
+    {
+      "name": "B_C_drvmveh",
+      "type": "double",
+      "description": "Drivers minus vehicles Beta value, commute VMT model (source field `B_C_drvmveh`)."
+    },
+    {
+      "name": "B_C_ld1a",
+      "type": "double",
+      "description": "Logd1a Beta value, commute VMT model (source field `B_C_ld1a`)."
+    },
+    {
+      "name": "B_C_ld3apo",
+      "type": "double",
+      "description": "Logd3apo Beta value, commute VMT model (source field `B_C_ld3apo`)."
+    },
+    {
+      "name": "B_C_inc1",
+      "type": "double",
+      "description": "Low wage Beta value, commute VMT model (source field `B_C_inc1`)."
+    },
+    {
+      "name": "B_C_gasp",
+      "type": "double",
+      "description": "Fuel price Beta value, commute VMT model (source field `B_C_gasp`)."
+    },
+    {
+      "name": "B_N_constant",
+      "type": "double",
+      "description": "Constant Beta value, non-commute VMT model (source field `B_N_constant`)."
+    },
+    {
+      "name": "B_N_inc2",
+      "type": "double",
+      "description": "Medium wage Beta value, non-commute VMT model (source field `B_N_inc2`)."
+    },
+    {
+      "name": "B_N_inc3",
+      "type": "double",
+      "description": "High wage Beta value, non-commute VMT model (source field `B_N_inc3`)."
+    },
+    {
+      "name": "B_N_white",
+      "type": "double",
+      "description": "White Beta value, non-commute VMT model (source field `B_N_white`)."
+    },
+    {
+      "name": "B_N_male",
+      "type": "double",
+      "description": "Male Beta value, non-commute VMT model (source field `B_N_male`)."
+    },
+    {
+      "name": "B_N_drvmveh",
+      "type": "double",
+      "description": "Drivers minus vehicles Beta value, non-commute VMT model (source field `B_N_drvmveh`)."
+    },
+    {
+      "name": "B_N_gasp",
+      "type": "double",
+      "description": "Fuel price Beta value, non-commute VMT model (source field `B_N_gasp`)."
+    },
+    {
+      "name": "B_N_ld1a",
+      "type": "double",
+      "description": "Logd1a Beta value, non-commute VMT model (source field `B_N_ld1a`)."
+    },
+    {
+      "name": "B_N_ld1c",
+      "type": "double",
+      "description": "Logd1c Beta value, non-commute VMT model (source field `B_N_ld1c`)."
+    },
+    {
+      "name": "B_N_ld3aao",
+      "type": "double",
+      "description": "Logd3aao Beta value, non-commute VMT model (source field `B_N_ld3aao`)."
+    },
+    {
+      "name": "B_N_ld3apo",
+      "type": "double",
+      "description": "Logd3apo Beta value, non-commute VMT model (source field `B_N_ld3apo`)."
+    },
+    {
+      "name": "B_N_d4bo25",
+      "type": "double",
+      "description": "D4b025 Beta value, non-commute VMT model (source field `B_N_d4bo25`)."
+    },
+    {
+      "name": "B_N_d5dei",
+      "type": "double",
+      "description": "D5dei Beta value, non-commute VMT model (source field `B_N_d5dei`)."
+    },
+    {
+      "name": "B_N_UPTpc",
+      "type": "double",
+      "description": "UPTC Beta value, non-commute VMT model (source field `B_N_UPTpc`)."
+    },
+    {
+      "name": "C_R_Households",
+      "type": "integer",
+      "description": "# of households in the county (source field `C_R_Households`)."
+    },
+    {
+      "name": "C_R_Pop",
+      "type": "integer",
+      "description": "# of residents in the county (source field `C_R_Pop`)."
+    },
+    {
+      "name": "C_R_Workers",
+      "type": "integer",
+      "description": "# of workers living in the county (source field `C_R_Workers`)."
+    },
+    {
+      "name": "C_R_Drivers",
+      "type": "integer",
+      "description": "# of drivers in the county (source field `C_R_Drivers`)."
+    },
+    {
+      "name": "C_R_Vehicles",
+      "type": "integer",
+      "description": "# of vehicles available in the county (source field `C_R_Vehicles`)."
+    },
+    {
+      "name": "C_R_White",
+      "type": "double",
+      "description": "Percent white in the county (source field `C_R_White`)."
+    },
+    {
+      "name": "C_R_Male",
+      "type": "double",
+      "description": "Percent male in the county (source field `C_R_Male`)."
+    },
+    {
+      "name": "C_R_Lowwage",
+      "type": "double",
+      "description": "Percent low wage workers living in the county (source field `C_R_Lowwage`)."
+    },
+    {
+      "name": "C_R_Medwage",
+      "type": "double",
+      "description": "Percent medium wage workers living in the county (source field `C_R_Medwage`)."
+    },
+    {
+      "name": "C_R_Highwage",
+      "type": "double",
+      "description": "Percent high wage workers living in the county (source field `C_R_Highwage`)."
+    },
+    {
+      "name": "C_R_DrmV",
+      "type": "double",
+      "description": "Household drivers minus vehicles available, county average (source field `C_R_DrmV`)."
+    },
+    {
+      "name": "NonCom_VMT_Per_Worker",
+      "type": "double",
+      "description": "Mean non-commute VMT per worker (by workplace ) (source field `NonCom_VMT_Per_Worker`)."
+    },
+    {
+      "name": "Com_VMT_Per_Worker",
+      "type": "double",
+      "description": "Mean commute VMT per worker (by workplace ) (source field `Com_VMT_Per_Worker`)."
+    },
+    {
+      "name": "VMT_per_worker",
+      "type": "double",
+      "description": "Mean total work-related VMT per worker (by workplace ) (source field `VMT_per_worker`)."
+    },
+    {
+      "name": "VMT_tot_min",
+      "type": "double",
+      "description": "Minimum average daily VMT per worker per worker among all block groups within the same county (source field `VMT_tot_min`)."
+    },
+    {
+      "name": "VMT_tot_max",
+      "type": "double",
+      "description": "Maximum average daily VMT per worker among all block groups within the same county (source field `VMT_tot_max`)."
+    },
+    {
+      "name": "VMT_tot_avg",
+      "type": "double",
+      "description": "Weighted average daily VMT per worker among all block groups within the same county (source field `VMT_tot_avg`)."
+    },
+    {
+      "name": "GHG_per_worker",
+      "type": "double",
+      "description": "Estimated average daily GHG generated by a worker in a workplace block group  (source field `GHG_per_worker`)."
+    },
+    {
+      "name": "Annual_GHG",
+      "type": "double",
+      "description": "Annual_GHGTotal estimated annual GHG generated by a worker (over 260 days) within a block group (source field `Annual_GHG`)."
+    },
+    {
+      "name": "SLC_score",
+      "type": "double",
+      "description": "Source attribute `SLC_score` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 224,
+  "assets": {
+    "data": {
+      "href": "./epa-walkability-cameron.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "EPA National Walkability Index by Block Group (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for EPA National Walkability Index by Block Group (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 283596,
+      "file:checksum": "12204d3811941b0e17aaf325c7739f3b00f3f2685a724b8afdfafd112c04735482e2"
+    },
+    "visual": {
+      "href": "./epa-walkability-cameron.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EPA National Walkability Index by Block Group (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of EPA National Walkability Index by Block Group (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 405176,
+      "file:checksum": "12205473372c31572fdf06c5455e62be6edac08a6b864f3644855d0a3365e3667030"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for EPA National Walkability Index by Block Group (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 756,
+      "file:checksum": "1220d73a7b882821546b8ca1115622768b025732852706e90b27cc9ed820e6d0dea7"
+    },
+    "thumbnail": {
+      "href": "./epa-walkability-cameron.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "EPA National Walkability Index by Block Group (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for EPA National Walkability Index by Block Group (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 51294,
+      "file:checksum": "122062f119ea4c064ebccd04e4a9099a70ce4fbc800fdcf257e83f5c8230528e678e"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "EPA National Walkability Index by Block Group (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "EPA National Walkability Index by Block Group (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.epa.gov/smartgrowth/smart-location-mapping",
+      "type": "text/html",
+      "title": "Upstream US Environmental Protection Agency (EPA) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./epa-walkability-cameron.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EPA National Walkability Index by Block Group (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "epa-walkability-cameron"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/epa-walkability-cameron/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 224,
+  "proj:code": "EPSG:4326"
+}

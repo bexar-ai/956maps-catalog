@@ -1,0 +1,458 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "hrsa-cameron-fqhc",
+  "title": "HRSA Federally Qualified Health Centers & Safety-Net Clinics (Cameron County)",
+  "description": "Active Health Resources & Services Administration (HRSA) Federally Qualified Health Center (FQHC) service delivery and look-alike clinic locations in Cameron County, Texas (8 sites including Brownsville Community Health Clinic, Su Clinica Harlingen/Brownsville/Santa Rosa, and New Horizon Medical/Health Center sites). Mirrored from [Health Resources & Services Administration (HRSA)](https://data.hrsa.gov/data/download) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/hrsa-cameron-fqhc/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries",
+    "clinics",
+    "fqhc",
+    "hrsa",
+    "public-health",
+    "safety-net"
+  ],
+  "providers": [
+    {
+      "name": "Health Resources & Services Administration (HRSA)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://data.hrsa.gov/data/download"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.825379,
+          25.902533,
+          -97.291091,
+          26.255107
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "table:columns": [
+    {
+      "name": "Health Center Type",
+      "type": "string",
+      "description": "Source attribute `Health Center Type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Number",
+      "type": "string",
+      "description": "Source attribute `Health Center Number` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BHCMIS Organization Identification Number",
+      "type": "string",
+      "description": "Source attribute `BHCMIS Organization Identification Number` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BPHC Assigned Number",
+      "type": "string",
+      "description": "Source attribute `BPHC Assigned Number` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Site Name",
+      "type": "string",
+      "description": "Source attribute `Site Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Site Address",
+      "type": "string",
+      "description": "Source attribute `Site Address` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Site City",
+      "type": "string",
+      "description": "Source attribute `Site City` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Site State Abbreviation",
+      "type": "string",
+      "description": "Source attribute `Site State Abbreviation` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Site Postal Code",
+      "type": "string",
+      "description": "Source attribute `Site Postal Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Site Web Address",
+      "type": "string",
+      "description": "Source attribute `Site Web Address` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Operating Hours per Week",
+      "type": "double",
+      "description": "Source attribute `Operating Hours per Week` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Location Setting Identification Number",
+      "type": "integer",
+      "description": "Source attribute `Health Center Location Setting Identification Number` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Service Delivery Site Location Setting Description",
+      "type": "string",
+      "description": "Source attribute `Health Center Service Delivery Site Location Setting Description` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Status Identification Number",
+      "type": "integer",
+      "description": "Source attribute `Health Center Status Identification Number` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Site Status Description",
+      "type": "string",
+      "description": "Source attribute `Site Status Description` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FQHC Site Medicare Billing Number",
+      "type": "string",
+      "description": "Source attribute `FQHC Site Medicare Billing Number` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FQHC Site NPI Number",
+      "type": "double",
+      "description": "Source attribute `FQHC Site NPI Number` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Location Identification Number",
+      "type": "integer",
+      "description": "Source attribute `Health Center Location Identification Number` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Location Type Description",
+      "type": "string",
+      "description": "Source attribute `Health Center Location Type Description` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Type Identification Number",
+      "type": "integer",
+      "description": "Source attribute `Health Center Type Identification Number` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Type Description",
+      "type": "string",
+      "description": "Source attribute `Health Center Type Description` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Operator Identification Number",
+      "type": "integer",
+      "description": "Source attribute `Health Center Operator Identification Number` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Operator Description",
+      "type": "string",
+      "description": "Source attribute `Health Center Operator Description` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Operating Schedule Identification Number",
+      "type": "integer",
+      "description": "Source attribute `Health Center Operating Schedule Identification Number` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Operational Schedule Description",
+      "type": "string",
+      "description": "Source attribute `Health Center Operational Schedule Description` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Operating Calendar Surrogate Key",
+      "type": "integer",
+      "description": "Source attribute `Health Center Operating Calendar Surrogate Key` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Operating Calendar",
+      "type": "string",
+      "description": "Source attribute `Health Center Operating Calendar` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Site Added to Scope this Date",
+      "type": "string",
+      "description": "Source attribute `Site Added to Scope this Date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Name",
+      "type": "string",
+      "description": "Source attribute `Health Center Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Organization Street Address",
+      "type": "string",
+      "description": "Source attribute `Health Center Organization Street Address` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Organization City",
+      "type": "string",
+      "description": "Source attribute `Health Center Organization City` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Organization State",
+      "type": "string",
+      "description": "Source attribute `Health Center Organization State` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Health Center Organization ZIP Code",
+      "type": "string",
+      "description": "Source attribute `Health Center Organization ZIP Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Grantee Organization Type Description",
+      "type": "string",
+      "description": "Source attribute `Grantee Organization Type Description` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Geocoding Artifact Address Primary X Coordinate",
+      "type": "double",
+      "description": "Source attribute `Geocoding Artifact Address Primary X Coordinate` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Geocoding Artifact Address Primary Y Coordinate",
+      "type": "double",
+      "description": "Source attribute `Geocoding Artifact Address Primary Y Coordinate` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "U.S. - Mexico Border 100 Kilometer Indicator",
+      "type": "string",
+      "description": "Source attribute `U.S. - Mexico Border 100 Kilometer Indicator` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "U.S. - Mexico Border County Indicator",
+      "type": "string",
+      "description": "Source attribute `U.S. - Mexico Border County Indicator` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State and County Federal Information Processing Standard Code",
+      "type": "string",
+      "description": "Source attribute `State and County Federal Information Processing Standard Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Complete County Name",
+      "type": "string",
+      "description": "Source attribute `Complete County Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "County Equivalent Name",
+      "type": "string",
+      "description": "Source attribute `County Equivalent Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "County Description",
+      "type": "string",
+      "description": "Source attribute `County Description` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HHS Region Code",
+      "type": "string",
+      "description": "Source attribute `HHS Region Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HHS Region Name",
+      "type": "string",
+      "description": "Source attribute `HHS Region Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State FIPS Code",
+      "type": "string",
+      "description": "Source attribute `State FIPS Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State Name",
+      "type": "string",
+      "description": "Source attribute `State Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State FIPS and Congressional District Number Code",
+      "type": "string",
+      "description": "Source attribute `State FIPS and Congressional District Number Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Congressional District Number",
+      "type": "integer",
+      "description": "Source attribute `Congressional District Number` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Congressional District Name",
+      "type": "string",
+      "description": "Source attribute `Congressional District Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Congressional District Code",
+      "type": "string",
+      "description": "Source attribute `Congressional District Code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "U.S. Congressional Representative Name",
+      "type": "string",
+      "description": "Source attribute `U.S. Congressional Representative Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Name of U.S. Senator Number One",
+      "type": "string",
+      "description": "Source attribute `Name of U.S. Senator Number One` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Name of U.S. Senator Number Two",
+      "type": "string",
+      "description": "Source attribute `Name of U.S. Senator Number Two` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Data Warehouse Record Create Date",
+      "type": "string",
+      "description": "Source attribute `Data Warehouse Record Create Date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 8,
+  "assets": {
+    "data": {
+      "href": "./hrsa-cameron-fqhc.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "HRSA Federally Qualified Health Centers & Safety-Net Clinics (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for HRSA Federally Qualified Health Centers & Safety-Net Clinics (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 23832,
+      "file:checksum": "12209afe92a03fe55cb6dc4a6a132c02b1da460c59b5cb57e94cdb6e65418aeafe20"
+    },
+    "visual": {
+      "href": "./hrsa-cameron-fqhc.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HRSA Federally Qualified Health Centers & Safety-Net Clinics (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of HRSA Federally Qualified Health Centers & Safety-Net Clinics (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 43866,
+      "file:checksum": "1220e06846c9885e15359d8cf1ccdaad17923bf33561dc6b35e727c6c5988d0ee1c2"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for HRSA Federally Qualified Health Centers & Safety-Net Clinics (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 780,
+      "file:checksum": "122043e8585838095dfac4a24747c691b9f6fd3f5db835bfe7c7b369c25fe87514c1"
+    },
+    "thumbnail": {
+      "href": "./hrsa-cameron-fqhc.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "HRSA Federally Qualified Health Centers & Safety-Net Clinics (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for HRSA Federally Qualified Health Centers & Safety-Net Clinics (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 31359,
+      "file:checksum": "1220b29bbfaa06eb066955b1dff700816899ec2c6b98978c1116ecf82bb7f49bdc53"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "HRSA Federally Qualified Health Centers & Safety-Net Clinics (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "HRSA Federally Qualified Health Centers & Safety-Net Clinics (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.hrsa.gov/data/download",
+      "type": "text/html",
+      "title": "Upstream Health Resources & Services Administration (HRSA) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./hrsa-cameron-fqhc.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HRSA Federally Qualified Health Centers & Safety-Net Clinics (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "hrsa-cameron-fqhc"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/hrsa-cameron-fqhc/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 8,
+  "proj:code": "EPSG:4326"
+}

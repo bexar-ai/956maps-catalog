@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "US Census ACS 5-Year Demographics, Income, Housing & Well-Being by Tract (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../census-acs5-cameron-2024.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "census-acs5-cameron-2024-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "census-acs5-cameron-2024",
+      "paint": {
+        "fill-color": "#7C3AED",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "census-acs5-cameron-2024-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "census-acs5-cameron-2024",
+      "paint": {
+        "line-color": "#322659",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

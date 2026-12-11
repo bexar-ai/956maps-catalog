@@ -1,0 +1,374 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rgvmpo-ev-charging",
+  "title": "RGVMPO Public EV Charging Stations",
+  "description": "43 regional EV charging stations (19 in Cameron County; owner_type is facility type code like P/LG, not PII). Mirrored from [RGVMPO / U.S. DOE AFDC](https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/EV_Charging_Station/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/rgvmpo-ev-charging/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "RGVMPO / U.S. DOE AFDC",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/EV_Charging_Station/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.877606,
+          25.943987,
+          -97.161236,
+          26.187878
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "access_cod",
+      "type": "string",
+      "description": "Source attribute `access_cod` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "access_day",
+      "type": "string",
+      "description": "Source attribute `access_day` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "access_det",
+      "type": "string",
+      "description": "Source attribute `access_det` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "cards_acce",
+      "type": "string",
+      "description": "Source attribute `cards_acce` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "date_last_",
+      "type": "string",
+      "description": "Source attribute `date_last_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "fuel_type_",
+      "type": "string",
+      "description": "Source attribute `fuel_type_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "groups_wit",
+      "type": "string",
+      "description": "Source attribute `groups_wit` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "id",
+      "type": "integer",
+      "description": "Source attribute `id` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "open_date",
+      "type": "string",
+      "description": "Source attribute `open_date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "owner_type",
+      "type": "string",
+      "description": "Source attribute `owner_type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "status_cod",
+      "type": "string",
+      "description": "Source attribute `status_cod` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "station_na",
+      "type": "string",
+      "description": "Source attribute `station_na` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "station_ph",
+      "type": "string",
+      "description": "Source attribute `station_ph` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "updated_at",
+      "type": "string",
+      "description": "Source attribute `updated_at` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "facility_t",
+      "type": "string",
+      "description": "Source attribute `facility_t` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geocode_st",
+      "type": "string",
+      "description": "Source attribute `geocode_st` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "city",
+      "type": "string",
+      "description": "Source attribute `city` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "state",
+      "type": "string",
+      "description": "Source attribute `state` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "street_add",
+      "type": "string",
+      "description": "Source attribute `street_add` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "zip",
+      "type": "string",
+      "description": "Source attribute `zip` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "EV_Chargin",
+      "type": "string",
+      "description": "Source attribute `EV_Chargin` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "cng_dispen",
+      "type": "integer",
+      "description": "Source attribute `cng_dispen` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "cng_total_",
+      "type": "integer",
+      "description": "Source attribute `cng_total_` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "cng_total1",
+      "type": "integer",
+      "description": "Source attribute `cng_total1` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "e85_blende",
+      "type": "integer",
+      "description": "Source attribute `e85_blende` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ev_connect",
+      "type": "string",
+      "description": "Source attribute `ev_connect` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ev_conne_1",
+      "type": "integer",
+      "description": "Source attribute `ev_conne_1` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ev_dc_fast",
+      "type": "integer",
+      "description": "Source attribute `ev_dc_fast` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ev_level1_",
+      "type": "integer",
+      "description": "Source attribute `ev_level1_` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ev_level2_",
+      "type": "integer",
+      "description": "Source attribute `ev_level2_` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ev_network",
+      "type": "string",
+      "description": "Source attribute `ev_network` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ev_netwo_1",
+      "type": "string",
+      "description": "Source attribute `ev_netwo_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ev_pricing",
+      "type": "string",
+      "description": "Source attribute `ev_pricing` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "hy_is_reta",
+      "type": "integer",
+      "description": "Source attribute `hy_is_reta` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lpg_primar",
+      "type": "integer",
+      "description": "Source attribute `lpg_primar` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "groups_w_1",
+      "type": "string",
+      "description": "Source attribute `groups_w_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ev_netwo_2",
+      "type": "string",
+      "description": "Source attribute `ev_netwo_2` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 19,
+  "geoparquet:feature_count": 19,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./rgvmpo-ev-charging.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "RGVMPO Public EV Charging Stations (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for RGVMPO Public EV Charging Stations.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 16082,
+      "file:checksum": "122063220700a934d23f547c225560f2b239228b0bb7bfd927ab68ed4ebb139a8988"
+    },
+    "visual": {
+      "href": "./rgvmpo-ev-charging.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Public EV Charging Stations Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of RGVMPO Public EV Charging Stations.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 37687,
+      "file:checksum": "122067f49c4b3137638e9917127aef7c2ad23625d9b3efcbc7c4027406b02017cef0"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for RGVMPO Public EV Charging Stations.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 740,
+      "file:checksum": "122054c01f6fbfa7354a7a5d205bcb225f87b23f050342585146ec36af5be6b4f109"
+    },
+    "thumbnail": {
+      "href": "./rgvmpo-ev-charging.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "RGVMPO Public EV Charging Stations Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for RGVMPO Public EV Charging Stations.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 28555,
+      "file:checksum": "1220f7c4967d525354c7b6e442945e854a03da5c2238247c0a772f969dc7c230b0cb"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Public EV Charging Stations README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Public EV Charging Stations agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/EV_Charging_Station/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream RGVMPO / U.S. DOE AFDC source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "RGVMPO / U.S. DOE AFDC Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgvmpo-ev-charging.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Public EV Charging Stations PMTiles",
+      "pmtiles:layers": [
+        "rgvmpo-ev-charging"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/rgvmpo-ev-charging/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

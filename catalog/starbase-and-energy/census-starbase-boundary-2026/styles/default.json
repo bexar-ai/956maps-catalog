@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of Starbase, TX Official Census Boundary (TIGERweb BAS 2026) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../census-starbase-boundary-2026.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "census-starbase-boundary-2026-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "census-starbase-boundary-2026",
+      "paint": {
+        "fill-color": "#B7791F",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "census-starbase-boundary-2026-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "census-starbase-boundary-2026",
+      "paint": {
+        "line-color": "#92400E",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

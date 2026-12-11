@@ -1,0 +1,1293 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "epa-ejscreen-cameron-2023",
+  "title": "EPA EJScreen Environmental Justice Indicators by Block Group (2023, Cameron County)",
+  "description": "US EPA EJScreen 2023 environmental justice screening indicators and Texas state percentiles across all 327 Census block groups in Cameron County, Texas (PM2.5, ozone, diesel PM, air toxics, traffic proximity, Superfund/RMP/hazardous waste proximity, wastewater discharge, lead paint, and socioeconomic burden). Mirrored from [US Environmental Protection Agency (EPA)](https://pedp-ejscreen.azurewebsites.net/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/epa-ejscreen-cameron-2023/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "air-quality",
+    "block-groups",
+    "ejscreen",
+    "environment-and-water",
+    "environmental-justice",
+    "epa"
+  ],
+  "providers": [
+    {
+      "name": "US Environmental Protection Agency (EPA)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://pedp-ejscreen.azurewebsites.net/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.862302,
+          25.837168,
+          -97.089347,
+          26.412719
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:11Z",
+  "table:columns": [
+    {
+      "name": "ID",
+      "type": "string",
+      "description": "Source attribute `ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE_NAME",
+      "type": "string",
+      "description": "Source attribute `STATE_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ST_ABBREV",
+      "type": "string",
+      "description": "Source attribute `ST_ABBREV` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNTY_NAME",
+      "type": "string",
+      "description": "Source attribute `CNTY_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "REGION",
+      "type": "integer",
+      "description": "Source attribute `REGION` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACSTOTPOP",
+      "type": "integer",
+      "description": "Source attribute `ACSTOTPOP` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACSIPOVBAS",
+      "type": "integer",
+      "description": "Source attribute `ACSIPOVBAS` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACSEDUCBAS",
+      "type": "integer",
+      "description": "Source attribute `ACSEDUCBAS` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACSTOTHH",
+      "type": "integer",
+      "description": "Source attribute `ACSTOTHH` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACSTOTHU",
+      "type": "integer",
+      "description": "Source attribute `ACSTOTHU` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACSUNEMPBAS",
+      "type": "integer",
+      "description": "Source attribute `ACSUNEMPBAS` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DEMOGIDX_2",
+      "type": "double",
+      "description": "Source attribute `DEMOGIDX_2` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DEMOGIDX_5",
+      "type": "double",
+      "description": "Source attribute `DEMOGIDX_5` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PEOPCOLOR",
+      "type": "integer",
+      "description": "Source attribute `PEOPCOLOR` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PEOPCOLORPCT",
+      "type": "double",
+      "description": "Source attribute `PEOPCOLORPCT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LOWINCOME",
+      "type": "integer",
+      "description": "Source attribute `LOWINCOME` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LOWINCPCT",
+      "type": "double",
+      "description": "Source attribute `LOWINCPCT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UNEMPLOYED",
+      "type": "integer",
+      "description": "Source attribute `UNEMPLOYED` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UNEMPPCT",
+      "type": "double",
+      "description": "Source attribute `UNEMPPCT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LINGISO",
+      "type": "integer",
+      "description": "Source attribute `LINGISO` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LINGISOPCT",
+      "type": "double",
+      "description": "Source attribute `LINGISOPCT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LESSHS",
+      "type": "integer",
+      "description": "Source attribute `LESSHS` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LESSHSPCT",
+      "type": "double",
+      "description": "Source attribute `LESSHSPCT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UNDER5",
+      "type": "integer",
+      "description": "Source attribute `UNDER5` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UNDER5PCT",
+      "type": "double",
+      "description": "Source attribute `UNDER5PCT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OVER64",
+      "type": "integer",
+      "description": "Source attribute `OVER64` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OVER64PCT",
+      "type": "double",
+      "description": "Source attribute `OVER64PCT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LIFEEXPPCT",
+      "type": "double",
+      "description": "Source attribute `LIFEEXPPCT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PM25",
+      "type": "double",
+      "description": "Source attribute `PM25` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OZONE",
+      "type": "double",
+      "description": "Source attribute `OZONE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DSLPM",
+      "type": "double",
+      "description": "Source attribute `DSLPM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CANCER",
+      "type": "double",
+      "description": "Source attribute `CANCER` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RESP",
+      "type": "double",
+      "description": "Source attribute `RESP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RSEI_AIR",
+      "type": "double",
+      "description": "Source attribute `RSEI_AIR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PTRAF",
+      "type": "double",
+      "description": "Source attribute `PTRAF` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PRE1960",
+      "type": "integer",
+      "description": "Source attribute `PRE1960` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PRE1960PCT",
+      "type": "double",
+      "description": "Source attribute `PRE1960PCT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PNPL",
+      "type": "double",
+      "description": "Source attribute `PNPL` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PRMP",
+      "type": "double",
+      "description": "Source attribute `PRMP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PTSDF",
+      "type": "double",
+      "description": "Source attribute `PTSDF` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UST",
+      "type": "double",
+      "description": "Source attribute `UST` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PWDIS",
+      "type": "double",
+      "description": "Source attribute `PWDIS` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D2_PM25",
+      "type": "double",
+      "description": "Source attribute `D2_PM25` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D5_PM25",
+      "type": "double",
+      "description": "Source attribute `D5_PM25` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D2_OZONE",
+      "type": "double",
+      "description": "Source attribute `D2_OZONE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D5_OZONE",
+      "type": "double",
+      "description": "Source attribute `D5_OZONE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D2_DSLPM",
+      "type": "double",
+      "description": "Source attribute `D2_DSLPM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D5_DSLPM",
+      "type": "double",
+      "description": "Source attribute `D5_DSLPM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D2_CANCER",
+      "type": "double",
+      "description": "Source attribute `D2_CANCER` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D5_CANCER",
+      "type": "double",
+      "description": "Source attribute `D5_CANCER` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D2_RESP",
+      "type": "double",
+      "description": "Source attribute `D2_RESP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D5_RESP",
+      "type": "double",
+      "description": "Source attribute `D5_RESP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D2_RSEI_AIR",
+      "type": "double",
+      "description": "Source attribute `D2_RSEI_AIR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D5_RSEI_AIR",
+      "type": "double",
+      "description": "Source attribute `D5_RSEI_AIR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D2_PTRAF",
+      "type": "double",
+      "description": "Source attribute `D2_PTRAF` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D5_PTRAF",
+      "type": "double",
+      "description": "Source attribute `D5_PTRAF` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D2_LDPNT",
+      "type": "double",
+      "description": "Source attribute `D2_LDPNT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D5_LDPNT",
+      "type": "double",
+      "description": "Source attribute `D5_LDPNT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D2_PNPL",
+      "type": "double",
+      "description": "Source attribute `D2_PNPL` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D5_PNPL",
+      "type": "double",
+      "description": "Source attribute `D5_PNPL` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D2_PRMP",
+      "type": "double",
+      "description": "Source attribute `D2_PRMP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D5_PRMP",
+      "type": "double",
+      "description": "Source attribute `D5_PRMP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D2_PTSDF",
+      "type": "double",
+      "description": "Source attribute `D2_PTSDF` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D5_PTSDF",
+      "type": "double",
+      "description": "Source attribute `D5_PTSDF` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D2_UST",
+      "type": "double",
+      "description": "Source attribute `D2_UST` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D5_UST",
+      "type": "double",
+      "description": "Source attribute `D5_UST` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D2_PWDIS",
+      "type": "double",
+      "description": "Source attribute `D2_PWDIS` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D5_PWDIS",
+      "type": "double",
+      "description": "Source attribute `D5_PWDIS` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "P_DEMOGIDX_2",
+      "type": "integer",
+      "description": "Demographic Index  (source field `P_DEMOGIDX_2`)."
+    },
+    {
+      "name": "P_DEMOGIDX_5",
+      "type": "integer",
+      "description": "Supplemental Demographic Index (source field `P_DEMOGIDX_5`)."
+    },
+    {
+      "name": "P_PEOPCOLORPCT",
+      "type": "integer",
+      "description": "People of color (source field `P_PEOPCOLORPCT`)."
+    },
+    {
+      "name": "P_LOWINCPCT",
+      "type": "integer",
+      "description": "Low Income (source field `P_LOWINCPCT`)."
+    },
+    {
+      "name": "P_UNEMPPCT",
+      "type": "integer",
+      "description": "Unemployment Rate (source field `P_UNEMPPCT`)."
+    },
+    {
+      "name": "P_LINGISOPCT",
+      "type": "integer",
+      "description": "Limited English Speaking (source field `P_LINGISOPCT`)."
+    },
+    {
+      "name": "P_LESSHSPCT",
+      "type": "integer",
+      "description": "Less Than High School Education (source field `P_LESSHSPCT`)."
+    },
+    {
+      "name": "P_UNDER5PCT",
+      "type": "integer",
+      "description": "Under Age 5 (source field `P_UNDER5PCT`)."
+    },
+    {
+      "name": "P_OVER64PCT",
+      "type": "integer",
+      "description": "Over Age 64 (source field `P_OVER64PCT`)."
+    },
+    {
+      "name": "P_LIFEEXPPCT",
+      "type": "double",
+      "description": "Low Life Expectancy (source field `P_LIFEEXPPCT`)."
+    },
+    {
+      "name": "P_PM25",
+      "type": "double",
+      "description": "Particulate Matter 2.5 (source field `P_PM25`)."
+    },
+    {
+      "name": "P_OZONE",
+      "type": "double",
+      "description": "Ozone (source field `P_OZONE`)."
+    },
+    {
+      "name": "P_DSLPM",
+      "type": "double",
+      "description": "Diesel Particulate Matter (source field `P_DSLPM`)."
+    },
+    {
+      "name": "P_CANCER",
+      "type": "double",
+      "description": "AirToxics Cancer Risk (source field `P_CANCER`)."
+    },
+    {
+      "name": "P_RESP",
+      "type": "double",
+      "description": "Air Toxics Respiratory HI (source field `P_RESP`)."
+    },
+    {
+      "name": "P_RSEI_AIR",
+      "type": "double",
+      "description": "Toxic Releases to Air (source field `P_RSEI_AIR`)."
+    },
+    {
+      "name": "P_PTRAF",
+      "type": "double",
+      "description": "Traffic Proximity (source field `P_PTRAF`)."
+    },
+    {
+      "name": "P_LDPNT",
+      "type": "integer",
+      "description": "Lead Paint (source field `P_LDPNT`)."
+    },
+    {
+      "name": "P_PNPL",
+      "type": "double",
+      "description": "Superfund Proximity (source field `P_PNPL`)."
+    },
+    {
+      "name": "P_PRMP",
+      "type": "double",
+      "description": "RMP Facility Proximity (source field `P_PRMP`)."
+    },
+    {
+      "name": "P_PTSDF",
+      "type": "double",
+      "description": "Hazardous Waste Proximity (source field `P_PTSDF`)."
+    },
+    {
+      "name": "P_UST",
+      "type": "double",
+      "description": "Underground Storage Tanks (source field `P_UST`)."
+    },
+    {
+      "name": "P_PWDIS",
+      "type": "double",
+      "description": "Wastewater Discharge (source field `P_PWDIS`)."
+    },
+    {
+      "name": "P_D2_PM25",
+      "type": "double",
+      "description": "Particulate Matter 2.5 EJ Index (source field `P_D2_PM25`)."
+    },
+    {
+      "name": "P_D5_PM25",
+      "type": "double",
+      "description": "Particulate Matter 2.5 Supplemental Index (source field `P_D5_PM25`)."
+    },
+    {
+      "name": "P_D2_OZONE",
+      "type": "double",
+      "description": "Ozone EJ Index (source field `P_D2_OZONE`)."
+    },
+    {
+      "name": "P_D5_OZONE",
+      "type": "double",
+      "description": "Ozone Supplemental Index (source field `P_D5_OZONE`)."
+    },
+    {
+      "name": "P_D2_DSLPM",
+      "type": "double",
+      "description": "Diesel Particulate Matter EJ Index (source field `P_D2_DSLPM`)."
+    },
+    {
+      "name": "P_D5_DSLPM",
+      "type": "double",
+      "description": "Diesel Particulate Matter Supplemental Index (source field `P_D5_DSLPM`)."
+    },
+    {
+      "name": "P_D2_CANCER",
+      "type": "double",
+      "description": "Air Toxics Cancer Risk EJ Index (source field `P_D2_CANCER`)."
+    },
+    {
+      "name": "P_D5_CANCER",
+      "type": "double",
+      "description": "Air Toxics Cancer Risk Supplemental Index (source field `P_D5_CANCER`)."
+    },
+    {
+      "name": "P_D2_RESP",
+      "type": "double",
+      "description": "Air Toxics Respiratory HI EJ Index (source field `P_D2_RESP`)."
+    },
+    {
+      "name": "P_D5_RESP",
+      "type": "double",
+      "description": "Air Toxics Respiratory HI Supplemental Index (source field `P_D5_RESP`)."
+    },
+    {
+      "name": "P_D2_RSEI_AIR",
+      "type": "double",
+      "description": "Toxic Releases to Air EJ Index (source field `P_D2_RSEI_AIR`)."
+    },
+    {
+      "name": "P_D5_RSEI_AIR",
+      "type": "double",
+      "description": "Toxic Releases to Air Supplemental Index (source field `P_D5_RSEI_AIR`)."
+    },
+    {
+      "name": "P_D2_PTRAF",
+      "type": "double",
+      "description": "Traffic Proximity EJ Index (source field `P_D2_PTRAF`)."
+    },
+    {
+      "name": "P_D5_PTRAF",
+      "type": "double",
+      "description": "Traffic Proximity Supplemental Index (source field `P_D5_PTRAF`)."
+    },
+    {
+      "name": "P_D2_LDPNT",
+      "type": "integer",
+      "description": "Lead Paint EJ Index (source field `P_D2_LDPNT`)."
+    },
+    {
+      "name": "P_D5_LDPNT",
+      "type": "integer",
+      "description": "Lead Paint Supplemental Index (source field `P_D5_LDPNT`)."
+    },
+    {
+      "name": "P_D2_PNPL",
+      "type": "double",
+      "description": "Superfund Proximity EJ Index (source field `P_D2_PNPL`)."
+    },
+    {
+      "name": "P_D5_PNPL",
+      "type": "double",
+      "description": "Superfund Proximity Supplemental Index (source field `P_D5_PNPL`)."
+    },
+    {
+      "name": "P_D2_PRMP",
+      "type": "double",
+      "description": "RMP Facility Proximity EJ Index (source field `P_D2_PRMP`)."
+    },
+    {
+      "name": "P_D5_PRMP",
+      "type": "double",
+      "description": "RMP Facility Proximity Supplemental Index (source field `P_D5_PRMP`)."
+    },
+    {
+      "name": "P_D2_PTSDF",
+      "type": "double",
+      "description": "Hazardous Waste Proximity EJ Index (source field `P_D2_PTSDF`)."
+    },
+    {
+      "name": "P_D5_PTSDF",
+      "type": "double",
+      "description": "Hazardous Waste Proximity Supplemental Index (source field `P_D5_PTSDF`)."
+    },
+    {
+      "name": "P_D2_UST",
+      "type": "double",
+      "description": "Underground Storage Tanks EJ Index (source field `P_D2_UST`)."
+    },
+    {
+      "name": "P_D5_UST",
+      "type": "double",
+      "description": "Underground Storage Tanks Supplemental Index (source field `P_D5_UST`)."
+    },
+    {
+      "name": "P_D2_PWDIS",
+      "type": "double",
+      "description": "Wastewater Discharge EJ Index (source field `P_D2_PWDIS`)."
+    },
+    {
+      "name": "P_D5_PWDIS",
+      "type": "double",
+      "description": "Wastewater Discharge Supplemental Index (source field `P_D5_PWDIS`)."
+    },
+    {
+      "name": "B_DEMOGIDX_2",
+      "type": "integer",
+      "description": "Source attribute `B_DEMOGIDX_2` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_DEMOGIDX_5",
+      "type": "integer",
+      "description": "Source attribute `B_DEMOGIDX_5` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_PEOPCOLORPCT",
+      "type": "integer",
+      "description": "Source attribute `B_PEOPCOLORPCT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_LOWINCPCT",
+      "type": "integer",
+      "description": "Source attribute `B_LOWINCPCT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_UNEMPPCT",
+      "type": "integer",
+      "description": "Source attribute `B_UNEMPPCT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_LINGISOPCT",
+      "type": "integer",
+      "description": "Source attribute `B_LINGISOPCT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_LESSHSPCT",
+      "type": "integer",
+      "description": "Source attribute `B_LESSHSPCT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_UNDER5PCT",
+      "type": "integer",
+      "description": "Source attribute `B_UNDER5PCT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_OVER64PCT",
+      "type": "integer",
+      "description": "Source attribute `B_OVER64PCT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_LIFEEXPPCT",
+      "type": "double",
+      "description": "Source attribute `B_LIFEEXPPCT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_PM25",
+      "type": "double",
+      "description": "Source attribute `B_PM25` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_OZONE",
+      "type": "double",
+      "description": "Source attribute `B_OZONE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_DSLPM",
+      "type": "double",
+      "description": "Source attribute `B_DSLPM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_CANCER",
+      "type": "double",
+      "description": "Source attribute `B_CANCER` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_RESP",
+      "type": "double",
+      "description": "Source attribute `B_RESP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_RSEI_AIR",
+      "type": "double",
+      "description": "Source attribute `B_RSEI_AIR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_PTRAF",
+      "type": "double",
+      "description": "Source attribute `B_PTRAF` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_LDPNT",
+      "type": "integer",
+      "description": "Source attribute `B_LDPNT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_PNPL",
+      "type": "double",
+      "description": "Source attribute `B_PNPL` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_PRMP",
+      "type": "double",
+      "description": "Source attribute `B_PRMP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_PTSDF",
+      "type": "double",
+      "description": "Source attribute `B_PTSDF` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_UST",
+      "type": "double",
+      "description": "Source attribute `B_UST` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_PWDIS",
+      "type": "double",
+      "description": "Source attribute `B_PWDIS` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D2_PM25",
+      "type": "double",
+      "description": "Source attribute `B_D2_PM25` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D5_PM25",
+      "type": "double",
+      "description": "Source attribute `B_D5_PM25` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D2_OZONE",
+      "type": "double",
+      "description": "Source attribute `B_D2_OZONE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D5_OZONE",
+      "type": "double",
+      "description": "Source attribute `B_D5_OZONE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D2_DSLPM",
+      "type": "double",
+      "description": "Source attribute `B_D2_DSLPM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D5_DSLPM",
+      "type": "double",
+      "description": "Source attribute `B_D5_DSLPM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D2_CANCER",
+      "type": "double",
+      "description": "Source attribute `B_D2_CANCER` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D5_CANCER",
+      "type": "double",
+      "description": "Source attribute `B_D5_CANCER` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D2_RESP",
+      "type": "double",
+      "description": "Source attribute `B_D2_RESP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D5_RESP",
+      "type": "double",
+      "description": "Source attribute `B_D5_RESP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D2_RSEI_AIR",
+      "type": "double",
+      "description": "Source attribute `B_D2_RSEI_AIR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D5_RSEI_AIR",
+      "type": "double",
+      "description": "Source attribute `B_D5_RSEI_AIR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D2_PTRAF",
+      "type": "double",
+      "description": "Source attribute `B_D2_PTRAF` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D5_PTRAF",
+      "type": "double",
+      "description": "Source attribute `B_D5_PTRAF` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D2_LDPNT",
+      "type": "integer",
+      "description": "Source attribute `B_D2_LDPNT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D5_LDPNT",
+      "type": "integer",
+      "description": "Source attribute `B_D5_LDPNT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D2_PNPL",
+      "type": "double",
+      "description": "Source attribute `B_D2_PNPL` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D5_PNPL",
+      "type": "double",
+      "description": "Source attribute `B_D5_PNPL` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D2_PRMP",
+      "type": "double",
+      "description": "Source attribute `B_D2_PRMP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D5_PRMP",
+      "type": "double",
+      "description": "Source attribute `B_D5_PRMP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D2_PTSDF",
+      "type": "double",
+      "description": "Source attribute `B_D2_PTSDF` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D5_PTSDF",
+      "type": "double",
+      "description": "Source attribute `B_D5_PTSDF` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D2_UST",
+      "type": "double",
+      "description": "Source attribute `B_D2_UST` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D5_UST",
+      "type": "double",
+      "description": "Source attribute `B_D5_UST` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D2_PWDIS",
+      "type": "double",
+      "description": "Source attribute `B_D2_PWDIS` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "B_D5_PWDIS",
+      "type": "double",
+      "description": "Source attribute `B_D5_PWDIS` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "T_DEMOGIDX_2",
+      "type": "string",
+      "description": "Demographic Index  (source field `T_DEMOGIDX_2`)."
+    },
+    {
+      "name": "T_DEMOGIDX_5",
+      "type": "string",
+      "description": "Supplemental Demographic Index (source field `T_DEMOGIDX_5`)."
+    },
+    {
+      "name": "T_PEOPCOLORPCT",
+      "type": "string",
+      "description": "People of color (source field `T_PEOPCOLORPCT`)."
+    },
+    {
+      "name": "T_LOWINCPCT",
+      "type": "string",
+      "description": "Low Income (source field `T_LOWINCPCT`)."
+    },
+    {
+      "name": "T_UNEMPPCT",
+      "type": "string",
+      "description": "Unemployment Rate (source field `T_UNEMPPCT`)."
+    },
+    {
+      "name": "T_LINGISOPCT",
+      "type": "string",
+      "description": "Limited English Speaking (source field `T_LINGISOPCT`)."
+    },
+    {
+      "name": "T_LESSHSPCT",
+      "type": "string",
+      "description": "Less Than High School Education (source field `T_LESSHSPCT`)."
+    },
+    {
+      "name": "T_UNDER5PCT",
+      "type": "string",
+      "description": "Under Age 5 (source field `T_UNDER5PCT`)."
+    },
+    {
+      "name": "T_OVER64PCT",
+      "type": "string",
+      "description": "Over Age 64 (source field `T_OVER64PCT`)."
+    },
+    {
+      "name": "T_LIFEEXPPCT",
+      "type": "string",
+      "description": "Low Life Expectancy (source field `T_LIFEEXPPCT`)."
+    },
+    {
+      "name": "T_PM25",
+      "type": "string",
+      "description": "Particulate Matter 2.5 (source field `T_PM25`)."
+    },
+    {
+      "name": "T_OZONE",
+      "type": "string",
+      "description": "Ozone (source field `T_OZONE`)."
+    },
+    {
+      "name": "T_DSLPM",
+      "type": "string",
+      "description": "Diesel Particulate Matter (source field `T_DSLPM`)."
+    },
+    {
+      "name": "T_CANCER",
+      "type": "string",
+      "description": "AirToxics Cancer Risk (source field `T_CANCER`)."
+    },
+    {
+      "name": "T_RESP",
+      "type": "string",
+      "description": "Air Toxics Respiratory HI (source field `T_RESP`)."
+    },
+    {
+      "name": "T_RSEI_AIR",
+      "type": "string",
+      "description": "Toxic Releases to Air (source field `T_RSEI_AIR`)."
+    },
+    {
+      "name": "T_PTRAF",
+      "type": "string",
+      "description": "Traffic Proximity (source field `T_PTRAF`)."
+    },
+    {
+      "name": "T_LDPNT",
+      "type": "string",
+      "description": "Lead Paint (source field `T_LDPNT`)."
+    },
+    {
+      "name": "T_PNPL",
+      "type": "string",
+      "description": "Superfund Proximity (source field `T_PNPL`)."
+    },
+    {
+      "name": "T_PRMP",
+      "type": "string",
+      "description": "RMP Facility Proximity (source field `T_PRMP`)."
+    },
+    {
+      "name": "T_PTSDF",
+      "type": "string",
+      "description": "Hazardous Waste Proximity (source field `T_PTSDF`)."
+    },
+    {
+      "name": "T_UST",
+      "type": "string",
+      "description": "Underground Storage Tanks (source field `T_UST`)."
+    },
+    {
+      "name": "T_PWDIS",
+      "type": "string",
+      "description": "Wastewater Discharge (source field `T_PWDIS`)."
+    },
+    {
+      "name": "T_D2_PM25",
+      "type": "string",
+      "description": "Particulate Matter 2.5 EJ Index (source field `T_D2_PM25`)."
+    },
+    {
+      "name": "T_D5_PM25",
+      "type": "string",
+      "description": "Particulate Matter 2.5 Supplemental Index (source field `T_D5_PM25`)."
+    },
+    {
+      "name": "T_D2_OZONE",
+      "type": "string",
+      "description": "Ozone EJ Index (source field `T_D2_OZONE`)."
+    },
+    {
+      "name": "T_D5_OZONE",
+      "type": "string",
+      "description": "Ozone Supplemental Index (source field `T_D5_OZONE`)."
+    },
+    {
+      "name": "T_D2_DSLPM",
+      "type": "string",
+      "description": "Diesel Particulate Matter EJ Index (source field `T_D2_DSLPM`)."
+    },
+    {
+      "name": "T_D5_DSLPM",
+      "type": "string",
+      "description": "Diesel Particulate Matter Supplemental Index (source field `T_D5_DSLPM`)."
+    },
+    {
+      "name": "T_D2_CANCER",
+      "type": "string",
+      "description": "Air Toxics Cancer Risk EJ Index (source field `T_D2_CANCER`)."
+    },
+    {
+      "name": "T_D5_CANCER",
+      "type": "string",
+      "description": "Air Toxics Cancer Risk Supplemental Index (source field `T_D5_CANCER`)."
+    },
+    {
+      "name": "T_D2_RESP",
+      "type": "string",
+      "description": "Air Toxics Respiratory HI EJ Index (source field `T_D2_RESP`)."
+    },
+    {
+      "name": "T_D5_RESP",
+      "type": "string",
+      "description": "Air Toxics Respiratory HI Supplemental Index (source field `T_D5_RESP`)."
+    },
+    {
+      "name": "T_D2_RSEI_AIR",
+      "type": "string",
+      "description": "Toxic Releases to Air EJ Index (source field `T_D2_RSEI_AIR`)."
+    },
+    {
+      "name": "T_D5_RSEI_AIR",
+      "type": "string",
+      "description": "Toxic Releases to Air Supplemental Index (source field `T_D5_RSEI_AIR`)."
+    },
+    {
+      "name": "T_D2_PTRAF",
+      "type": "string",
+      "description": "Traffic Proximity EJ Index (source field `T_D2_PTRAF`)."
+    },
+    {
+      "name": "T_D5_PTRAF",
+      "type": "string",
+      "description": "Traffic Proximity Supplemental Index (source field `T_D5_PTRAF`)."
+    },
+    {
+      "name": "T_D2_LDPNT",
+      "type": "string",
+      "description": "Lead Paint EJ Index (source field `T_D2_LDPNT`)."
+    },
+    {
+      "name": "T_D5_LDPNT",
+      "type": "string",
+      "description": "Lead Paint Supplemental Index (source field `T_D5_LDPNT`)."
+    },
+    {
+      "name": "T_D2_PNPL",
+      "type": "string",
+      "description": "Superfund Proximity EJ Index (source field `T_D2_PNPL`)."
+    },
+    {
+      "name": "T_D5_PNPL",
+      "type": "string",
+      "description": "Superfund Proximity Supplemental Index (source field `T_D5_PNPL`)."
+    },
+    {
+      "name": "T_D2_PRMP",
+      "type": "string",
+      "description": "RMP Facility Proximity EJ Index (source field `T_D2_PRMP`)."
+    },
+    {
+      "name": "T_D5_PRMP",
+      "type": "string",
+      "description": "RMP Facility Proximity Supplemental Index (source field `T_D5_PRMP`)."
+    },
+    {
+      "name": "T_D2_PTSDF",
+      "type": "string",
+      "description": "Hazardous Waste Proximity EJ Index (source field `T_D2_PTSDF`)."
+    },
+    {
+      "name": "T_D5_PTSDF",
+      "type": "string",
+      "description": "Hazardous Waste Proximity Supplemental Index (source field `T_D5_PTSDF`)."
+    },
+    {
+      "name": "T_D2_UST",
+      "type": "string",
+      "description": "Underground Storage Tanks EJ Index (source field `T_D2_UST`)."
+    },
+    {
+      "name": "T_D5_UST",
+      "type": "string",
+      "description": "Underground Storage Tanks Supplemental Index (source field `T_D5_UST`)."
+    },
+    {
+      "name": "T_D2_PWDIS",
+      "type": "string",
+      "description": "Wastewater Discharge EJ Index (source field `T_D2_PWDIS`)."
+    },
+    {
+      "name": "T_D5_PWDIS",
+      "type": "string",
+      "description": "Wastewater Discharge Supplemental Index (source field `T_D5_PWDIS`)."
+    },
+    {
+      "name": "AREALAND",
+      "type": "integer",
+      "description": "Source attribute `AREALAND` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AREAWATER",
+      "type": "integer",
+      "description": "Source attribute `AREAWATER` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NPL_CNT",
+      "type": "integer",
+      "description": "Source attribute `NPL_CNT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TSDF_CNT",
+      "type": "integer",
+      "description": "Source attribute `TSDF_CNT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "EXCEED_COUNT_80",
+      "type": "integer",
+      "description": "EJ Indexes Over 80 Percentile (source field `EXCEED_COUNT_80`)."
+    },
+    {
+      "name": "EXCEED_COUNT_80_SUP",
+      "type": "integer",
+      "description": "Supplemental Indexes Over 80 Percentile (source field `EXCEED_COUNT_80_SUP`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 327,
+  "assets": {
+    "data": {
+      "href": "./epa-ejscreen-cameron-2023.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "EPA EJScreen Environmental Justice Indicators by Block Group (2023, Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for EPA EJScreen Environmental Justice Indicators by Block Group (2023, Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 556946,
+      "file:checksum": "1220ff62070250f86caf4c00615883fc7f36f7c87bc03f1d535dacd71cd4e9087056"
+    },
+    "visual": {
+      "href": "./epa-ejscreen-cameron-2023.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EPA EJScreen Environmental Justice Indicators by Block Group (2023, Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of EPA EJScreen Environmental Justice Indicators by Block Group (2023, Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 710979,
+      "file:checksum": "122030c9f289bf93fe8d1172ad552c23a7ebdc9b78bb5bda51c564198b84bd68c626"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for EPA EJScreen Environmental Justice Indicators by Block Group (2023, Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 787,
+      "file:checksum": "1220cda84fe8d130be0ba69a16d19109db62eaced7fc9b0c406b555797d33f413af0"
+    },
+    "thumbnail": {
+      "href": "./epa-ejscreen-cameron-2023.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "EPA EJScreen Environmental Justice Indicators by Block Group (2023, Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for EPA EJScreen Environmental Justice Indicators by Block Group (2023, Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 55929,
+      "file:checksum": "1220855348f6db976e3c21c266b80a54f0854b93776ec85f4045bfecccd9ed9ab4f3"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "EPA EJScreen Environmental Justice Indicators by Block Group (2023, Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "EPA EJScreen Environmental Justice Indicators by Block Group (2023, Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://pedp-ejscreen.azurewebsites.net/",
+      "type": "text/html",
+      "title": "Upstream US Environmental Protection Agency (EPA) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./epa-ejscreen-cameron-2023.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EPA EJScreen Environmental Justice Indicators by Block Group (2023, Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "epa-ejscreen-cameron-2023"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/epa-ejscreen-cameron-2023/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 327,
+  "proj:code": "EPSG:4326"
+}

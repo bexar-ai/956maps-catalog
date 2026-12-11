@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "FAA UAS (Drone) Facility Map LAANC Altitude Ceiling Grid (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../faa-uas-facility-maps.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "faa-uas-facility-maps-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "faa-uas-facility-maps",
+      "paint": {
+        "fill-color": "#D97706",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "faa-uas-facility-maps-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "faa-uas-facility-maps",
+      "paint": {
+        "line-color": "#92400E",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

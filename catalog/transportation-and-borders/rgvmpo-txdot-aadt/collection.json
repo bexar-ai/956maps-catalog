@@ -1,0 +1,334 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rgvmpo-txdot-aadt",
+  "title": "RGVMPO / TxDOT Historical AADT Traffic Counts (2003–2022)",
+  "description": "1,472 regional traffic count stations (719 regional stations (628 in Cameron County), layer 20) with 20-year historical AADT time series (2003-2022). Mirrored from [RGVMPO / TxDOT](https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/TXDOT_AADT/FeatureServer/20) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/rgvmpo-txdot-aadt/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "RGVMPO / TxDOT",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/TXDOT_AADT/FeatureServer/20"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.959892,
+          25.860598,
+          -97.165252,
+          26.439589
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "ID",
+      "type": "integer",
+      "description": "Source attribute `ID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DIST_NM",
+      "type": "string",
+      "description": "Source attribute `DIST_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNTY_NM",
+      "type": "string",
+      "description": "Source attribute `CNTY_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "T_FLAG",
+      "type": "string",
+      "description": "Source attribute `T_FLAG` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2022",
+      "type": "integer",
+      "description": "Source attribute `AADT_2022` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2021",
+      "type": "integer",
+      "description": "Source attribute `AADT_2021` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2020",
+      "type": "integer",
+      "description": "Source attribute `AADT_2020` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2019",
+      "type": "integer",
+      "description": "Source attribute `AADT_2019` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2018",
+      "type": "integer",
+      "description": "Source attribute `AADT_2018` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2017",
+      "type": "integer",
+      "description": "Source attribute `AADT_2017` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2016",
+      "type": "integer",
+      "description": "Source attribute `AADT_2016` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2015",
+      "type": "integer",
+      "description": "Source attribute `AADT_2015` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2014",
+      "type": "integer",
+      "description": "Source attribute `AADT_2014` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2013",
+      "type": "integer",
+      "description": "Source attribute `AADT_2013` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2012",
+      "type": "integer",
+      "description": "Source attribute `AADT_2012` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2011",
+      "type": "integer",
+      "description": "Source attribute `AADT_2011` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2010",
+      "type": "integer",
+      "description": "Source attribute `AADT_2010` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2009",
+      "type": "integer",
+      "description": "Source attribute `AADT_2009` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2008",
+      "type": "integer",
+      "description": "Source attribute `AADT_2008` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2007",
+      "type": "integer",
+      "description": "Source attribute `AADT_2007` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2006",
+      "type": "integer",
+      "description": "Source attribute `AADT_2006` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2005",
+      "type": "integer",
+      "description": "Source attribute `AADT_2005` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2004",
+      "type": "integer",
+      "description": "Source attribute `AADT_2004` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_2003",
+      "type": "integer",
+      "description": "Source attribute `AADT_2003` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ZLEVEL",
+      "type": "integer",
+      "description": "Source attribute `ZLEVEL` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DIST_NBR",
+      "type": "integer",
+      "description": "Source attribute `DIST_NBR` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNTY_NBR",
+      "type": "integer",
+      "description": "Source attribute `CNTY_NBR` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MAP_LBL",
+      "type": "string",
+      "description": "Source attribute `MAP_LBL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ON_ROAD",
+      "type": "string",
+      "description": "Source attribute `ON_ROAD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 719,
+  "geoparquet:feature_count": 719,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./rgvmpo-txdot-aadt.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "RGVMPO / TxDOT Historical AADT Traffic Counts (2003–2022) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for RGVMPO / TxDOT Historical AADT Traffic Counts (2003–2022).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 73534,
+      "file:checksum": "1220b3559cb9e59ac201e2ffd022301513308604810a34c27c54a1f1320077932255"
+    },
+    "visual": {
+      "href": "./rgvmpo-txdot-aadt.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO / TxDOT Historical AADT Traffic Counts (2003–2022) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of RGVMPO / TxDOT Historical AADT Traffic Counts (2003–2022).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 293659,
+      "file:checksum": "1220128f6583fc964754daa72726fb84851c1efcebde6664d87e38e4bde898a3aed1"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for RGVMPO / TxDOT Historical AADT Traffic Counts (2003–2022).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 762,
+      "file:checksum": "1220aab690dbc4d90a5044ea39e3fc0700160c4b9b3101379d0eeff4fda4ad53b329"
+    },
+    "thumbnail": {
+      "href": "./rgvmpo-txdot-aadt.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "RGVMPO / TxDOT Historical AADT Traffic Counts (2003–2022) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for RGVMPO / TxDOT Historical AADT Traffic Counts (2003–2022).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 52448,
+      "file:checksum": "12207852560b191953e3347781d1c39c5d60bcbac491231ad8bbb8b028edd513fad7"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "RGVMPO / TxDOT Historical AADT Traffic Counts (2003–2022) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "RGVMPO / TxDOT Historical AADT Traffic Counts (2003–2022) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/TXDOT_AADT/FeatureServer/20",
+      "type": "text/html",
+      "title": "Upstream RGVMPO / TxDOT source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "RGVMPO / TxDOT Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgvmpo-txdot-aadt.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO / TxDOT Historical AADT Traffic Counts (2003–2022) PMTiles",
+      "pmtiles:layers": [
+        "rgvmpo-txdot-aadt"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/rgvmpo-txdot-aadt/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "HUD Low-Income Housing Tax Credit (LIHTC) Properties (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../hud-lihtc-cameron.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "hud-lihtc-cameron-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "hud-lihtc-cameron",
+      "paint": {
+        "circle-color": "#4338CA",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

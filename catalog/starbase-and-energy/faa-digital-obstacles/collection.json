@@ -1,0 +1,290 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "faa-digital-obstacles",
+  "title": "FAA Digital Obstacle File (DOF) — Starbase Launch Towers, Megabays & Wind Turbines",
+  "description": "Federal Aviation Administration (FAA) Digital Obstacle File (DOF) towers, wind turbines, and man-made vertical obstructions inside Cameron County, Texas (773 obstacles with AGL/AMSL heights in feet, lighting, and marking attributes). Mirrored from [Federal Aviation Administration (FAA ADDS)](https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/Digital_Obstacle_File/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/faa-digital-obstacles/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "FAA",
+    "Mechazilla",
+    "Rio Grande Valley",
+    "SpaceX",
+    "Starbase",
+    "Texas",
+    "aviation",
+    "obstacles",
+    "starbase-and-energy",
+    "towers"
+  ],
+  "providers": [
+    {
+      "name": "Federal Aviation Administration (FAA ADDS)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/Digital_Obstacle_File/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.859988,
+          25.855232,
+          -97.154713,
+          26.343296
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "OAS_Number",
+      "type": "string",
+      "description": "FAA Obstacle Assessment System unique identifier (e.g., `48-210367` = Starbase Mechazilla Launch Tower)."
+    },
+    {
+      "name": "Verified",
+      "type": "string",
+      "description": "Source attribute `Verified` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Country",
+      "type": "string",
+      "description": "Source attribute `Country` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State",
+      "type": "string",
+      "description": "Source attribute `State` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "City",
+      "type": "string",
+      "description": "Source attribute `City` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Lat_DMS",
+      "type": "string",
+      "description": "Source attribute `Lat_DMS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Long_DMS",
+      "type": "string",
+      "description": "Source attribute `Long_DMS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Lat_DD",
+      "type": "string",
+      "description": "Source attribute `Lat_DD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Long_DD",
+      "type": "string",
+      "description": "Source attribute `Long_DD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Type_Code",
+      "type": "string",
+      "description": "FAA obstacle structure type code (`TOWER`, `BLDG`, `WINDMILL`, `STACK`, `CRANE`, etc.)."
+    },
+    {
+      "name": "Quantity",
+      "type": "string",
+      "description": "Source attribute `Quantity` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AGL",
+      "type": "integer",
+      "description": "Obstacle height above ground level in **feet** (FAA DOF)."
+    },
+    {
+      "name": "AMSL",
+      "type": "integer",
+      "description": "Obstacle elevation above mean sea level in **feet** (FAA DOF)."
+    },
+    {
+      "name": "Lighting",
+      "type": "string",
+      "description": "FAA obstacle lighting type code (`R` = red, `D` = medium intensity white & red, `S` = high intensity white, `N` = none)."
+    },
+    {
+      "name": "Horizontal",
+      "type": "string",
+      "description": "Source attribute `Horizontal` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Vertical",
+      "type": "string",
+      "description": "Source attribute `Vertical` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Marking",
+      "type": "string",
+      "description": "Source attribute `Marking` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Study",
+      "type": "string",
+      "description": "Source attribute `Study` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Action",
+      "type": "string",
+      "description": "Source attribute `Action` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Date",
+      "type": "string",
+      "description": "Source attribute `Date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 773,
+  "assets": {
+    "data": {
+      "href": "./faa-digital-obstacles.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "FAA Digital Obstacle File (DOF) — Starbase Launch Towers, Megabays & Wind Turbines (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for FAA Digital Obstacle File (DOF) — Starbase Launch Towers, Megabays & Wind Turbines.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 51179,
+      "file:checksum": "12208d834b92cc0babfc2567b53e93933eba99ad0ebb6981f00addbae03f3f45759a"
+    },
+    "visual": {
+      "href": "./faa-digital-obstacles.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FAA Digital Obstacle File (DOF) — Starbase Launch Towers, Megabays & Wind Turbines Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of FAA Digital Obstacle File (DOF) — Starbase Launch Towers, Megabays & Wind Turbines.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 220495,
+      "file:checksum": "12209168663d6d78329063ab81aca135d549462b05faecc2a11ccb71704848256d59"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for FAA Digital Obstacle File (DOF) — Starbase Launch Towers, Megabays & Wind Turbines.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 799,
+      "file:checksum": "122016456dc9eca5df4904a2b65471e3ade93fde8714a3c1a39f9c611d4746f88282"
+    },
+    "thumbnail": {
+      "href": "./faa-digital-obstacles.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "FAA Digital Obstacle File (DOF) — Starbase Launch Towers, Megabays & Wind Turbines Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for FAA Digital Obstacle File (DOF) — Starbase Launch Towers, Megabays & Wind Turbines.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 62494,
+      "file:checksum": "1220c4d621d8131d0ee72dfd1153e0997961f815df16f3388677f8e2092deaa6163e"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "FAA Digital Obstacle File (DOF) — Starbase Launch Towers, Megabays & Wind Turbines README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "FAA Digital Obstacle File (DOF) — Starbase Launch Towers, Megabays & Wind Turbines agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/Digital_Obstacle_File/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Federal Aviation Administration (FAA ADDS) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./faa-digital-obstacles.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FAA Digital Obstacle File (DOF) — Starbase Launch Towers, Megabays & Wind Turbines PMTiles",
+      "pmtiles:layers": [
+        "faa-digital-obstacles"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/faa-digital-obstacles/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 773,
+  "proj:code": "EPSG:4326"
+}

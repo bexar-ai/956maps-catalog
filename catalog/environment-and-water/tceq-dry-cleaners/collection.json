@@ -1,0 +1,257 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "tceq-dry-cleaners",
+  "title": "TCEQ Operating & Historical Dry Cleaner Registrations (Cameron County)",
+  "description": "Combined TCEQ Operating (`qfph-9bnd`) and Historical (`xcc6-2a52`) Dry Cleaner Remediation Program registrations in Cameron County (important chlorinated-solvent PCE/TCE environmental screening layer), tagged by `registry_status`. Phone numbers, billing addresses, and account numbers have been stripped. Mirrored from [Texas Commission on Environmental Quality (TCEQ) via data.texas.gov](https://data.texas.gov/resource/qfph-9bnd) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/tceq-dry-cleaners/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "TCEQ",
+    "Texas",
+    "dry cleaners",
+    "environment",
+    "environment-and-water",
+    "remediation",
+    "solvents"
+  ],
+  "providers": [
+    {
+      "name": "Texas Commission on Environmental Quality (TCEQ) via data.texas.gov",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://data.texas.gov/resource/qfph-9bnd"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:17Z",
+  "table:columns": [
+    {
+      "name": "registration_id",
+      "type": "string",
+      "description": "Source attribute `registration_id` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "regulated_entity_number_rn",
+      "type": "string",
+      "description": "Source attribute `regulated_entity_number_rn` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "regulated_entity_name",
+      "type": "string",
+      "description": "Source attribute `regulated_entity_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "location_type",
+      "type": "string",
+      "description": "Source attribute `location_type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "expiration_date",
+      "type": "string",
+      "description": "Source attribute `expiration_date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "solvent_fee_status",
+      "type": "string",
+      "description": "Source attribute `solvent_fee_status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "location_address",
+      "type": "string",
+      "description": "Source attribute `location_address` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "location_city",
+      "type": "string",
+      "description": "Source attribute `location_city` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "location_state",
+      "type": "string",
+      "description": "Source attribute `location_state` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "location_zip_code",
+      "type": "string",
+      "description": "Source attribute `location_zip_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "location_zip_code_extension",
+      "type": "string",
+      "description": "Source attribute `location_zip_code_extension` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "location_county",
+      "type": "string",
+      "description": "Source attribute `location_county` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "tceq_region_for_location",
+      "type": "string",
+      "description": "Source attribute `tceq_region_for_location` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "customer_number_cn",
+      "type": "string",
+      "description": "Source attribute `customer_number_cn` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "customer_name",
+      "type": "string",
+      "description": "Source attribute `customer_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "status_year",
+      "type": "string",
+      "description": "Source attribute `status_year` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "fund_eligibility",
+      "type": "boolean",
+      "description": "Source attribute `fund_eligibility` (BOOLEAN; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "gross_receipt_amount",
+      "type": "string",
+      "description": "Source attribute `gross_receipt_amount` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "outlet_number",
+      "type": "string",
+      "description": "Source attribute `outlet_number` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "location_name",
+      "type": "string",
+      "description": "Source attribute `location_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "solvent_type",
+      "type": "string",
+      "description": "Source attribute `solvent_type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "capacity_gallons",
+      "type": "string",
+      "description": "Source attribute `capacity_gallons` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "registry_status",
+      "type": "string",
+      "description": "Source attribute `registry_status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "certificate_status",
+      "type": "string",
+      "description": "Source attribute `certificate_status` (VARCHAR; publisher has not released a separate field definition)."
+    }
+  ],
+  "table:row_count": 222,
+  "assets": {
+    "data": {
+      "href": "./tceq-dry-cleaners.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TCEQ Operating & Historical Dry Cleaner Registrations (Cameron County) (Parquet)",
+      "description": "Primary ZSTD-compressed Parquet table for TCEQ Operating & Historical Dry Cleaner Registrations (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 18470,
+      "file:checksum": "12202518ca11241490af2d10ac9ad1d8c0494d8ff10d2568ef13bdc5107caf948582"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TCEQ Operating & Historical Dry Cleaner Registrations (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TCEQ Operating & Historical Dry Cleaner Registrations (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.texas.gov/resource/qfph-9bnd",
+      "type": "text/html",
+      "title": "Upstream Texas Commission on Environmental Quality (TCEQ) via data.texas.gov source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://data.texas.gov/",
+      "type": "text/html",
+      "title": "Texas Commission on Environmental Quality (TCEQ) via data.texas.gov Terms of Use"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/tceq-dry-cleaners/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

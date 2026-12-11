@@ -1,0 +1,216 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "harlingen-annexations",
+  "title": "City of Harlingen Annexations (1965–2026)",
+  "description": "133 historical annexation polygons spanning 1965 through 2026. Mirrored from [City of Harlingen GIS](https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Annexations_1965_to_2026/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/harlingen-annexations/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Harlingen",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries"
+  ],
+  "providers": [
+    {
+      "name": "City of Harlingen GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Annexations_1965_to_2026/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.795465,
+          26.057046,
+          -97.615324,
+          26.279214
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 133,
+  "table:row_count": 133,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BAS_ID",
+      "type": "string",
+      "description": "BAS ID (source field `BAS_ID`)."
+    },
+    {
+      "name": "Effective_Date",
+      "type": "string",
+      "description": "Effective Date (source field `Effective_Date`)."
+    },
+    {
+      "name": "Authorization_Number",
+      "type": "string",
+      "description": "Authorization Number (source field `Authorization_Number`)."
+    },
+    {
+      "name": "Type_of_Change",
+      "type": "string",
+      "description": "Type of Change (source field `Type_of_Change`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./harlingen-annexations.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Harlingen Annexations (1965–2026) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Harlingen Annexations (1965–2026).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 35550,
+      "file:checksum": "1220889ea98ae1fb3589c69e7fc658364266398e57bdedf6ac4837b0024643de1963"
+    },
+    "visual": {
+      "href": "./harlingen-annexations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Annexations (1965–2026) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Harlingen Annexations (1965–2026).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 28577,
+      "file:checksum": "122076aa8feb3303a53ea3119c35d5a95b7e9f37b61e9cee446218ee1598a4347c68"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Harlingen Annexations (1965–2026).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 727,
+      "file:checksum": "1220f695b825de56f4657c09b6615fcaca0e6e9751d2a1a7b912b83f1de24db8ae36"
+    },
+    "thumbnail": {
+      "href": "./harlingen-annexations.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Harlingen Annexations (1965–2026) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Harlingen Annexations (1965–2026).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 38376,
+      "file:checksum": "12202850c7963a7c0cb2ae92c79fdd65a3a4e7d5acebffb10fb239d5884637608921"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Annexations (1965–2026) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Annexations (1965–2026) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Annexations_1965_to_2026/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Harlingen GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Harlingen GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./harlingen-annexations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Annexations (1965–2026) PMTiles",
+      "pmtiles:layers": [
+        "harlingen-annexations"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/harlingen-annexations/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

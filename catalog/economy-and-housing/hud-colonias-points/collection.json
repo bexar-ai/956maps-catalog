@@ -1,0 +1,198 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "hud-colonias-points",
+  "title": "HUD / Texas Border Colonias Communities",
+  "description": "174 HUD / Texas Border Colonias community point locations strictly inside Cameron County, Texas. Mirrored from [U.S. Department of Housing and Urban Development](https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/COLONIAS_COMMUNITIES/FeatureServer/2) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/hud-colonias-points/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "economy-and-housing"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Department of Housing and Urban Development",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/COLONIAS_COMMUNITIES/FeatureServer/2"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.857526,
+          25.859837,
+          -97.252382,
+          26.344406
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:49Z",
+  "table:columns": [
+    {
+      "name": "STUSAB",
+      "type": "string",
+      "description": "Source attribute `STUSAB` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ID",
+      "type": "string",
+      "description": "Source attribute `ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 174,
+  "geoparquet:feature_count": 174,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./hud-colonias-points.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "HUD / Texas Border Colonias Communities (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for HUD / Texas Border Colonias Communities.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 10878,
+      "file:checksum": "12208979bf445e7bcfe87aa8389559ca2157bb3bb6aa41df510d459f24337b77d8ea"
+    },
+    "visual": {
+      "href": "./hud-colonias-points.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HUD / Texas Border Colonias Communities Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of HUD / Texas Border Colonias Communities.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 40613,
+      "file:checksum": "1220731e51b4cea3ffa01d663adf859e4ed1aa626db2da223ff3d5828fa57b7461dc"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for HUD / Texas Border Colonias Communities.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 748,
+      "file:checksum": "122052dcb8010b08bb423b9e0e4ff8615dd637408266d11b1c899b53d5c997f53d2e"
+    },
+    "thumbnail": {
+      "href": "./hud-colonias-points.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "HUD / Texas Border Colonias Communities Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for HUD / Texas Border Colonias Communities.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 41119,
+      "file:checksum": "122028f647b4f8031f0263109bf902e70772d516ff5b3fb04d9046b7f2e83a030a2b"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "HUD / Texas Border Colonias Communities README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "HUD / Texas Border Colonias Communities agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/COLONIAS_COMMUNITIES/FeatureServer/2",
+      "type": "text/html",
+      "title": "Upstream U.S. Department of Housing and Urban Development source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./hud-colonias-points.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "HUD / Texas Border Colonias Communities PMTiles",
+      "pmtiles:layers": [
+        "hud-colonias-points"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/hud-colonias-points/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

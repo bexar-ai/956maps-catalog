@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "TxDOT Commercial Seaports (Port of Brownsville & Port Isabel) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../txdot-seaports.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "txdot-seaports-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "txdot-seaports",
+      "paint": {
+        "circle-color": "#2B6CB0",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-annexation-history",
+  "title": "City of Brownsville Annexation History",
+  "description": "170 historical annexation polygons showing Brownsville's spatial growth over time (updated May 2026). Mirrored from [City of Brownsville GIS](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/COB_Annexation_History_view/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/cob-annexation-history/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/COB_Annexation_History_view/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.646961,
+          25.839995,
+          -97.273595,
+          26.215871
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:45Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 170,
+  "table:row_count": 170,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "Id",
+      "type": "double",
+      "description": "Source attribute `Id` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Year_Annex",
+      "type": "string",
+      "description": "Source attribute `Year_Annex` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "De_Annex",
+      "type": "string",
+      "description": "Source attribute `De_Annex` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Comments",
+      "type": "string",
+      "description": "Source attribute `Comments` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Ordinance_",
+      "type": "string",
+      "description": "Source attribute `Ordinance_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Acreage",
+      "type": "double",
+      "description": "Source attribute `Acreage` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SquareMiles",
+      "type": "double",
+      "description": "Source attribute `SquareMiles` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-annexation-history.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Brownsville Annexation History (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Brownsville Annexation History.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 71441,
+      "file:checksum": "122008f28e8c6e51409e6e81f1546294b77882805cf76b83c54217d0106d0547d9a9"
+    },
+    "visual": {
+      "href": "./cob-annexation-history.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Annexation History Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Brownsville Annexation History.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 224258,
+      "file:checksum": "12200f70f1e096e076ef06054ad0b14713a18942f3526c137cf4801cfb6e31c2ac7f"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Brownsville Annexation History.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 727,
+      "file:checksum": "1220368a32b61240f28d43ccd7dd42c0a72754558a33da4ac2c44e08e4a7decf0ceb"
+    },
+    "thumbnail": {
+      "href": "./cob-annexation-history.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Brownsville Annexation History Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Brownsville Annexation History.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 55712,
+      "file:checksum": "1220d7d7abbac9079303932fd368b3ff253ddf7b31b42062e107f46772aa2d771028"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Annexation History README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Annexation History agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/COB_Annexation_History_view/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-annexation-history.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Annexation History PMTiles",
+      "pmtiles:layers": [
+        "cob-annexation-history"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/cob-annexation-history/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

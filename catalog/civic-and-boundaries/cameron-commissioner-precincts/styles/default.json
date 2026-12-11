@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "Cameron County Commissioner Precincts — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-commissioner-precincts.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-commissioner-precincts-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cameron-commissioner-precincts",
+      "paint": {
+        "fill-color": "#0F4C5C",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cameron-commissioner-precincts-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cameron-commissioner-precincts",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

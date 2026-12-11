@@ -1,0 +1,309 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rgvmpo-tip-2027-2030",
+  "title": "RGVMPO Transportation Improvement Program (FY 2027–2030 TIP)",
+  "description": "47 regional FY2027-2030 TIP highway/transit/bike-ped projects (22 in Cameron County), updated Aug 2026. Mirrored from [Rio Grande Valley Metropolitan Planning Organization](https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/FY27_30_AUG_2026/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/rgvmpo-tip-2027-2030/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "Rio Grande Valley Metropolitan Planning Organization",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/FY27_30_AUG_2026/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.960557,
+          25.885417,
+          -97.174973,
+          26.293893
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "integer",
+      "description": "Source attribute `FID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CSJ",
+      "type": "string",
+      "description": "Source attribute `CSJ` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Year",
+      "type": "string",
+      "description": "Source attribute `Year` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Project_Ph",
+      "type": "string",
+      "description": "Source attribute `Project_Ph` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Highway",
+      "type": "string",
+      "description": "Source attribute `Highway` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "From_",
+      "type": "string",
+      "description": "Source attribute `From_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "To_",
+      "type": "string",
+      "description": "To (source field `To_`)."
+    },
+    {
+      "name": "Prjct_Desc",
+      "type": "string",
+      "description": "Source attribute `Prjct_Desc` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Prjct_spns",
+      "type": "string",
+      "description": "Source attribute `Prjct_spns` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Cat_1",
+      "type": "integer",
+      "description": "Source attribute `Cat_1` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Cat_2",
+      "type": "double",
+      "description": "Source attribute `Cat_2` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Cat_3",
+      "type": "string",
+      "description": "Source attribute `Cat_3` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Cat__4__5_",
+      "type": "string",
+      "description": "Source attribute `Cat__4__5_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Cat_7",
+      "type": "string",
+      "description": "Source attribute `Cat_7` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Cat_8",
+      "type": "string",
+      "description": "Source attribute `Cat_8` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Cat_9",
+      "type": "integer",
+      "description": "Source attribute `Cat_9` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CAT_10_CBI",
+      "type": "double",
+      "description": "Source attribute `CAT_10_CBI` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CAT_10_Ear",
+      "type": "double",
+      "description": "Source attribute `CAT_10_Ear` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Cat_11",
+      "type": "double",
+      "description": "Source attribute `Cat_11` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Rider_11",
+      "type": "integer",
+      "description": "Source attribute `Rider_11` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Cat_12",
+      "type": "integer",
+      "description": "Source attribute `Cat_12` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Other_Loca",
+      "type": "double",
+      "description": "Source attribute `Other_Loca` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Notes",
+      "type": "string",
+      "description": "Source attribute `Notes` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Status",
+      "type": "string",
+      "description": "Source attribute `Status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 23,
+  "geoparquet:feature_count": 23,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./rgvmpo-tip-2027-2030.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "RGVMPO Transportation Improvement Program (FY 2027–2030 TIP) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for RGVMPO Transportation Improvement Program (FY 2027–2030 TIP).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 31608,
+      "file:checksum": "12208ff3507f9a191f2ee9a99f0d906220502efe3f50aa669710882bd9babbd765a3"
+    },
+    "visual": {
+      "href": "./rgvmpo-tip-2027-2030.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Transportation Improvement Program (FY 2027–2030 TIP) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of RGVMPO Transportation Improvement Program (FY 2027–2030 TIP).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 99689,
+      "file:checksum": "1220c36e217b36f0657e0ecb0943df969c4e7c9c59c5d061405c8a8e4f2bdea16326"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for RGVMPO Transportation Improvement Program (FY 2027–2030 TIP).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 685,
+      "file:checksum": "122085921610f154757f6ff9cb39059880056e6ea24af2ef12ab6449ba91b7fa810e"
+    },
+    "thumbnail": {
+      "href": "./rgvmpo-tip-2027-2030.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "RGVMPO Transportation Improvement Program (FY 2027–2030 TIP) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for RGVMPO Transportation Improvement Program (FY 2027–2030 TIP).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 34705,
+      "file:checksum": "12208b6c44a4b2dd02fe2e978c0e54491f73a814865c74aba543f21b40a79ec5fbb7"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Transportation Improvement Program (FY 2027–2030 TIP) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Transportation Improvement Program (FY 2027–2030 TIP) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/FY27_30_AUG_2026/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Rio Grande Valley Metropolitan Planning Organization source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Rio Grande Valley Metropolitan Planning Organization Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgvmpo-tip-2027-2030.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Transportation Improvement Program (FY 2027–2030 TIP) PMTiles",
+      "pmtiles:layers": [
+        "rgvmpo-tip-2027-2030"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/rgvmpo-tip-2027-2030/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

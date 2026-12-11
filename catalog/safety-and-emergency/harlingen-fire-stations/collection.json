@@ -1,0 +1,206 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "harlingen-fire-stations",
+  "title": "City of Harlingen Fire Stations",
+  "description": "7 Harlingen Fire Department station locations. Mirrored from [City of Harlingen Fire Department / GIS](https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Harlingen_Fire_Stations/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/harlingen-fire-stations/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Harlingen",
+    "Point",
+    "Rio Grande Valley",
+    "Texas",
+    "safety-and-emergency"
+  ],
+  "providers": [
+    {
+      "name": "City of Harlingen Fire Department / GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Harlingen_Fire_Stations/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.758428,
+          26.166207,
+          -97.658166,
+          26.223272
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:15Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 7,
+  "table:row_count": 7,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "Id",
+      "type": "integer",
+      "description": "Source attribute `Id` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FH_Add",
+      "type": "string",
+      "description": "Source attribute `FH_Add` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Status",
+      "type": "string",
+      "description": "Source attribute `Status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./harlingen-fire-stations.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Harlingen Fire Stations (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Harlingen Fire Stations.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 3839,
+      "file:checksum": "1220b19dea6677b3019fa7b7b60f186340721c665506f6f95e556fec5e1b1bc8e314"
+    },
+    "visual": {
+      "href": "./harlingen-fire-stations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Fire Stations Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Harlingen Fire Stations.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1199,
+      "file:checksum": "1220f29f92e5a6ab308ea72796c731bdb450bfcce3f4796d3b0d71b3af5be6b01a5b"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Harlingen Fire Stations.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 752,
+      "file:checksum": "1220b055fe989c886de079b79540ab0a3c6f18c97eaa190123b19c0a58155ce95fe9"
+    },
+    "thumbnail": {
+      "href": "./harlingen-fire-stations.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Harlingen Fire Stations Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Harlingen Fire Stations.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 43750,
+      "file:checksum": "1220c03064658c54cb31889ad48f0c616c5402aad4858a876c3aeba8a9d430c15685"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Fire Stations README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Fire Stations agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Harlingen_Fire_Stations/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Harlingen Fire Department / GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Harlingen Fire Department / GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./harlingen-fire-stations.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Fire Stations PMTiles",
+      "pmtiles:layers": [
+        "harlingen-fire-stations"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/harlingen-fire-stations/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

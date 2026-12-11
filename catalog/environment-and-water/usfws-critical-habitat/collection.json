@@ -1,0 +1,299 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "usfws-critical-habitat",
+  "title": "USFWS Endangered & Threatened Species Critical Habitat (Cameron County)",
+  "description": "U.S. Fish and Wildlife Service (USFWS) Endangered Species Act Critical Habitat polygons in Cameron County: Final Critical Habitat for Piping Plover (Charadrius melodus) along Boca Chica, Brazos Island, and South Padre Island beaches and wind-tidal flats, plus Proposed Critical Habitat for Rufa Red Knot (Calidris canutus rufa). Mirrored from [U.S. Fish and Wildlife Service (USFWS ECOS)](https://ecos.fws.gov/ecp/report/table/critical-habitat.html) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/usfws-critical-habitat/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Boca Chica",
+    "Cameron County",
+    "Piping Plover",
+    "Rio Grande Valley",
+    "Rufa Red Knot",
+    "Texas",
+    "USFWS",
+    "critical habitat",
+    "endangered species",
+    "environment-and-water"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Fish and Wildlife Service (USFWS ECOS)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://ecos.fws.gov/ecp/report/table/critical-habitat.html"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.450344,
+          25.953385,
+          -97.145781,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:31Z",
+  "table:row_count": 2,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "singlmulti",
+      "type": "string",
+      "description": "Source attribute `singlmulti` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "comname",
+      "type": "string",
+      "description": "Source attribute `comname` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "sciname",
+      "type": "string",
+      "description": "Source attribute `sciname` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "spcode",
+      "type": "string",
+      "description": "Source attribute `spcode` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "vipcode",
+      "type": "string",
+      "description": "Source attribute `vipcode` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "entity_id",
+      "type": "integer",
+      "description": "Source attribute `entity_id` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "unit",
+      "type": "string",
+      "description": "Source attribute `unit` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "subunit",
+      "type": "string",
+      "description": "Source attribute `subunit` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "unitname",
+      "type": "string",
+      "description": "Source attribute `unitname` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "subunitname",
+      "type": "string",
+      "description": "Source attribute `subunitname` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "description": "Source attribute `status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "leadoffice",
+      "type": "integer",
+      "description": "Source attribute `leadoffice` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "coopoffice",
+      "type": "string",
+      "description": "Source attribute `coopoffice` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "coopofmore",
+      "type": "string",
+      "description": "Source attribute `coopofmore` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "fedreg",
+      "type": "string",
+      "description": "Source attribute `fedreg` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "pubdate",
+      "type": "string",
+      "description": "Source attribute `pubdate` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "effectdate",
+      "type": "string",
+      "description": "Source attribute `effectdate` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "vacatedate",
+      "type": "string",
+      "description": "Source attribute `vacatedate` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "accuracy",
+      "type": "string",
+      "description": "Source attribute `accuracy` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "source_id",
+      "type": "integer",
+      "description": "Source attribute `source_id` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "listing_status",
+      "type": "string",
+      "description": "Source attribute `listing_status` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "designation_status",
+      "type": "string",
+      "description": "ESA Critical Habitat rule status (`Final` or `Proposed`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./usfws-critical-habitat.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USFWS Endangered & Threatened Species Critical Habitat (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for USFWS Endangered & Threatened Species Critical Habitat (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 113838,
+      "file:checksum": "122032029651bf239c02ddcf55d4da326094a1e1b7f4f15ccc4979834da878028ba0"
+    },
+    "visual": {
+      "href": "./usfws-critical-habitat.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USFWS Endangered & Threatened Species Critical Habitat (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USFWS Endangered & Threatened Species Critical Habitat (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 38471,
+      "file:checksum": "1220424a2fbe60dfb0bcc165e83ecba4f312a075daa2fb2a1293cdee2c45a7ca3df0"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USFWS Endangered & Threatened Species Critical Habitat (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 760,
+      "file:checksum": "1220778be70674868f43a35cdcc86870ac4e799ebcafba90cd62ef30a7e97018e75e"
+    },
+    "thumbnail": {
+      "href": "./usfws-critical-habitat.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USFWS Endangered & Threatened Species Critical Habitat (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USFWS Endangered & Threatened Species Critical Habitat (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 31129,
+      "file:checksum": "1220462d8fd297535b41ae53fd73410e867bd78cf548515d34988023cd2b4d903116"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USFWS Endangered & Threatened Species Critical Habitat (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USFWS Endangered & Threatened Species Critical Habitat (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://ecos.fws.gov/ecp/report/table/critical-habitat.html",
+      "type": "text/html",
+      "title": "Upstream U.S. Fish and Wildlife Service (USFWS ECOS) source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./usfws-critical-habitat.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USFWS Endangered & Threatened Species Critical Habitat (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "usfws-critical-habitat"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/usfws-critical-habitat/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 2
+}

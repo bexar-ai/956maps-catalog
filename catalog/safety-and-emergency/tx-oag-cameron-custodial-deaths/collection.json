@@ -1,0 +1,249 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "tx-oag-cameron-custodial-deaths",
+  "title": "Texas OAG Custodial Deaths Report — Cameron County (2005–2025)",
+  "description": "Deduplicated statutory Texas Office of the Attorney General (OAG) Custodial Death Reports for Cameron County (2005–2025, 64 unique deaths), combining the authoritative data.texas.gov OAG Socrata feed (`ypvi-69jj`) with Texas Justice Initiative structured attributes while stripping all personal decedent and reporter PII. Mirrored from [Texas Office of the Attorney General / Texas Justice Initiative](https://data.texas.gov/dataset/ypvi-69jj) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/tx-oag-cameron-custodial-deaths/collection.json) or read [AGENTS.md](AGENTS.md) for DuckDB recipes and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "cameron county",
+    "custodial deaths",
+    "in custody",
+    "jail deaths",
+    "public safety",
+    "safety-and-emergency",
+    "tx oag"
+  ],
+  "providers": [
+    {
+      "name": "Texas Office of the Attorney General / Texas Justice Initiative",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.texasattorneygeneral.gov/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2005-12-13T00:00:00Z",
+          "2025-12-30T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:row_count": 64,
+  "table:columns": [
+    {
+      "name": "record_id",
+      "type": "string",
+      "description": "Texas OAG Custodial Death Report identifier (`cdr_cdr_name`)."
+    },
+    {
+      "name": "ori",
+      "type": "string",
+      "description": "Mapped 9-character FBI ORI where applicable."
+    },
+    {
+      "name": "agency_name",
+      "type": "string",
+      "description": "Reporting law enforcement or custodial agency name."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Standardized county name (`Cameron`)."
+    },
+    {
+      "name": "death_date",
+      "type": "datetime",
+      "description": "Calendar date of death (`YYYY-MM-DD`)."
+    },
+    {
+      "name": "year",
+      "type": "integer",
+      "description": "Calendar year of death."
+    },
+    {
+      "name": "death_year",
+      "type": "integer",
+      "description": "Calendar year of death (alias matching statewide schema)."
+    },
+    {
+      "name": "report_date",
+      "type": "datetime",
+      "description": "Date report was filed with Texas OAG (`YYYY-MM-DD`)."
+    },
+    {
+      "name": "manner_of_death",
+      "type": "string",
+      "description": "Classified manner of death (e.g., `NATURAL CAUSES`, `HOMICIDE`, `SUICIDE`, `ACCIDENTAL`)."
+    },
+    {
+      "name": "means_of_death",
+      "type": "string",
+      "description": "Means or cause of death (e.g., `FIREARM`, `MEDICAL`, `HANGING`)."
+    },
+    {
+      "name": "type_of_custody",
+      "type": "string",
+      "description": "Custody stage (`COUNTY JAIL`, `POLICE CUSTODY (PRE-BOOKING)`, `MUNICIPAL JAIL`, etc.)."
+    },
+    {
+      "name": "age",
+      "type": "double",
+      "description": "Decedent age in years (all personal names and DOBs removed)."
+    },
+    {
+      "name": "race",
+      "type": "string",
+      "description": "Reported decedent race/ethnicity."
+    },
+    {
+      "name": "sex",
+      "type": "string",
+      "description": "Reported decedent sex."
+    },
+    {
+      "name": "location_city",
+      "type": "string",
+      "description": "Municipality of death location."
+    },
+    {
+      "name": "death_location_type",
+      "type": "string",
+      "description": "Category of location where death occurred."
+    },
+    {
+      "name": "type_of_offense",
+      "type": "string",
+      "description": "Underlying offense category associated with custody."
+    },
+    {
+      "name": "days_from_custody_to_death",
+      "type": "double",
+      "description": "Days elapsed between custody intake and death."
+    },
+    {
+      "name": "version_number",
+      "type": "integer",
+      "description": "Highest Socrata OAG report revision number retained."
+    },
+    {
+      "name": "source_match",
+      "type": "string",
+      "description": "Provenance flag (`OAG Socrata + TJI Enriched`, `OAG Socrata Only`, or `TJI Only`)."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./tx-oag-cameron-custodial-deaths.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Texas OAG Custodial Deaths Report — Cameron County (2005–2025) (Parquet)",
+      "description": "Primary ZSTD-compressed tabular Parquet dataset (`ROW_GROUP_SIZE=16384`), sorted by `(death_date, record_id)`.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 8733,
+      "file:checksum": "1220db000b837be2fa1ccc28dc9c235e8636e4ca60b07261ee85210aae13d1934cc6"
+    },
+    "thumbnail": {
+      "href": "./tx-oag-cameron-custodial-deaths.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Texas OAG Custodial Deaths Report — Cameron County (2005–2025) Area of Interest Preview",
+      "description": "3:2 (900x600) Cameron County area-of-interest preview for Texas OAG Custodial Deaths Report — Cameron County (2005–2025).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 30016,
+      "file:checksum": "12203b49098faf2e89f437cf2d9d85ccca26ad4ace75e1344daa710f6aa0e30bfb7a"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Texas OAG Custodial Deaths Report — Cameron County (2005–2025) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Texas OAG Custodial Deaths Report — Cameron County (2005–2025) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.texas.gov/dataset/ypvi-69jj",
+      "type": "text/html",
+      "title": "Upstream Texas Office of the Attorney General / Texas Justice Initiative source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.texasattorneygeneral.gov/",
+      "type": "text/html",
+      "title": "Texas Public Information (Texas OAG Art. 49.18, enriched via Texas Justice Initiative)"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/tx-oag-cameron-custodial-deaths/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

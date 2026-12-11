@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "City of Harlingen Storm Sewer Lines — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../harlingen-storm-sewer.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "harlingen-storm-sewer-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "harlingen-storm-sewer",
+      "paint": {
+        "line-color": "#2F6F4E",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

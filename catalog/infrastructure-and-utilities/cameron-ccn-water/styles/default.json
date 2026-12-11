@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "Cameron County Water Utility CCN Service Areas — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-ccn-water.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-ccn-water-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cameron-ccn-water",
+      "paint": {
+        "fill-color": "#0F766E",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cameron-ccn-water-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cameron-ccn-water",
+      "paint": {
+        "line-color": "#1C4532",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

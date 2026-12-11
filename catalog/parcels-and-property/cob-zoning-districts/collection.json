@@ -1,0 +1,236 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-zoning-districts",
+  "title": "City of Brownsville Zoning Districts",
+  "description": "Official municipal zoning districts with ordinance numbers, Z_Cat codes, and acreage. Mirrored from [City of Brownsville GIS](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Zoning_District_Boundaries_view/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/parcels-and-property/cob-zoning-districts/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "parcels-and-property"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Zoning_District_Boundaries_view/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.64697,
+          25.839995,
+          -97.273594,
+          26.215871
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2025-04-01T18:07:29Z",
+          "2026-10-17T02:49:15Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:59Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 580,
+  "table:row_count": 580,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "ORDINANCE_",
+      "type": "string",
+      "description": "Source attribute `ORDINANCE_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMMENTS",
+      "type": "string",
+      "description": "Source attribute `COMMENTS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Z_Cat",
+      "type": "string",
+      "description": "Source attribute `Z_Cat` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ZoningFNI",
+      "type": "string",
+      "description": "Source attribute `ZoningFNI` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LASTUPDATE",
+      "type": "datetime",
+      "description": "Last Update (source field `LASTUPDATE`)."
+    },
+    {
+      "name": "LASTEDITOR",
+      "type": "string",
+      "description": "Last Editor (source field `LASTEDITOR`)."
+    },
+    {
+      "name": "CREATEDATE",
+      "type": "datetime",
+      "description": "Date Created (source field `CREATEDATE`)."
+    },
+    {
+      "name": "Acres",
+      "type": "double",
+      "description": "Source attribute `Acres` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WebLink",
+      "type": "string",
+      "description": "Web Link (source field `WebLink`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-zoning-districts.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Brownsville Zoning Districts (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Brownsville Zoning Districts.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 204556,
+      "file:checksum": "1220eaca627c35ba23b5ddfb9021a9b69f93f229b2db674c3518a32c621b6edb7e9f"
+    },
+    "visual": {
+      "href": "./cob-zoning-districts.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Zoning Districts Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Brownsville Zoning Districts.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 582756,
+      "file:checksum": "1220021c26a1f59816ecf1666a11526512eb8e0d9bc69ac83803f7c5d5081d136319"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Brownsville Zoning Districts.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 715,
+      "file:checksum": "1220a06466652e30326fe7bc699848dcb6d1f3e8b5f62d57e3736cd03f27aef3d5d7"
+    },
+    "thumbnail": {
+      "href": "./cob-zoning-districts.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Brownsville Zoning Districts Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Brownsville Zoning Districts.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 56444,
+      "file:checksum": "12207f791eb57b1146371ad1d4ffc482be09a2fd7fe3bb812681972a0a6062bb73e3"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Zoning Districts README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville Zoning Districts agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Zoning_District_Boundaries_view/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-zoning-districts.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville Zoning Districts PMTiles",
+      "pmtiles:layers": [
+        "cob-zoning-districts"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/parcels-and-property/cob-zoning-districts/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

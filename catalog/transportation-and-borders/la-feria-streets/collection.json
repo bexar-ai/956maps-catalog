@@ -1,0 +1,354 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "la-feria-streets",
+  "title": "City of La Feria 9-1-1 Streets",
+  "description": "409 street centerlines with 9-1-1 address ranges and road classifications (FULL_NAME is street name, not PII). Mirrored from [City of La Feria GIS](https://services3.arcgis.com/xPqNkiqiM7mnZAQv/arcgis/rest/services/LA_FERIA_STREETS_VIEW/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/la-feria-streets/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "City of La Feria GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services3.arcgis.com/xPqNkiqiM7mnZAQv/arcgis/rest/services/LA_FERIA_STREETS_VIEW/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.86411,
+          26.052768,
+          -97.798235,
+          26.192522
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2026-01-10T06:00:00Z",
+          "2026-01-10T06:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "Source attribute `OBJECTID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AUTHORITY_911",
+      "type": "string",
+      "description": "9-1-1 AUTHORITY (source field `AUTHORITY_911`)."
+    },
+    {
+      "name": "LEFTFROM",
+      "type": "double",
+      "description": "LEFT FROM RANGE (source field `LEFTFROM`)."
+    },
+    {
+      "name": "LEFTTO",
+      "type": "double",
+      "description": "LEFT TO RANGE (source field `LEFTTO`)."
+    },
+    {
+      "name": "RIGHTFROM",
+      "type": "double",
+      "description": "RIGHT FROM RANGE (source field `RIGHTFROM`)."
+    },
+    {
+      "name": "RIGHTTO",
+      "type": "double",
+      "description": "RIGHT TO RANGE (source field `RIGHTTO`)."
+    },
+    {
+      "name": "PARITYRIGHT",
+      "type": "double",
+      "description": "PARITY RIGHT (source field `PARITYRIGHT`)."
+    },
+    {
+      "name": "PARTITYLEFT",
+      "type": "double",
+      "description": "PARITY LEFT (source field `PARTITYLEFT`)."
+    },
+    {
+      "name": "FULL_NAME",
+      "type": "string",
+      "description": "FULL NAME (source field `FULL_NAME`)."
+    },
+    {
+      "name": "STPREDIR",
+      "type": "string",
+      "description": "STREET PRE-DIRECTIONAL (source field `STPREDIR`)."
+    },
+    {
+      "name": "STNAME",
+      "type": "string",
+      "description": "STREET NAME (source field `STNAME`)."
+    },
+    {
+      "name": "STTYPE",
+      "type": "string",
+      "description": "STREET TYPE (source field `STTYPE`)."
+    },
+    {
+      "name": "STPOSTDIR",
+      "type": "string",
+      "description": "STREET POST-DIRECTIONAL (source field `STPOSTDIR`)."
+    },
+    {
+      "name": "ROADCLASS",
+      "type": "string",
+      "description": "Source attribute `ROADCLASS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CITY_LEFT",
+      "type": "double",
+      "description": "CITY LEFT (source field `CITY_LEFT`)."
+    },
+    {
+      "name": "CITY_RIGHT",
+      "type": "double",
+      "description": "CITY RIGHT (source field `CITY_RIGHT`)."
+    },
+    {
+      "name": "SUBDIVISION_LEFT",
+      "type": "double",
+      "description": "SUBDIVISION LEFT (source field `SUBDIVISION_LEFT`)."
+    },
+    {
+      "name": "SUBDIVISION_RIGHT",
+      "type": "double",
+      "description": "SUBDIVISION RIGHT (source field `SUBDIVISION_RIGHT`)."
+    },
+    {
+      "name": "ZIPCODE_LEFT",
+      "type": "string",
+      "description": "ZIPCODE LEFT (source field `ZIPCODE_LEFT`)."
+    },
+    {
+      "name": "ZIPCODE_RIGHT",
+      "type": "string",
+      "description": "ZIPCODE RIGHT (source field `ZIPCODE_RIGHT`)."
+    },
+    {
+      "name": "POSTAL_COMMUNITY_LEFT",
+      "type": "double",
+      "description": "POSTAL COMMUNITY LEFT (source field `POSTAL_COMMUNITY_LEFT`)."
+    },
+    {
+      "name": "POSTAL_COMMUNITY_RIGHT",
+      "type": "double",
+      "description": "POSTAL COMMUNITY RIGHT (source field `POSTAL_COMMUNITY_RIGHT`)."
+    },
+    {
+      "name": "JURISDICTION_LEFT",
+      "type": "double",
+      "description": "JURISDICTION LEFT (source field `JURISDICTION_LEFT`)."
+    },
+    {
+      "name": "JURISDICTION_RIGHT",
+      "type": "double",
+      "description": "JURISDICTION RIGHT (source field `JURISDICTION_RIGHT`)."
+    },
+    {
+      "name": "REGION",
+      "type": "double",
+      "description": "Source attribute `REGION` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CREATED",
+      "type": "datetime",
+      "description": "Source attribute `CREATED` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UPDATED",
+      "type": "double",
+      "description": "Source attribute `UPDATED` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UPDATE_NOTES",
+      "type": "double",
+      "description": "UPDATE NOTES (source field `UPDATE_NOTES`)."
+    },
+    {
+      "name": "SOURCE",
+      "type": "string",
+      "description": "Source attribute `SOURCE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMMENT_NOTES",
+      "type": "double",
+      "description": "COMMENTS/NOTES (source field `COMMENT_NOTES`)."
+    },
+    {
+      "name": "STATUS",
+      "type": "integer",
+      "description": "Source attribute `STATUS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PROCESS",
+      "type": "integer",
+      "description": "Source attribute `PROCESS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "QUESTIONS",
+      "type": "double",
+      "description": "Source attribute `QUESTIONS` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 409,
+  "geoparquet:feature_count": 409,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./la-feria-streets.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of La Feria 9-1-1 Streets (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for City of La Feria 9-1-1 Streets.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 62539,
+      "file:checksum": "12207e46b2f38f138f469ba62f16c5d0f1e6109b503254987c85576c135732edbff6"
+    },
+    "visual": {
+      "href": "./la-feria-streets.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of La Feria 9-1-1 Streets Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of La Feria 9-1-1 Streets.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 163728,
+      "file:checksum": "122094f82c31ed8f13b533fb7d5c5e840b734d99221635f4583175736444b4e7eab5"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of La Feria 9-1-1 Streets.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 641,
+      "file:checksum": "12201a2f57159687dc9a6c090738807d466b5884c2b6c45aed3080043a1c88fb80f2"
+    },
+    "thumbnail": {
+      "href": "./la-feria-streets.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of La Feria 9-1-1 Streets Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of La Feria 9-1-1 Streets.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 46012,
+      "file:checksum": "12202d941e9536d949665122add081fb2e7aad58a79c212492020f47a13d558f31e5"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of La Feria 9-1-1 Streets README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of La Feria 9-1-1 Streets agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services3.arcgis.com/xPqNkiqiM7mnZAQv/arcgis/rest/services/LA_FERIA_STREETS_VIEW/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of La Feria GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of La Feria GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./la-feria-streets.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of La Feria 9-1-1 Streets PMTiles",
+      "pmtiles:layers": [
+        "la-feria-streets"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/la-feria-streets/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

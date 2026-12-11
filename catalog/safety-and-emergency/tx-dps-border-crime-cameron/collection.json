@@ -1,0 +1,169 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "tx-dps-border-crime-cameron",
+  "title": "Texas DPS Border & Peer County Crime Summary (Cameron County Benchmark)",
+  "description": "Texas Department of Public Safety (DPS) Border County Crime summary table from data.texas.gov (`2pv3-q62s`) comparing Cameron County (859 reported total in 2021) against 20 peer Texas border and major counties. Mirrored from [Texas Department of Public Safety (via data.texas.gov)](https://data.texas.gov/dataset/2pv3-q62s) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/tx-dps-border-crime-cameron/collection.json) or read [AGENTS.md](AGENTS.md) for DuckDB recipes and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "border crime",
+    "cameron county",
+    "county comparison",
+    "public safety",
+    "rio grande valley",
+    "safety-and-emergency",
+    "tx dps"
+  ],
+  "providers": [
+    {
+      "name": "Texas Department of Public Safety (via data.texas.gov)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://data.texas.gov/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:row_count": 21,
+  "table:columns": [
+    {
+      "name": "year",
+      "type": "integer",
+      "description": "Reporting calendar year (`2021`)."
+    },
+    {
+      "name": "county",
+      "type": "string",
+      "description": "Texas county name (`Cameron` plus 20 peer Texas border/metro counties)."
+    },
+    {
+      "name": "is_cameron",
+      "type": "boolean",
+      "description": "Boolean flag highlighting Cameron County (`true` for Cameron, `false` for peer benchmark counties)."
+    },
+    {
+      "name": "totals_by_county",
+      "type": "integer",
+      "description": "Reported county crime summary total published by Texas DPS."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./tx-dps-border-crime-cameron.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Texas DPS Border & Peer County Crime Summary (Cameron County Benchmark) (Parquet)",
+      "description": "Primary ZSTD-compressed tabular Parquet dataset (`ROW_GROUP_SIZE=16384`).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 1609,
+      "file:checksum": "1220e00bfefeb0fd7a45300e4fd41627fcc7155ac26fca510e67b398b7278706354e"
+    },
+    "thumbnail": {
+      "href": "./tx-dps-border-crime-cameron.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Texas DPS Border & Peer County Crime Summary (Cameron County Benchmark) Area of Interest Preview",
+      "description": "3:2 (900x600) Cameron County area-of-interest preview for Texas DPS Border & Peer County Crime Summary (Cameron County Benchmark).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 30430,
+      "file:checksum": "12201babfbbc32d0b77484cd3c8b98134bb58c86faac3bd1fb0a084f8b06ce0ca081"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Texas DPS Border & Peer County Crime Summary (Cameron County Benchmark) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Texas DPS Border & Peer County Crime Summary (Cameron County Benchmark) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.texas.gov/dataset/2pv3-q62s",
+      "type": "text/html",
+      "title": "Upstream Texas Department of Public Safety (via data.texas.gov) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://data.texas.gov/",
+      "type": "text/html",
+      "title": "Texas Public Information (data.texas.gov)"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/tx-dps-border-crime-cameron/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

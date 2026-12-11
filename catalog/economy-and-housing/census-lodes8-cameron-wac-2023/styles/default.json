@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "US Census LEHD LODES8 Workplace Employment by Census Block (2023, Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../census-lodes8-cameron-wac-2023.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "census-lodes8-cameron-wac-2023-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "census-lodes8-cameron-wac-2023",
+      "paint": {
+        "fill-color": "#4338CA",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "census-lodes8-cameron-wac-2023-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "census-lodes8-cameron-wac-2023",
+      "paint": {
+        "line-color": "#322659",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

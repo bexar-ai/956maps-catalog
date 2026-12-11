@@ -1,0 +1,254 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "usfws-wildlife-refuges",
+  "title": "USFWS National Wildlife Refuges — Laguna Atascosa & Lower Rio Grande Valley NWR",
+  "description": "Authoritative USFWS National Wildlife Refuge ownership and conservation easement polygons in Cameron County, covering Laguna Atascosa National Wildlife Refuge (primary U.S. refuge for the endangered Ocelot) and Lower Rio Grande Valley National Wildlife Refuge (spanning Boca Chica and the Rio Grande wildlife corridor). Mirrored from [U.S. Fish and Wildlife Service (USFWS National Realty)](https://www.fws.gov/refuge/laguna-atascosa) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/usfws-wildlife-refuges/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Laguna Atascosa",
+    "Lower Rio Grande Valley",
+    "National Wildlife Refuge",
+    "Ocelot",
+    "Rio Grande Valley",
+    "Texas",
+    "USFWS",
+    "conservation",
+    "environment-and-water"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Fish and Wildlife Service (USFWS National Realty)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.fws.gov/refuge/laguna-atascosa"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.949457,
+          25.839784,
+          -97.145582,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:35Z",
+  "table:row_count": 5,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "CMPXNAME",
+      "type": "string",
+      "description": "Source attribute `CMPXNAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ORGCODE",
+      "type": "integer",
+      "description": "Source attribute `ORGCODE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MGMTCODE",
+      "type": "integer",
+      "description": "Source attribute `MGMTCODE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LIT",
+      "type": "string",
+      "description": "Source attribute `LIT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATUS",
+      "type": "integer",
+      "description": "Source attribute `STATUS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "INTTYPE1",
+      "type": "string",
+      "description": "Source attribute `INTTYPE1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "INTTYPE2",
+      "type": "string",
+      "description": "Source attribute `INTTYPE2` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RSL_TYPE",
+      "type": "string",
+      "description": "Source attribute `RSL_TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FWSREGION",
+      "type": "string",
+      "description": "Source attribute `FWSREGION` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ORGNAME",
+      "type": "string",
+      "description": "Source attribute `ORGNAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUM_GISACRES",
+      "type": "double",
+      "description": "Source attribute `SUM_GISACRES` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUM_DOCACRES",
+      "type": "double",
+      "description": "Source attribute `SUM_DOCACRES` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CostCenter",
+      "type": "string",
+      "description": "Source attribute `CostCenter` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./usfws-wildlife-refuges.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "USFWS National Wildlife Refuges — Laguna Atascosa & Lower Rio Grande Valley NWR (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for USFWS National Wildlife Refuges — Laguna Atascosa & Lower Rio Grande Valley NWR.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 57971,
+      "file:checksum": "1220a72d1dd47d8f1b88610d4dbd054e00489f1a9a6669a8c786f96f096b3c9531eb"
+    },
+    "visual": {
+      "href": "./usfws-wildlife-refuges.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USFWS National Wildlife Refuges — Laguna Atascosa & Lower Rio Grande Valley NWR Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of USFWS National Wildlife Refuges — Laguna Atascosa & Lower Rio Grande Valley NWR.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 21118,
+      "file:checksum": "122077b961503a87326bc38a2cf73893a872975b6d377a69ecbd2deecb48f8e555d4"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for USFWS National Wildlife Refuges — Laguna Atascosa & Lower Rio Grande Valley NWR.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 770,
+      "file:checksum": "122056a4d4b34da23c0cb3eb12ffc23be2f812e8d461b01467a6ebaf14d02552eff6"
+    },
+    "thumbnail": {
+      "href": "./usfws-wildlife-refuges.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USFWS National Wildlife Refuges — Laguna Atascosa & Lower Rio Grande Valley NWR Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for USFWS National Wildlife Refuges — Laguna Atascosa & Lower Rio Grande Valley NWR.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 41626,
+      "file:checksum": "1220fbf78c28abb765c995a7e3e9c1f958493b33f8eef30a8a7d9ff2c419abf9ea46"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USFWS National Wildlife Refuges — Laguna Atascosa & Lower Rio Grande Valley NWR README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USFWS National Wildlife Refuges — Laguna Atascosa & Lower Rio Grande Valley NWR agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.fws.gov/refuge/laguna-atascosa",
+      "type": "text/html",
+      "title": "Upstream U.S. Fish and Wildlife Service (USFWS National Realty) source"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./usfws-wildlife-refuges.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "USFWS National Wildlife Refuges — Laguna Atascosa & Lower Rio Grande Valley NWR PMTiles",
+      "pmtiles:layers": [
+        "usfws-wildlife-refuges"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/usfws-wildlife-refuges/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 5
+}

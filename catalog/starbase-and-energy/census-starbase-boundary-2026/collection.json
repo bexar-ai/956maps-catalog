@@ -1,0 +1,289 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "census-starbase-boundary-2026",
+  "title": "City of Starbase, TX Official Census Boundary (TIGERweb BAS 2026)",
+  "description": "Official U.S. Census Bureau TIGERweb BAS 2026 incorporated municipal boundary for the City of Starbase, Texas (GEOID 4870070, PLACE 70070, FUNCSTAT A, 3,903,799 sq m / 1.51 sq mi land area at Boca Chica). Mirrored from [U.S. Census Bureau (TIGERweb BAS 2026)](https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/census-starbase-boundary-2026/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Boca Chica",
+    "Cameron County",
+    "Census",
+    "Rio Grande Valley",
+    "SpaceX",
+    "Starbase",
+    "TIGERweb",
+    "Texas",
+    "municipal boundary",
+    "starbase-and-energy"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Census Bureau (TIGERweb BAS 2026)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.263835,
+          25.948584,
+          -97.149007,
+          25.999099
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "AREALAND",
+      "type": "integer",
+      "description": "Land area in square meters (`3,903,799` m² ≈ 1.51 sq mi)."
+    },
+    {
+      "name": "AREAWATER",
+      "type": "integer",
+      "description": "Water area in square meters."
+    },
+    {
+      "name": "BASENAME",
+      "type": "string",
+      "description": "Source attribute `BASENAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CBSAPCI",
+      "type": "string",
+      "description": "Source attribute `CBSAPCI` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CENTLAT",
+      "type": "string",
+      "description": "Source attribute `CENTLAT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CENTLON",
+      "type": "string",
+      "description": "Source attribute `CENTLON` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FUNCSTAT",
+      "type": "string",
+      "description": "Census functional status code (`A` = active government providing primary general-purpose functions)."
+    },
+    {
+      "name": "GEOID",
+      "type": "string",
+      "description": "U.S. Census 7-digit state+place GEOID (`4870070` for Starbase, TX)."
+    },
+    {
+      "name": "INTPTLAT",
+      "type": "string",
+      "description": "Source attribute `INTPTLAT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "INTPTLON",
+      "type": "string",
+      "description": "Source attribute `INTPTLON` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LSADC",
+      "type": "string",
+      "description": "Source attribute `LSADC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MTFCC",
+      "type": "string",
+      "description": "Source attribute `MTFCC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NECTAPCI",
+      "type": "string",
+      "description": "Source attribute `NECTAPCI` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "OID",
+      "type": "string",
+      "description": "Source attribute `OID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLACE",
+      "type": "string",
+      "description": "Source attribute `PLACE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLACECC",
+      "type": "string",
+      "description": "Source attribute `PLACECC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLACENS",
+      "type": "string",
+      "description": "Source attribute `PLACENS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE",
+      "type": "string",
+      "description": "Source attribute `STATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DISP_CLR",
+      "type": "integer",
+      "description": "Source attribute `DISP_CLR` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 1,
+  "assets": {
+    "data": {
+      "href": "./census-starbase-boundary-2026.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Starbase, TX Official Census Boundary (TIGERweb BAS 2026) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for City of Starbase, TX Official Census Boundary (TIGERweb BAS 2026).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 13084,
+      "file:checksum": "122050ab0d48cc616c076280f61e796a615c25295df91fa7d4d0a248d03d4a333d30"
+    },
+    "visual": {
+      "href": "./census-starbase-boundary-2026.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Starbase, TX Official Census Boundary (TIGERweb BAS 2026) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Starbase, TX Official Census Boundary (TIGERweb BAS 2026).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 19529,
+      "file:checksum": "122017bcf47c04a6f62607e631d5035c3bd4bb1b5aaf30f85e376f114e339d373dda"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Starbase, TX Official Census Boundary (TIGERweb BAS 2026).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 789,
+      "file:checksum": "1220e0dec4647b2feedb33ede574149f9a050326278c7c677e091f7a33d40d0ca5cb"
+    },
+    "thumbnail": {
+      "href": "./census-starbase-boundary-2026.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Starbase, TX Official Census Boundary (TIGERweb BAS 2026) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Starbase, TX Official Census Boundary (TIGERweb BAS 2026).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 34601,
+      "file:checksum": "12209882eb312df825937f2537c58fc0531e3553c6d51b67612414f23a733db83a4c"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Starbase, TX Official Census Boundary (TIGERweb BAS 2026) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Starbase, TX Official Census Boundary (TIGERweb BAS 2026) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4",
+      "type": "text/html",
+      "title": "Upstream U.S. Census Bureau (TIGERweb BAS 2026) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./census-starbase-boundary-2026.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Starbase, TX Official Census Boundary (TIGERweb BAS 2026) PMTiles",
+      "pmtiles:layers": [
+        "census-starbase-boundary-2026"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/census-starbase-boundary-2026/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 1,
+  "proj:code": "EPSG:4326"
+}

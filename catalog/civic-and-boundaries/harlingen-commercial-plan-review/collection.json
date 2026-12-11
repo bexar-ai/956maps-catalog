@@ -1,0 +1,231 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "harlingen-commercial-plan-review",
+  "title": "City of Harlingen Commercial Plan Review & Permits Tracker",
+  "description": "145 active commercial development plan review points with permit number, project name, address, type, and review status. Mirrored from [City of Harlingen Planning & Development / GIS](https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/CommercialPlanReviewTracking/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/harlingen-commercial-plan-review/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Harlingen",
+    "Point",
+    "Rio Grande Valley",
+    "Texas",
+    "civic-and-boundaries"
+  ],
+  "providers": [
+    {
+      "name": "City of Harlingen Planning & Development / GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/CommercialPlanReviewTracking/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.770235,
+          26.157816,
+          -97.628671,
+          26.24886
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 145,
+  "table:row_count": 145,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "PermitNumber",
+      "type": "string",
+      "description": "Permit Number (source field `PermitNumber`)."
+    },
+    {
+      "name": "ProjectName",
+      "type": "string",
+      "description": "Project Name (source field `ProjectName`)."
+    },
+    {
+      "name": "ProjectAddress",
+      "type": "string",
+      "description": "Project Address (source field `ProjectAddress`)."
+    },
+    {
+      "name": "PropertyID",
+      "type": "string",
+      "description": "Property ID (source field `PropertyID`)."
+    },
+    {
+      "name": "PermitType",
+      "type": "string",
+      "description": "Permit Type (source field `PermitType`)."
+    },
+    {
+      "name": "CurrentStatus",
+      "type": "string",
+      "description": "Current Status (source field `CurrentStatus`)."
+    },
+    {
+      "name": "StatusDate",
+      "type": "string",
+      "description": "Status Date (source field `StatusDate`)."
+    },
+    {
+      "name": "Apartment",
+      "type": "string",
+      "description": "Source attribute `Apartment` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./harlingen-commercial-plan-review.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Harlingen Commercial Plan Review & Permits Tracker (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Harlingen Commercial Plan Review & Permits Tracker.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 15251,
+      "file:checksum": "122025dbbfceb056e65ce920d4a3a14edaf2bfe805184e2e1ebefd58742cc7e6853d"
+    },
+    "visual": {
+      "href": "./harlingen-commercial-plan-review.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Commercial Plan Review & Permits Tracker Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Harlingen Commercial Plan Review & Permits Tracker.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 20049,
+      "file:checksum": "12200bb566c0ecf34985e6cfd24041d2b8468cbe4cbc9ddf7b7fa02729683090fa32"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Harlingen Commercial Plan Review & Permits Tracker.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 806,
+      "file:checksum": "1220af576ecf6296a38874eb2724455da965dfd9bcfb5514712490bfc40f4d13fc06"
+    },
+    "thumbnail": {
+      "href": "./harlingen-commercial-plan-review.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Harlingen Commercial Plan Review & Permits Tracker Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Harlingen Commercial Plan Review & Permits Tracker.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 45940,
+      "file:checksum": "1220c16ef00c32399ea0dbd5cef11c3e7a25ed1d38ba6b870902975612365d4c7eb5"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Commercial Plan Review & Permits Tracker README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Harlingen Commercial Plan Review & Permits Tracker agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/CommercialPlanReviewTracking/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Harlingen Planning & Development / GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Harlingen Planning & Development / GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./harlingen-commercial-plan-review.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Harlingen Commercial Plan Review & Permits Tracker PMTiles",
+      "pmtiles:layers": [
+        "harlingen-commercial-plan-review"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/harlingen-commercial-plan-review/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

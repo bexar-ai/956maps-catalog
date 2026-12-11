@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of Starbase, TX Municipal Boundary (Incorporated May 2025) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../starbase-city-limits.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "starbase-city-limits-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "starbase-city-limits",
+      "paint": {
+        "fill-color": "#C2410C",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "starbase-city-limits-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "starbase-city-limits",
+      "paint": {
+        "line-color": "#92400E",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

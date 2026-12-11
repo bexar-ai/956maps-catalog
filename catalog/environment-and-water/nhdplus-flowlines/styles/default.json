@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "USGS NHDPlus High-Res Hydrography Flowlines (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../nhdplus-flowlines.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "nhdplus-flowlines-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "nhdplus-flowlines",
+      "paint": {
+        "line-color": "#0F766E",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

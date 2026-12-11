@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "NOAA Historic Tropical Cyclone & Hurricane Tracks (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../noaa-hurricane-tracks.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "noaa-hurricane-tracks-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "noaa-hurricane-tracks",
+      "paint": {
+        "line-color": "#155E75",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

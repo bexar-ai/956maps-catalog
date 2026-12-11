@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "RGVMPO Regional On-Street Bicycle Facilities — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rgvmpo-active-bike-lanes.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "rgvmpo-active-bike-lanes-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "rgvmpo-active-bike-lanes",
+      "paint": {
+        "line-color": "#2B6CB0",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

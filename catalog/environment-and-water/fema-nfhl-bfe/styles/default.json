@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "FEMA NFHL Base Flood Elevation (BFE) Lines (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../fema-nfhl-bfe.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "fema-nfhl-bfe-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "fema-nfhl-bfe",
+      "paint": {
+        "line-color": "#0E7490",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

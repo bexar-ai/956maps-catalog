@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of Brownsville Specific Use Permits (SUP) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cob-zoning-sup.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cob-zoning-sup-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cob-zoning-sup",
+      "paint": {
+        "fill-color": "#C8643B",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cob-zoning-sup-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cob-zoning-sup",
+      "paint": {
+        "line-color": "#7A2F17",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "bls-qcew-cameron-2025",
+  "title": "BLS Quarterly Census of Employment & Wages (QCEW) — Cameron County (2025 Annual)",
+  "description": "US Bureau of Labor Statistics (BLS) 2025 annual Quarterly Census of Employment and Wages (QCEW) for Cameron County, Texas (FIPS 48061), providing NAICS industry establishment counts, annual average employment, total wages, average weekly/annual pay, and location quotients. Mirrored from [US Bureau of Labor Statistics (BLS)](https://www.bls.gov/cew/) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/bls-qcew-cameron-2025/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "bls",
+    "economy",
+    "economy-and-housing",
+    "employment",
+    "naics",
+    "qcew",
+    "tabular",
+    "wages"
+  ],
+  "providers": [
+    {
+      "name": "US Bureau of Labor Statistics (BLS)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.bls.gov/cew/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "table:columns": [
+    {
+      "name": "area_fips",
+      "type": "string",
+      "description": "Source attribute `area_fips` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "own_code",
+      "type": "string",
+      "description": "Source attribute `own_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "industry_code",
+      "type": "string",
+      "description": "Source attribute `industry_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "agglvl_code",
+      "type": "string",
+      "description": "Source attribute `agglvl_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "size_code",
+      "type": "string",
+      "description": "Source attribute `size_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "year",
+      "type": "integer",
+      "description": "Source attribute `year` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "qtr",
+      "type": "string",
+      "description": "Source attribute `qtr` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "disclosure_code",
+      "type": "string",
+      "description": "Source attribute `disclosure_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "annual_avg_estabs",
+      "type": "integer",
+      "description": "Source attribute `annual_avg_estabs` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "annual_avg_emplvl",
+      "type": "integer",
+      "description": "Source attribute `annual_avg_emplvl` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "total_annual_wages",
+      "type": "integer",
+      "description": "Source attribute `total_annual_wages` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "taxable_annual_wages",
+      "type": "integer",
+      "description": "Source attribute `taxable_annual_wages` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "annual_contributions",
+      "type": "integer",
+      "description": "Source attribute `annual_contributions` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "annual_avg_wkly_wage",
+      "type": "integer",
+      "description": "Source attribute `annual_avg_wkly_wage` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "avg_annual_pay",
+      "type": "integer",
+      "description": "Source attribute `avg_annual_pay` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lq_disclosure_code",
+      "type": "string",
+      "description": "Source attribute `lq_disclosure_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lq_annual_avg_estabs",
+      "type": "double",
+      "description": "Source attribute `lq_annual_avg_estabs` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lq_annual_avg_emplvl",
+      "type": "double",
+      "description": "Source attribute `lq_annual_avg_emplvl` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lq_total_annual_wages",
+      "type": "double",
+      "description": "Source attribute `lq_total_annual_wages` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lq_taxable_annual_wages",
+      "type": "double",
+      "description": "Source attribute `lq_taxable_annual_wages` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lq_annual_contributions",
+      "type": "double",
+      "description": "Source attribute `lq_annual_contributions` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lq_annual_avg_wkly_wage",
+      "type": "double",
+      "description": "Source attribute `lq_annual_avg_wkly_wage` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "lq_avg_annual_pay",
+      "type": "double",
+      "description": "Source attribute `lq_avg_annual_pay` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_disclosure_code",
+      "type": "string",
+      "description": "Source attribute `oty_disclosure_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_annual_avg_estabs_chg",
+      "type": "integer",
+      "description": "Source attribute `oty_annual_avg_estabs_chg` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_annual_avg_estabs_pct_chg",
+      "type": "double",
+      "description": "Source attribute `oty_annual_avg_estabs_pct_chg` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_annual_avg_emplvl_chg",
+      "type": "integer",
+      "description": "Source attribute `oty_annual_avg_emplvl_chg` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_annual_avg_emplvl_pct_chg",
+      "type": "double",
+      "description": "Source attribute `oty_annual_avg_emplvl_pct_chg` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_total_annual_wages_chg",
+      "type": "integer",
+      "description": "Source attribute `oty_total_annual_wages_chg` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_total_annual_wages_pct_chg",
+      "type": "double",
+      "description": "Source attribute `oty_total_annual_wages_pct_chg` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_taxable_annual_wages_chg",
+      "type": "integer",
+      "description": "Source attribute `oty_taxable_annual_wages_chg` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_taxable_annual_wages_pct_chg",
+      "type": "double",
+      "description": "Source attribute `oty_taxable_annual_wages_pct_chg` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_annual_contributions_chg",
+      "type": "integer",
+      "description": "Source attribute `oty_annual_contributions_chg` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_annual_contributions_pct_chg",
+      "type": "double",
+      "description": "Source attribute `oty_annual_contributions_pct_chg` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_annual_avg_wkly_wage_chg",
+      "type": "integer",
+      "description": "Source attribute `oty_annual_avg_wkly_wage_chg` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_annual_avg_wkly_wage_pct_chg",
+      "type": "double",
+      "description": "Source attribute `oty_annual_avg_wkly_wage_pct_chg` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_avg_annual_pay_chg",
+      "type": "integer",
+      "description": "Source attribute `oty_avg_annual_pay_chg` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "oty_avg_annual_pay_pct_chg",
+      "type": "double",
+      "description": "Source attribute `oty_avg_annual_pay_pct_chg` (DOUBLE; publisher has not released a separate field definition)."
+    }
+  ],
+  "table:row_count": 1716,
+  "assets": {
+    "data": {
+      "href": "./bls-qcew-cameron-2025.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "BLS Quarterly Census of Employment & Wages (QCEW) — Cameron County (2025 Annual) (Parquet)",
+      "description": "Primary ZSTD-compressed Parquet table for BLS Quarterly Census of Employment & Wages (QCEW) — Cameron County (2025 Annual).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 73027,
+      "file:checksum": "12205562d295783d4c7245a6e898baabda87121ec16b9c7954e49a0e013acf87ec0d"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "BLS Quarterly Census of Employment & Wages (QCEW) — Cameron County (2025 Annual) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "BLS Quarterly Census of Employment & Wages (QCEW) — Cameron County (2025 Annual) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.bls.gov/cew/",
+      "type": "text/html",
+      "title": "Upstream US Bureau of Labor Statistics (BLS) source page"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/bls-qcew-cameron-2025/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

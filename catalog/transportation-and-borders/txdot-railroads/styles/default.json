@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "TxDOT Railroads (incl. Port of Brownsville BRG Shortline, UP, BNSF) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../txdot-railroads.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "txdot-railroads-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "txdot-railroads",
+      "paint": {
+        "line-color": "#0369A1",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rgvmpo-caracara-trails",
+  "title": "Lower Rio Grande Valley Caracara Trails Network",
+  "description": "85 segments of Cameron County's flagship 428-mile regional paddling, hiking, and biking trail network. Mirrored from [RGVMPO / Cameron County Caracara Trails](https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Caracara_Trails_Map/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/rgvmpo-caracara-trails/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "RGVMPO / Cameron County Caracara Trails",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Caracara_Trails_Map/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.870241,
+          25.852204,
+          -97.162871,
+          26.360892
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "Miles",
+      "type": "double",
+      "description": "Miles_ORGDATA (source field `Miles`)."
+    },
+    {
+      "name": "MilesDec",
+      "type": "string",
+      "description": "MilesDec_ORGDATA (source field `MilesDec`)."
+    },
+    {
+      "name": "SOURCE_ID",
+      "type": "string",
+      "description": "Source attribute `SOURCE_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SOURCETYPE",
+      "type": "string",
+      "description": "Source attribute `SOURCETYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Route_Type",
+      "type": "string",
+      "description": "Route_Type_ORGDATA (source field `Route_Type`)."
+    },
+    {
+      "name": "Status",
+      "type": "string",
+      "description": "STATUS (source field `Status`)."
+    },
+    {
+      "name": "TrailLocation",
+      "type": "string",
+      "description": "TrailLocation_ORGDATA (source field `TrailLocation`)."
+    },
+    {
+      "name": "TRAIL_NAME",
+      "type": "string",
+      "description": "TRAIL NAME (source field `TRAIL_NAME`)."
+    },
+    {
+      "name": "SURFACE",
+      "type": "string",
+      "description": "Source attribute `SURFACE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LGCY_TRAIL",
+      "type": "string",
+      "description": "LEGACY TRAIL (source field `LGCY_TRAIL`)."
+    },
+    {
+      "name": "CAT_PROJ",
+      "type": "string",
+      "description": "CATALYST PROJECT (source field `CAT_PROJ`)."
+    },
+    {
+      "name": "DESCRIP",
+      "type": "string",
+      "description": "DESCRIPTION (source field `DESCRIP`)."
+    },
+    {
+      "name": "ON_STREET",
+      "type": "string",
+      "description": "ON-STREET (source field `ON_STREET`)."
+    },
+    {
+      "name": "CONDITION",
+      "type": "string",
+      "description": "Source attribute `CONDITION` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PRG_FUND_TYPE",
+      "type": "string",
+      "description": "PROGRAM FUNDING TYPE (source field `PRG_FUND_TYPE`)."
+    },
+    {
+      "name": "PRG_FUND",
+      "type": "string",
+      "description": "PROGRAM FUND (source field `PRG_FUND`)."
+    },
+    {
+      "name": "COR_TYPE",
+      "type": "string",
+      "description": "CORRIDOR TYPE (source field `COR_TYPE`)."
+    },
+    {
+      "name": "URL",
+      "type": "string",
+      "description": "Source attribute `URL` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PLAN_REFER",
+      "type": "string",
+      "description": "PLAN REFER (source field `PLAN_REFER`)."
+    },
+    {
+      "name": "FACILITY_TYPE",
+      "type": "string",
+      "description": "FACILITY TYPE (source field `FACILITY_TYPE`)."
+    },
+    {
+      "name": "ALTERNATE",
+      "type": "string",
+      "description": "Source attribute `ALTERNATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FACILITY_WIDTH",
+      "type": "string",
+      "description": "Source attribute `FACILITY_WIDTH` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRAIL_MANAGER",
+      "type": "string",
+      "description": "TRAIL MANAGER (source field `TRAIL_MANAGER`)."
+    },
+    {
+      "name": "NETWORK_AUTH_TYPE",
+      "type": "string",
+      "description": "NETWORK AUTHORITY TYPE (source field `NETWORK_AUTH_TYPE`)."
+    },
+    {
+      "name": "NETWORK_AUTH",
+      "type": "string",
+      "description": "NETWORK AUTHORITIES (source field `NETWORK_AUTH`)."
+    },
+    {
+      "name": "FUNDED",
+      "type": "string",
+      "description": "Source attribute `FUNDED` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FAC_DESIGN",
+      "type": "string",
+      "description": "FACILITY DESIGN (source field `FAC_DESIGN`)."
+    },
+    {
+      "name": "LRGV_STATUS",
+      "type": "string",
+      "description": "LRGV STATUS (source field `LRGV_STATUS`)."
+    },
+    {
+      "name": "MilesDec_ORGDATA_All",
+      "type": "double",
+      "description": "Source attribute `MilesDec_ORGDATA_All` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RTC_ID",
+      "type": "double",
+      "description": "RTC ID (source field `RTC_ID`)."
+    },
+    {
+      "name": "Description",
+      "type": "string",
+      "description": "DescriptionNew (source field `Description`)."
+    },
+    {
+      "name": "LearnMoreButton",
+      "type": "string",
+      "description": "Source attribute `LearnMoreButton` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Take_Action",
+      "type": "string",
+      "description": "Source attribute `Take_Action` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 85,
+  "geoparquet:feature_count": 85,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./rgvmpo-caracara-trails.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Lower Rio Grande Valley Caracara Trails Network (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Lower Rio Grande Valley Caracara Trails Network.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 73650,
+      "file:checksum": "122018ff4cff74cd2462fb1e8cbbb6bc5820dfba324eeb9038ab5d295d31a2a6d1ad"
+    },
+    "visual": {
+      "href": "./rgvmpo-caracara-trails.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Lower Rio Grande Valley Caracara Trails Network Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Lower Rio Grande Valley Caracara Trails Network.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 742587,
+      "file:checksum": "12201a47ddf344b4fc3960ba4d7127b5de49c4594edce6b180cbcb12056e94f3c449"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Lower Rio Grande Valley Caracara Trails Network.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 676,
+      "file:checksum": "1220ec2712757a5cb6e512bfe0f6ae35a3604bdf2337998a474a0e242f67edd8d025"
+    },
+    "thumbnail": {
+      "href": "./rgvmpo-caracara-trails.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Lower Rio Grande Valley Caracara Trails Network Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Lower Rio Grande Valley Caracara Trails Network.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 60392,
+      "file:checksum": "1220f0d761de05ddc53116753bc287fc1e9ed6dade7cc5fa73df963f231128284f70"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Lower Rio Grande Valley Caracara Trails Network README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Lower Rio Grande Valley Caracara Trails Network agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Caracara_Trails_Map/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream RGVMPO / Cameron County Caracara Trails source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "RGVMPO / Cameron County Caracara Trails Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgvmpo-caracara-trails.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Lower Rio Grande Valley Caracara Trails Network PMTiles",
+      "pmtiles:layers": [
+        "rgvmpo-caracara-trails"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/rgvmpo-caracara-trails/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

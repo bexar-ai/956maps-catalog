@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "BTS / EIA Petroleum Ports (Port of Brownsville) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../bts-petroleum-ports.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "bts-petroleum-ports-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "bts-petroleum-ports",
+      "paint": {
+        "circle-color": "#1E40AF",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

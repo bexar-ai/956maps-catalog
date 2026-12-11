@@ -1,0 +1,207 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "id": "tx-comptroller-cameron-franchise-tax",
+  "title": "Texas Comptroller Active Franchise Tax Entities (Cameron County)",
+  "description": "Active corporate and LLC franchise tax entities registered in Cameron County, Texas (county code 031) from the Texas Comptroller of Public Accounts, with entity type, charter date, organizational status, city, and ZIP. Taxpayer numbers, SOS file numbers, street addresses, and registered agent names stripped. Mirrored from [Texas Comptroller of Public Accounts](https://data.texas.gov/dataset/Active-Franchise-Tax-Permit-Holders/9cir-efmm) in cloud-native ZSTD Parquet format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/tx-comptroller-cameron-franchise-tax/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "businesses",
+    "comptroller",
+    "corporations",
+    "economy",
+    "economy-and-housing",
+    "franchise-tax",
+    "tabular"
+  ],
+  "providers": [
+    {
+      "name": "Texas Comptroller of Public Accounts",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://data.texas.gov/dataset/Active-Franchise-Tax-Permit-Holders/9cir-efmm"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.92,
+          25.82,
+          -97.1,
+          26.44
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "1950-03-04T00:00:00Z",
+          "2027-02-01T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:49Z",
+  "table:columns": [
+    {
+      "name": "entity_name",
+      "type": "string",
+      "description": "Source attribute `entity_name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "entity_city",
+      "type": "string",
+      "description": "Source attribute `entity_city` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "entity_state",
+      "type": "string",
+      "description": "Source attribute `entity_state` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "entity_zip",
+      "type": "string",
+      "description": "Source attribute `entity_zip` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "taxpayer_county_code",
+      "type": "string",
+      "description": "Source attribute `taxpayer_county_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "taxpayer_organizational_type",
+      "type": "string",
+      "description": "Source attribute `taxpayer_organizational_type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "record_type_code",
+      "type": "string",
+      "description": "Source attribute `record_type_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "responsibility_beginning_date",
+      "type": "datetime",
+      "description": "Source attribute `responsibility_beginning_date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "sos_charter_date",
+      "type": "datetime",
+      "description": "Source attribute `sos_charter_date` (TIMESTAMP; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "sos_status_date",
+      "type": "datetime",
+      "description": "Source attribute `sos_status_date` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "sos_status_code",
+      "type": "string",
+      "description": "Source attribute `sos_status_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "right_to_transact_business_code",
+      "type": "string",
+      "description": "Source attribute `right_to_transact_business_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "naics_code",
+      "type": "string",
+      "description": "6-digit NAICS industry code (renamed from upstream Texas Open Data Portal header bug `_621111`; 85% NULL upstream)."
+    },
+    {
+      "name": "current_exempt_reason_code",
+      "type": "string",
+      "description": "Source attribute `current_exempt_reason_code` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "exempt_begin_date",
+      "type": "datetime",
+      "description": "Source attribute `exempt_begin_date` (VARCHAR; publisher has not released a separate field definition)."
+    }
+  ],
+  "table:row_count": 22837,
+  "assets": {
+    "data": {
+      "href": "./tx-comptroller-cameron-franchise-tax.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Texas Comptroller Active Franchise Tax Entities (Cameron County) (Parquet)",
+      "description": "Primary ZSTD-compressed Parquet table for Texas Comptroller Active Franchise Tax Entities (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 493901,
+      "file:checksum": "12200edd5338e3bbfa6bc26f3781d78be98c6639562ce060f33e8652ec8e15fb7dd4"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Texas Comptroller Active Franchise Tax Entities (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Texas Comptroller Active Franchise Tax Entities (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.texas.gov/dataset/Active-Franchise-Tax-Permit-Holders/9cir-efmm",
+      "type": "text/html",
+      "title": "Upstream Texas Comptroller of Public Accounts source page"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/tx-comptroller-cameron-franchise-tax/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

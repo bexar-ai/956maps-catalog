@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "USFWS National Wetlands Inventory (NWI) — Cameron County — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../usfws-nwi-wetlands.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "usfws-nwi-wetlands-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "usfws-nwi-wetlands",
+      "paint": {
+        "fill-color": "#155E75",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "usfws-nwi-wetlands-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "usfws-nwi-wetlands",
+      "paint": {
+        "line-color": "#164E63",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

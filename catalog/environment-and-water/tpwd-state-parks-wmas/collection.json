@@ -1,0 +1,230 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "tpwd-state-parks-wmas",
+  "title": "TPWD State Parks & Las Palomas Wildlife Management Areas (Cameron County)",
+  "description": "Texas Parks & Wildlife Department (TPWD) State Parks and Wildlife Management Area (WMA) boundaries in Cameron County, covering Resaca de la Palma State Park (World Birding Center) and 8 Las Palomas WMA Tamaulipan thornscrub units (Arroyo Colorado, Longoria, Ebony, Anacua, Carricitos, Tucker-DeShazo, Tucker, Voshell). Mirrored from [Texas Parks & Wildlife Department (TPWD) / TxDOT ENV](https://tpwd.texas.gov/gis/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/tpwd-state-parks-wmas/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Las Palomas",
+    "Resaca de la Palma",
+    "Rio Grande Valley",
+    "TPWD",
+    "Tamaulipan thornscrub",
+    "Texas",
+    "WMA",
+    "environment-and-water",
+    "state parks"
+  ],
+  "providers": [
+    {
+      "name": "Texas Parks & Wildlife Department (TPWD) / TxDOT ENV",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://tpwd.texas.gov/gis/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.853115,
+          25.887729,
+          -97.428486,
+          26.369858
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:29Z",
+  "table:row_count": 9,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "FID",
+      "type": "integer",
+      "description": "Source attribute `FID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Name",
+      "type": "string",
+      "description": "Source attribute `Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "County1",
+      "type": "string",
+      "description": "Source attribute `County1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Owner",
+      "type": "string",
+      "description": "Source attribute `Owner` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SrcName",
+      "type": "string",
+      "description": "Source attribute `SrcName` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Acres",
+      "type": "integer",
+      "description": "Source attribute `Acres` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Shape_Le_1",
+      "type": "double",
+      "description": "Source attribute `Shape_Le_1` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./tpwd-state-parks-wmas.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TPWD State Parks & Las Palomas Wildlife Management Areas (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for TPWD State Parks & Las Palomas Wildlife Management Areas (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 16504,
+      "file:checksum": "1220a7182712380b8f92ab9d11a87a4703abb7d686986d9c75b639dafc78edc75393"
+    },
+    "visual": {
+      "href": "./tpwd-state-parks-wmas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TPWD State Parks & Las Palomas Wildlife Management Areas (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TPWD State Parks & Las Palomas Wildlife Management Areas (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 6211,
+      "file:checksum": "1220628e672206561f996ccb87fc9b975a49030349b44b4858f52b2ce036c52cf5c3"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TPWD State Parks & Las Palomas Wildlife Management Areas (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 757,
+      "file:checksum": "1220cecd683d6d9fc9bc48d4137ce8326b2b219e871209fe87a2d1d915cad034583e"
+    },
+    "thumbnail": {
+      "href": "./tpwd-state-parks-wmas.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TPWD State Parks & Las Palomas Wildlife Management Areas (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TPWD State Parks & Las Palomas Wildlife Management Areas (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 28326,
+      "file:checksum": "122035c2013ce922976988fa5cd92a2dc3762794356e3751bf09cd9571a69e7ec5b5"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TPWD State Parks & Las Palomas Wildlife Management Areas (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TPWD State Parks & Las Palomas Wildlife Management Areas (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://tpwd.texas.gov/gis/",
+      "type": "text/html",
+      "title": "Upstream Texas Parks & Wildlife Department (TPWD) / TxDOT ENV source"
+    },
+    {
+      "rel": "license",
+      "href": "https://tpwd.texas.gov/gis/",
+      "type": "text/html",
+      "title": "Texas Parks & Wildlife Department (TPWD) / TxDOT ENV Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./tpwd-state-parks-wmas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TPWD State Parks & Las Palomas Wildlife Management Areas (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "tpwd-state-parks-wmas"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/tpwd-state-parks-wmas/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 9
+}

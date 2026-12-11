@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "Texas RRC Operator Cleanup Program (OCP) Remediation Sites (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rrc-ocp-cleanup-sites.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "rrc-ocp-cleanup-sites-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "rrc-ocp-cleanup-sites",
+      "paint": {
+        "circle-color": "#EA580C",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "USGS Geologic Atlas of Texas (1:250K) — Cameron County — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../usgs-geologic-atlas.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "usgs-geologic-atlas-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "usgs-geologic-atlas",
+      "paint": {
+        "fill-color": "#0891B2",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "usgs-geologic-atlas-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "usgs-geologic-atlas",
+      "paint": {
+        "line-color": "#164E63",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

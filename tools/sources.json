@@ -1,0 +1,4835 @@
+{
+  "generated_at_utc": "2026-12-08T01:44:12Z",
+  "total_collections": 262,
+  "probe_errors": 0,
+  "sources": [
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cameron-address-points",
+      "title": "Cameron County Authoritative 9-1-1 Address Points (June 2026)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/ADDRESS_POINTS/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:43Z",
+      "baseline": {
+        "editing_last_edit_ms": 1783627741807,
+        "feature_count": 177396
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cameron-cities-2026",
+      "title": "Cameron County Incorporated Municipalities (All 19 Cities incl. Starbase TX)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/Cities/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:43Z",
+      "baseline": {
+        "editing_last_edit_ms": 1774383866334,
+        "feature_count": 19
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cameron-commissioner-precincts",
+      "title": "Cameron County Commissioner Precincts",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/CC_CommPcts_2022_/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:43Z",
+      "baseline": {
+        "editing_last_edit_ms": 1703802735908,
+        "feature_count": 4
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cameron-county-buildings",
+      "title": "Cameron County Government & Public Buildings",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/County_Buildings/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:43Z",
+      "baseline": {
+        "editing_last_edit_ms": 1683639688240,
+        "feature_count": 228
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cameron-early-voting-locations",
+      "title": "Cameron County Early Voting Polling Places",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Cameron_County_Early_Voting_Polling_Places_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:43Z",
+      "baseline": {
+        "editing_last_edit_ms": 1793200214211,
+        "feature_count": 25
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cameron-elections-2024-precincts",
+      "title": "Cameron County 2024 General Election Precinct Results (Spatial Choropleth)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://dataverse.harvard.edu/api/access/datafile/13731167",
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/Voting_Precincts/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:43Z",
+      "baseline": {
+        "static": true
+      },
+      "update_cadence": "static",
+      "auto_refresh": false,
+      "skip_probe": true
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cameron-etj",
+      "title": "Cameron County Municipal Extraterritorial Jurisdictions (ETJs)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/ETJ/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:43Z",
+      "baseline": {
+        "editing_last_edit_ms": 1605221221624,
+        "feature_count": 1
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cameron-higher-education",
+      "title": "Higher Education & Technical Campuses (UTRGV, TSC, TSTC Harlingen, OLLU — Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://carto.nationalmap.gov/arcgis/rest/services/structures/MapServer/21",
+        "https://carto.nationalmap.gov/arcgis/rest/services/structures/MapServer/22",
+        "https://nces.ed.gov/opengis/rest/services/Postsecondary_School_Locations/EDGE_GEOCODE_POSTSECONDARYSCH_2526/MapServer/0"
+      ],
+      "updated": "2026-12-07T18:23:43Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 5276
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cameron-jp-constable-precincts",
+      "title": "Cameron County Justice of the Peace & Constable Precincts",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/JP_Constables/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:43Z",
+      "baseline": {
+        "editing_last_edit_ms": 1774456632045,
+        "feature_count": 5
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cameron-school-districts",
+      "title": "Cameron County Independent School District (ISD) Boundaries",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/School_Districts/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:43Z",
+      "baseline": {
+        "editing_last_edit_ms": 1664998200209,
+        "feature_count": 10
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cameron-voting-precincts-2024",
+      "title": "Cameron County Official Voting Precincts (2024 — 101 Precincts)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/Voting_Precincts/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:43Z",
+      "baseline": {
+        "editing_last_edit_ms": 1718829098360,
+        "feature_count": 101
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cameron-voting-precincts-2026",
+      "title": "Cameron County Voting Precincts (2026)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services9.arcgis.com/byXYHjatA0mFFDHk/arcgis/rest/services/2026_Precincts/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:44Z",
+      "baseline": {
+        "editing_last_edit_ms": 1769096939518,
+        "feature_count": 103
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "census-tiger-cameron-block-groups",
+      "title": "US Census TIGERweb Census Block Groups (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Tracts_Blocks/MapServer/8"
+      ],
+      "updated": "2026-12-07T18:23:44Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 242748
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "census-tiger-cameron-blocks",
+      "title": "US Census TIGERweb 2020 Census Blocks (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Tracts_Blocks/MapServer/12"
+      ],
+      "updated": "2026-12-07T18:23:45Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 8180866
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "census-tiger-cameron-cdps",
+      "title": "US Census TIGERweb Census Designated Places (CDPs — Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/5"
+      ],
+      "updated": "2026-12-07T18:23:45Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 12913
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "census-tiger-cameron-legislative",
+      "title": "US Congressional (119th), Texas Senate & Texas House Districts (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Legislative/MapServer/4",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Legislative/MapServer/5",
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Legislative/MapServer/6"
+      ],
+      "updated": "2026-12-07T18:23:45Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 444
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "census-tiger-cameron-places-starbase",
+      "title": "Cameron County Incorporated Municipalities (incl. Starbase, TX) — Census TIGERweb BAS 2026",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4"
+      ],
+      "updated": "2026-12-07T18:23:45Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 19729
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "census-tiger-cameron-tracts",
+      "title": "US Census TIGERweb Census Tracts (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Tracts_Blocks/MapServer/7"
+      ],
+      "updated": "2026-12-07T18:23:45Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 85529
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "census-tiger-cameron-vtds",
+      "title": "US Census 2020 Voting Tabulation Districts (VTDs — Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Legislative/MapServer/15"
+      ],
+      "updated": "2026-12-07T18:23:45Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 158444
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "census-tiger-cameron-zctas",
+      "title": "US Census TIGERweb 2020 ZIP Code Tabulation Areas (ZCTAs — Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/PUMA_TAD_TAZ_UGA_ZCTA/MapServer/1"
+      ],
+      "updated": "2026-12-07T18:23:45Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 33791
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cms-cameron-healthcare-providers",
+      "title": "CMS Healthcare Providers: Hospitals, 5-Star Nursing Homes & Dialysis Facilities (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.cms.gov/provider-data/api/1/datastore/query/xubh-q36u/0",
+        "https://data.cms.gov/provider-data/api/1/datastore/query/4pq5-n9py/0",
+        "https://data.cms.gov/provider-data/api/1/datastore/query/23ew-n7w9/0"
+      ],
+      "updated": "2026-12-07T18:23:45Z",
+      "baseline": {
+        "last_modified": [
+          "Tue, 08 Dec 2026 01:35:44 GMT",
+          "Tue, 08 Dec 2026 01:35:46 GMT",
+          "Tue, 08 Dec 2026 01:35:49 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.cms.gov/provider-data/api/1/datastore/query/xubh-q36u/0",
+            "last_modified": "Tue, 08 Dec 2026 01:35:44 GMT",
+            "content_length": null
+          },
+          {
+            "url": "https://data.cms.gov/provider-data/api/1/datastore/query/4pq5-n9py/0",
+            "last_modified": "Tue, 08 Dec 2026 01:35:46 GMT",
+            "content_length": null
+          },
+          {
+            "url": "https://data.cms.gov/provider-data/api/1/datastore/query/23ew-n7w9/0",
+            "last_modified": "Tue, 08 Dec 2026 01:35:49 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cob-annexation-history",
+      "title": "City of Brownsville Annexation History",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/COB_Annexation_History_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:45Z",
+      "baseline": {
+        "editing_last_edit_ms": 1788201322830,
+        "feature_count": 170
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cob-building-permits",
+      "title": "City of Brownsville Issued Building Permits",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Issued_Building_Permits_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1794929246172,
+        "feature_count": 19817
+      },
+      "update_cadence": "daily",
+      "auto_refresh": true,
+      "keep_existing_columns": true
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cob-city-facilities",
+      "title": "City of Brownsville Municipal Facilities & Department Buildings",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/city_dept_bldgs/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1781192109001,
+        "feature_count": 251
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cob-city-limits",
+      "title": "City of Brownsville City Limits",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Brownsville_City_Limits_2022_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1796665702516,
+        "feature_count": 1
+      },
+      "update_cadence": "daily",
+      "auto_refresh": true
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cob-electoral-districts",
+      "title": "City of Brownsville City Commission Electoral Districts",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Brownsville_Electoral_Districts_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1790736712385,
+        "feature_count": 4
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cob-etj",
+      "title": "City of Brownsville Extraterritorial Jurisdiction (ETJ)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Brownsville_ETJ_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1788184081605,
+        "feature_count": 1
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cob-historical-markers",
+      "title": "City of Brownsville Historical Markers",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Brownsville_Historical_Markers/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1758052402075,
+        "feature_count": 77
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "cob-ordinance-enforcement-zones",
+      "title": "City of Brownsville Code & Ordinance Enforcement Zones",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/OE_Boundaries/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1761863850153,
+        "feature_count": 7
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "harlingen-annexations",
+      "title": "City of Harlingen Annexations (1965–2026)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Annexations_1965_to_2026/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1791898098259,
+        "feature_count": 133
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "harlingen-city-limits",
+      "title": "City of Harlingen Official City Limits",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/City_Limits_August_2025/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1791832641399,
+        "feature_count": 1
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "harlingen-commercial-plan-review",
+      "title": "City of Harlingen Commercial Plan Review & Permits Tracker",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/CommercialPlanReviewTracking/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1790088487100,
+        "feature_count": 145
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "harlingen-districts",
+      "title": "City of Harlingen Single-Member City Commission Districts",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Harlingen_Single_Member_Districts_2022/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1769469358676,
+        "feature_count": 5
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "harlingen-etj",
+      "title": "City of Harlingen Extraterritorial Jurisdiction (ETJ)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/ETJ/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1770239341663,
+        "feature_count": 14
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "harlingen-residential-plan-review",
+      "title": "City of Harlingen Residential Plan Review & Permits Tracker",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/ResidentialPlanReviewTrackingCorrect/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1790098481739,
+        "feature_count": 439
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "hhsc-cameron-childcare",
+      "title": "TX HHSC Licensed Childcare & Residential Care Operations (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/bc5r-88dy.json"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "last_modified": [
+          "Sat, 05 Dec 2026 10:13:33 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/bc5r-88dy.json",
+            "last_modified": "Sat, 05 Dec 2026 10:13:33 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "weekly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "hrsa-cameron-fqhc",
+      "title": "HRSA Federally Qualified Health Centers & Safety-Net Clinics (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "last_modified": [
+          "Mon, 07 Dec 2026 12:22:53 GMT"
+        ],
+        "content_length": 13151951,
+        "resources": [
+          {
+            "url": "https://data.hrsa.gov/DataDownload/DD_Files/Health_Center_Service_Delivery_and_LookAlike_Sites.csv",
+            "last_modified": "Mon, 07 Dec 2026 12:22:53 GMT",
+            "content_length": 13151951
+          }
+        ]
+      },
+      "update_cadence": "daily",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "hrsa-cameron-hpsa",
+      "title": "HRSA Health Professional Shortage Areas — Primary, Mental & Dental (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_PC.csv",
+        "https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_MH.csv",
+        "https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_DH.csv"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "last_modified": [
+          "Mon, 07 Dec 2026 12:03:31 GMT",
+          "Mon, 07 Dec 2026 12:03:17 GMT",
+          "Mon, 07 Dec 2026 12:02:28 GMT"
+        ],
+        "content_length": 90796829,
+        "resources": [
+          {
+            "url": "https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_PC.csv",
+            "last_modified": "Mon, 07 Dec 2026 12:03:31 GMT",
+            "content_length": 44702176
+          },
+          {
+            "url": "https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_MH.csv",
+            "last_modified": "Mon, 07 Dec 2026 12:03:17 GMT",
+            "content_length": 21257705
+          },
+          {
+            "url": "https://data.hrsa.gov/DataDownload/DD_Files/BCD_HPSA_FCT_DET_DH.csv",
+            "last_modified": "Mon, 07 Dec 2026 12:02:28 GMT",
+            "content_length": 24836948
+          }
+        ]
+      },
+      "update_cadence": "daily",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "la-feria-city-limits",
+      "title": "City of La Feria City Limits",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/xPqNkiqiM7mnZAQv/arcgis/rest/services/LA_FERIA_CITY_LIMITS_VIEW/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1768196593418,
+        "feature_count": 1
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "la-feria-etj",
+      "title": "City of La Feria 1-Mile Extraterritorial Jurisdiction (ETJ)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/xPqNkiqiM7mnZAQv/arcgis/rest/services/LA_FERIA_ETJ_1_MILE_VIEW/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1768196377879,
+        "feature_count": 1
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "rgvmpo-mab-boundary",
+      "title": "RGVMPO Metropolitan Area Boundary (MAB)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/RGV_MAB/FeatureServer/13"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1705425167256,
+        "feature_count": 1
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "rgvmpo-uab-2024",
+      "title": "RGVMPO 2024 Adjusted Urbanized Area Boundaries (UAB)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/2024_RGV_UAB/FeatureServer/27"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1712689667799,
+        "feature_count": 6
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "spi-city-limits",
+      "title": "City of South Padre Island City Limits",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services6.arcgis.com/TA3XSF3CMBs0MVja/arcgis/rest/services/Map11_04__5_WFL1/FeatureServer/7"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1786655309711,
+        "feature_count": 2
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "spi-etj",
+      "title": "City of South Padre Island Extraterritorial Jurisdiction (ETJ)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services6.arcgis.com/TA3XSF3CMBs0MVja/arcgis/rest/services/Map08_13__26_WFL1/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1786655973619,
+        "feature_count": 1
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "tea-cameron-accountability-2025",
+      "title": "TEA Statewide A–F School & District Accountability Ratings (SY 2024–2025, Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/nui6-x374.json"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "last_modified": [
+          "Sun, 14 Jun 2026 22:03:27 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/nui6-x374.json",
+            "last_modified": "Sun, 14 Jun 2026 22:03:27 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "tea-cameron-school-districts-2026",
+      "title": "TEA Official Independent School District Boundaries (2026, Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/5MVN2jsqIrNZD4tP/arcgis/rest/services/School_Districts__2026/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1777569860316,
+        "feature_count": 1017
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "civic-and-boundaries",
+      "collection_id": "tea-cameron-schools",
+      "title": "TEA Public & Charter School Campuses with 2025 A–F Ratings (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/5MVN2jsqIrNZD4tP/arcgis/rest/services/districts_schools_2026_1105/FeatureServer/0",
+        "https://data.texas.gov/resource/nui6-x374.json"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "editing_last_edit_ms": 1793976713838,
+        "feature_count": 10126
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "bls-qcew-cameron-2025",
+      "title": "BLS Quarterly Census of Employment & Wages (QCEW) — Cameron County (2025 Annual)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.bls.gov/cew/data/api/2025/a/area/48061.csv"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "last_modified": [
+          "Fri, 21 Aug 2026 12:51:05 GMT"
+        ],
+        "content_length": 252575,
+        "resources": [
+          {
+            "url": "https://data.bls.gov/cew/data/api/2025/a/area/48061.csv",
+            "last_modified": "Fri, 21 Aug 2026 12:51:05 GMT",
+            "content_length": 252575
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "cdc-places-cameron-2025",
+      "title": "CDC PLACES 2025 Chronic Disease, Preventive Care & Health Outcomes by Census Tract (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.cdc.gov/resource/cwsq-ngmh.json"
+      ],
+      "updated": "2026-12-07T18:23:47Z",
+      "baseline": {
+        "last_modified": [
+          "Fri, 12 Dec 2025 17:27:31 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.cdc.gov/resource/cwsq-ngmh.json",
+            "last_modified": "Fri, 12 Dec 2025 17:27:31 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "census-acs5-cameron-2024",
+      "title": "US Census ACS 5-Year Demographics, Income, Housing & Well-Being by Tract (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/ACS_Population_and_Housing_Basics_View_Boundaries/FeatureServer/2",
+        "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/ACS_Median_Household_Income_View_Boundaries/FeatureServer/2",
+        "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/ACS_Context_for_Child_Well_Being_View_Boundaries/FeatureServer/2",
+        "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/ACS_Context_for_Senior_Well_Being_View_Boundaries/FeatureServer/2"
+      ],
+      "updated": "2026-12-07T18:23:48Z",
+      "baseline": {
+        "editing_last_edit_ms": 1770075995679,
+        "feature_count": 85034
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "census-bps-cameron-permits",
+      "title": "US Census Building Permits Survey (BPS) — Cameron County Residential Housing Starts (2015–2026)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://www2.census.gov/econ/bps/County/co2015a.txt",
+        "https://www2.census.gov/econ/bps/County/co2016a.txt",
+        "https://www2.census.gov/econ/bps/County/co2017a.txt",
+        "https://www2.census.gov/econ/bps/County/co2018a.txt",
+        "https://www2.census.gov/econ/bps/County/co2019a.txt",
+        "https://www2.census.gov/econ/bps/County/co2020a.txt",
+        "https://www2.census.gov/econ/bps/County/co2021a.txt",
+        "https://www2.census.gov/econ/bps/County/co2022a.txt",
+        "https://www2.census.gov/econ/bps/County/co2023a.txt",
+        "https://www2.census.gov/econ/bps/County/co2024a.txt",
+        "https://www2.census.gov/econ/bps/County/co2025a.txt",
+        "https://www2.census.gov/econ/bps/County/co2609y.txt"
+      ],
+      "updated": "2026-12-07T18:23:48Z",
+      "baseline": {
+        "last_modified": [
+          "Fri, 30 Sep 2016 13:10:15 GMT",
+          "Thu, 04 May 2017 19:20:36 GMT",
+          "Thu, 03 May 2018 11:15:47 GMT",
+          "Thu, 20 Jun 2019 12:28:37 GMT",
+          "Fri, 01 May 2020 15:09:04 GMT",
+          "Mon, 03 May 2021 11:38:48 GMT",
+          "Wed, 27 Apr 2022 21:11:18 GMT",
+          "Thu, 25 Apr 2024 14:27:42 GMT",
+          "Thu, 25 Apr 2024 14:23:01 GMT",
+          "Thu, 01 May 2025 12:05:36 GMT",
+          "Thu, 14 May 2026 13:45:24 GMT",
+          "Tue, 27 Oct 2026 11:45:25 GMT"
+        ],
+        "content_length": 4082883,
+        "resources": [
+          {
+            "url": "https://www2.census.gov/econ/bps/County/co2015a.txt",
+            "last_modified": "Fri, 30 Sep 2016 13:10:15 GMT",
+            "content_length": 368984
+          },
+          {
+            "url": "https://www2.census.gov/econ/bps/County/co2016a.txt",
+            "last_modified": "Thu, 04 May 2017 19:20:36 GMT",
+            "content_length": 369295
+          },
+          {
+            "url": "https://www2.census.gov/econ/bps/County/co2017a.txt",
+            "last_modified": "Thu, 03 May 2018 11:15:47 GMT",
+            "content_length": 366973
+          },
+          {
+            "url": "https://www2.census.gov/econ/bps/County/co2018a.txt",
+            "last_modified": "Thu, 20 Jun 2019 12:28:37 GMT",
+            "content_length": 366773
+          },
+          {
+            "url": "https://www2.census.gov/econ/bps/County/co2019a.txt",
+            "last_modified": "Fri, 01 May 2020 15:09:04 GMT",
+            "content_length": 368766
+          },
+          {
+            "url": "https://www2.census.gov/econ/bps/County/co2020a.txt",
+            "last_modified": "Mon, 03 May 2021 11:38:48 GMT",
+            "content_length": 369908
+          },
+          {
+            "url": "https://www2.census.gov/econ/bps/County/co2021a.txt",
+            "last_modified": "Wed, 27 Apr 2022 21:11:18 GMT",
+            "content_length": 372012
+          },
+          {
+            "url": "https://www2.census.gov/econ/bps/County/co2022a.txt",
+            "last_modified": "Thu, 25 Apr 2024 14:27:42 GMT",
+            "content_length": 374937
+          },
+          {
+            "url": "https://www2.census.gov/econ/bps/County/co2023a.txt",
+            "last_modified": "Thu, 25 Apr 2024 14:23:01 GMT",
+            "content_length": 374707
+          },
+          {
+            "url": "https://www2.census.gov/econ/bps/County/co2024a.txt",
+            "last_modified": "Thu, 01 May 2025 12:05:36 GMT",
+            "content_length": 375214
+          },
+          {
+            "url": "https://www2.census.gov/econ/bps/County/co2025a.txt",
+            "last_modified": "Thu, 14 May 2026 13:45:24 GMT",
+            "content_length": 375314
+          },
+          {
+            "url": "https://www2.census.gov/econ/bps/County/co2609y.txt",
+            "last_modified": "Tue, 27 Oct 2026 11:45:25 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "census-lodes8-cameron-od-2023",
+      "title": "US Census LEHD LODES8 Tract-to-Tract Commute Flows (2023, Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://lehd.ces.census.gov/data/lodes/LODES8/tx/od/tx_od_main_JT00_2023.csv.gz"
+      ],
+      "updated": "2026-12-07T18:23:48Z",
+      "baseline": {
+        "last_modified": [
+          "Wed, 03 Dec 2025 12:59:27 GMT"
+        ],
+        "content_length": 72940795,
+        "resources": [
+          {
+            "url": "https://lehd.ces.census.gov/data/lodes/LODES8/tx/od/tx_od_main_JT00_2023.csv.gz",
+            "last_modified": "Wed, 03 Dec 2025 12:59:27 GMT",
+            "content_length": 72940795
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "census-lodes8-cameron-wac-2023",
+      "title": "US Census LEHD LODES8 Workplace Employment by Census Block (2023, Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://lehd.ces.census.gov/data/lodes/LODES8/tx/wac/tx_wac_S000_JT00_2023.csv.gz"
+      ],
+      "updated": "2026-12-07T18:23:48Z",
+      "baseline": {
+        "last_modified": [
+          "Wed, 03 Dec 2025 13:02:01 GMT"
+        ],
+        "content_length": 4246972,
+        "resources": [
+          {
+            "url": "https://lehd.ces.census.gov/data/lodes/LODES8/tx/wac/tx_wac_S000_JT00_2023.csv.gz",
+            "last_modified": "Wed, 03 Dec 2025 13:02:01 GMT",
+            "content_length": 4246972
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "cob-opportunity-zones",
+      "title": "Cameron County Federal Opportunity Zones",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Cameron_County_Opportunity_Zones_2/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:48Z",
+      "baseline": {
+        "editing_last_edit_ms": 1794523481714,
+        "feature_count": 20
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "cob-tirz-downtown",
+      "title": "City of Brownsville TIRZ #3 Downtown",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/TIRZ_3_Downtown/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:48Z",
+      "baseline": {
+        "editing_last_edit_ms": 1751322078036,
+        "feature_count": 1
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "fdic-cameron-bank-branches",
+      "title": "FDIC Insured Retail Bank Branches (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://banks.data.fdic.gov/api/locations"
+      ],
+      "updated": "2026-12-07T18:23:48Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://banks.data.fdic.gov/api/locations",
+            "last_modified": null,
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "fhfa-hpi-brownsville-harlingen",
+      "title": "FHFA House Price Index (HPI) — Brownsville-Harlingen, TX MSA (15180)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://www.fhfa.gov/hpi/download/monthly/hpi_master.csv"
+      ],
+      "updated": "2026-12-07T18:23:48Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 17265646,
+        "resources": [
+          {
+            "url": "https://www.fhfa.gov/hpi/download/monthly/hpi_master.csv",
+            "last_modified": null,
+            "content_length": 17265646
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "harlingen-downtown-id",
+      "title": "City of Harlingen Downtown Improvement District",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Downtown_Improvement_District/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:48Z",
+      "baseline": {
+        "editing_last_edit_ms": 1789397724026,
+        "feature_count": 1
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "harlingen-industrial-parks",
+      "title": "City of Harlingen Industrial Parks",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/IndustrialParks/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:48Z",
+      "baseline": {
+        "editing_last_edit_ms": 1782242505967,
+        "feature_count": 4
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "hud-assisted-housing-cameron",
+      "title": "HUD Assisted Multifamily, Insured Multifamily, Public Housing & PHAs (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/MULTIFAMILY_PROPERTIES_ASSISTED/FeatureServer/0",
+        "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/HUD_Insured_Multifamily_Properties/FeatureServer/0",
+        "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/Public_Housing_Developments/FeatureServer/0",
+        "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/Public_Housing_Authorities/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:48Z",
+      "baseline": {
+        "editing_last_edit_ms": 1792776208724,
+        "feature_count": 23771
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "hud-chas-cameron",
+      "title": "HUD CHAS Housing Cost Burden Estimates by Census Tract (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/ACS_5YR_ESTIMATES_CHAS_TRACT/FeatureServer/1"
+      ],
+      "updated": "2026-12-07T18:23:49Z",
+      "baseline": {
+        "editing_last_edit_ms": 1757099106262,
+        "feature_count": 85154
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "hud-colonias-points",
+      "title": "HUD / Texas Border Colonias Communities",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/COLONIAS_COMMUNITIES/FeatureServer/2"
+      ],
+      "updated": "2026-12-07T18:23:49Z",
+      "baseline": {
+        "editing_last_edit_ms": 1692212646708,
+        "feature_count": 2008
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "hud-hcv-tracts-cameron",
+      "title": "HUD Housing Choice Vouchers (Section 8) by Census Tract (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/Housing_Choice_Vouchers_by_Tract/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:49Z",
+      "baseline": {
+        "editing_last_edit_ms": 1792775751587,
+        "feature_count": 85154
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "hud-lihtc-cameron",
+      "title": "HUD Low-Income Housing Tax Credit (LIHTC) Properties (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/LIHTC/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:49Z",
+      "baseline": {
+        "editing_last_edit_ms": 1733772824220,
+        "feature_count": 50566
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "hud-opportunity-zones-cameron",
+      "title": "HUD Qualified Opportunity Zones (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/VTyQ9soqVukalItT/arcgis/rest/services/Opportunity_Zones/FeatureServer/13"
+      ],
+      "updated": "2026-12-07T18:23:49Z",
+      "baseline": {
+        "editing_last_edit_ms": 1771950121074,
+        "feature_count": 8765
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "hud-safmr-cameron-2026",
+      "title": "HUD FY2026 Small Area Fair Market Rents (SAFMR) by ZIP — Brownsville-Harlingen MSA",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://www.huduser.gov/portal/datasets/fmr/fmr2026/fy2026_safmrs.xlsx"
+      ],
+      "updated": "2026-12-07T18:23:49Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://www.huduser.gov/portal/datasets/fmr/fmr2026/fy2026_safmrs.xlsx",
+            "last_modified": null,
+            "content_length": 0
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "oag-colonias-2026",
+      "title": "Texas Office of the Attorney General (OAG) Colonias Boundaries (2026)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/1oF9XVrVYcFTsAKj/arcgis/rest/services/WEBMAP_COMMUNITY_OAG_Colonias_20261016/FeatureServer/34"
+      ],
+      "updated": "2026-12-07T18:23:49Z",
+      "baseline": {
+        "editing_last_edit_ms": 1792173011869,
+        "feature_count": 198
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "spi-tirz",
+      "title": "South Padre Island Tax Increment Reinvestment Zone (TIRZ) Parcels",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/SPI_TIRZ_MASTER_WFL1/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:49Z",
+      "baseline": {
+        "editing_last_edit_ms": 1713301710653,
+        "feature_count": 277
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "tx-cameron-nonprofits",
+      "title": "Texas Comptroller Tax-Exempt Nonprofit Organizations (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/8gur-z4cy.json"
+      ],
+      "updated": "2026-12-07T18:23:49Z",
+      "baseline": {
+        "last_modified": [
+          "Mon, 28 Nov 2022 15:53:42 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/8gur-z4cy.json",
+            "last_modified": "Mon, 28 Nov 2022 15:53:42 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "tx-cameron-tabc-alcohol-licenses",
+      "title": "TABC Active Alcohol Licenses & Permits (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/7hf9-qc9f.json"
+      ],
+      "updated": "2026-12-07T18:23:49Z",
+      "baseline": {
+        "last_modified": [
+          "Mon, 07 Dec 2026 13:39:00 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/7hf9-qc9f.json",
+            "last_modified": "Mon, 07 Dec 2026 13:39:00 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "daily",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "tx-cameron-tdlr-licenses-summary",
+      "title": "TDLR Occupational & Business Licenses Summary by License Type (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/7358-krk7.json"
+      ],
+      "updated": "2026-12-07T18:23:49Z",
+      "baseline": {
+        "last_modified": [
+          "Fri, 13 Nov 2026 22:26:45 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/7358-krk7.json",
+            "last_modified": "Fri, 13 Nov 2026 22:26:45 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "tx-cameron-tobacco-retailers",
+      "title": "Texas Comptroller Active Tobacco Retailers (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/n4rp-ar9b.json"
+      ],
+      "updated": "2026-12-07T18:23:49Z",
+      "baseline": {
+        "last_modified": [
+          "Mon, 07 Dec 2026 20:06:55 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/n4rp-ar9b.json",
+            "last_modified": "Mon, 07 Dec 2026 20:06:55 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "daily",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "tx-cameron-warn-layoffs",
+      "title": "Texas Workforce Commission WARN Act Layoff Notices (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/8w53-c4f6.json"
+      ],
+      "updated": "2026-12-07T18:23:49Z",
+      "baseline": {
+        "last_modified": [
+          "Tue, 07 Jul 2026 18:15:59 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/8w53-c4f6.json",
+            "last_modified": "Tue, 07 Jul 2026 18:15:59 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "tx-comptroller-cameron-franchise-tax",
+      "title": "Texas Comptroller Active Franchise Tax Entities (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/9cir-efmm.json"
+      ],
+      "updated": "2026-12-07T18:23:49Z",
+      "baseline": {
+        "last_modified": [
+          "Sat, 05 Dec 2026 12:36:20 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/9cir-efmm.json",
+            "last_modified": "Sat, 05 Dec 2026 12:36:20 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "weekly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "tx-comptroller-cameron-mixed-beverage",
+      "title": "Texas Comptroller Mixed Beverage Gross Receipts (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/naix-2893.json"
+      ],
+      "updated": "2026-12-07T18:23:50Z",
+      "baseline": {
+        "last_modified": [
+          "Sat, 05 Dec 2026 11:55:15 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/naix-2893.json",
+            "last_modified": "Sat, 05 Dec 2026 11:55:15 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "weekly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "tx-comptroller-cameron-sales-tax",
+      "title": "Texas Comptroller Active Sales Tax Permit Holders (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/jrea-zgmq.json"
+      ],
+      "updated": "2026-12-07T18:23:50Z",
+      "baseline": {
+        "last_modified": [
+          "Sat, 05 Dec 2026 11:38:11 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/jrea-zgmq.json",
+            "last_modified": "Sat, 05 Dec 2026 11:38:11 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "weekly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "tx-oag-colonias-2020",
+      "title": "Texas OAG / TWDB Colonias Boundaries & Infrastructure Classification (2020, Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services6.arcgis.com/7G1motYN1Sr4Rh2E/arcgis/rest/services/Colonias_OAG_TX_2020/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:50Z",
+      "baseline": {
+        "editing_last_edit_ms": 1593621605740,
+        "feature_count": 2087
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "economy-and-housing",
+      "collection_id": "usda-snap-cameron-retailers",
+      "title": "USDA FNS SNAP-Authorized Food Retailers (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services1.arcgis.com/RLQu0rK7h4kbsBq5/arcgis/rest/services/snap_retailer_location_data/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:50Z",
+      "baseline": {
+        "editing_last_edit_ms": 1796242813686,
+        "feature_count": 397
+      },
+      "update_cadence": "weekly",
+      "auto_refresh": true,
+      "clip_to_cameron": true
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "bpub-resaca-systems",
+      "title": "Brownsville PUB Resaca Management Systems & Segments",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services1.arcgis.com/RCeKzom3YjVSzLle/arcgis/rest/services/Resaca_Systems_and_Segments/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:50Z",
+      "baseline": {
+        "editing_last_edit_ms": 1792185062778,
+        "feature_count": 240
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "bpub-resaca-water-quality",
+      "title": "Brownsville PUB Resaca Water Quality Monitoring Samples",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services1.arcgis.com/RCeKzom3YjVSzLle/arcgis/rest/services/Resaca_Water_Quality_Samples_Final/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:50Z",
+      "baseline": {
+        "editing_last_edit_ms": 1522165152573,
+        "feature_count": 250
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "cameron-isla-blanca-park",
+      "title": "Cameron County Isla Blanca Park Facilities",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/ISLA_1/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:50Z",
+      "baseline": {
+        "editing_last_edit_ms": 1683665249659,
+        "feature_count": 14
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "cejst-justice40-cameron",
+      "title": "CEQ Climate & Economic Justice Screening Tool (CEJST / Justice40) Tracts (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/usa_november_2022/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:23:50Z",
+      "baseline": {
+        "editing_last_edit_ms": 1678081065149,
+        "feature_count": 73767
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "cob-ebfe-flood-risk",
+      "title": "Brownsville / Cameron County Estimated Base Flood Elevation (EBFE) Risk",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://cobgis.brownsvilletx.gov/arcgis/rest/services/Hosted/EBFE_Flood_Extent_Risk/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:10Z",
+      "baseline": {
+        "editing_last_edit_ms": 1732219207850,
+        "feature_count": 85571
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "cob-parks-boundaries",
+      "title": "City of Brownsville Parks",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/COB_Parks_Boundaries_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:10Z",
+      "baseline": {
+        "editing_last_edit_ms": 1772751607502,
+        "feature_count": 54
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "cob-resacas",
+      "title": "City of Brownsville Resacas",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Resacas/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:11Z",
+      "baseline": {
+        "editing_last_edit_ms": 1577808354464,
+        "feature_count": 1413
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "epa-airnow-monitors",
+      "title": "EPA AirNow Ozone & PM2.5 Air Quality Monitoring Stations (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Air_Now_Current_Monitors_Ozone_and_PM/FeatureServer/0"
+      ],
+      "updated": "2026-12-08T01:44:11Z",
+      "baseline": {
+        "editing_last_edit_ms": 1796693628527,
+        "feature_count": 3
+      },
+      "update_cadence": "daily",
+      "auto_refresh": true,
+      "clip_to_cameron": true
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "epa-ejscreen-cameron-2023",
+      "title": "EPA EJScreen Environmental Justice Indicators by Block Group (2023, Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/iq8zYa0SRsvIFFKz/arcgis/rest/services/EJSCREEN_2023_BG_StatePct_with_AS_CNMI_GU_VI_gdb/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:11Z",
+      "baseline": {
+        "editing_last_edit_ms": 1706569947016,
+        "feature_count": 243021
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "epa-ejscreen-v232",
+      "title": "EPA EJScreen v2.32 Environmental Justice Indicators by Block Group (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/w4yiQqB14ZaAGzJq/arcgis/rest/services/EJScreen_US_Percentiles_Block_Group_gdb_V_2.32_(Parent)_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:12Z",
+      "baseline": {
+        "editing_last_edit_ms": 1738876123327,
+        "feature_count": 243022
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "epa-frs-regulated-facilities",
+      "title": "EPA FRS All Regulated Facilities — Air, NPDES, TRI, RCRA, Superfund & Brownfields (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/MapServer/8"
+      ],
+      "updated": "2026-12-07T18:24:12Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 3576
+      },
+      "where": "COUNTY_NAME='CAMERON' AND STATE_CODE='TX'",
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "epa-lmop-landfills",
+      "title": "EPA LMOP Municipal Solid Waste Landfills (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/New_Landfills/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:12Z",
+      "baseline": {
+        "editing_last_edit_ms": 1726864738201,
+        "feature_count": 2323
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "fema-nfhl-bfe",
+      "title": "FEMA NFHL Base Flood Elevation (BFE) Lines (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/16"
+      ],
+      "updated": "2026-12-07T18:24:12Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 79
+      },
+      "where": "DFIRM_ID='48061C'",
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "fema-nfhl-flood-zones",
+      "title": "FEMA National Flood Hazard Layer (NFHL) Flood Zones (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28"
+      ],
+      "updated": "2026-12-07T18:24:13Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 1578
+      },
+      "where": "DFIRM_ID='48061C'",
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "fema-nfhl-levees",
+      "title": "FEMA NFHL General Flood Control Structures & Levees (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/23"
+      ],
+      "updated": "2026-12-07T18:24:13Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 22
+      },
+      "where": "DFIRM_ID='48061C'",
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "harlingen-parks",
+      "title": "City of Harlingen Parks",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Harlingen_Parks_Trails/FeatureServer/1"
+      ],
+      "updated": "2026-12-07T18:24:13Z",
+      "baseline": {
+        "editing_last_edit_ms": 1785265822305,
+        "feature_count": 24
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "nhdplus-flowlines",
+      "title": "USGS NHDPlus High-Res Hydrography Flowlines (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6"
+      ],
+      "updated": "2026-12-07T18:24:14Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 30221659
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "nhdplus-waterbodies",
+      "title": "USGS NHDPlus High-Res Waterbodies & Resacas (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/12"
+      ],
+      "updated": "2026-12-07T18:24:14Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 8064294
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "noaa-hurricane-tracks",
+      "title": "NOAA Historic Tropical Cyclone & Hurricane Tracks (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Windstorm_Paths_in_the_US_1/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:14Z",
+      "baseline": {
+        "editing_last_edit_ms": 1781810329593,
+        "feature_count": 562088
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "noaa-laguna-madre-seagrass",
+      "title": "NOAA MarineCadastre Laguna Madre Seagrass Habitats (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://coast.noaa.gov/arcgis/rest/services/MarineCadastre/Seagrasses/MapServer/0"
+      ],
+      "updated": "2026-12-07T18:24:17Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 1051164
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "noaa-slr-inundation",
+      "title": "NOAA Sea Level Rise (SLR) Low-Lying Inundation Areas (1–10 ft, Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://coast.noaa.gov/arcgis/rest/services/dc_slr/slr_1ft/MapServer/0",
+        "https://coast.noaa.gov/arcgis/rest/services/dc_slr/slr_3ft/MapServer/0",
+        "https://coast.noaa.gov/arcgis/rest/services/dc_slr/slr_6ft/MapServer/0",
+        "https://coast.noaa.gov/arcgis/rest/services/dc_slr/slr_10ft/MapServer/0"
+      ],
+      "updated": "2026-12-07T18:24:17Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 54
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "noaa-tide-stations",
+      "title": "NOAA CO-OPS Coastal Tide & Storm Surge Telemetry Stations (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://tidesandcurrents.noaa.gov/"
+      ],
+      "updated": "2026-12-07T18:24:17Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://tidesandcurrents.noaa.gov/",
+            "last_modified": null,
+            "content_length": null
+          }
+        ]
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "spi-beach-accesses",
+      "title": "City of South Padre Island Public Beach Accesses",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services6.arcgis.com/TA3XSF3CMBs0MVja/arcgis/rest/services/SPI_Beach_Accesses_WFL1/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:17Z",
+      "baseline": {
+        "editing_last_edit_ms": 1734558686752,
+        "feature_count": 28
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "spi-flood-zones",
+      "title": "City of South Padre Island Coastal FEMA Flood Hazard Zones",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services6.arcgis.com/TA3XSF3CMBs0MVja/arcgis/rest/services/Map10_15_2_WFL1/FeatureServer/10"
+      ],
+      "updated": "2026-12-07T18:24:17Z",
+      "baseline": {
+        "editing_last_edit_ms": 1762197702955,
+        "feature_count": 171
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "tceq-aggregate-quarries",
+      "title": "TCEQ Aggregate Production Operations (Sand, Gravel & Caliche Quarries — Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/9ixa-7k3m.json"
+      ],
+      "updated": "2026-12-07T18:24:17Z",
+      "baseline": {
+        "last_modified": [
+          "Fri, 27 Nov 2026 14:02:43 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/9ixa-7k3m.json",
+            "last_modified": "Fri, 27 Nov 2026 14:02:43 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "where": "upper(county)='CAMERON'",
+      "update_cadence": "weekly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "tceq-dry-cleaners",
+      "title": "TCEQ Operating & Historical Dry Cleaner Registrations (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/qfph-9bnd.json"
+      ],
+      "updated": "2026-12-07T18:24:17Z",
+      "baseline": {
+        "last_modified": [
+          "Wed, 25 Nov 2026 14:03:09 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/qfph-9bnd.json",
+            "last_modified": "Wed, 25 Nov 2026 14:03:09 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "where": "upper(location_county)='CAMERON'",
+      "update_cadence": "weekly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "tceq-emergency-spills",
+      "title": "TCEQ Emergency Response & Industrial Spill Incidents (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/xagr-a3x2.json"
+      ],
+      "updated": "2026-12-07T18:24:18Z",
+      "baseline": {
+        "last_modified": [
+          "Fri, 27 Nov 2026 14:05:29 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/xagr-a3x2.json",
+            "last_modified": "Fri, 27 Nov 2026 14:05:29 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "where": "upper(loc_cnty_name) LIKE '%CAMERON%'",
+      "update_cadence": "weekly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "tceq-environmental-complaints",
+      "title": "TCEQ Environmental Complaints & Investigations (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/tdzs-qqjn.json"
+      ],
+      "updated": "2026-12-07T18:24:18Z",
+      "baseline": {
+        "last_modified": [
+          "Thu, 26 Nov 2026 14:11:04 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/tdzs-qqjn.json",
+            "last_modified": "Thu, 26 Nov 2026 14:11:04 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "where": "upper(county)='CAMERON'",
+      "update_cadence": "weekly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "tceq-lpst-sites",
+      "title": "TCEQ Leaking Petroleum Storage Tank (LPST) Sites (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/hedz-nn4q.json"
+      ],
+      "updated": "2026-12-07T18:24:18Z",
+      "baseline": {
+        "last_modified": [
+          "Wed, 25 Nov 2026 14:03:18 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/hedz-nn4q.json",
+            "last_modified": "Wed, 25 Nov 2026 14:03:18 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "where": "upper(county)='CAMERON'",
+      "update_cadence": "weekly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "tceq-remediation-sites",
+      "title": "TCEQ Remediation Division Records — VCP, IHWCA, IOP & MSD (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/bssc-pq4k.json"
+      ],
+      "updated": "2026-12-07T18:24:18Z",
+      "baseline": {
+        "last_modified": [
+          "Fri, 27 Nov 2026 14:04:00 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/bssc-pq4k.json",
+            "last_modified": "Fri, 27 Nov 2026 14:04:00 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "where": "upper(cnty_name) LIKE '%CAMERON%'",
+      "update_cadence": "weekly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "tceq-sanitary-sewer-overflows",
+      "title": "TCEQ Sanitary Sewer Overflow (SSO) Incidents (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/8kc5-95uk.json"
+      ],
+      "updated": "2026-12-07T18:24:18Z",
+      "baseline": {
+        "last_modified": [
+          "Thu, 24 Sep 2026 18:21:58 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/8kc5-95uk.json",
+            "last_modified": "Thu, 24 Sep 2026 18:21:58 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "where": "upper(county)='CAMERON'",
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "tpwd-conservation-areas",
+      "title": "TPWD Conservation Opportunity Areas (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://tpwd.texas.gov/arcgis/rest/services/Wildlife/Conservation_Opportunity_Areas/MapServer/0"
+      ],
+      "updated": "2026-12-07T18:24:29Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 180250
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "tpwd-gould-ecoregions",
+      "title": "TPWD Gould Ecoregions of Texas (Cameron County)",
+      "source_type": "vector_file",
+      "urls": [
+        "https://tpwd.texas.gov/gis/data/baselayers/gouldecoregions-zip/at_download/file"
+      ],
+      "updated": "2026-12-07T18:24:29Z",
+      "baseline": {
+        "last_modified": [
+          "Tue, 26 Feb 2013 23:48:00 GMT"
+        ],
+        "content_length": 1004461,
+        "resources": [
+          {
+            "url": "https://tpwd.texas.gov/gis/data/baselayers/gouldecoregions-zip/at_download/file",
+            "last_modified": "Tue, 26 Feb 2013 23:48:00 GMT",
+            "content_length": 1004461
+          }
+        ]
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "tpwd-state-park-trails",
+      "title": "TPWD State Park Trails (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://tpwd.texas.gov/arcgis/rest/services/Parks/TexasStateParksTrails/MapServer/0"
+      ],
+      "updated": "2026-12-07T18:24:29Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 3342
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "tpwd-state-parks-wmas",
+      "title": "TPWD State Parks & Las Palomas Wildlife Management Areas (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TPWD_WMAs_and_State_Parks_Boundaries/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:29Z",
+      "baseline": {
+        "editing_last_edit_ms": 1631115072754,
+        "feature_count": 80
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "twdb-brackish-groundwater",
+      "title": "TWDB Brackish Groundwater (BRACS) Wells (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.twdb.texas.gov/arcgis/rest/services/Public/BrackishGroundwater/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:29Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 89110
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "twdb-gulf-coast-aquifer",
+      "title": "TWDB Major Aquifers — Gulf Coast Aquifer (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.twdb.texas.gov/arcgis/rest/services/Base/BaseLayerQueryService/MapServer/1"
+      ],
+      "updated": "2026-12-07T18:24:29Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 109
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "twdb-water-wells",
+      "title": "TWDB Groundwater Database (GWDB) Water Wells (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.twdb.texas.gov/arcgis/rest/services/Public/TWDB_Groundwater_database/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:29Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 554
+      },
+      "where": "CountyName='Cameron'",
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "twdb-well-driller-reports",
+      "title": "TWDB / TDLR Submitted Water Well Driller Reports (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.twdb.texas.gov/arcgis/rest/services/Public/WellReports/MapServer/0"
+      ],
+      "updated": "2026-12-07T18:24:29Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 2782
+      },
+      "where": "County='Cameron'",
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "usace-nid-dams",
+      "title": "USACE National Inventory of Dams (NID) — Cameron County",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/NID_v1/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:29Z",
+      "baseline": {
+        "editing_last_edit_ms": 1795984150548,
+        "feature_count": 42
+      },
+      "where": "COUNTYSTATE='Cameron, Texas'",
+      "update_cadence": "weekly",
+      "auto_refresh": true,
+      "clip_to_cameron": true
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "usda-ssurgo-soils",
+      "title": "USDA NRCS SSURGO Soil Survey (Cameron County TX061)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://websoilsurvey.nrcs.usda.gov/"
+      ],
+      "updated": "2026-12-07T18:24:31Z",
+      "baseline": {
+        "last_modified": [
+          "Wed, 29 Apr 2026 19:47:36 GMT"
+        ],
+        "content_length": 58270,
+        "resources": [
+          {
+            "url": "https://websoilsurvey.nrcs.usda.gov/",
+            "last_modified": "Wed, 29 Apr 2026 19:47:36 GMT",
+            "content_length": 58270
+          }
+        ]
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "usfws-cbrs-units",
+      "title": "USFWS Coastal Barrier Resources System (CBRS) — Boca Chica & South Padre Island",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services1.arcgis.com/mI6oAOl02j67RDtJ/arcgis/rest/services/CBRS_Polygons_03122019/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:31Z",
+      "baseline": {
+        "editing_last_edit_ms": 1675982593228,
+        "feature_count": 870
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "usfws-critical-habitat",
+      "title": "USFWS Endangered & Threatened Species Critical Habitat (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/USFWS_Critical_Habitat/FeatureServer/0",
+        "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/USFWS_Critical_Habitat/FeatureServer/2"
+      ],
+      "updated": "2026-12-07T18:24:31Z",
+      "baseline": {
+        "editing_last_edit_ms": 1796216947460,
+        "feature_count": 1
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "weekly",
+      "auto_refresh": true,
+      "clip_to_cameron": true
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "usfws-nwi-wetlands",
+      "title": "USFWS National Wetlands Inventory (NWI) — Cameron County",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://fwspublicservices.wim.usgs.gov/wetlandsmapservice/rest/services/Wetlands/MapServer/0"
+      ],
+      "updated": "2026-12-07T18:24:35Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 38569453
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "usfws-wildlife-refuges",
+      "title": "USFWS National Wildlife Refuges — Laguna Atascosa & Lower Rio Grande Valley NWR",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/QVENGdaPbd4LUkLV/arcgis/rest/services/FWSInterest_Simplified_Authoritative/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:35Z",
+      "baseline": {
+        "editing_last_edit_ms": 1787594521018,
+        "feature_count": 6194
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "usgs-geologic-atlas",
+      "title": "USGS Geologic Atlas of Texas (1:250K) — Cameron County",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://txgeo.usgs.gov/arcgis/rest/services/GDT/GeologicDatabaseOfTexas250K/MapServer/10"
+      ],
+      "updated": "2026-12-07T18:24:35Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 116865
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "usgs-nwis-water-gauges",
+      "title": "USGS NWIS Stream, Resaca & Groundwater Monitoring Stations (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://waterdata.usgs.gov/tx/nwis/rt"
+      ],
+      "updated": "2026-12-07T18:24:35Z",
+      "baseline": {
+        "static": true
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "static",
+      "auto_refresh": false,
+      "skip_probe": true
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "usgs-padus-protected-areas",
+      "title": "USGS PAD-US Protected Areas Database (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/v01gqwM5QqNysAAi/arcgis/rest/services/PADUS_Protection_Status_by_GAP_Status_Code/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:35Z",
+      "baseline": {
+        "editing_last_edit_ms": 1749568875089,
+        "feature_count": 306082
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "environment-and-water",
+      "collection_id": "usgs-wbd-watersheds",
+      "title": "USGS Watershed Boundary Dataset (WBD) HUC-12 Subwatersheds (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://hydro.nationalmap.gov/arcgis/rest/services/wbd/MapServer/6"
+      ],
+      "updated": "2026-12-07T18:24:35Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 103068
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "imagery-and-elevation",
+      "collection_id": "naip-cameron-2024",
+      "title": "USDA NAIP 2024 Aerial Imagery Mosaic (Cameron County)",
+      "source_type": "raster_cog",
+      "urls": [
+        "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip",
+        "https://data.geographic.texas.gov/collection/?c=7e795b90-d89d-42a0-8bc9-4a7ef9b99e93"
+      ],
+      "updated": "2026-12-07T18:15:54Z",
+      "baseline": {
+        "static": true
+      },
+      "update_cadence": "static",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "imagery-and-elevation",
+      "collection_id": "naip-starbase-boca-chica-2024",
+      "title": "USDA NAIP 2024 High-Resolution 60cm Aerial Mosaic (Starbase TX, Boca Chica & South Padre Island)",
+      "source_type": "raster_cog",
+      "urls": [
+        "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip",
+        "https://data.geographic.texas.gov/collection/?c=7e795b90-d89d-42a0-8bc9-4a7ef9b99e93"
+      ],
+      "updated": "2026-12-07T18:12:23Z",
+      "baseline": {
+        "static": true
+      },
+      "update_cadence": "static",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "imagery-and-elevation",
+      "collection_id": "noaa-slosh-storm-surge",
+      "title": "NOAA NHC SLOSH Hurricane Storm Surge Inundation v4 — Cat 1, 3 & 5 (Cameron County)",
+      "source_type": "raster_cog",
+      "urls": [
+        "https://www.nhc.noaa.gov/surge/nationalsurge/",
+        "https://www.nhc.noaa.gov/gis/hazardmaps/US_SLOSH_MOM_Inundation_v4.zip"
+      ],
+      "updated": "2026-12-07T18:12:02Z",
+      "baseline": {
+        "static": true
+      },
+      "update_cadence": "static",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "imagery-and-elevation",
+      "collection_id": "usda-cropland-2024",
+      "title": "USDA NASS Cropland Data Layer 2024 (Cameron County)",
+      "source_type": "raster_cog",
+      "urls": [
+        "https://nassgeodata.gmu.edu/CropScape/",
+        "https://nassgeodata.gmu.edu/axis2/services/CDLService/GetCDLFile?year=2024&fips=48061"
+      ],
+      "updated": "2026-12-07T18:11:57Z",
+      "baseline": {
+        "static": true
+      },
+      "update_cadence": "static",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "imagery-and-elevation",
+      "collection_id": "usgs-cameron-lidar-dem",
+      "title": "USGS 3DEP Coastal LiDAR Bare-Earth DEM (Cameron County, 5m)",
+      "source_type": "raster_cog",
+      "urls": [
+        "https://www.usgs.gov/3d-elevation-program",
+        "https://tnmaccess.nationalmap.gov/api/v1/products?datasets=Digital%20Elevation%20Model%20(DEM)%201%20meter&bbox=-97.96,25.78,-97.06,26.48"
+      ],
+      "updated": "2026-12-07T18:12:07Z",
+      "baseline": {
+        "static": true
+      },
+      "update_cadence": "static",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "bpub-lead-service-lines",
+      "title": "Brownsville PUB Lead & Copper Service Line Inventory (LCRR)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services1.arcgis.com/RCeKzom3YjVSzLle/arcgis/rest/services/LCRR_gdb/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:36Z",
+      "baseline": {
+        "editing_last_edit_ms": 1764088209907,
+        "feature_count": 59855
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "bpub-utility-ccn-electric",
+      "title": "Brownsville PUB Electric Utility CCN Boundaries",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services1.arcgis.com/RCeKzom3YjVSzLle/arcgis/rest/services/Utility_CCN_Boundaries/FeatureServer/2"
+      ],
+      "updated": "2026-12-07T18:24:36Z",
+      "baseline": {
+        "editing_last_edit_ms": 1784311147690,
+        "feature_count": 88
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "cameron-ccdd5-ditches",
+      "title": "Cameron County Drainage District No. 5 (CCDD5) Drain Ditches",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/5A9HH2gIluoS4N59/arcgis/rest/services/CCDD5_District_Map_WFL1/FeatureServer/2"
+      ],
+      "updated": "2026-12-07T18:24:36Z",
+      "baseline": {
+        "editing_last_edit_ms": 1796394900166,
+        "feature_count": 384
+      },
+      "update_cadence": "weekly",
+      "auto_refresh": true
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "cameron-ccid2-canals",
+      "title": "Cameron County Irrigation District No. 2 (CCID2) Canal Infrastructure",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services1.arcgis.com/Po4Ovr1TE8RGH4jw/arcgis/rest/services/CCID2_Infrastructure_May_2023/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:36Z",
+      "baseline": {
+        "editing_last_edit_ms": 1716413503117,
+        "feature_count": 615
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "cameron-ccn-sewer",
+      "title": "Cameron County Sewer Utility CCN Service Areas",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/CCN_SEWER_GCS_CAMERON_view/FeatureServer/5"
+      ],
+      "updated": "2026-12-07T18:24:37Z",
+      "baseline": {
+        "editing_last_edit_ms": 1718377566526,
+        "feature_count": 21
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "cameron-ccn-water",
+      "title": "Cameron County Water Utility CCN Service Areas",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/CCN_WATER_GSC_CAMERON_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:37Z",
+      "baseline": {
+        "editing_last_edit_ms": 1718827675393,
+        "feature_count": 26
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "cameron-drainage-districts",
+      "title": "Cameron County Drainage Districts",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/DRAINAGE_DISTRICTS_CAMERON/FeatureServer/1"
+      ],
+      "updated": "2026-12-07T18:24:37Z",
+      "baseline": {
+        "editing_last_edit_ms": 1743539723496,
+        "feature_count": 5
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "cameron-drainage-ditches",
+      "title": "Cameron County Drainage Ditches Network",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/CC_ALL_DRAIN_DITCHES_2014_polyline/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:37Z",
+      "baseline": {
+        "editing_last_edit_ms": 1602615419716,
+        "feature_count": 655
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "cameron-irrigation-districts",
+      "title": "Cameron County Irrigation Districts",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/IRRIGATION_DISTRICTS_CAMERON/FeatureServer/7"
+      ],
+      "updated": "2026-12-07T18:24:37Z",
+      "baseline": {
+        "editing_last_edit_ms": 1738343436166,
+        "feature_count": 13
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "fcc-bdc-cameron-block-groups",
+      "title": "FCC Broadband Data Collection (BDC) Availability by Census Block Group (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services8.arcgis.com/peDZJliSvYims39Q/arcgis/rest/services/FCC_Broadband_Data_Collection_December_2024_View/FeatureServer/3"
+      ],
+      "updated": "2026-12-07T18:24:37Z",
+      "baseline": {
+        "editing_last_edit_ms": 1781103477638,
+        "feature_count": 242747
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "fcc-bdc-cameron-h3",
+      "title": "FCC Broadband Data Collection (BDC) Availability by H3-8 Hexagon (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services8.arcgis.com/peDZJliSvYims39Q/arcgis/rest/services/FCC_Broadband_Data_Collection_December_2024_View/FeatureServer/5"
+      ],
+      "updated": "2026-12-07T18:24:37Z",
+      "baseline": {
+        "editing_last_edit_ms": 1787766100588,
+        "feature_count": 3835270
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "harlingen-cip",
+      "title": "City of Harlingen Capital Improvement Projects (CIP)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/HARLINGEN_CAPITAL_IMPROVEMENT_PROJECTS/FeatureServer/1"
+      ],
+      "updated": "2026-12-07T18:24:37Z",
+      "baseline": {
+        "editing_last_edit_ms": 1796660878750,
+        "feature_count": 176
+      },
+      "update_cadence": "daily",
+      "auto_refresh": true
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "harlingen-detention-ponds",
+      "title": "City of Harlingen Stormwater Detention Ponds",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Storm_Drain/FeatureServer/9"
+      ],
+      "updated": "2026-12-07T18:24:37Z",
+      "baseline": {
+        "editing_last_edit_ms": 1774970364107,
+        "feature_count": 14
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "harlingen-hwws-sewer-mains",
+      "title": "Harlingen WaterWorks System (HWWS) Sanitary Sewer Gravity Mains",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/HWWS_Features/FeatureServer/3"
+      ],
+      "updated": "2026-12-07T18:24:37Z",
+      "baseline": {
+        "editing_last_edit_ms": 1774966551964,
+        "feature_count": 6144
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "harlingen-hwws-water-mains",
+      "title": "Harlingen WaterWorks System (HWWS) Water Mains",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/HWWS_Features/FeatureServer/4"
+      ],
+      "updated": "2026-12-07T18:24:38Z",
+      "baseline": {
+        "editing_last_edit_ms": 1774966561012,
+        "feature_count": 18282
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "harlingen-storm-sewer",
+      "title": "City of Harlingen Storm Sewer Lines",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Storm_Drain/FeatureServer/7"
+      ],
+      "updated": "2026-12-07T18:24:38Z",
+      "baseline": {
+        "editing_last_edit_ms": 1774970373688,
+        "feature_count": 6972
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "hifld-cellular-towers",
+      "title": "HIFLD / FCC Cellular Communications Towers (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Cellular_Towers_in_the_United_States/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:38Z",
+      "baseline": {
+        "editing_last_edit_ms": 1756139842416,
+        "feature_count": 24148
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "port-brownsville-dredge-areas",
+      "title": "Port of Brownsville / BIH Dredged Material Placement Areas",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/1Q69X8bhNiDzwAVJ/arcgis/rest/services/Brazos_Island_Harbor_Channel_Improvement_Project/FeatureServer/2"
+      ],
+      "updated": "2026-12-07T18:24:38Z",
+      "baseline": {
+        "editing_last_edit_ms": 1658514852173,
+        "feature_count": 8
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "tceq-water-irrigation-districts",
+      "title": "TCEQ Water & Irrigation Districts Registry (Cameron County)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/hr84-s96f.json"
+      ],
+      "updated": "2026-12-07T18:24:38Z",
+      "baseline": {
+        "last_modified": [
+          "Wed, 25 Nov 2026 14:03:17 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/hr84-s96f.json",
+            "last_modified": "Wed, 25 Nov 2026 14:03:17 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "weekly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "twdb-public-water-service-areas",
+      "title": "TWDB Public Water System Service Areas (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.twdb.texas.gov/arcgis/rest/services/PWS/Public_Water_Service_Areas/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:38Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 4621
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "infrastructure-and-utilities",
+      "collection_id": "usace-nld-levees",
+      "title": "USACE National Levee Database (NLD) — USIBWC Lower Rio Grande Levee Systems",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://levees.sec.usace.army.mil/"
+      ],
+      "updated": "2026-12-07T18:24:38Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 10366,
+        "resources": [
+          {
+            "url": "https://levees.sec.usace.army.mil/",
+            "last_modified": null,
+            "content_length": 10366
+          }
+        ]
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "cameron-cad-parcels-2026",
+      "title": "Cameron County Appraisal District (CCAD) Parcels (Sept 2026)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://cobgis.brownsvilletx.gov/arcgis/rest/services/Hosted/CameronCAD_Parcels_Sep2026/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:55Z",
+      "baseline": {
+        "editing_last_edit_ms": 1791225881622,
+        "feature_count": 188019
+      },
+      "update_cadence": "weekly",
+      "auto_refresh": true
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "cameron-subdivision-status",
+      "title": "Cameron County Unincorporated Subdivision Development Status",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/SUBDIVISION_PUBLIC_STATUS_VIEW/FeatureServer/1"
+      ],
+      "updated": "2026-12-07T18:24:55Z",
+      "baseline": {
+        "editing_last_edit_ms": 1774294677916,
+        "feature_count": 15
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "cob-building-footprints",
+      "title": "City of Brownsville Building Footprints",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Building_Footprints_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:58Z",
+      "baseline": {
+        "editing_last_edit_ms": 1791295319279,
+        "feature_count": 98213
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "cob-downtown-renaissance",
+      "title": "City of Brownsville Downtown Renaissance Master Plan Area",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Downtown_Renaissance_Master_Plan/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:58Z",
+      "baseline": {
+        "editing_last_edit_ms": 1756149342395,
+        "feature_count": 1
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "cob-historic-district",
+      "title": "City of Brownsville Heritage / Historic Districts (O-11)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/011_Heritage_District_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:59Z",
+      "baseline": {
+        "editing_last_edit_ms": 1733168833774,
+        "feature_count": 5
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "cob-medical-overlay",
+      "title": "City of Brownsville Medical Overlay District",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Brownsville_Medical_Overlay_District_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:59Z",
+      "baseline": {
+        "editing_last_edit_ms": 1766099750739,
+        "feature_count": 2
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "cob-subdivisions",
+      "title": "City of Brownsville Subdivisions",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/SUBDIVISIONS_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:59Z",
+      "baseline": {
+        "editing_last_edit_ms": 1794351284734,
+        "feature_count": 2257
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "cob-zoning-districts",
+      "title": "City of Brownsville Zoning Districts",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Zoning_District_Boundaries_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:59Z",
+      "baseline": {
+        "editing_last_edit_ms": 1796672776415,
+        "feature_count": 581
+      },
+      "update_cadence": "daily",
+      "auto_refresh": true
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "cob-zoning-pd",
+      "title": "City of Brownsville Planned Development (PD) Districts",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Zoning_PD_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:59Z",
+      "baseline": {
+        "editing_last_edit_ms": 1792203864924,
+        "feature_count": 31
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "cob-zoning-sup",
+      "title": "City of Brownsville Specific Use Permits (SUP)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Zoning_SUP_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:24:59Z",
+      "baseline": {
+        "editing_last_edit_ms": 1792202707916,
+        "feature_count": 35
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "harlingen-flum",
+      "title": "City of Harlingen Future Land Use Map (FLUM)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/HarlingenFLUM/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:02Z",
+      "baseline": {
+        "editing_last_edit_ms": 1768831427073,
+        "feature_count": 41334
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "harlingen-subdivisions",
+      "title": "City of Harlingen Subdivisions",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Subdivisions/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:02Z",
+      "baseline": {
+        "editing_last_edit_ms": 1793635366657,
+        "feature_count": 102
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "harlingen-zoning",
+      "title": "City of Harlingen Official Zoning Districts",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Zoning_Map_WFL1/FeatureServer/3"
+      ],
+      "updated": "2026-12-07T18:25:03Z",
+      "baseline": {
+        "editing_last_edit_ms": 1793742149102,
+        "feature_count": 25467
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "la-feria-zoning",
+      "title": "City of La Feria Official Zoning Districts",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/xPqNkiqiM7mnZAQv/arcgis/rest/services/LA_FERIA_ZONING_DISTRICTS_VIEW/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:04Z",
+      "baseline": {
+        "editing_last_edit_ms": 1782492486986,
+        "feature_count": 6880
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "spi-zoning",
+      "title": "City of South Padre Island Official Zoning Districts",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services6.arcgis.com/TA3XSF3CMBs0MVja/arcgis/rest/services/Map10_15_2_WFL1/FeatureServer/5"
+      ],
+      "updated": "2026-12-07T18:25:04Z",
+      "baseline": {
+        "editing_last_edit_ms": 1778014154239,
+        "feature_count": 308
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "parcels-and-property",
+      "collection_id": "usa-structures-buildings",
+      "title": "FEMA / ORNL USA Structures Building Footprints (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/USA_Structures_View/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:14Z",
+      "baseline": {
+        "editing_last_edit_ms": 1793287099362,
+        "feature_count": 145333
+      },
+      "where": "FIPS='48061'",
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "cameron-fire-ems-stations",
+      "title": "Cameron County Fire Stations & EMS / Ambulance Facilities",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://carto.nationalmap.gov/arcgis/rest/services/structures/MapServer/16"
+      ],
+      "updated": "2026-12-07T18:25:14Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 52010
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "cameron-hospitals",
+      "title": "Cameron County Hospitals & Acute Care Medical Centers",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/XG15cJAlne2vxtgt/arcgis/rest/services/Region_6_Hospitals_HIFLD/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:14Z",
+      "baseline": {
+        "editing_last_edit_ms": 1680554253019,
+        "feature_count": 1506
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "cameron-municipal-crime-rates-2025",
+      "title": "Cameron County Municipal & Unincorporated Crime Rates (2025)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://www.dps.texas.gov/section/crime-records/crime-texas"
+      ],
+      "updated": "2026-12-07T18:25:14Z",
+      "baseline": {
+        "last_modified": [
+          "Mon, 07 Dec 2026 22:07:15 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://www.dps.texas.gov/section/crime-records/crime-texas",
+            "last_modified": "Mon, 07 Dec 2026 22:07:15 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "cameron-police-stations",
+      "title": "Cameron County Police Stations, Law Enforcement Agencies & Courthouses",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/XG15cJAlne2vxtgt/arcgis/rest/services/Local_Law_Enforcement_Locations_RAPT/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:14Z",
+      "baseline": {
+        "editing_last_edit_ms": 1755553490800,
+        "feature_count": 23486
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "fbi-cameron-cargo-theft",
+      "title": "FBI Cargo Theft Offenses — Cameron County (2016–2025)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      ],
+      "updated": "2026-12-07T18:25:14Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 60799,
+        "resources": [
+          {
+            "url": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads",
+            "last_modified": null,
+            "content_length": 60799
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "fbi-cameron-hate-crimes",
+      "title": "FBI Hate Crime Statistics — Cameron County Agencies (1992–2025)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      ],
+      "updated": "2026-12-07T18:25:14Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 60799,
+        "resources": [
+          {
+            "url": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads",
+            "last_modified": null,
+            "content_length": 60799
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "fbi-cameron-human-trafficking",
+      "title": "FBI Human Trafficking Offenses — Cameron County (2014–2025)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      ],
+      "updated": "2026-12-07T18:25:14Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 60799,
+        "resources": [
+          {
+            "url": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads",
+            "last_modified": null,
+            "content_length": 60799
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "fbi-cameron-leoka",
+      "title": "FBI Law Enforcement Officers Killed and Assaulted (LEOKA) — Cameron County (1995–2025)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      ],
+      "updated": "2026-12-07T18:25:14Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 60799,
+        "resources": [
+          {
+            "url": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads",
+            "last_modified": null,
+            "content_length": 60799
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "fbi-cameron-police-staffing",
+      "title": "FBI Police Employee Staffing (LEOKA/LEE) — Cameron County Agencies (1960–2025)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      ],
+      "updated": "2026-12-07T18:25:14Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 60799,
+        "resources": [
+          {
+            "url": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads",
+            "last_modified": null,
+            "content_length": 60799
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "fbi-nibrs-cameron-arrests",
+      "title": "FBI NIBRS Arrests (Group A & Group B) — All Cameron County Agencies (2018–2025)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      ],
+      "updated": "2026-12-07T18:25:14Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 60799,
+        "resources": [
+          {
+            "url": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads",
+            "last_modified": null,
+            "content_length": 60799
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "fbi-nibrs-cameron-incidents",
+      "title": "FBI NIBRS Reported Crime Incidents & Offenses — All Cameron County Agencies (2018–2025)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      ],
+      "updated": "2026-12-07T18:25:15Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 60799,
+        "resources": [
+          {
+            "url": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads",
+            "last_modified": null,
+            "content_length": 60799
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "harlingen-fire-stations",
+      "title": "City of Harlingen Fire Stations",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Harlingen_Fire_Stations/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:15Z",
+      "baseline": {
+        "editing_last_edit_ms": 1770059491711,
+        "feature_count": 7
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "harlingen-police-sectors",
+      "title": "City of Harlingen Police Sectors",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Police_Sectors/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:15Z",
+      "baseline": {
+        "editing_last_edit_ms": 1776092597001,
+        "feature_count": 14
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "rgvmpo-cameron-bike-crashes",
+      "title": "RGVMPO Cameron County Bicycle Crashes",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Cameron_County_Bicycle_Crashes/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:15Z",
+      "baseline": {
+        "editing_last_edit_ms": 1770242151505,
+        "feature_count": 229
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "rgvmpo-collisions-severity",
+      "title": "RGVMPO Traffic Collisions by Severity",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Collisions_by_Severity_RGVMAB/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": 1750695312950,
+        "feature_count": 26609
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "rgvmpo-resiliency-evac",
+      "title": "RGVMPO Hurricane Evacuation Routes",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/StoryMap_for_Identifying_a_Resilient_Transportation_System_WFL1/FeatureServer/15"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": 1739985051169,
+        "feature_count": 19
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "tcole-cameron-traffic-stops",
+      "title": "TCOLE Racial Profiling & Motor Vehicle Traffic Stops — Cameron County (2011–2025)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://www.tcole.texas.gov/content/racial-profiling-reports"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 55715,
+        "resources": [
+          {
+            "url": "https://www.tcole.texas.gov/content/racial-profiling-reports",
+            "last_modified": null,
+            "content_length": 55715
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "tx-dps-border-crime-cameron",
+      "title": "Texas DPS Border & Peer County Crime Summary (Cameron County Benchmark)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/dataset/2pv3-q62s"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/dataset/2pv3-q62s",
+            "last_modified": null,
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "tx-dps-cameron-cch-statutes",
+      "title": "Texas DPS Computerized Criminal History (CCH) Arrests & Convictions by Statute — Cameron County (2023–2025)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://www.dps.texas.gov/section/crime-records/criminal-history-statistics"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "static": true
+      },
+      "update_cadence": "static",
+      "auto_refresh": false,
+      "skip_probe": true
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "tx-dps-cameron-crime-by-agency",
+      "title": "Texas DPS 'Crime in Texas' Annual Crime by Agency — Cameron County (2019–2025)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://www.dps.texas.gov/section/crime-records/crime-texas"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "last_modified": [
+          "Mon, 07 Dec 2026 22:07:15 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://www.dps.texas.gov/section/crime-records/crime-texas",
+            "last_modified": "Mon, 07 Dec 2026 22:07:15 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "tx-oag-cameron-custodial-deaths",
+      "title": "Texas OAG Custodial Deaths Report — Cameron County (2005–2025)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/dataset/ypvi-69jj"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/dataset/ypvi-69jj",
+            "last_modified": null,
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "tx-oag-cameron-officer-shootings",
+      "title": "Texas OAG Officer-Involved Shootings — Cameron County (2015–2024)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://oag.my.site.com/oisreports/apex/OISReportsPage"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "last_modified": [
+          "Tue, 08 Dec 2026 01:42:58 GMT"
+        ],
+        "content_length": 44048,
+        "resources": [
+          {
+            "url": "https://oag.my.site.com/oisreports/apex/OISReportsPage",
+            "last_modified": "Tue, 08 Dec 2026 01:42:58 GMT",
+            "content_length": 44048
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "safety-and-emergency",
+      "collection_id": "tx-oca-cameron-criminal-caseloads",
+      "title": "Texas OCA District & County Criminal Court Caseloads — Cameron County (2018–2026)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/dataset/hp5g-u8vi"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "last_modified": [
+          null
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/dataset/hp5g-u8vi",
+            "last_modified": null,
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "brownsville-lng-terminals",
+      "title": "Port of Brownsville LNG Export Terminals (FERC / EIA)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/jDGuO8tYggdCCnUJ/arcgis/rest/services/Existing_and_Proposed_North_American_LNG_Import_and_Export_Terminals/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": 1671125427505,
+        "feature_count": 52
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "bts-ntad-spaceports-starbase",
+      "title": "FAA / USDOT Commercial Spaceports — SpaceX Boca Chica (Starbase TX)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Spaceports/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": 1748362618154,
+        "feature_count": 20
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "cameron-wind-turbines",
+      "title": "Cameron County Wind Turbines",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/WIND_TURBINE/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": 1698271450781,
+        "feature_count": 260
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "census-starbase-boundary-2026",
+      "title": "City of Starbase, TX Official Census Boundary (TIGERweb BAS 2026)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/4"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 1
+      },
+      "where": "GEOID='4870070'",
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "eia-energy-border-crossings",
+      "title": "EIA Cross-Border Energy Liquids Pipeline Crossing (Cameron County / U.S.–Mexico)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Energy_Liquids_Border_Crossings_in_North_America/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": 1710172640054,
+        "feature_count": 26
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "eia-energy-pipelines",
+      "title": "EIA Interstate & Intrastate Natural Gas and Petroleum Pipelines (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Natural_Gas_Interstate_and_Intrastate_Pipelines_1/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": 1751382528245,
+        "feature_count": 32892
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "eia-power-plants",
+      "title": "EIA Utility-Scale Power Plants — Wind, Solar, Gas & Battery Storage (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Power_Plants_in_the_US/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": 1751382941457,
+        "feature_count": 13446
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "epa-npdes-permits",
+      "title": "EPA FRS NPDES Wastewater Permits & Outfalls — Starbase, SpaceX, LNG & Port of Brownsville",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://geodata.epa.gov/arcgis/rest/services/OEI/FRS_INTERESTS/MapServer/11"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 940
+      },
+      "where": "COUNTY_NAME='CAMERON' AND STATE_CODE='TX'",
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "faa-class-airspace",
+      "title": "FAA Class Airspace Boundaries (Cameron County — BRO & HRL Controlled Airspace)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/Class_Airspace/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": 1793274474770,
+        "feature_count": 6041
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "faa-digital-obstacles",
+      "title": "FAA Digital Obstacle File (DOF) — Starbase Launch Towers, Megabays & Wind Turbines",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/Digital_Obstacle_File/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": 1795550372625,
+        "feature_count": 1337
+      },
+      "update_cadence": "weekly",
+      "auto_refresh": true,
+      "clip_to_cameron": true
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "faa-navaids",
+      "title": "FAA Air Navigation Aids (NAVAIDs — Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/NAVAIDSystem/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": 1793276421001,
+        "feature_count": 1370
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "faa-uas-facility-maps",
+      "title": "FAA UAS (Drone) Facility Map LAANC Altitude Ceiling Grid (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/FAA_UAS_FacilityMap_Data/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": 1796612103265,
+        "feature_count": 642
+      },
+      "update_cadence": "daily",
+      "auto_refresh": true,
+      "clip_to_cameron": true
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "hifld-substations",
+      "title": "HIFLD Electric Power Substations (Cameron County ERCOT Grid Nodes)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services6.arcgis.com/OO2s4OoyCZkYJ6oE/arcgis/rest/services/Substations/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": 1644800158067,
+        "feature_count": 77946
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "hifld-transmission-lines",
+      "title": "HIFLD / ORNL Electric Power Transmission Lines (ERCOT Grid — Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/US_Electric_Power_Transmission_Lines/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": 1756170730240,
+        "feature_count": 94619
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "rrc-horizontal-well-paths",
+      "title": "Texas RRC Horizontal & Directional Oil/Gas Well Paths (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://gis.rrc.texas.gov/server/rest/services/rrc_public/RRC_Public_Viewer_Srvs/MapServer/10"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 182239
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "rrc-lpgas-sites",
+      "title": "Texas RRC LP-Gas (Propane / Liquefied Petroleum Gas) Installations (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://gis.rrc.texas.gov/server/rest/services/rrc_public/RRC_Public_Viewer_Srvs/MapServer/11"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 79274
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "rrc-ocp-cleanup-sites",
+      "title": "Texas RRC Operator Cleanup Program (OCP) Remediation Sites (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://gis.rrc.texas.gov/server/rest/services/rrc_public/RRC_Public_Viewer_Srvs/MapServer/33"
+      ],
+      "updated": "2026-12-07T18:25:16Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 3432
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "rrc-oil-gas-wells",
+      "title": "Texas RRC Oil & Gas Wells (Cameron County — with Orphan & Injection Flags)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://gis.rrc.texas.gov/server/rest/services/rrc_public/RRC_Public_Viewer_Srvs/MapServer/1"
+      ],
+      "updated": "2026-12-07T18:25:17Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 1398631
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "rrc-regulated-pipelines",
+      "title": "Texas RRC Regulated Oil & Gas Pipelines (Cameron County — Valley Crossing & Whistler)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://gis.rrc.texas.gov/server/rest/services/rrc_public/RRC_Public_Viewer_Srvs/MapServer/12"
+      ],
+      "updated": "2026-12-07T18:25:17Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 176
+      },
+      "where": "COUNTY_FIPS='061'",
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "starbase-city-limits",
+      "title": "City of Starbase, TX Municipal Boundary (Incorporated May 2025)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/Space_X_City_Limits/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:17Z",
+      "baseline": {
+        "editing_last_edit_ms": 1746477521248,
+        "feature_count": 1
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "tceq-wastewater-permits",
+      "title": "TCEQ Industrial & Municipal Wastewater Permits (SpaceX Starbase, Rio Grande LNG & WWTPs)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.texas.gov/resource/7fq8-wig2.json"
+      ],
+      "updated": "2026-12-07T18:25:17Z",
+      "baseline": {
+        "last_modified": [
+          "Thu, 26 Nov 2026 15:00:29 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.texas.gov/resource/7fq8-wig2.json",
+            "last_modified": "Thu, 26 Nov 2026 15:00:29 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "weekly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "starbase-and-energy",
+      "collection_id": "uswtdb-wind-turbines",
+      "title": "USGS U.S. Wind Turbine Database (USWTDB) — Cameron County & Border Wind Corridor",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/US_Wind_Turbine_Database/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:17Z",
+      "baseline": {
+        "editing_last_edit_ms": 1761638806381,
+        "feature_count": 76051
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "bts-cameron-border-crossings",
+      "title": "BTS International Border Crossing Entry Data — Brownsville & Progreso POEs (1996–2026)",
+      "source_type": "http_tabular",
+      "urls": [
+        "https://data.transportation.gov/resource/keg4-3bc2.json"
+      ],
+      "updated": "2026-12-07T18:25:17Z",
+      "baseline": {
+        "last_modified": [
+          "Mon, 23 Nov 2026 20:29:03 GMT"
+        ],
+        "content_length": 0,
+        "resources": [
+          {
+            "url": "https://data.transportation.gov/resource/keg4-3bc2.json",
+            "last_modified": "Mon, 23 Nov 2026 20:29:03 GMT",
+            "content_length": null
+          }
+        ]
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "bts-intermodal-liquid-bulk",
+      "title": "BTS NTAD Intermodal Freight Facilities — Liquid Bulk Terminals (Port of Brownsville)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Intermodal_Freight_Facilities_Liquid_Bulk/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:17Z",
+      "baseline": {
+        "editing_last_edit_ms": 1738604327356,
+        "feature_count": 640
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "bts-intermodal-pipeline-terminals",
+      "title": "BTS NTAD Intermodal Pipeline Terminals (Cameron County Energy Logistics)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Intermodal_Freight_Facilities_Pipeline_Terminals/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:17Z",
+      "baseline": {
+        "editing_last_edit_ms": 1720643923559,
+        "feature_count": 1401
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "bts-ntm-transit-routes",
+      "title": "Cameron County GTFS Transit Routes (BTS National Transit Map: Valley Metro, BMetro, Island Metro, UTRGV)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_National_Transit_Map_Routes/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:17Z",
+      "baseline": {
+        "editing_last_edit_ms": 1795466054446,
+        "feature_count": 76687
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "bts-petroleum-ports",
+      "title": "BTS / EIA Petroleum Ports (Port of Brownsville)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/Petroleum_Ports/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:17Z",
+      "baseline": {
+        "editing_last_edit_ms": 1784573406856,
+        "feature_count": 242
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "bts-rail-network",
+      "title": "BTS NTAD North American Rail Network (Union Pacific, CPKC & Port of Brownsville BRG)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_North_American_Rail_Network_Lines/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:17Z",
+      "baseline": {
+        "editing_last_edit_ms": 1792540079731,
+        "feature_count": 302774
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "cameron-road-inventory-2026",
+      "title": "Cameron County Maintained Road Inventory (2026)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/COUNTY_ROAD_INVENTORY_2026/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:17Z",
+      "baseline": {
+        "editing_last_edit_ms": 1783621934657,
+        "feature_count": 3119
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "cameron-streets-911",
+      "title": "Cameron County Authoritative 9-1-1 Street Centerlines",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/STREETS/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:19Z",
+      "baseline": {
+        "editing_last_edit_ms": 1774032330359,
+        "feature_count": 27114
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "cameron-thoroughfare-plan",
+      "title": "Cameron County Thoroughfare Plan",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/C_2023_Thoroughfare_Approved_February_2024/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:19Z",
+      "baseline": {
+        "editing_last_edit_ms": 1747162681298,
+        "feature_count": 2809
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "cob-bike-facilities",
+      "title": "City of Brownsville Bicycle Facilities",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/2022_Bicycle__Sidewalk__and_Trails_Map_WFL1/FeatureServer/1"
+      ],
+      "updated": "2026-12-07T18:25:19Z",
+      "baseline": {
+        "editing_last_edit_ms": 1760326886870,
+        "feature_count": 119
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "cob-bmetro-routes",
+      "title": "Brownsville Metro (BMetro) Bus Routes",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/BMetro_Bus_Routes_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:19Z",
+      "baseline": {
+        "editing_last_edit_ms": 1789763376256,
+        "feature_count": 12
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "cob-bmetro-stops",
+      "title": "Brownsville Metro (BMetro) Bus Stops",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/BMetro_Bus_Stops_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:19Z",
+      "baseline": {
+        "editing_last_edit_ms": 1791569167004,
+        "feature_count": 576
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "cob-road-centerlines",
+      "title": "City of Brownsville Road Centerlines",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Brownsville_Road_Centerlines_view/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:20Z",
+      "baseline": {
+        "editing_last_edit_ms": 1793906688299,
+        "feature_count": 8579
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "cob-sidewalks",
+      "title": "City of Brownsville Sidewalk Network",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/Developer_Map_Ver02_WFL1/FeatureServer/10"
+      ],
+      "updated": "2026-12-07T18:25:21Z",
+      "baseline": {
+        "editing_last_edit_ms": 1782226677223,
+        "feature_count": 16421
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "cob-thoroughfare-plan",
+      "title": "City of Brownsville Thoroughfare Plan (2026)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/BTX_Thoroughfare_Plan_2026___3October2023__Res2023_115_WFL1/FeatureServer/2"
+      ],
+      "updated": "2026-12-07T18:25:21Z",
+      "baseline": {
+        "editing_last_edit_ms": 1770753306197,
+        "feature_count": 595
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "epa-walkability-cameron",
+      "title": "EPA National Walkability Index by Block Group (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://geodata.epa.gov/arcgis/rest/services/OA/WalkabilityIndex/MapServer/0"
+      ],
+      "updated": "2026-12-07T18:25:21Z",
+      "baseline": {
+        "editing_last_edit_ms": null,
+        "feature_count": 220134
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "faa-airports-heliports",
+      "title": "FAA Airports & Heliports (BRO, HRL, PIL, USCG SPI & Medical Heliports — Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/US_Airport/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:21Z",
+      "baseline": {
+        "editing_last_edit_ms": 1793277428690,
+        "feature_count": 19558
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "fhwa-alt-fuel-corridors",
+      "title": "FHWA Alternative Fuel Corridors (I-69E / US-77 & I-2 — Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/xOi1kZaI0eWDREZv/arcgis/rest/services/NTAD_Alternative_Fuel_Corridors/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1738030568113,
+        "feature_count": 2275
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "harlingen-mtp-roads",
+      "title": "City of Harlingen Proposed Master Thoroughfare Plan Roads",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Proposed_MTP/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1768831876411,
+        "feature_count": 114
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "harlingen-trails",
+      "title": "City of Harlingen Hike & Bike Trails",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/gSCPzHZGMdbiljnH/arcgis/rest/services/Harlingen_Parks_Trails/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1770059435339,
+        "feature_count": 53
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "la-feria-streets",
+      "title": "City of La Feria 9-1-1 Streets",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services3.arcgis.com/xPqNkiqiM7mnZAQv/arcgis/rest/services/LA_FERIA_STREETS_VIEW/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1768445598469,
+        "feature_count": 409
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "port-brownsville-ship-channel",
+      "title": "Port of Brownsville / Brazos Island Harbor (BIH) Ship Channel",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services5.arcgis.com/1Q69X8bhNiDzwAVJ/arcgis/rest/services/Brazos_Island_Harbor_Channel_Improvement_Project/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1658514007631,
+        "feature_count": 2
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "rgvmpo-active-bike-lanes",
+      "title": "RGVMPO Regional On-Street Bicycle Facilities",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/ActiveTranspoFacWeb_gdb/FeatureServer/2"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1649867736130,
+        "feature_count": 179
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "rgvmpo-active-trails",
+      "title": "RGVMPO Regional Off-Street Trails",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/ActiveTranspoFacWeb_gdb/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1739547123998,
+        "feature_count": 94
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "rgvmpo-caracara-trails",
+      "title": "Lower Rio Grande Valley Caracara Trails Network",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Caracara_Trails_Map/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1698069492136,
+        "feature_count": 85
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "rgvmpo-ev-charging",
+      "title": "RGVMPO Public EV Charging Stations",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/EV_Charging_Station/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1727116806719,
+        "feature_count": 43
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "rgvmpo-freight-network",
+      "title": "RGVMPO Highway Freight & Intermodal Network",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/2024_Freight_and_Intermodal_Planning/FeatureServer/3"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1732140171051,
+        "feature_count": 85
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "rgvmpo-island-metro-routes",
+      "title": "South Padre Island / Port Isabel Island Metro (Wave) Transit Routes",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Island_Metro_Oct_23/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1713979661082,
+        "feature_count": 5
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "rgvmpo-mtp-2050",
+      "title": "RGVMPO 2050 Metropolitan Transportation Plan (MTP) Projects",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/2050_MTP_AUG_2026/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1787340844222,
+        "feature_count": 129
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "rgvmpo-pi-spi-bus-stops",
+      "title": "Port Isabel & South Padre Island Transit Bus Stops",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/PI_SPI_Bus_Stops/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1713979640116,
+        "feature_count": 75
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "rgvmpo-tasa-projects",
+      "title": "RGVMPO Transportation Alternatives (TASA) Bike & Ped Projects",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/RGVMPO_TASA_Projects_shp/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1729697333712,
+        "feature_count": 15
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "rgvmpo-thoroughfare-plan",
+      "title": "RGVMPO Regional Thoroughfare Plan (2024)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Thoroughfare_Plan_2024_10242024/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1729779732565,
+        "feature_count": 5506
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "rgvmpo-tip-2027-2030",
+      "title": "RGVMPO Transportation Improvement Program (FY 2027–2030 TIP)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/FY27_30_AUG_2026/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1787340914650,
+        "feature_count": 47
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "rgvmpo-txdot-aadt",
+      "title": "RGVMPO / TxDOT Historical AADT Traffic Counts (2003–2022)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/TXDOT_AADT/FeatureServer/20"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1696949735661,
+        "feature_count": 1472
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "rgvmpo-valley-metro-routes",
+      "title": "LRGVDC Valley Metro Regional Transit Routes",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Valley_Metro_Routes_Upd_23/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1723123675148,
+        "feature_count": 27
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "spi-beach-parking",
+      "title": "City of South Padre Island Public Beach Parking",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services6.arcgis.com/TA3XSF3CMBs0MVja/arcgis/rest/services/SPI_Beach_Accesses_WFL1/FeatureServer/11"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1734558687721,
+        "feature_count": 27
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "txdot-airport-boundaries",
+      "title": "TxDOT Airport Boundaries (BRO, HRL Valley International, PIL)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/Texas_Airport_Boundaries/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1634501582434,
+        "feature_count": 192
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "txdot-border-crossings",
+      "title": "TxDOT International Border Crossings (Cameron County Ports of Entry)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Border_Crossings/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1681999865192,
+        "feature_count": 28
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "txdot-cameron-aadt-traffic",
+      "title": "TxDOT Annual Average Daily Traffic (AADT) Counts (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_AADT_Annuals_(Public_View)/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1782761545349,
+        "feature_count": 41922
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "txdot-cameron-bridges-snbi",
+      "title": "TxDOT National Bridge Inventory — SNBI (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Bridges_SNBI/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1796554012460,
+        "feature_count": 448
+      },
+      "update_cadence": "daily",
+      "auto_refresh": true,
+      "clip_to_cameron": true
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "txdot-cameron-evacuation-routes",
+      "title": "TxDOT Designated Hurricane Evacuation Routes (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Evacuation_Routes/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:22Z",
+      "baseline": {
+        "editing_last_edit_ms": 1780596780815,
+        "feature_count": 207
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "txdot-cameron-roadway-inventory",
+      "title": "TxDOT Roadway Inventory Network (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Roadway_Inventory/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:23Z",
+      "baseline": {
+        "editing_last_edit_ms": 1793390969303,
+        "feature_count": 960621
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "txdot-railroads",
+      "title": "TxDOT Railroads (incl. Port of Brownsville BRG Shortline, UP, BNSF)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/Texas_Railroads/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:23Z",
+      "baseline": {
+        "editing_last_edit_ms": 1796108644715,
+        "feature_count": 139
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "weekly",
+      "auto_refresh": true,
+      "clip_to_cameron": true
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "txdot-seaports",
+      "title": "TxDOT Commercial Seaports (Port of Brownsville & Port Isabel)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/TxDOT_Seaports/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:23Z",
+      "baseline": {
+        "editing_last_edit_ms": 1771512208958,
+        "feature_count": 37
+      },
+      "spatial_filter_needed": true,
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "usace-channel-areas",
+      "title": "USACE National Channel Framework — Federal Navigation Channel Areas (Cameron County)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/National_Channel_Framework/FeatureServer/1"
+      ],
+      "updated": "2026-12-07T18:25:24Z",
+      "baseline": {
+        "editing_last_edit_ms": 1795635236818,
+        "feature_count": 26
+      },
+      "update_cadence": "weekly",
+      "auto_refresh": true,
+      "clip_to_cameron": true
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "usace-channel-reaches",
+      "title": "USACE National Channel Framework — Brownsville Ship Channel, Brazos Santiago Pass & GIWW Lines",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/National_Channel_Framework/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:24Z",
+      "baseline": {
+        "editing_last_edit_ms": 1795635229143,
+        "feature_count": 480
+      },
+      "update_cadence": "weekly",
+      "auto_refresh": true,
+      "clip_to_cameron": true
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "usace-port-statistical-areas",
+      "title": "USACE Port Statistical Areas (Brownsville, Port Isabel & Harlingen)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/Port_Statistical_Area/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:24Z",
+      "baseline": {
+        "editing_last_edit_ms": 1753119265676,
+        "feature_count": 370
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    },
+    {
+      "subcatalog": "transportation-and-borders",
+      "collection_id": "usace-principal-ports",
+      "title": "USACE Principal Ports — Port of Brownsville (#41) & Port of Harlingen (#123)",
+      "source_type": "arcgis_rest",
+      "urls": [
+        "https://services7.arcgis.com/n1YM8pTrFmm7L4hs/arcgis/rest/services/Principal_Ports/FeatureServer/0"
+      ],
+      "updated": "2026-12-07T18:25:24Z",
+      "baseline": {
+        "editing_last_edit_ms": 1784046070943,
+        "feature_count": 150
+      },
+      "update_cadence": "monthly",
+      "auto_refresh": false
+    }
+  ]
+}

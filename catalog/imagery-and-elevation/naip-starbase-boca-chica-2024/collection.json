@@ -1,0 +1,256 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/raster/v2.0.0/schema.json",
+    "https://stac-extensions.github.io/render/v2.0.0/schema.json"
+  ],
+  "id": "naip-starbase-boca-chica-2024",
+  "title": "USDA NAIP 2024 High-Resolution 60cm Aerial Mosaic (Starbase TX, Boca Chica & South Padre Island)",
+  "description": "Full native 60-centimeter true-color aerial orthoimagery mosaic covering Starbase TX (SpaceX Orbital Launch Site & Production Complex), Boca Chica Beach, the Rio Grande mouth, Brazos Santiago Pass, Texas LNG, Port Isabel, Queen Isabella Causeway, and southern South Padre Island (Isla Blanca Park). Built from 9 USDA FSA NAIP 2024 tiles acquired October 14–15, 2024 — one to two days after Starship Flight 5's historic first Mechazilla booster catch — preserving razor-sharp native 0.6-meter ground detail (`0.67 m` Web Mercator `EPSG:3857`) in a compact 3-band RGB `WEBP` (quality 82) Cloud-Optimized GeoTIFF. Explore on the [956maps data browser](https://956maps.com/#/imagery-and-elevation/naip-starbase-boca-chica-2024/collection.json) or read [AGENTS.md](AGENTS.md) for rasterio, rioxarray, and GDAL HTTP streaming recipes.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Starbase",
+    "Boca Chica",
+    "SpaceX",
+    "Starship",
+    "South Padre Island",
+    "Port Isabel",
+    "Brazos Santiago Pass",
+    "Cameron County",
+    "USDA NAIP",
+    "60cm",
+    "aerial imagery",
+    "2024",
+    "COG",
+    "WEBP"
+  ],
+  "providers": [
+    {
+      "name": "USDA Farm Service Agency (FSA) / Microsoft Planetary Computer",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://planetarycomputer.microsoft.com/dataset/naip"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.265005,
+          25.949998,
+          -97.134994,
+          26.095001
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2024-10-14T16:00:00Z",
+          "2024-10-15T16:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:12:23Z",
+  "proj:code": "EPSG:3857",
+  "proj:shape": [
+    26810,
+    21601
+  ],
+  "proj:transform": [
+    0.67,
+    0.0,
+    -10827490.780000001,
+    0.0,
+    -0.67,
+    3010852.0300000003
+  ],
+  "renders": {
+    "rgb": {
+      "title": "True Color Aerial Imagery (2024 NAIP RGB)",
+      "assets": [
+        "data"
+      ],
+      "bidx": [
+        1,
+        2,
+        3
+      ],
+      "rescale": [
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ],
+        [
+          0,
+          255
+        ]
+      ]
+    }
+  },
+  "assets": {
+    "data": {
+      "href": "./naip-starbase-boca-chica-2024.tif",
+      "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+      "title": "USDA NAIP 2024 High-Resolution 60cm Aerial Mosaic (Starbase TX, Boca Chica & South Padre Island) (RGB WEBP COG)",
+      "description": "3-band 8-bit RGB Cloud-Optimized GeoTIFF (0.6m ground / 0.67m EPSG:3857 Web Mercator, WEBP quality 82, 512x512 internal tiles, full LANCZOS overview pyramid).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 65662352,
+      "file:checksum": "1220577d4a720763fd250f364503c576b331b5660a9163b62b658d48c6b999d0bea9",
+      "proj:code": "EPSG:3857",
+      "proj:shape": [
+        26810,
+        21601
+      ],
+      "proj:transform": [
+        0.67,
+        0.0,
+        -10827490.780000001,
+        0.0,
+        -0.67,
+        3010852.0300000003
+      ],
+      "data_type": "uint8",
+      "bands": [
+        {
+          "name": "red",
+          "description": "NAIP Band 1 — Red reflectance (8-bit unsigned integer, 0–255).",
+          "data_type": "uint8",
+          "raster:sampling": "area",
+          "raster:spatial_resolution": 0.6,
+          "statistics": {
+            "minimum": 0.0,
+            "maximum": 255.0,
+            "mean": 129.104,
+            "stddev": 51.109,
+            "valid_percent": 100.0
+          }
+        },
+        {
+          "name": "green",
+          "description": "NAIP Band 2 — Green reflectance (8-bit unsigned integer, 0–255).",
+          "data_type": "uint8",
+          "raster:sampling": "area",
+          "raster:spatial_resolution": 0.6,
+          "statistics": {
+            "minimum": 0.0,
+            "maximum": 255.0,
+            "mean": 145.597,
+            "stddev": 32.066,
+            "valid_percent": 100.0
+          }
+        },
+        {
+          "name": "blue",
+          "description": "NAIP Band 3 — Blue reflectance (8-bit unsigned integer, 0–255).",
+          "data_type": "uint8",
+          "raster:sampling": "area",
+          "raster:spatial_resolution": 0.6,
+          "statistics": {
+            "minimum": 0.0,
+            "maximum": 255.0,
+            "mean": 116.267,
+            "stddev": 29.932,
+            "valid_percent": 100.0
+          }
+        }
+      ]
+    },
+    "thumbnail": {
+      "href": "./naip-starbase-boca-chica-2024.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "USDA NAIP 2024 High-Resolution 60cm Aerial Mosaic (Starbase TX, Boca Chica & South Padre Island) Preview",
+      "description": "3:2 aerial imagery preview of USDA NAIP 2024 High-Resolution 60cm Aerial Mosaic (Starbase TX, Boca Chica & South Padre Island).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 66636,
+      "file:checksum": "1220670a9b0e60665c3fff3490cbc27bba521c76f00ca2fe183e0188017c1aea13b3"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "USDA NAIP 2024 High-Resolution 60cm Aerial Mosaic (Starbase TX, Boca Chica & South Padre Island) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "USDA NAIP 2024 High-Resolution 60cm Aerial Mosaic (Starbase TX, Boca Chica & South Padre Island) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/naip",
+      "type": "application/json",
+      "title": "USDA FSA NAIP STAC source mirror (Planetary Computer 2024 60cm COGs)"
+    },
+    {
+      "rel": "via",
+      "href": "https://data.geographic.texas.gov/collection/?c=7e795b90-d89d-42a0-8bc9-4a7ef9b99e93",
+      "type": "text/html",
+      "title": "TxGIO DataHub — 2024 Texas NAIP 60cm Imagery"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "type": "text/html",
+      "title": "CC0 1.0 Universal Public Domain Dedication (U.S. Federal Public Domain)"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/imagery-and-elevation/naip-starbase-boca-chica-2024/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

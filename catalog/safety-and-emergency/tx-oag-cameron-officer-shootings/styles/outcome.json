@@ -1,0 +1,48 @@
+{
+  "version": 8,
+  "name": "Texas OAG Officer-Involved Shootings (Cameron County) — By Harm Outcome",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../tx-oag-cameron-officer-shootings.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "tx-oag-cameron-officer-shootings-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "tx-oag-cameron-officer-shootings",
+      "paint": {
+        "circle-color": [
+          "match",
+          [
+            "get",
+            "injured_or_deceased"
+          ],
+          "Deceased",
+          "#7F1D1D",
+          "Injured",
+          "#D97706",
+          "#718096"
+        ],
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          8,
+          4.5,
+          13,
+          7.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 1.2,
+        "circle-opacity": 0.9
+      }
+    }
+  ]
+}

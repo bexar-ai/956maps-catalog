@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "RGVMPO Regional Thoroughfare Plan (2024) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../rgvmpo-thoroughfare-plan.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "rgvmpo-thoroughfare-plan-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "rgvmpo-thoroughfare-plan",
+      "paint": {
+        "line-color": "#0369A1",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

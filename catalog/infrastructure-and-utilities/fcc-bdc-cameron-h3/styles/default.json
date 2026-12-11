@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "FCC Broadband Data Collection (BDC) Availability by H3-8 Hexagon (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../fcc-bdc-cameron-h3.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "fcc-bdc-cameron-h3-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "fcc-bdc-cameron-h3",
+      "paint": {
+        "fill-color": "#15803D",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "fcc-bdc-cameron-h3-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "fcc-bdc-cameron-h3",
+      "paint": {
+        "line-color": "#1C4532",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

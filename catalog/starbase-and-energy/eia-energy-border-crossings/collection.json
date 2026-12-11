@@ -1,0 +1,283 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "eia-energy-border-crossings",
+  "title": "EIA Cross-Border Energy Liquids Pipeline Crossing (Cameron County / U.S.–Mexico)",
+  "description": "EIA U.S.–Mexico cross-border energy liquids pipeline border crossing located in Cameron County. Mirrored from [U.S. Energy Information Administration (EIA) via HIFLD Geoplatform](https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Energy_Liquids_Border_Crossings_in_North_America/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/eia-energy-border-crossings/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "EIA",
+    "Mexico",
+    "Rio Grande Valley",
+    "Texas",
+    "border crossing",
+    "energy",
+    "pipelines",
+    "starbase-and-energy"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Energy Information Administration (EIA) via HIFLD Geoplatform",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Energy_Liquids_Border_Crossings_in_North_America/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.606697,
+          25.98986,
+          -97.606697,
+          25.98986
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "integer",
+      "description": "Feature ID (source field `FID`)."
+    },
+    {
+      "name": "FID_1",
+      "type": "integer",
+      "description": "Source attribute `FID_1` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Pipeline",
+      "type": "string",
+      "description": "Source attribute `Pipeline` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Owner",
+      "type": "string",
+      "description": "Source attribute `Owner` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Latitude",
+      "type": "double",
+      "description": "Source attribute `Latitude` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Longitude",
+      "type": "double",
+      "description": "Source attribute `Longitude` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "City",
+      "type": "string",
+      "description": "Source attribute `City` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "County",
+      "type": "string",
+      "description": "Source attribute `County` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "State",
+      "type": "string",
+      "description": "Source attribute `State` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FrmState",
+      "type": "string",
+      "description": "From State (source field `FrmState`)."
+    },
+    {
+      "name": "FrmCountry",
+      "type": "string",
+      "description": "From Country (source field `FrmCountry`)."
+    },
+    {
+      "name": "ToState",
+      "type": "string",
+      "description": "To State (source field `ToState`)."
+    },
+    {
+      "name": "ToCountry",
+      "type": "string",
+      "description": "To Country (source field `ToCountry`)."
+    },
+    {
+      "name": "TypeProd",
+      "type": "string",
+      "description": "Product Type (source field `TypeProd`)."
+    },
+    {
+      "name": "Num_Pipes",
+      "type": "integer",
+      "description": "Number of Pipes (source field `Num_Pipes`)."
+    },
+    {
+      "name": "Diameter",
+      "type": "string",
+      "description": "Diameter of Pipes (source field `Diameter`)."
+    },
+    {
+      "name": "MaxOpPress",
+      "type": "integer",
+      "description": "Maximum Operating Pressure (source field `MaxOpPress`)."
+    },
+    {
+      "name": "Source",
+      "type": "string",
+      "description": "Source attribute `Source` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Period",
+      "type": "integer",
+      "description": "Source attribute `Period` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 1,
+  "assets": {
+    "data": {
+      "href": "./eia-energy-border-crossings.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "EIA Cross-Border Energy Liquids Pipeline Crossing (Cameron County / U.S.–Mexico) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for EIA Cross-Border Energy Liquids Pipeline Crossing (Cameron County / U.S.–Mexico).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 8502,
+      "file:checksum": "1220b56fc8777e31370eaec5407c11ad942047c18002fa8a63d41b6652d5c376be04"
+    },
+    "visual": {
+      "href": "./eia-energy-border-crossings.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EIA Cross-Border Energy Liquids Pipeline Crossing (Cameron County / U.S.–Mexico) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of EIA Cross-Border Energy Liquids Pipeline Crossing (Cameron County / U.S.–Mexico).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 4234,
+      "file:checksum": "1220811a0d5298128200e3c1a1364d36f2ee02466caf845cfb8495614b57bd23ff4d"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for EIA Cross-Border Energy Liquids Pipeline Crossing (Cameron County / U.S.–Mexico).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 815,
+      "file:checksum": "1220a191c739f3d32c58a75588f3641bd2b77c5d867098bee82277eb10514f46793f"
+    },
+    "thumbnail": {
+      "href": "./eia-energy-border-crossings.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "EIA Cross-Border Energy Liquids Pipeline Crossing (Cameron County / U.S.–Mexico) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for EIA Cross-Border Energy Liquids Pipeline Crossing (Cameron County / U.S.–Mexico).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 16316,
+      "file:checksum": "122009ac6d135f43b000769ff66d7812a712fab5520a4a763b5c2d0885698c722eb0"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "EIA Cross-Border Energy Liquids Pipeline Crossing (Cameron County / U.S.–Mexico) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "EIA Cross-Border Energy Liquids Pipeline Crossing (Cameron County / U.S.–Mexico) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Energy_Liquids_Border_Crossings_in_North_America/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream U.S. Energy Information Administration (EIA) via HIFLD Geoplatform source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./eia-energy-border-crossings.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EIA Cross-Border Energy Liquids Pipeline Crossing (Cameron County / U.S.–Mexico) PMTiles",
+      "pmtiles:layers": [
+        "eia-energy-border-crossings"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/eia-energy-border-crossings/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 1,
+  "proj:code": "EPSG:4326"
+}

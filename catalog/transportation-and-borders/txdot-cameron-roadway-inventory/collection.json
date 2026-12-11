@@ -1,0 +1,775 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "txdot-cameron-roadway-inventory",
+  "title": "TxDOT Roadway Inventory Network (Cameron County)",
+  "description": "Texas Department of Transportation (TxDOT) official Roadway Inventory centerlines in Cameron County, Texas, with functional classification, lane counts, speed limits, surface width, highway system designations, AADT, and truck percentages. Mirrored from [Texas Department of Transportation (TxDOT)](https://gis-txdot.opendata.arcgis.com/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/txdot-cameron-roadway-inventory/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "highways",
+    "lanes",
+    "roadways",
+    "speed-limits",
+    "transportation",
+    "transportation-and-borders",
+    "txdot"
+  ],
+  "providers": [
+    {
+      "name": "Texas Department of Transportation (TxDOT)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://gis-txdot.opendata.arcgis.com/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.877993,
+          25.840964,
+          -97.150699,
+          26.356444
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:23Z",
+  "table:columns": [
+    {
+      "name": "REC",
+      "type": "integer",
+      "description": "Source attribute `REC` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RIA_RTE_ID",
+      "type": "string",
+      "description": "Source attribute `RIA_RTE_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RTE_GRID",
+      "type": "integer",
+      "description": "Source attribute `RTE_GRID` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GID",
+      "type": "integer",
+      "description": "Source attribute `GID` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FRM_DFO",
+      "type": "double",
+      "description": "Source attribute `FRM_DFO` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TO_DFO",
+      "type": "double",
+      "description": "Source attribute `TO_DFO` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "C_SEC",
+      "type": "string",
+      "description": "Source attribute `C_SEC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CON",
+      "type": "string",
+      "description": "Source attribute `CON` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SEC",
+      "type": "double",
+      "description": "Source attribute `SEC` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BMP",
+      "type": "double",
+      "description": "Source attribute `BMP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "EMP",
+      "type": "double",
+      "description": "Source attribute `EMP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HWY",
+      "type": "string",
+      "description": "Source attribute `HWY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HSYS",
+      "type": "string",
+      "description": "Source attribute `HSYS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HNUM",
+      "type": "string",
+      "description": "Source attribute `HNUM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HSUF",
+      "type": "string",
+      "description": "Source attribute `HSUF` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RDBD_ID",
+      "type": "string",
+      "description": "Source attribute `RDBD_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FRM_NBR",
+      "type": "double",
+      "description": "Source attribute `FRM_NBR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FRM_SUF",
+      "type": "string",
+      "description": "Source attribute `FRM_SUF` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FRM_NUM",
+      "type": "string",
+      "description": "Source attribute `FRM_NUM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FRM_DISP",
+      "type": "double",
+      "description": "Source attribute `FRM_DISP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TO_NBR",
+      "type": "double",
+      "description": "Source attribute `TO_NBR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TO_SUF",
+      "type": "string",
+      "description": "Source attribute `TO_SUF` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TO_NUM",
+      "type": "string",
+      "description": "Source attribute `TO_NUM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TO_DISP",
+      "type": "double",
+      "description": "Source attribute `TO_DISP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STE_NAM",
+      "type": "string",
+      "description": "Source attribute `STE_NAM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DI",
+      "type": "integer",
+      "description": "Source attribute `DI` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CO",
+      "type": "integer",
+      "description": "Source attribute `CO` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CITY",
+      "type": "integer",
+      "description": "Source attribute `CITY` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MPA",
+      "type": "integer",
+      "description": "Source attribute `MPA` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UAN",
+      "type": "integer",
+      "description": "Source attribute `UAN` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UAN_HPMS",
+      "type": "integer",
+      "description": "Source attribute `UAN_HPMS` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RU",
+      "type": "integer",
+      "description": "Source attribute `RU` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MSA_CNTY",
+      "type": "double",
+      "description": "Source attribute `MSA_CNTY` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MAINT_DIS",
+      "type": "double",
+      "description": "Source attribute `MAINT_DIS` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MNT_SEC",
+      "type": "double",
+      "description": "Source attribute `MNT_SEC` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ADMIN",
+      "type": "integer",
+      "description": "Source attribute `ADMIN` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RDWAY_MAINT_AGCY",
+      "type": "double",
+      "description": "Source attribute `RDWAY_MAINT_AGCY` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "F_SYSTEM",
+      "type": "integer",
+      "description": "Source attribute `F_SYSTEM` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RU_F_SYSTEM",
+      "type": "string",
+      "description": "Source attribute `RU_F_SYSTEM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SEC_NHS",
+      "type": "integer",
+      "description": "Source attribute `SEC_NHS` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SEC_NHS_APRV_DT",
+      "type": "double",
+      "description": "Source attribute `SEC_NHS_APRV_DT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SEC_STR",
+      "type": "integer",
+      "description": "Source attribute `SEC_STR` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SEC_TRUNK",
+      "type": "double",
+      "description": "Source attribute `SEC_TRUNK` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SEC_TRK",
+      "type": "double",
+      "description": "Source attribute `SEC_TRK` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SEC_EVAC",
+      "type": "double",
+      "description": "Source attribute `SEC_EVAC` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SEC_STM",
+      "type": "double",
+      "description": "Source attribute `SEC_STM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TOP100ID",
+      "type": "double",
+      "description": "Source attribute `TOP100ID` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NHFN",
+      "type": "double",
+      "description": "Source attribute `NHFN` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HWY_STAT",
+      "type": "integer",
+      "description": "Source attribute `HWY_STAT` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SPD_MAX",
+      "type": "double",
+      "description": "Source attribute `SPD_MAX` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TOLL_NM",
+      "type": "string",
+      "description": "Source attribute `TOLL_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TOLL_HPMS_ID",
+      "type": "string",
+      "description": "Source attribute `TOLL_HPMS_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TOLL_FACILITY_TYPE",
+      "type": "string",
+      "description": "Source attribute `TOLL_FACILITY_TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TOLL_CHRG_TYPE",
+      "type": "double",
+      "description": "Source attribute `TOLL_CHRG_TYPE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TOLL_LANES",
+      "type": "double",
+      "description": "Source attribute `TOLL_LANES` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HWY_DES",
+      "type": "integer",
+      "description": "Source attribute `HWY_DES` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACES_CTRL",
+      "type": "double",
+      "description": "Source attribute `ACES_CTRL` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BRDG_STRUC_NBR",
+      "type": "string",
+      "description": "Source attribute `BRDG_STRUC_NBR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MED_TYPE",
+      "type": "double",
+      "description": "Source attribute `MED_TYPE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MED_WID",
+      "type": "double",
+      "description": "Source attribute `MED_WID` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NUM_LANES",
+      "type": "integer",
+      "description": "Source attribute `NUM_LANES` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACCEL_DECEL_LANE",
+      "type": "double",
+      "description": "Source attribute `ACCEL_DECEL_LANE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ROW_MIN",
+      "type": "double",
+      "description": "Source attribute `ROW_MIN` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RB_WID",
+      "type": "double",
+      "description": "Source attribute `RB_WID` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PV_RB_WID",
+      "type": "double",
+      "description": "Source attribute `PV_RB_WID` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUR_W",
+      "type": "double",
+      "description": "Source attribute `SUR_W` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "S_TYPE_I",
+      "type": "double",
+      "description": "Source attribute `S_TYPE_I` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "S_WID_I",
+      "type": "double",
+      "description": "Source attribute `S_WID_I` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "S_USE_I",
+      "type": "double",
+      "description": "Source attribute `S_USE_I` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "S_TYPE_O",
+      "type": "double",
+      "description": "Source attribute `S_TYPE_O` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "S_WID_O",
+      "type": "double",
+      "description": "Source attribute `S_WID_O` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "S_USE_O",
+      "type": "double",
+      "description": "Source attribute `S_USE_O` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CURB_L",
+      "type": "double",
+      "description": "Source attribute `CURB_L` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CURB_R",
+      "type": "double",
+      "description": "Source attribute `CURB_R` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BASE_TP",
+      "type": "double",
+      "description": "Source attribute `BASE_TP` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SRF_TYPE",
+      "type": "double",
+      "description": "Source attribute `SRF_TYPE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SURF_TREAT_CODE",
+      "type": "double",
+      "description": "Source attribute `SURF_TREAT_CODE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SURF_TREAT_THICK",
+      "type": "double",
+      "description": "Source attribute `SURF_TREAT_THICK` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SURF_TREAT_YEAR",
+      "type": "double",
+      "description": "Source attribute `SURF_TREAT_YEAR` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRF_STA_ID",
+      "type": "string",
+      "description": "Source attribute `TRF_STA_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ADT_YEAR",
+      "type": "integer",
+      "description": "Source attribute `ADT_YEAR` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ADT_CUR",
+      "type": "integer",
+      "description": "Source attribute `ADT_CUR` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "K_FAC",
+      "type": "double",
+      "description": "Source attribute `K_FAC` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "D_FAC",
+      "type": "double",
+      "description": "Source attribute `D_FAC` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRK_AADT_PCT",
+      "type": "double",
+      "description": "Source attribute `TRK_AADT_PCT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PCT_SADT",
+      "type": "double",
+      "description": "Source attribute `PCT_SADT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PCT_CADT",
+      "type": "double",
+      "description": "Source attribute `PCT_CADT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_TRUCKS",
+      "type": "double",
+      "description": "Source attribute `AADT_TRUCKS` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_SINGLE_UNIT",
+      "type": "double",
+      "description": "Source attribute `AADT_SINGLE_UNIT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_COMBINATION",
+      "type": "double",
+      "description": "Source attribute `AADT_COMBINATION` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRK_DHV_PCT",
+      "type": "double",
+      "description": "Source attribute `TRK_DHV_PCT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PCT_SDHV",
+      "type": "double",
+      "description": "Source attribute `PCT_SDHV` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PCT_CDHV",
+      "type": "double",
+      "description": "Source attribute `PCT_CDHV` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FLEX_ESAL",
+      "type": "double",
+      "description": "Source attribute `FLEX_ESAL` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RIGID_ESAL",
+      "type": "double",
+      "description": "Source attribute `RIGID_ESAL` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ATH_100",
+      "type": "double",
+      "description": "Source attribute `ATH_100` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ATH_PCT",
+      "type": "double",
+      "description": "Source attribute `ATH_PCT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HY_1",
+      "type": "double",
+      "description": "Source attribute `HY_1` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HY_2",
+      "type": "double",
+      "description": "Source attribute `HY_2` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HY_3",
+      "type": "double",
+      "description": "Source attribute `HY_3` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HY_4",
+      "type": "double",
+      "description": "Source attribute `HY_4` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HY_5",
+      "type": "double",
+      "description": "Source attribute `HY_5` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HY_6",
+      "type": "double",
+      "description": "Source attribute `HY_6` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HY_7",
+      "type": "double",
+      "description": "Source attribute `HY_7` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HY_8",
+      "type": "double",
+      "description": "Source attribute `HY_8` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HY_9",
+      "type": "double",
+      "description": "Source attribute `HY_9` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DESGN_YR",
+      "type": "integer",
+      "description": "Source attribute `DESGN_YR` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_DESGN",
+      "type": "integer",
+      "description": "Source attribute `AADT_DESGN` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HPMSID",
+      "type": "string",
+      "description": "Source attribute `HPMSID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RT_TURN_LANE",
+      "type": "double",
+      "description": "Source attribute `RT_TURN_LANE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LT_TURN_LANE",
+      "type": "double",
+      "description": "Source attribute `LT_TURN_LANE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LANE_WIDTH",
+      "type": "double",
+      "description": "Source attribute `LANE_WIDTH` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LEN_SEC",
+      "type": "double",
+      "description": "Source attribute `LEN_SEC` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LN_MILES",
+      "type": "double",
+      "description": "Source attribute `LN_MILES` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DVMT",
+      "type": "double",
+      "description": "Source attribute `DVMT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DTRKVMT",
+      "type": "double",
+      "description": "Source attribute `DTRKVMT` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 11256,
+  "assets": {
+    "data": {
+      "href": "./txdot-cameron-roadway-inventory.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TxDOT Roadway Inventory Network (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for TxDOT Roadway Inventory Network (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 2294328,
+      "file:checksum": "1220b7fbc06e0ced650c84e9d18b8d8ce618798468a9aaf0d4922aec9d57421cca13"
+    },
+    "visual": {
+      "href": "./txdot-cameron-roadway-inventory.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT Roadway Inventory Network (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TxDOT Roadway Inventory Network (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1667041,
+      "file:checksum": "1220830f762c9dd44987a87cc166605274de004e65d83158d95f0d87ed0c3942c4ed"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TxDOT Roadway Inventory Network (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 704,
+      "file:checksum": "1220d951aa32e89fc6aa710f6944812cbe6f60940c9bb191b65bf06199c26c453db2"
+    },
+    "thumbnail": {
+      "href": "./txdot-cameron-roadway-inventory.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TxDOT Roadway Inventory Network (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TxDOT Roadway Inventory Network (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 100274,
+      "file:checksum": "1220d9bcdd0d17d02fb635e380c3f85c71ec7552696bb4cd62bcd1e36f1ca857d186"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TxDOT Roadway Inventory Network (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TxDOT Roadway Inventory Network (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://gis-txdot.opendata.arcgis.com/",
+      "type": "text/html",
+      "title": "Upstream Texas Department of Transportation (TxDOT) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.txdot.gov/",
+      "type": "text/html",
+      "title": "Texas Department of Transportation (TxDOT) Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./txdot-cameron-roadway-inventory.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT Roadway Inventory Network (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "txdot-cameron-roadway-inventory"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/txdot-cameron-roadway-inventory/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 11256,
+  "proj:code": "EPSG:4326"
+}

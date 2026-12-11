@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "City of Brownsville Code & Ordinance Enforcement Zones — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cob-ordinance-enforcement-zones.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cob-ordinance-enforcement-zones-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cob-ordinance-enforcement-zones",
+      "paint": {
+        "fill-color": "#0F4C5C",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cob-ordinance-enforcement-zones-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cob-ordinance-enforcement-zones",
+      "paint": {
+        "line-color": "#0E3C40",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

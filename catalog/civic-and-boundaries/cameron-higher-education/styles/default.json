@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "Higher Education & Technical Campuses (UTRGV, TSC, TSTC Harlingen, OLLU — Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-higher-education.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-higher-education-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "cameron-higher-education",
+      "paint": {
+        "circle-color": "#2A7B82",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

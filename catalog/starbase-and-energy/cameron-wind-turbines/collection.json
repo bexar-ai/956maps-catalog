@@ -1,0 +1,289 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cameron-wind-turbines",
+  "title": "Cameron County Wind Turbines",
+  "description": "260 wind turbine point locations across Cameron County (Los Vientos, San Roman, Magic Valley, Cameron Wind, Palmas Altas areas). Mirrored from [Cameron County CCDOT GIS](https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/WIND_TURBINE/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/cameron-wind-turbines/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "starbase-and-energy"
+  ],
+  "providers": [
+    {
+      "name": "Cameron County CCDOT GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/WIND_TURBINE/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.859995,
+          25.901904,
+          -97.332694,
+          26.343298
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "Address",
+      "type": "string",
+      "description": "Source attribute `Address` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "addchanged",
+      "type": "string",
+      "description": "Source attribute `addchanged` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Lot_",
+      "type": "string",
+      "description": "Source attribute `Lot_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Block_",
+      "type": "string",
+      "description": "Source attribute `Block_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Subdivisio",
+      "type": "string",
+      "description": "Source attribute `Subdivisio` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Comment",
+      "type": "string",
+      "description": "Source attribute `Comment` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "HouseDescr",
+      "type": "string",
+      "description": "Source attribute `HouseDescr` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "City_Post_",
+      "type": "string",
+      "description": "Source attribute `City_Post_` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Zipcode",
+      "type": "string",
+      "description": "Source attribute `Zipcode` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TAXID",
+      "type": "string",
+      "description": "Source attribute `TAXID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LONGITUDE_",
+      "type": "double",
+      "description": "Source attribute `LONGITUDE_` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LATITUDE_Y",
+      "type": "double",
+      "description": "Source attribute `LATITUDE_Y` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Struc_type",
+      "type": "string",
+      "description": "Source attribute `Struc_type` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMMUNITY",
+      "type": "string",
+      "description": "Source attribute `COMMUNITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ST_NUM",
+      "type": "string",
+      "description": "Source attribute `ST_NUM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NEWSTNAME",
+      "type": "string",
+      "description": "Source attribute `NEWSTNAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NEWSTTYPE",
+      "type": "string",
+      "description": "Source attribute `NEWSTTYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PREDIR",
+      "type": "string",
+      "description": "Source attribute `PREDIR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UNIT",
+      "type": "string",
+      "description": "Source attribute `UNIT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "GOOGLE_LIN",
+      "type": "string",
+      "description": "Source attribute `GOOGLE_LIN` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 260,
+  "geoparquet:feature_count": 260,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./cameron-wind-turbines.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Cameron County Wind Turbines (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for Cameron County Wind Turbines.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 26545,
+      "file:checksum": "12206e4652d2fce11df7bd5bd89c6f3c55c279a3cd539ad855c86cad728518fa01fb"
+    },
+    "visual": {
+      "href": "./cameron-wind-turbines.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Wind Turbines Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Cameron County Wind Turbines.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 92566,
+      "file:checksum": "1220cb2180af32e8075c5daa599438a09292a046d5a7456dd1e19348bcd4971e73ff"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Cameron County Wind Turbines.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 743,
+      "file:checksum": "1220bdf44f9c026d9b8f40cd14da3e41845dee0baab331fb0456d032341e5d16162c"
+    },
+    "thumbnail": {
+      "href": "./cameron-wind-turbines.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Cameron County Wind Turbines Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Cameron County Wind Turbines.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 38212,
+      "file:checksum": "12206b042921cf0643a6b85844ad5d6200bec0555e1ae00fe9f138ebd69bb0e2276f"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Cameron County Wind Turbines README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Cameron County Wind Turbines agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services5.arcgis.com/p65BQlkv8na0Y5l9/arcgis/rest/services/WIND_TURBINE/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Cameron County CCDOT GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Cameron County CCDOT GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cameron-wind-turbines.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Cameron County Wind Turbines PMTiles",
+      "pmtiles:layers": [
+        "cameron-wind-turbines"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/cameron-wind-turbines/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

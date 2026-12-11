@@ -1,0 +1,349 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "faa-class-airspace",
+  "title": "FAA Class Airspace Boundaries (Cameron County — BRO & HRL Controlled Airspace)",
+  "description": "FAA controlled Class Airspace polygons covering Brownsville/South Padre Island International Airport (BRO Class D/E) and Valley International Airport Harlingen (HRL Class C/E) over Cameron County. Note: FAA Special Use Airspace contains 0 permanent static polygons in Cameron County because SpaceX Starbase launch closures are issued dynamically as FAA TFRs/NOTAMs. Mirrored from [Federal Aviation Administration (FAA ADDS)](https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/Class_Airspace/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/faa-class-airspace/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "FAA",
+    "Harlingen",
+    "Rio Grande Valley",
+    "Starbase",
+    "Texas",
+    "airspace",
+    "aviation",
+    "starbase-and-energy"
+  ],
+  "providers": [
+    {
+      "name": "Federal Aviation Administration (FAA ADDS)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/Class_Airspace/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.96,
+          25.78,
+          -97.06,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "GLOBAL_ID",
+      "type": "string",
+      "description": "Source attribute `GLOBAL_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IDENT",
+      "type": "string",
+      "description": "Source attribute `IDENT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ICAO_ID",
+      "type": "string",
+      "description": "Source attribute `ICAO_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UPPER_DESC",
+      "type": "string",
+      "description": "Source attribute `UPPER_DESC` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UPPER_VAL",
+      "type": "integer",
+      "description": "Airspace ceiling altitude value (`NULL` = FAA `-9998` up to overlying airspace; check `UPPER_UOM`: `FT` feet or `FL` flight levels, e.g., `600 FL` = 60,000 ft)."
+    },
+    {
+      "name": "UPPER_UOM",
+      "type": "string",
+      "description": "Source attribute `UPPER_UOM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "UPPER_CODE",
+      "type": "string",
+      "description": "Source attribute `UPPER_CODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LOWER_VAL",
+      "type": "integer",
+      "description": "Airspace floor altitude value (check `LOWER_UOM`: typically `FT` feet)."
+    },
+    {
+      "name": "LOWER_UOM",
+      "type": "string",
+      "description": "Source attribute `LOWER_UOM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LOWER_CODE",
+      "type": "string",
+      "description": "Source attribute `LOWER_CODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TYPE_CODE",
+      "type": "string",
+      "description": "Source attribute `TYPE_CODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LOCAL_TYPE",
+      "type": "string",
+      "description": "Source attribute `LOCAL_TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CLASS",
+      "type": "string",
+      "description": "Source attribute `CLASS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MIL_CODE",
+      "type": "string",
+      "description": "Source attribute `MIL_CODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COMM_NAME",
+      "type": "string",
+      "description": "Source attribute `COMM_NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LEVEL_",
+      "type": "string",
+      "description": "LEVEL (source field `LEVEL_`)."
+    },
+    {
+      "name": "SECTOR",
+      "type": "string",
+      "description": "Source attribute `SECTOR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ONSHORE",
+      "type": "string",
+      "description": "Source attribute `ONSHORE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "EXCLUSION",
+      "type": "string",
+      "description": "Source attribute `EXCLUSION` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WKHR_CODE",
+      "type": "string",
+      "description": "Source attribute `WKHR_CODE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WKHR_RMK",
+      "type": "string",
+      "description": "Source attribute `WKHR_RMK` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CONT_AGENT",
+      "type": "string",
+      "description": "Source attribute `CONT_AGENT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CITY",
+      "type": "string",
+      "description": "Source attribute `CITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE",
+      "type": "string",
+      "description": "Source attribute `STATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ADHP_ID",
+      "type": "string",
+      "description": "Source attribute `ADHP_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "US_HIGH",
+      "type": "integer",
+      "description": "Source attribute `US_HIGH` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AK_HIGH",
+      "type": "integer",
+      "description": "Source attribute `AK_HIGH` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AK_LOW",
+      "type": "integer",
+      "description": "Source attribute `AK_LOW` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "US_LOW",
+      "type": "integer",
+      "description": "Source attribute `US_LOW` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "US_AREA",
+      "type": "integer",
+      "description": "Source attribute `US_AREA` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PACIFIC",
+      "type": "integer",
+      "description": "Source attribute `PACIFIC` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 17,
+  "assets": {
+    "data": {
+      "href": "./faa-class-airspace.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "FAA Class Airspace Boundaries (Cameron County — BRO & HRL Controlled Airspace) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for FAA Class Airspace Boundaries (Cameron County — BRO & HRL Controlled Airspace).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 87077,
+      "file:checksum": "1220346eddead6b816de3237f67a1104c001c7756562e325ff5fad47d323acbd7cde"
+    },
+    "visual": {
+      "href": "./faa-class-airspace.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FAA Class Airspace Boundaries (Cameron County — BRO & HRL Controlled Airspace) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of FAA Class Airspace Boundaries (Cameron County — BRO & HRL Controlled Airspace).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 703266,
+      "file:checksum": "1220c78e5a5876181d0551207e6ab0fa05854cc501acf63038dca6b1df244dd66749"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for FAA Class Airspace Boundaries (Cameron County — BRO & HRL Controlled Airspace).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 749,
+      "file:checksum": "1220228ce53fe262de60c82aa59ffbccd118d4751461f8d67c46385fa4af34832bf6"
+    },
+    "thumbnail": {
+      "href": "./faa-class-airspace.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "FAA Class Airspace Boundaries (Cameron County — BRO & HRL Controlled Airspace) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for FAA Class Airspace Boundaries (Cameron County — BRO & HRL Controlled Airspace).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 34218,
+      "file:checksum": "12208c67c1693abae7e163bdc2cda89167d16bd4c63d4021f3d06273b97d3b0305cd"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "FAA Class Airspace Boundaries (Cameron County — BRO & HRL Controlled Airspace) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "FAA Class Airspace Boundaries (Cameron County — BRO & HRL Controlled Airspace) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/Class_Airspace/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Federal Aviation Administration (FAA ADDS) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./faa-class-airspace.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FAA Class Airspace Boundaries (Cameron County — BRO & HRL Controlled Airspace) PMTiles",
+      "pmtiles:layers": [
+        "faa-class-airspace"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/faa-class-airspace/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 17,
+  "proj:code": "EPSG:4326"
+}

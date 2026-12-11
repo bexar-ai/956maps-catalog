@@ -1,0 +1,329 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "txdot-railroads",
+  "title": "TxDOT Railroads (incl. Port of Brownsville BRG Shortline, UP, BNSF)",
+  "description": "7,554 statewide rail segments (142 regional segments (126 in Cameron County) covering Brownsville & Rio Grande International Railway at Port of Brownsville, Union Pacific, and BNSF). Mirrored from [Texas Department of Transportation Rail Division](https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/Texas_Railroads/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/txdot-railroads/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "Texas Department of Transportation Rail Division",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/Texas_Railroads/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.987685,
+          25.891907,
+          -97.366272,
+          26.491437
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:23Z",
+  "table:columns": [
+    {
+      "name": "FRA_ARCID",
+      "type": "integer",
+      "description": "Source attribute `FRA_ARCID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FROM_FRA_NODE",
+      "type": "integer",
+      "description": "Source attribute `FROM_FRA_NODE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TO_FRA_NODE",
+      "type": "integer",
+      "description": "Source attribute `TO_FRA_NODE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE_FIPS_CD",
+      "type": "string",
+      "description": "Source attribute `STATE_FIPS_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE_FIPS",
+      "type": "string",
+      "description": "Source attribute `STATE_FIPS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNTY_FIPS",
+      "type": "string",
+      "description": "Source attribute `CNTY_FIPS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE_CNTY_FIPS",
+      "type": "string",
+      "description": "Source attribute `STATE_CNTY_FIPS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE_ABRVN",
+      "type": "string",
+      "description": "Source attribute `STATE_ABRVN` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FRA_DIST_CD",
+      "type": "integer",
+      "description": "Source attribute `FRA_DIST_CD` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "FRA_DIST",
+      "type": "string",
+      "description": "Source attribute `FRA_DIST` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RR_OWNR_1",
+      "type": "string",
+      "description": "Source attribute `RR_OWNR_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRACK_RIGHTS_1",
+      "type": "string",
+      "description": "Source attribute `TRACK_RIGHTS_1` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRACK_RIGHTS_2",
+      "type": "string",
+      "description": "Source attribute `TRACK_RIGHTS_2` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRACK_RIGHTS_3",
+      "type": "string",
+      "description": "Source attribute `TRACK_RIGHTS_3` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DIV",
+      "type": "string",
+      "description": "Source attribute `DIV` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SUBDIV",
+      "type": "string",
+      "description": "Source attribute `SUBDIV` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BRNCH",
+      "type": "string",
+      "description": "Source attribute `BRNCH` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "YARDNAME",
+      "type": "string",
+      "description": "Source attribute `YARDNAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRACKS",
+      "type": "integer",
+      "description": "Source attribute `TRACKS` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NET_CD",
+      "type": "string",
+      "description": "Source attribute `NET_CD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RR_TYPE",
+      "type": "string",
+      "description": "Source attribute `RR_TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "MILES",
+      "type": "double",
+      "description": "Source attribute `MILES` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "KM",
+      "type": "double",
+      "description": "Source attribute `KM` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RR_STATUS",
+      "type": "string",
+      "description": "Source attribute `RR_STATUS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RR_COMPANY",
+      "type": "string",
+      "description": "Source attribute `RR_COMPANY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RR_NBR",
+      "type": "string",
+      "description": "Source attribute `RR_NBR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RR_ABRVN",
+      "type": "string",
+      "description": "Source attribute `RR_ABRVN` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RR_CLASSIFICATION",
+      "type": "string",
+      "description": "Source attribute `RR_CLASSIFICATION` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 142,
+  "geoparquet:feature_count": 142,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./txdot-railroads.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TxDOT Railroads (incl. Port of Brownsville BRG Shortline, UP, BNSF) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for TxDOT Railroads (incl. Port of Brownsville BRG Shortline, UP, BNSF).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 39066,
+      "file:checksum": "122080f24a9992886b8bc73c0f6559323a210e52973453821bca35faeecb517d9003"
+    },
+    "visual": {
+      "href": "./txdot-railroads.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT Railroads (incl. Port of Brownsville BRG Shortline, UP, BNSF) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TxDOT Railroads (incl. Port of Brownsville BRG Shortline, UP, BNSF).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 208096,
+      "file:checksum": "1220400e35f525cbd6cd166eb88ded4e9bb5cb42d02555ac390f875e1cce8eaf4783"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TxDOT Railroads (incl. Port of Brownsville BRG Shortline, UP, BNSF).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 675,
+      "file:checksum": "1220e4460609cee8939dde9275d2afd22af1296cf032c69ef1cd3b8da9b00930ec22"
+    },
+    "thumbnail": {
+      "href": "./txdot-railroads.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TxDOT Railroads (incl. Port of Brownsville BRG Shortline, UP, BNSF) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TxDOT Railroads (incl. Port of Brownsville BRG Shortline, UP, BNSF).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 36840,
+      "file:checksum": "12208e8489f513a3cf5b8e5be9a78208e2a9ac254bd29987b7717378285137e47f2c"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TxDOT Railroads (incl. Port of Brownsville BRG Shortline, UP, BNSF) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TxDOT Railroads (incl. Port of Brownsville BRG Shortline, UP, BNSF) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/Texas_Railroads/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Texas Department of Transportation Rail Division source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Texas Department of Transportation Rail Division Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./txdot-railroads.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT Railroads (incl. Port of Brownsville BRG Shortline, UP, BNSF) PMTiles",
+      "pmtiles:layers": [
+        "txdot-railroads"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/txdot-railroads/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

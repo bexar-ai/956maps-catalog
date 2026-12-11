@@ -1,0 +1,218 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "eia-energy-pipelines",
+  "title": "EIA Interstate & Intrastate Natural Gas and Petroleum Pipelines (Cameron County)",
+  "description": "Combined EIA interstate/intrastate natural gas transmission pipelines and petroleum product pipelines traversing Cameron County, tagged by `pipeline_commodity` (`natural_gas` vs `petroleum_products`). Mirrored from [U.S. Energy Information Administration (EIA) via HIFLD Geoplatform](https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Natural_Gas_Interstate_and_Intrastate_Pipelines_1/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/eia-energy-pipelines/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "EIA",
+    "Rio Grande Valley",
+    "Texas",
+    "energy",
+    "natural gas",
+    "petroleum",
+    "pipelines",
+    "starbase-and-energy"
+  ],
+  "providers": [
+    {
+      "name": "U.S. Energy Information Administration (EIA) via HIFLD Geoplatform",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Natural_Gas_Interstate_and_Intrastate_Pipelines_1/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.96,
+          25.916101,
+          -97.06,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "integer",
+      "description": "Feature ID (source field `FID`)."
+    },
+    {
+      "name": "TYPEPIPE",
+      "type": "string",
+      "description": "Type of Pipe (source field `TYPEPIPE`)."
+    },
+    {
+      "name": "Operator",
+      "type": "string",
+      "description": "Pipeline system operator company."
+    },
+    {
+      "name": "Status",
+      "type": "string",
+      "description": "Operational Status (source field `Status`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "pipeline_commodity",
+      "type": "string",
+      "description": "Unified pipeline class (`natural_gas` or `petroleum_products`)."
+    },
+    {
+      "name": "Pipename",
+      "type": "string",
+      "description": "Petroleum Product Pipeline Name (source field `Pipename`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 72,
+  "assets": {
+    "data": {
+      "href": "./eia-energy-pipelines.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "EIA Interstate & Intrastate Natural Gas and Petroleum Pipelines (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for EIA Interstate & Intrastate Natural Gas and Petroleum Pipelines (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 9362,
+      "file:checksum": "1220140453dd575d1a5effdfa4116673c51c9c98c5b6ac1bcde8f4b391014688552a"
+    },
+    "visual": {
+      "href": "./eia-energy-pipelines.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EIA Interstate & Intrastate Natural Gas and Petroleum Pipelines (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of EIA Interstate & Intrastate Natural Gas and Petroleum Pipelines (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 195638,
+      "file:checksum": "1220494b9ae64269b1c1fc46f22fd4f44ad3172accdac1a791cd0dc737235fd0bb51"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for EIA Interstate & Intrastate Natural Gas and Petroleum Pipelines (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 703,
+      "file:checksum": "122021da1e545dd446370cdaa9c69044eca26c504ce6b3cd064603b5b190728da575"
+    },
+    "thumbnail": {
+      "href": "./eia-energy-pipelines.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "EIA Interstate & Intrastate Natural Gas and Petroleum Pipelines (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for EIA Interstate & Intrastate Natural Gas and Petroleum Pipelines (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 54301,
+      "file:checksum": "1220eda519639a61781f319f061fdaad931fb32a4af6000509bde552c5120ff3775d"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "EIA Interstate & Intrastate Natural Gas and Petroleum Pipelines (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "EIA Interstate & Intrastate Natural Gas and Petroleum Pipelines (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Natural_Gas_Interstate_and_Intrastate_Pipelines_1/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream U.S. Energy Information Administration (EIA) via HIFLD Geoplatform source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./eia-energy-pipelines.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "EIA Interstate & Intrastate Natural Gas and Petroleum Pipelines (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "eia-energy-pipelines"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/eia-energy-pipelines/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 72,
+  "proj:code": "EPSG:4326"
+}

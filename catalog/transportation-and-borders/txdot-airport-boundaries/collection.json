@@ -1,0 +1,219 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "txdot-airport-boundaries",
+  "title": "TxDOT Airport Boundaries (BRO, HRL Valley International, PIL)",
+  "description": "192 Texas airport boundary polygons (4 in Cameron County: Brownsville/SPI Intl BRO, Valley Intl HRL, Port Isabel-Cameron County PIL, Southmost). Mirrored from [Texas Department of Transportation Aviation Division](https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/Texas_Airport_Boundaries/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/txdot-airport-boundaries/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "Texas Department of Transportation Aviation Division",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/Texas_Airport_Boundaries/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.667667,
+          25.895385,
+          -97.32861,
+          26.247388
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "GID",
+      "type": "integer",
+      "description": "Geometry ID (source field `GID`)."
+    },
+    {
+      "name": "ARPRT_NM",
+      "type": "string",
+      "description": "Airport Name (source field `ARPRT_NM`)."
+    },
+    {
+      "name": "FAA_CD",
+      "type": "string",
+      "description": "Federal Aviation Administration Code (source field `FAA_CD`)."
+    },
+    {
+      "name": "ARPT_TYP",
+      "type": "string",
+      "description": "Airport Type (source field `ARPT_TYP`)."
+    },
+    {
+      "name": "CNTY_NBR",
+      "type": "integer",
+      "description": "County Number (source field `CNTY_NBR`)."
+    },
+    {
+      "name": "DIST_NBR",
+      "type": "integer",
+      "description": "District Number (source field `DIST_NBR`)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 4,
+  "geoparquet:feature_count": 4,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./txdot-airport-boundaries.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TxDOT Airport Boundaries (BRO, HRL Valley International, PIL) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for TxDOT Airport Boundaries (BRO, HRL Valley International, PIL).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 10595,
+      "file:checksum": "122087a785ea54efba23114f22569d131ee0bfedcee16426a624c8ce91bd5bd726ac"
+    },
+    "visual": {
+      "href": "./txdot-airport-boundaries.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT Airport Boundaries (BRO, HRL Valley International, PIL) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TxDOT Airport Boundaries (BRO, HRL Valley International, PIL).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 13470,
+      "file:checksum": "122041aa942d6738b588e0824055d5dbe4c33ef46b40e1ac3c4fec623656275df2a9"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TxDOT Airport Boundaries (BRO, HRL Valley International, PIL).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 760,
+      "file:checksum": "1220d0a4f95a3c24eb37c6f500f359d11b0d39e647d95d0fbfff836c31f32969776f"
+    },
+    "thumbnail": {
+      "href": "./txdot-airport-boundaries.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TxDOT Airport Boundaries (BRO, HRL Valley International, PIL) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TxDOT Airport Boundaries (BRO, HRL Valley International, PIL).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 33832,
+      "file:checksum": "122040d23dd98dfd9c6ffde30fce733b3ef10a3cb0299f7b2127b076823329107eda"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TxDOT Airport Boundaries (BRO, HRL Valley International, PIL) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TxDOT Airport Boundaries (BRO, HRL Valley International, PIL) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/Texas_Airport_Boundaries/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Texas Department of Transportation Aviation Division source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Texas Department of Transportation Aviation Division Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./txdot-airport-boundaries.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT Airport Boundaries (BRO, HRL Valley International, PIL) PMTiles",
+      "pmtiles:layers": [
+        "txdot-airport-boundaries"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/txdot-airport-boundaries/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

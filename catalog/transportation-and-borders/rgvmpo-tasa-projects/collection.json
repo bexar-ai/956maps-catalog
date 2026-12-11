@@ -1,0 +1,234 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rgvmpo-tasa-projects",
+  "title": "RGVMPO Transportation Alternatives (TASA) Bike & Ped Projects",
+  "description": "15 federally funded TASA active transportation projects (9 in Cameron County). Mirrored from [Rio Grande Valley Metropolitan Planning Organization](https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/RGVMPO_TASA_Projects_shp/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/rgvmpo-tasa-projects/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "transportation-and-borders"
+  ],
+  "providers": [
+    {
+      "name": "Rio Grande Valley Metropolitan Planning Organization",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/RGVMPO_TASA_Projects_shp/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.720672,
+          25.883282,
+          -97.206105,
+          26.185615
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "FID",
+      "type": "integer",
+      "description": "Source attribute `FID` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Project_Na",
+      "type": "string",
+      "description": "Source attribute `Project_Na` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Project_Sp",
+      "type": "string",
+      "description": "Source attribute `Project_Sp` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "County",
+      "type": "string",
+      "description": "Source attribute `County` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CSJ",
+      "type": "string",
+      "description": "Source attribute `CSJ` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Type_of_Pr",
+      "type": "string",
+      "description": "Source attribute `Type_of_Pr` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Federal_Aw",
+      "type": "integer",
+      "description": "Source attribute `Federal_Aw` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "RGVMPO_TAS",
+      "type": "string",
+      "description": "Source attribute `RGVMPO_TAS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LabelNumbers",
+      "type": "string",
+      "description": "Source attribute `LabelNumbers` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 9,
+  "geoparquet:feature_count": 9,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./rgvmpo-tasa-projects.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "RGVMPO Transportation Alternatives (TASA) Bike & Ped Projects (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for RGVMPO Transportation Alternatives (TASA) Bike & Ped Projects.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 13473,
+      "file:checksum": "1220c71e5ea02267b5b078a034286a8fd87fa142cf8e8771a1fd1919d84b19659c80"
+    },
+    "visual": {
+      "href": "./rgvmpo-tasa-projects.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Transportation Alternatives (TASA) Bike & Ped Projects Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of RGVMPO Transportation Alternatives (TASA) Bike & Ped Projects.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 5058,
+      "file:checksum": "12207194523d98a3d16412c71a7df97c5485dd213fb834bd992afd7a5a38a2e65788"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for RGVMPO Transportation Alternatives (TASA) Bike & Ped Projects.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 684,
+      "file:checksum": "122091ed9cb7a8759718a8c921dd7442e97128e12398a9b282c13858a9714f44187c"
+    },
+    "thumbnail": {
+      "href": "./rgvmpo-tasa-projects.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "RGVMPO Transportation Alternatives (TASA) Bike & Ped Projects Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for RGVMPO Transportation Alternatives (TASA) Bike & Ped Projects.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 35041,
+      "file:checksum": "12200f7353e1dfeb0040bf8880c76fcff61b4909d7b89027d48e9714addb6630aacc"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Transportation Alternatives (TASA) Bike & Ped Projects README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Transportation Alternatives (TASA) Bike & Ped Projects agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/RGVMPO_TASA_Projects_shp/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Rio Grande Valley Metropolitan Planning Organization source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Rio Grande Valley Metropolitan Planning Organization Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgvmpo-tasa-projects.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Transportation Alternatives (TASA) Bike & Ped Projects PMTiles",
+      "pmtiles:layers": [
+        "rgvmpo-tasa-projects"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/rgvmpo-tasa-projects/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "version": 8,
+  "name": "Cameron County Municipal Crime Rates (2025) — By Total Index Offenses",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-municipal-crime-rates-2025.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-municipal-crime-rates-2025-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cameron-municipal-crime-rates-2025",
+      "paint": {
+        "fill-color": [
+          "case",
+          [
+            "!",
+            [
+              "has",
+              "offenses"
+            ]
+          ],
+          "#CBD5E0",
+          [
+            "step",
+            [
+              "to-number",
+              [
+                "get",
+                "offenses"
+              ],
+              0
+            ],
+            "#FED7AA",
+            21.0,
+            "#FB923C",
+            136.0,
+            "#EA580C",
+            464.0,
+            "#7F1D1D"
+          ]
+        ],
+        "fill-opacity": 0.65
+      }
+    },
+    {
+      "id": "cameron-municipal-crime-rates-2025-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cameron-municipal-crime-rates-2025",
+      "paint": {
+        "line-color": "#2D3748",
+        "line-width": 1.1,
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

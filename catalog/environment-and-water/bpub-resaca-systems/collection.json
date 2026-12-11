@@ -1,0 +1,237 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "bpub-resaca-systems",
+  "title": "Brownsville PUB Resaca Management Systems & Segments",
+  "description": "240 managed resaca segments with dredging status, raw water supply source, and managing agency (M_OWNER is public district/entity name, not personal PII). Mirrored from [Brownsville Public Utilities Board](https://services1.arcgis.com/RCeKzom3YjVSzLle/arcgis/rest/services/Resaca_Systems_and_Segments/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/bpub-resaca-systems/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Brownsville PUB",
+    "Cameron County",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "environment-and-water"
+  ],
+  "providers": [
+    {
+      "name": "Brownsville Public Utilities Board",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services1.arcgis.com/RCeKzom3YjVSzLle/arcgis/rest/services/Resaca_Systems_and_Segments/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.808003,
+          25.884395,
+          -97.379599,
+          26.107481
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:50Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 240,
+  "table:row_count": 240,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "OBJECTID",
+      "type": "integer",
+      "description": "OBJECTID_12 (source field `OBJECTID`)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Resaca System Name (source field `NAME`)."
+    },
+    {
+      "name": "S_NAME",
+      "type": "string",
+      "description": "Segment Name (source field `S_NAME`)."
+    },
+    {
+      "name": "DREDGED_Q",
+      "type": "string",
+      "description": "Dredged Quantities (source field `DREDGED_Q`)."
+    },
+    {
+      "name": "NOTES",
+      "type": "string",
+      "description": "Notes (source field `NOTES`)."
+    },
+    {
+      "name": "FUNDING_S",
+      "type": "string",
+      "description": "Funding Source (source field `FUNDING_S`)."
+    },
+    {
+      "name": "PROJECTS",
+      "type": "string",
+      "description": "Projects (source field `PROJECTS`)."
+    },
+    {
+      "name": "M_OWNER",
+      "type": "string",
+      "description": "Maintenance Owner (source field `M_OWNER`)."
+    },
+    {
+      "name": "RW_Supply",
+      "type": "string",
+      "description": "Raw Water Supplier (source field `RW_Supply`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./bpub-resaca-systems.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Brownsville PUB Resaca Management Systems & Segments (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for Brownsville PUB Resaca Management Systems & Segments.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 877099,
+      "file:checksum": "1220692173b1e427d49a86b4a916007ab09719e769451012d67047de5079d6adafcb"
+    },
+    "visual": {
+      "href": "./bpub-resaca-systems.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Brownsville PUB Resaca Management Systems & Segments Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Brownsville PUB Resaca Management Systems & Segments.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 231697,
+      "file:checksum": "1220ab817b8b29e63802dcfac1640ffe98214e0ff39f9c1bcd5e2d0028a55e7797b7"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Brownsville PUB Resaca Management Systems & Segments.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 726,
+      "file:checksum": "1220a3070f67e57dc1be426d4a77d4a7f6a9b26b5a098cdf85504c67b5985ef9fd82"
+    },
+    "thumbnail": {
+      "href": "./bpub-resaca-systems.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Brownsville PUB Resaca Management Systems & Segments Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Brownsville PUB Resaca Management Systems & Segments.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 42955,
+      "file:checksum": "1220d8dde326c56b7380f4026204f7121d1bfa811c91ff2438165e7429d24ddc4a82"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Brownsville PUB Resaca Management Systems & Segments README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Brownsville PUB Resaca Management Systems & Segments agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services1.arcgis.com/RCeKzom3YjVSzLle/arcgis/rest/services/Resaca_Systems_and_Segments/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Brownsville Public Utilities Board source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "Brownsville Public Utilities Board Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./bpub-resaca-systems.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Brownsville PUB Resaca Management Systems & Segments PMTiles",
+      "pmtiles:layers": [
+        "bpub-resaca-systems"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/bpub-resaca-systems/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

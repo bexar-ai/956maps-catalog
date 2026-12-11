@@ -1,0 +1,274 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "twdb-well-driller-reports",
+  "title": "TWDB / TDLR Submitted Water Well Driller Reports (Cameron County)",
+  "description": "Texas Department of Licensing & Regulation (TDLR) Submitted Driller's Reports (SDRDB) archived by TWDB for Cameron County water wells, including proposed use, borehole depth, completion date, and casing details (owner and driller personal PII stripped). Mirrored from [Texas Water Development Board (TWDB) / TDLR](https://www.twdb.texas.gov/groundwater/data/drillersdb.asp) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/twdb-well-driller-reports/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "TDLR",
+    "TWDB",
+    "Texas",
+    "drilling",
+    "environment-and-water",
+    "groundwater",
+    "well reports"
+  ],
+  "providers": [
+    {
+      "name": "Texas Water Development Board (TWDB) / TDLR",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.twdb.texas.gov/groundwater/data/drillersdb.asp"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.868889,
+          25.866112,
+          -97.155031,
+          26.372222
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2000-01-10T00:00:00Z",
+          "2026-11-06T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:29Z",
+  "table:row_count": 2776,
+  "table:columns": [
+    {
+      "name": "WellReportTrackingNumber",
+      "type": "string",
+      "description": "Source attribute `WellReportTrackingNumber` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WellType",
+      "type": "string",
+      "description": "Source attribute `WellType` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ProposedUse",
+      "type": "string",
+      "description": "Source attribute `ProposedUse` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "County",
+      "type": "string",
+      "description": "Source attribute `County` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WellStreet",
+      "type": "string",
+      "description": "Source attribute `WellStreet` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WellCity",
+      "type": "string",
+      "description": "Source attribute `WellCity` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WellZipCode",
+      "type": "string",
+      "description": "Source attribute `WellZipCode` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LatitudeDD",
+      "type": "double",
+      "description": "Source attribute `LatitudeDD` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LongitudeDD",
+      "type": "double",
+      "description": "Source attribute `LongitudeDD` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DateOfWellCompletion",
+      "type": "datetime",
+      "description": "Source attribute `DateOfWellCompletion` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "BoreholeDepthFt",
+      "type": "double",
+      "description": "Source attribute `BoreholeDepthFt` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "InjuriousWaterQuality",
+      "type": "string",
+      "description": "Source attribute `InjuriousWaterQuality` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PluggingReportTrackingNumber",
+      "type": "string",
+      "description": "Source attribute `PluggingReportTrackingNumber` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LocationError",
+      "type": "integer",
+      "description": "Source attribute `LocationError` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "WellInfoId",
+      "type": "integer",
+      "description": "Source attribute `WellInfoId` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PlugWellInfoId",
+      "type": "double",
+      "description": "Source attribute `PlugWellInfoId` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./twdb-well-driller-reports.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TWDB / TDLR Submitted Water Well Driller Reports (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for TWDB / TDLR Submitted Water Well Driller Reports (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 141954,
+      "file:checksum": "1220cffc2360f484400961069c60bf3b905a533d5f8bad531c8bb9ab67c2e3369be8"
+    },
+    "visual": {
+      "href": "./twdb-well-driller-reports.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TWDB / TDLR Submitted Water Well Driller Reports (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TWDB / TDLR Submitted Water Well Driller Reports (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 229900,
+      "file:checksum": "1220ee274cf5f6b6b072a7796e81e9af02b863c7e1dd65ded44ffbd19633c247b67e"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TWDB / TDLR Submitted Water Well Driller Reports (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 792,
+      "file:checksum": "12206e196221739ade6dc807587b5ad9c650e44593fd04022f564dea3202d490facc"
+    },
+    "thumbnail": {
+      "href": "./twdb-well-driller-reports.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TWDB / TDLR Submitted Water Well Driller Reports (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TWDB / TDLR Submitted Water Well Driller Reports (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 54160,
+      "file:checksum": "122096352049d235b1cf4ca9dfe8932e60e179e545d2255bb13a8621ca01943224f7"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TWDB / TDLR Submitted Water Well Driller Reports (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TWDB / TDLR Submitted Water Well Driller Reports (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.twdb.texas.gov/groundwater/data/drillersdb.asp",
+      "type": "text/html",
+      "title": "Upstream Texas Water Development Board (TWDB) / TDLR source"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.twdb.texas.gov/groundwater/data/drillersdb.asp",
+      "type": "text/html",
+      "title": "Texas Water Development Board (TWDB) / TDLR Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./twdb-well-driller-reports.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TWDB / TDLR Submitted Water Well Driller Reports (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "twdb-well-driller-reports"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/twdb-well-driller-reports/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 2776
+}

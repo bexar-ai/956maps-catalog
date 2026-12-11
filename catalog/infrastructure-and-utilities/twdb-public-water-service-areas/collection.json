@@ -1,0 +1,234 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "twdb-public-water-service-areas",
+  "title": "TWDB Public Water System Service Areas (Cameron County)",
+  "description": "TWDB Public Water System (PWS) retail water service area boundaries intersecting Cameron County (Brownsville PUB, Harlingen Water Works System, Laguna Madre Water District, East Rio Hondo WSC, Military Highway WSC, and municipal utilities). Mirrored from [Texas Water Development Board (TWDB)](https://www.twdb.texas.gov/mapping/gisdata.asp) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/infrastructure-and-utilities/twdb-public-water-service-areas/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "PWS",
+    "Rio Grande Valley",
+    "TWDB",
+    "Texas",
+    "drinking water",
+    "infrastructure-and-utilities",
+    "service areas",
+    "water utilities"
+  ],
+  "providers": [
+    {
+      "name": "Texas Water Development Board (TWDB)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://www.twdb.texas.gov/mapping/gisdata.asp"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.96,
+          25.837217,
+          -97.15575,
+          26.48
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2020-05-04T14:13:59Z",
+          "2025-04-15T18:49:48Z"
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:38Z",
+  "table:row_count": 31,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "PWSCode",
+      "type": "integer",
+      "description": "Source attribute `PWSCode` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Source",
+      "type": "string",
+      "description": "Source attribute `Source` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SubmitDateTime",
+      "type": "datetime",
+      "description": "Source attribute `SubmitDateTime` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LUpDateTime",
+      "type": "datetime",
+      "description": "Source attribute `LUpDateTime` (TIMESTAMP WITH TIME ZONE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Area",
+      "type": "double",
+      "description": "Source attribute `Area` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PWSName",
+      "type": "string",
+      "description": "Source attribute `PWSName` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PWSId",
+      "type": "string",
+      "description": "Source attribute `PWSId` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Active",
+      "type": "integer",
+      "description": "Source attribute `Active` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./twdb-public-water-service-areas.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TWDB Public Water System Service Areas (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for TWDB Public Water System Service Areas (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 306913,
+      "file:checksum": "1220e754a4946036d50015afb85800d88ca07ac0e6d2b683bc2e8902f7c209a5d647"
+    },
+    "visual": {
+      "href": "./twdb-public-water-service-areas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TWDB Public Water System Service Areas (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TWDB Public Water System Service Areas (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 108182,
+      "file:checksum": "1220f104a73e06fa558efa94a72085efd660a8a0ee8d613c151c609d504385a97f47"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TWDB Public Water System Service Areas (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 789,
+      "file:checksum": "12204f43edb2697b5b35ecddacb1f31f7b3e99311821b4a7426e7a13cac52d0c57f1"
+    },
+    "thumbnail": {
+      "href": "./twdb-public-water-service-areas.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TWDB Public Water System Service Areas (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TWDB Public Water System Service Areas (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 49309,
+      "file:checksum": "12205f1cc6c7eb71f3b527c9088c440791aae184f079df0afeec773c00dbccd01efa"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TWDB Public Water System Service Areas (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TWDB Public Water System Service Areas (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://www.twdb.texas.gov/mapping/gisdata.asp",
+      "type": "text/html",
+      "title": "Upstream Texas Water Development Board (TWDB) source"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.twdb.texas.gov/mapping/gisdata.asp",
+      "type": "text/html",
+      "title": "Texas Water Development Board (TWDB) Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./twdb-public-water-service-areas.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TWDB Public Water System Service Areas (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "twdb-public-water-service-areas"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/infrastructure-and-utilities/twdb-public-water-service-areas/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 31
+}

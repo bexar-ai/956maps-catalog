@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "City of Harlingen Hike & Bike Trails — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../harlingen-trails.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "harlingen-trails-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "harlingen-trails",
+      "paint": {
+        "line-color": "#2C5282",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

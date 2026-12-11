@@ -1,0 +1,246 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-ebfe-flood-risk",
+  "title": "Brownsville / Cameron County Estimated Base Flood Elevation (EBFE) Risk",
+  "description": "High-resolution Base Level Engineering flood extent/risk polygons hosted on cobgis.brownsvilletx.gov (85.6k total / 47.8k in Cameron bbox). Mirrored from [City of Brownsville Enterprise GIS / FEMA BLE](https://cobgis.brownsvilletx.gov/arcgis/rest/services/Hosted/EBFE_Flood_Extent_Risk/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/environment-and-water/cob-ebfe-flood-risk/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "environment-and-water"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville Enterprise GIS / FEMA BLE",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://cobgis.brownsvilletx.gov/arcgis/rest/services/Hosted/EBFE_Flood_Extent_Risk/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.862095,
+          25.837224,
+          -97.149386,
+          26.411039
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:24:10Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 35735,
+  "table:row_count": 35735,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "sfha_tf",
+      "type": "string",
+      "description": "SFHA_TF (source field `sfha_tf`)."
+    },
+    {
+      "name": "version_id",
+      "type": "string",
+      "description": "VERSION_ID (source field `version_id`)."
+    },
+    {
+      "name": "v_datum",
+      "type": "string",
+      "description": "V_DATUM (source field `v_datum`)."
+    },
+    {
+      "name": "est_risk",
+      "type": "string",
+      "description": "EST_Risk (source field `est_risk`)."
+    },
+    {
+      "name": "source_cit",
+      "type": "string",
+      "description": "SOURCE_CIT (source field `source_cit`)."
+    },
+    {
+      "name": "dual_zone",
+      "type": "string",
+      "description": "DUAL_ZONE (source field `dual_zone`)."
+    },
+    {
+      "name": "est_id",
+      "type": "string",
+      "description": "EST_ID (source field `est_id`)."
+    },
+    {
+      "name": "est_ar_id",
+      "type": "string",
+      "description": "EST_AR_ID (source field `est_ar_id`)."
+    },
+    {
+      "name": "len_unit",
+      "type": "string",
+      "description": "LEN_UNIT (source field `len_unit`)."
+    },
+    {
+      "name": "zone_subty",
+      "type": "string",
+      "description": "Decoded FEMA flood zone subtype (e.g., '0.2 PCT ANNUAL CHANCE FLOOD HAZARD'; upstream code '0500' decoded)."
+    },
+    {
+      "name": "fld_zone",
+      "type": "string",
+      "description": "FLD_ZONE (source field `fld_zone`)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-ebfe-flood-risk.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "Brownsville / Cameron County Estimated Base Flood Elevation (EBFE) Risk (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=2048) with bbox covering column in EPSG:4326 for Brownsville / Cameron County Estimated Base Flood Elevation (EBFE) Risk.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 29192852,
+      "file:checksum": "1220e5dd2fcfd3558213c1874e5c2388d0740429b5c28cad25b8b94b4ac047df8d48"
+    },
+    "visual": {
+      "href": "./cob-ebfe-flood-risk.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Brownsville / Cameron County Estimated Base Flood Elevation (EBFE) Risk Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of Brownsville / Cameron County Estimated Base Flood Elevation (EBFE) Risk.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 21308266,
+      "file:checksum": "1220b0b945dd02a6fbe42384d07853429ed6aec7c3c7c89688f6be09972b25575390"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for Brownsville / Cameron County Estimated Base Flood Elevation (EBFE) Risk.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 745,
+      "file:checksum": "122067a1616fd0b4585937923138a1436083c335c7552dc73020ef2f79bd9ca0b4cb"
+    },
+    "thumbnail": {
+      "href": "./cob-ebfe-flood-risk.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "Brownsville / Cameron County Estimated Base Flood Elevation (EBFE) Risk Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for Brownsville / Cameron County Estimated Base Flood Elevation (EBFE) Risk.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 104394,
+      "file:checksum": "1220f63e1fbcae52058b15abc71d2a834aba128296e6d62163cd17fdcd2f8e7b980f"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Brownsville / Cameron County Estimated Base Flood Elevation (EBFE) Risk README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Brownsville / Cameron County Estimated Base Flood Elevation (EBFE) Risk agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://cobgis.brownsvilletx.gov/arcgis/rest/services/Hosted/EBFE_Flood_Extent_Risk/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville Enterprise GIS / FEMA BLE source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville Enterprise GIS / FEMA BLE Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-ebfe-flood-risk.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "Brownsville / Cameron County Estimated Base Flood Elevation (EBFE) Risk PMTiles",
+      "pmtiles:layers": [
+        "cob-ebfe-flood-risk"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/environment-and-water/cob-ebfe-flood-risk/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

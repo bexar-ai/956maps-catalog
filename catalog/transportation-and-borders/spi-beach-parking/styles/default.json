@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "City of South Padre Island Public Beach Parking — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../spi-beach-parking.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "spi-beach-parking-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "spi-beach-parking",
+      "paint": {
+        "circle-color": "#3182CE",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

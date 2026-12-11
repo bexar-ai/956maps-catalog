@@ -1,0 +1,244 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "tea-cameron-school-districts-2026",
+  "title": "TEA Official Independent School District Boundaries (2026, Cameron County)",
+  "description": "Official Texas Education Agency (TEA) 2026 Independent School District (ISD) boundary polygons intersecting Cameron County, Texas, with TEA district numbers (DISTRICT_C) for joining statewide accountability and enrollment tables. Mirrored from [Texas Education Agency (TEA)](https://schoolsdata2-tea-texas.opendata.arcgis.com/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/civic-and-boundaries/tea-cameron-school-districts-2026/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "boundaries",
+    "civic-and-boundaries",
+    "education",
+    "isd",
+    "school-districts",
+    "tea"
+  ],
+  "providers": [
+    {
+      "name": "Texas Education Agency (TEA)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://schoolsdata2-tea-texas.opendata.arcgis.com/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.922962,
+          25.837168,
+          -97.089347,
+          26.48239
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:47Z",
+  "table:columns": [
+    {
+      "name": "GEOID20",
+      "type": "string",
+      "description": "Source attribute `GEOID20` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME20",
+      "type": "string",
+      "description": "Source attribute `NAME20` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "SDLEA",
+      "type": "string",
+      "description": "Source attribute `SDLEA` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME",
+      "type": "string",
+      "description": "Source attribute `NAME` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME2",
+      "type": "string",
+      "description": "Source attribute `NAME2` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DISTRICT_N",
+      "type": "integer",
+      "description": "Source attribute `DISTRICT_N` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DISTRICT",
+      "type": "string",
+      "description": "Source attribute `DISTRICT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DISTRICT_C",
+      "type": "string",
+      "description": "Source attribute `DISTRICT_C` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NCES_DISTR",
+      "type": "string",
+      "description": "Source attribute `NCES_DISTR` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COLOR",
+      "type": "integer",
+      "description": "Source attribute `COLOR` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 10,
+  "assets": {
+    "data": {
+      "href": "./tea-cameron-school-districts-2026.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TEA Official Independent School District Boundaries (2026, Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for TEA Official Independent School District Boundaries (2026, Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 92549,
+      "file:checksum": "122015f2f0af975084daeaef5e25a5895c787562f425217ca7c15377937118a9d8c6"
+    },
+    "visual": {
+      "href": "./tea-cameron-school-districts-2026.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TEA Official Independent School District Boundaries (2026, Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TEA Official Independent School District Boundaries (2026, Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 359528,
+      "file:checksum": "122032075a2759ac7deb9309248bfb877e80dffb44b4349db20e4a50c0411da5d7a6"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TEA Official Independent School District Boundaries (2026, Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 818,
+      "file:checksum": "12204286ebef7b1c7e34668363027f6fb6d033d75283ff5443b457737503df1ca22c"
+    },
+    "thumbnail": {
+      "href": "./tea-cameron-school-districts-2026.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TEA Official Independent School District Boundaries (2026, Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TEA Official Independent School District Boundaries (2026, Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 36984,
+      "file:checksum": "1220f97f59b9c4edc5ad7b74f70838fad771e95c9f861f74ef33a55460e35bea4d32"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TEA Official Independent School District Boundaries (2026, Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TEA Official Independent School District Boundaries (2026, Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://schoolsdata2-tea-texas.opendata.arcgis.com/",
+      "type": "text/html",
+      "title": "Upstream Texas Education Agency (TEA) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://tea.texas.gov/",
+      "type": "text/html",
+      "title": "Texas Education Agency (TEA) Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./tea-cameron-school-districts-2026.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TEA Official Independent School District Boundaries (2026, Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "tea-cameron-school-districts-2026"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/civic-and-boundaries/tea-cameron-school-districts-2026/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 10,
+  "proj:code": "EPSG:4326"
+}

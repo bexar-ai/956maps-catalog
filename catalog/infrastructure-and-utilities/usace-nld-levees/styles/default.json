@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "USACE National Levee Database (NLD) — USIBWC Lower Rio Grande Levee Systems — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../usace-nld-levees.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "usace-nld-levees-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "usace-nld-levees",
+      "paint": {
+        "line-color": "#15803D",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

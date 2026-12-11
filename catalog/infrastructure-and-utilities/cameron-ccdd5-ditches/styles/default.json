@@ -1,0 +1,35 @@
+{
+  "version": 8,
+  "name": "Cameron County Drainage District No. 5 (CCDD5) Drain Ditches — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-ccdd5-ditches.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-ccdd5-ditches-line",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cameron-ccdd5-ditches",
+      "paint": {
+        "line-color": "#15803D",
+        "line-width": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          1.0,
+          14,
+          2.5
+        ],
+        "line-opacity": 0.85
+      }
+    }
+  ]
+}

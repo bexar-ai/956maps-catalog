@@ -1,0 +1,354 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "txdot-cameron-aadt-traffic",
+  "title": "TxDOT Annual Average Daily Traffic (AADT) Counts (Cameron County)",
+  "description": "Official Texas Department of Transportation (TxDOT) multi-year Annual Average Daily Traffic (AADT) count stations across Cameron County, Texas (638 stations covering I-69E/US 77, I-2/US 83, SH 100 Queen Isabella Causeway, SH 4 Boca Chica Blvd to Starbase, and SH 48). Mirrored from [Texas Department of Transportation (TxDOT)](https://gis-txdot.opendata.arcgis.com/) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/transportation-and-borders/txdot-cameron-aadt-traffic/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "aadt",
+    "highways",
+    "traffic",
+    "transportation",
+    "transportation-and-borders",
+    "txdot"
+  ],
+  "providers": [
+    {
+      "name": "Texas Department of Transportation (TxDOT)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://gis-txdot.opendata.arcgis.com/"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.861174,
+          25.860594,
+          -97.165244,
+          26.34666
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:22Z",
+  "table:columns": [
+    {
+      "name": "DIST_NBR",
+      "type": "integer",
+      "description": "Source attribute `DIST_NBR` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "DIST_NM",
+      "type": "string",
+      "description": "Source attribute `DIST_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNTY_NBR",
+      "type": "integer",
+      "description": "Source attribute `CNTY_NBR` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CNTY_NM",
+      "type": "string",
+      "description": "Source attribute `CNTY_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TRFC_STATN_ID",
+      "type": "string",
+      "description": "Source attribute `TRFC_STATN_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CATEGORY",
+      "type": "string",
+      "description": "Source attribute `CATEGORY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACTIVE",
+      "type": "integer",
+      "description": "Source attribute `ACTIVE` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_RPT_YEAR",
+      "type": "integer",
+      "description": "Source attribute `AADT_RPT_YEAR` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AADT_RPT_QTY",
+      "type": "integer",
+      "description": "AADT 2025 (source field `AADT_RPT_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_01_QTY",
+      "type": "double",
+      "description": "AADT 2024 (source field `AADT_RPT_HIST_01_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_02_QTY",
+      "type": "double",
+      "description": "AADT 2023 (source field `AADT_RPT_HIST_02_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_03_QTY",
+      "type": "double",
+      "description": "AADT 2022 (source field `AADT_RPT_HIST_03_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_04_QTY",
+      "type": "double",
+      "description": "AADT 2021 (source field `AADT_RPT_HIST_04_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_05_QTY",
+      "type": "double",
+      "description": "AADT 2020 (source field `AADT_RPT_HIST_05_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_06_QTY",
+      "type": "double",
+      "description": "AADT 2019 (source field `AADT_RPT_HIST_06_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_07_QTY",
+      "type": "double",
+      "description": "AADT 2018 (source field `AADT_RPT_HIST_07_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_08_QTY",
+      "type": "double",
+      "description": "AADT 2017 (source field `AADT_RPT_HIST_08_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_09_QTY",
+      "type": "double",
+      "description": "AADT 2016 (source field `AADT_RPT_HIST_09_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_10_QTY",
+      "type": "double",
+      "description": "AADT 2015 (source field `AADT_RPT_HIST_10_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_11_QTY",
+      "type": "double",
+      "description": "AADT 2014 (source field `AADT_RPT_HIST_11_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_12_QTY",
+      "type": "double",
+      "description": "AADT 2013 (source field `AADT_RPT_HIST_12_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_13_QTY",
+      "type": "double",
+      "description": "AADT 2012 (source field `AADT_RPT_HIST_13_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_14_QTY",
+      "type": "double",
+      "description": "AADT 2011 (source field `AADT_RPT_HIST_14_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_15_QTY",
+      "type": "double",
+      "description": "AADT 2010 (source field `AADT_RPT_HIST_15_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_16_QTY",
+      "type": "double",
+      "description": "AADT 2009 (source field `AADT_RPT_HIST_16_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_17_QTY",
+      "type": "double",
+      "description": "AADT 2008 (source field `AADT_RPT_HIST_17_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_18_QTY",
+      "type": "double",
+      "description": "AADT 2007 (source field `AADT_RPT_HIST_18_QTY`)."
+    },
+    {
+      "name": "AADT_RPT_HIST_19_QTY",
+      "type": "double",
+      "description": "AADT 2006 (source field `AADT_RPT_HIST_19_QTY`)."
+    },
+    {
+      "name": "ON_ROAD",
+      "type": "string",
+      "description": "Source attribute `ON_ROAD` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNT_CYCLE",
+      "type": "integer",
+      "description": "Source attribute `COUNT_CYCLE` (INTEGER; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LATITUDE",
+      "type": "double",
+      "description": "Source attribute `LATITUDE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "LONGITUDE",
+      "type": "double",
+      "description": "Source attribute `LONGITUDE` (DOUBLE; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 638,
+  "assets": {
+    "data": {
+      "href": "./txdot-cameron-aadt-traffic.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "TxDOT Annual Average Daily Traffic (AADT) Counts (Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for TxDOT Annual Average Daily Traffic (AADT) Counts (Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 78459,
+      "file:checksum": "12201249bf3eaef864b1eff110511fe94ada693d7d9b33fdd083fff80df7738c9a28"
+    },
+    "visual": {
+      "href": "./txdot-cameron-aadt-traffic.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT Annual Average Daily Traffic (AADT) Counts (Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of TxDOT Annual Average Daily Traffic (AADT) Counts (Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 289485,
+      "file:checksum": "1220583f728ca9e3f5c61ee33fa9e3a9d7f22acc809be14bbeac19dbe6156e7e5f60"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for TxDOT Annual Average Daily Traffic (AADT) Counts (Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 795,
+      "file:checksum": "1220f7f83f171e33e16d21e5b956b1353e21204a3a6975caf8a5e5df92bc939fa19b"
+    },
+    "thumbnail": {
+      "href": "./txdot-cameron-aadt-traffic.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "TxDOT Annual Average Daily Traffic (AADT) Counts (Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for TxDOT Annual Average Daily Traffic (AADT) Counts (Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 53005,
+      "file:checksum": "122049059afedfa9f40b5d91ce653bc2209bde11f41385621e9d443db6da55355d31"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "TxDOT Annual Average Daily Traffic (AADT) Counts (Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "TxDOT Annual Average Daily Traffic (AADT) Counts (Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://gis-txdot.opendata.arcgis.com/",
+      "type": "text/html",
+      "title": "Upstream Texas Department of Transportation (TxDOT) source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.txdot.gov/",
+      "type": "text/html",
+      "title": "Texas Department of Transportation (TxDOT) Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./txdot-cameron-aadt-traffic.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "TxDOT Annual Average Daily Traffic (AADT) Counts (Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "txdot-cameron-aadt-traffic"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/transportation-and-borders/txdot-cameron-aadt-traffic/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 638,
+  "proj:code": "EPSG:4326"
+}

@@ -1,0 +1,211 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "cob-tirz-downtown",
+  "title": "City of Brownsville TIRZ #3 Downtown",
+  "description": "Tax Increment Reinvestment Zone #3 Downtown boundary (includes Jan 2025 expansion, 458 acres). Mirrored from [City of Brownsville GIS](https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/TIRZ_3_Downtown/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/economy-and-housing/cob-tirz-downtown/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Brownsville",
+    "Cameron County",
+    "Polygon",
+    "Rio Grande Valley",
+    "Texas",
+    "economy-and-housing"
+  ],
+  "providers": [
+    {
+      "name": "City of Brownsville GIS",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/TIRZ_3_Downtown/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.511084,
+          25.891628,
+          -97.486649,
+          25.917638
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:23:48Z",
+  "proj:code": "EPSG:4326",
+  "geoparquet:feature_count": 1,
+  "table:row_count": 1,
+  "table:columns": [
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Polygon) stored in EPSG:4326."
+    },
+    {
+      "name": "Id",
+      "type": "integer",
+      "description": "Source attribute `Id` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ACRES",
+      "type": "string",
+      "description": "Source attribute `ACRES` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Name",
+      "type": "string",
+      "description": "Source attribute `Name` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Description",
+      "type": "string",
+      "description": "Source attribute `Description` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "assets": {
+    "data": {
+      "href": "./cob-tirz-downtown.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "City of Brownsville TIRZ #3 Downtown (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset (ROW_GROUP_SIZE=8192) with bbox covering column in EPSG:4326 for City of Brownsville TIRZ #3 Downtown.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 11083,
+      "file:checksum": "12204ee9780f1f1939133c9d21dab8343245cd8f168d8f03c584bddeaf86c3bfcded"
+    },
+    "visual": {
+      "href": "./cob-tirz-downtown.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville TIRZ #3 Downtown Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of City of Brownsville TIRZ #3 Downtown.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 1917,
+      "file:checksum": "122049d091e78566f504f0da469533da6cb03114d57729ee760b8b232d460a4c4cbf"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for City of Brownsville TIRZ #3 Downtown.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 700,
+      "file:checksum": "12200b8eb79f1b34ac48e0b71ee9f570559d4d21dcc87be2f5bb4d690fbb5afd3c4f"
+    },
+    "thumbnail": {
+      "href": "./cob-tirz-downtown.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "City of Brownsville TIRZ #3 Downtown Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for City of Brownsville TIRZ #3 Downtown.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 48758,
+      "file:checksum": "1220bac2c480b071b085c1621a9467d41bf604ba49d59aa4ce242644a6243206cd4c"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville TIRZ #3 Downtown README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "City of Brownsville TIRZ #3 Downtown agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services2.arcgis.com/6oaLMZEZlktbQpyi/arcgis/rest/services/TIRZ_3_Downtown/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream City of Brownsville GIS source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "City of Brownsville GIS Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./cob-tirz-downtown.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "City of Brownsville TIRZ #3 Downtown PMTiles",
+      "pmtiles:layers": [
+        "cob-tirz-downtown"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/economy-and-housing/cob-tirz-downtown/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

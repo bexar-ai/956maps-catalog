@@ -1,0 +1,33 @@
+{
+  "version": 8,
+  "name": "Cameron County Unincorporated Subdivision Development Status — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../cameron-subdivision-status.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "cameron-subdivision-status-fill",
+      "type": "fill",
+      "source": "data",
+      "source-layer": "cameron-subdivision-status",
+      "paint": {
+        "fill-color": "#A44A3F",
+        "fill-opacity": 0.45
+      }
+    },
+    {
+      "id": "cameron-subdivision-status-outline",
+      "type": "line",
+      "source": "data",
+      "source-layer": "cameron-subdivision-status",
+      "paint": {
+        "line-color": "#7A2F17",
+        "line-width": 1.2,
+        "line-opacity": 0.9
+      }
+    }
+  ]
+}

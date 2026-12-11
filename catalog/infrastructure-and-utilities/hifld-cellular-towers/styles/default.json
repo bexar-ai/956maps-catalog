@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "name": "HIFLD / FCC Cellular Communications Towers (Cameron County) — Default",
+  "sources": {
+    "data": {
+      "type": "vector",
+      "url": "pmtiles://../hifld-cellular-towers.pmtiles"
+    }
+  },
+  "layers": [
+    {
+      "id": "hifld-cellular-towers-circle",
+      "type": "circle",
+      "source": "data",
+      "source-layer": "hifld-cellular-towers",
+      "paint": {
+        "circle-color": "#15803D",
+        "circle-radius": [
+          "interpolate",
+          [
+            "linear"
+          ],
+          [
+            "zoom"
+          ],
+          9,
+          2.5,
+          14,
+          5.5
+        ],
+        "circle-stroke-color": "#FFFFFF",
+        "circle-stroke-width": 0.8,
+        "circle-opacity": 0.85
+      }
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "faa-navaids",
+  "title": "FAA Air Navigation Aids (NAVAIDs — Cameron County)",
+  "description": "FAA ground-based radio air navigation aids (VOR/VORTAC/NDB/DME stations) serving Cameron County aviation corridors around Brownsville and Harlingen. Mirrored from [Federal Aviation Administration (FAA ADDS)](https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/NAVAIDSystem/FeatureServer/0) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/starbase-and-energy/faa-navaids/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "CC0-1.0",
+  "keywords": [
+    "Cameron County",
+    "FAA",
+    "NAVAID",
+    "Rio Grande Valley",
+    "Texas",
+    "aviation",
+    "navigation",
+    "starbase-and-energy"
+  ],
+  "providers": [
+    {
+      "name": "Federal Aviation Administration (FAA ADDS)",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/NAVAIDSystem/FeatureServer/0"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -97.652272,
+          25.924077,
+          -97.375276,
+          26.22923
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "GLOBAL_ID",
+      "type": "string",
+      "description": "Source attribute `GLOBAL_ID` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "TYPE_CODE",
+      "type": "integer",
+      "description": "Source attribute `TYPE_CODE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "IDENT",
+      "type": "string",
+      "description": "Source attribute `IDENT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAS_USE",
+      "type": "integer",
+      "description": "Source attribute `NAS_USE` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CLASS_TXT",
+      "type": "string",
+      "description": "Source attribute `CLASS_TXT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "NAME_TXT",
+      "type": "string",
+      "description": "Source attribute `NAME_TXT` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "CITY",
+      "type": "string",
+      "description": "Source attribute `CITY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATE",
+      "type": "string",
+      "description": "Source attribute `STATE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "COUNTRY",
+      "type": "string",
+      "description": "Source attribute `COUNTRY` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "STATUS",
+      "type": "string",
+      "description": "Source attribute `STATUS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "REMARKS",
+      "type": "string",
+      "description": "Source attribute `REMARKS` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AK_LOW",
+      "type": "integer",
+      "description": "Source attribute `AK_LOW` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "AK_HIGH",
+      "type": "integer",
+      "description": "Source attribute `AK_HIGH` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "US_LOW",
+      "type": "integer",
+      "description": "Source attribute `US_LOW` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "US_HIGH",
+      "type": "integer",
+      "description": "Source attribute `US_HIGH` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "US_AREA",
+      "type": "integer",
+      "description": "Source attribute `US_AREA` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "PACIFIC",
+      "type": "integer",
+      "description": "Source attribute `PACIFIC` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (Point) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 3,
+  "assets": {
+    "data": {
+      "href": "./faa-navaids.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "FAA Air Navigation Aids (NAVAIDs — Cameron County) (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for FAA Air Navigation Aids (NAVAIDs — Cameron County).",
+      "roles": [
+        "data"
+      ],
+      "file:size": 8314,
+      "file:checksum": "12205e5bfe7b3129bdb5aef39c07de0cf7cd950973b60a4fd459f778b26fd0a2f17e"
+    },
+    "visual": {
+      "href": "./faa-navaids.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FAA Air Navigation Aids (NAVAIDs — Cameron County) Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of FAA Air Navigation Aids (NAVAIDs — Cameron County).",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 6991,
+      "file:checksum": "1220f75088604032404970f5bdaa852811f2daa1aac1626b31ebbbc8b858f4d2b781"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for FAA Air Navigation Aids (NAVAIDs — Cameron County).",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 737,
+      "file:checksum": "1220a36b17fd9f94332f17b31cf1e48b259bce03806271fc6bec5df0e1b3e69e6936"
+    },
+    "thumbnail": {
+      "href": "./faa-navaids.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "FAA Air Navigation Aids (NAVAIDs — Cameron County) Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for FAA Air Navigation Aids (NAVAIDs — Cameron County).",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 30280,
+      "file:checksum": "1220d033597c709a2d22eba02e8559df356a01831d7818730a1893549e3a73d86e7a"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "FAA Air Navigation Aids (NAVAIDs — Cameron County) README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "FAA Air Navigation Aids (NAVAIDs — Cameron County) agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services6.arcgis.com/ssFJjBXIUyZDrSYZ/arcgis/rest/services/NAVAIDSystem/FeatureServer/0",
+      "type": "text/html",
+      "title": "Upstream Federal Aviation Administration (FAA ADDS) source page"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./faa-navaids.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "FAA Air Navigation Aids (NAVAIDs — Cameron County) PMTiles",
+      "pmtiles:layers": [
+        "faa-navaids"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/starbase-and-energy/faa-navaids/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ],
+  "geoparquet:feature_count": 3,
+  "proj:code": "EPSG:4326"
+}

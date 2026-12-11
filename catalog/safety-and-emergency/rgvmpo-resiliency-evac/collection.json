@@ -1,0 +1,209 @@
+{
+  "type": "Collection",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json",
+    "https://stac-extensions.github.io/table/v1.2.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/web-map-links/v1.3.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "rgvmpo-resiliency-evac",
+  "title": "RGVMPO Hurricane Evacuation Routes",
+  "description": "19 designated regional hurricane evacuation corridors (12 in Cameron County; layer 15 of 36-layer Resiliency service). Mirrored from [RGVMPO / TxDOT](https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/StoryMap_for_Identifying_a_Resilient_Transportation_System_WFL1/FeatureServer/15) in cloud-native GeoParquet and PMTiles format. Explore and download on the [956maps data browser](https://956maps.com/#/safety-and-emergency/rgvmpo-resiliency-evac/collection.json), and read [AGENTS.md](AGENTS.md) for DuckDB queries and schema details.",
+  "license": "other",
+  "keywords": [
+    "Cameron County",
+    "Rio Grande Valley",
+    "Texas",
+    "safety-and-emergency"
+  ],
+  "providers": [
+    {
+      "name": "RGVMPO / TxDOT",
+      "roles": [
+        "producer"
+      ],
+      "url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/StoryMap_for_Identifying_a_Resilient_Transportation_System_WFL1/FeatureServer/15"
+    },
+    {
+      "name": "Isaac Corley",
+      "roles": [
+        "host"
+      ],
+      "url": "https://isaac.earth"
+    }
+  ],
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -98.411608,
+          25.888121,
+          -97.205868,
+          26.336527
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          null,
+          null
+        ]
+      ]
+    }
+  },
+  "updated": "2026-12-07T18:25:16Z",
+  "table:columns": [
+    {
+      "name": "RTE_RB_NM",
+      "type": "string",
+      "description": "Source attribute `RTE_RB_NM` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "ROUTE_TYPE",
+      "type": "string",
+      "description": "Source attribute `ROUTE_TYPE` (VARCHAR; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Longitude",
+      "type": "integer",
+      "description": "Source attribute `Longitude` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "Latitude",
+      "type": "integer",
+      "description": "Source attribute `Latitude` (BIGINT; publisher has not released a separate field definition)."
+    },
+    {
+      "name": "geometry",
+      "type": "byte_array",
+      "description": "Feature geometry (LineString) stored in EPSG:4326."
+    },
+    {
+      "name": "bbox",
+      "type": "struct",
+      "description": "GeoParquet 1.1 per-feature outward-rounded float32 bounding box struct (xmin, ymin, xmax, ymax) for row-group pruning."
+    }
+  ],
+  "table:row_count": 12,
+  "geoparquet:feature_count": 12,
+  "proj:code": "EPSG:4326",
+  "assets": {
+    "data": {
+      "href": "./rgvmpo-resiliency-evac.parquet",
+      "type": "application/vnd.apache.parquet",
+      "title": "RGVMPO Hurricane Evacuation Routes (GeoParquet)",
+      "description": "Primary Hilbert-sorted GeoParquet 1.1 dataset with bbox covering column in EPSG:4326 for RGVMPO Hurricane Evacuation Routes.",
+      "roles": [
+        "data"
+      ],
+      "file:size": 39939,
+      "file:checksum": "1220c42ba153447f3d37c666d99e0f517ee4f8b90bca686e88aa62f1eeb697ad9504"
+    },
+    "visual": {
+      "href": "./rgvmpo-resiliency-evac.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Hurricane Evacuation Routes Vector Tiles (PMTiles)",
+      "description": "Web Mercator vector tile archive (PMTiles) for interactive browser rendering of RGVMPO Hurricane Evacuation Routes.",
+      "roles": [
+        "visual"
+      ],
+      "file:size": 6088,
+      "file:checksum": "1220fd7751b595da23c8332af54075c30cdd4522c0eaab37bf2d5ffcaad1ae6efc06"
+    },
+    "style-default": {
+      "href": "./styles/default.json",
+      "type": "application/vnd.mapbox.style+json",
+      "title": "Default Style",
+      "description": "Default MapLibre GL v8 vector tile style for RGVMPO Hurricane Evacuation Routes.",
+      "roles": [
+        "style",
+        "default"
+      ],
+      "file:size": 663,
+      "file:checksum": "12205caddeadfa135db9ebbef57dc474dc571c12008b95227920888f923d6e42725a"
+    },
+    "thumbnail": {
+      "href": "./rgvmpo-resiliency-evac.thumb.jpg",
+      "type": "image/jpeg",
+      "title": "RGVMPO Hurricane Evacuation Routes Preview",
+      "description": "3:2 map preview thumbnail rendered from the default style for RGVMPO Hurricane Evacuation Routes.",
+      "roles": [
+        "thumbnail"
+      ],
+      "file:size": 40414,
+      "file:checksum": "12202238c70a2d492237b4167075ee1b03ff85ade7564f718ada3ec77ff34dd6a2d4"
+    }
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Hurricane Evacuation Routes README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "RGVMPO Hurricane Evacuation Routes agent guide"
+    },
+    {
+      "rel": "via",
+      "href": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/StoryMap_for_Identifying_a_Resilient_Transportation_System_WFL1/FeatureServer/15",
+      "type": "text/html",
+      "title": "Upstream RGVMPO / TxDOT source page"
+    },
+    {
+      "rel": "license",
+      "href": "https://www.cameroncountytx.gov/",
+      "type": "text/html",
+      "title": "RGVMPO / TxDOT Terms of Use"
+    },
+    {
+      "rel": "pmtiles",
+      "href": "./rgvmpo-resiliency-evac.pmtiles",
+      "type": "application/vnd.pmtiles",
+      "title": "RGVMPO Hurricane Evacuation Routes PMTiles",
+      "pmtiles:layers": [
+        "rgvmpo-resiliency-evac"
+      ]
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/rgvmpo-resiliency-evac/collection.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    }
+  ]
+}

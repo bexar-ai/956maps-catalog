@@ -1,0 +1,197 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://schemas.portolan-sdi.org/portolan/v0.3.0/schema.json"
+  ],
+  "id": "safety-and-emergency",
+  "title": "Safety & Emergency",
+  "description": "Emergency service districts, fire stations, law enforcement jurisdictions, hurricane evacuation routes, shelters, hospitals, EMS facilities, and public safety incident archives in Cameron County. Browse collections in the [956maps data browser](https://956maps.com/#/safety-and-emergency/catalog.json) or read [AGENTS.md](AGENTS.md) for DuckDB query conventions.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "Safety & Emergency README"
+    },
+    {
+      "rel": "agents",
+      "href": "./AGENTS.md",
+      "type": "text/markdown",
+      "title": "Safety & Emergency agent guide"
+    },
+    {
+      "rel": "alternate",
+      "href": "https://956maps.com/#/safety-and-emergency/catalog.json",
+      "type": "text/html",
+      "title": "Open in 956maps data browser"
+    },
+    {
+      "rel": "vcs",
+      "href": "https://github.com/isaaccorley/956maps-catalog",
+      "type": "text/html",
+      "title": "Source repository"
+    },
+    {
+      "rel": "issues",
+      "href": "https://github.com/isaaccorley/956maps-catalog/issues",
+      "type": "text/html",
+      "title": "Issue tracker"
+    },
+    {
+      "rel": "about",
+      "href": "https://source.coop/isaaccorley/956maps",
+      "type": "text/html",
+      "title": "Source Cooperative hosting page"
+    },
+    {
+      "rel": "child",
+      "href": "./cameron-fire-ems-stations/collection.json",
+      "type": "application/json",
+      "title": "Cameron County Fire Stations & EMS / Ambulance Facilities"
+    },
+    {
+      "rel": "child",
+      "href": "./cameron-hospitals/collection.json",
+      "type": "application/json",
+      "title": "Cameron County Hospitals & Acute Care Medical Centers"
+    },
+    {
+      "rel": "child",
+      "href": "./cameron-municipal-crime-rates-2025/collection.json",
+      "type": "application/json",
+      "title": "Cameron County Municipal & Unincorporated Crime Rates (2025)"
+    },
+    {
+      "rel": "child",
+      "href": "./cameron-police-stations/collection.json",
+      "type": "application/json",
+      "title": "Cameron County Police Stations, Law Enforcement Agencies & Courthouses"
+    },
+    {
+      "rel": "child",
+      "href": "./fbi-cameron-cargo-theft/collection.json",
+      "type": "application/json",
+      "title": "FBI Cargo Theft Offenses — Cameron County (2016–2025)"
+    },
+    {
+      "rel": "child",
+      "href": "./fbi-cameron-hate-crimes/collection.json",
+      "type": "application/json",
+      "title": "FBI Hate Crime Statistics — Cameron County Agencies (1992–2025)"
+    },
+    {
+      "rel": "child",
+      "href": "./fbi-cameron-human-trafficking/collection.json",
+      "type": "application/json",
+      "title": "FBI Human Trafficking Offenses — Cameron County (2014–2025)"
+    },
+    {
+      "rel": "child",
+      "href": "./fbi-cameron-leoka/collection.json",
+      "type": "application/json",
+      "title": "FBI Law Enforcement Officers Killed and Assaulted (LEOKA) — Cameron County (1995–2025)"
+    },
+    {
+      "rel": "child",
+      "href": "./fbi-cameron-police-staffing/collection.json",
+      "type": "application/json",
+      "title": "FBI Police Employee Staffing (LEOKA/LEE) — Cameron County Agencies (1960–2025)"
+    },
+    {
+      "rel": "child",
+      "href": "./fbi-nibrs-cameron-arrests/collection.json",
+      "type": "application/json",
+      "title": "FBI NIBRS Arrests (Group A & Group B) — All Cameron County Agencies (2018–2025)"
+    },
+    {
+      "rel": "child",
+      "href": "./fbi-nibrs-cameron-incidents/collection.json",
+      "type": "application/json",
+      "title": "FBI NIBRS Reported Crime Incidents & Offenses — All Cameron County Agencies (2018–2025)"
+    },
+    {
+      "rel": "child",
+      "href": "./harlingen-fire-stations/collection.json",
+      "type": "application/json",
+      "title": "City of Harlingen Fire Stations"
+    },
+    {
+      "rel": "child",
+      "href": "./harlingen-police-sectors/collection.json",
+      "type": "application/json",
+      "title": "City of Harlingen Police Sectors"
+    },
+    {
+      "rel": "child",
+      "href": "./rgvmpo-cameron-bike-crashes/collection.json",
+      "type": "application/json",
+      "title": "RGVMPO Cameron County Bicycle Crashes"
+    },
+    {
+      "rel": "child",
+      "href": "./rgvmpo-collisions-severity/collection.json",
+      "type": "application/json",
+      "title": "RGVMPO Traffic Collisions by Severity"
+    },
+    {
+      "rel": "child",
+      "href": "./rgvmpo-resiliency-evac/collection.json",
+      "type": "application/json",
+      "title": "RGVMPO Hurricane Evacuation Routes"
+    },
+    {
+      "rel": "child",
+      "href": "./tcole-cameron-traffic-stops/collection.json",
+      "type": "application/json",
+      "title": "TCOLE Racial Profiling & Motor Vehicle Traffic Stops — Cameron County (2011–2025)"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-dps-border-crime-cameron/collection.json",
+      "type": "application/json",
+      "title": "Texas DPS Border & Peer County Crime Summary (Cameron County Benchmark)"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-dps-cameron-cch-statutes/collection.json",
+      "type": "application/json",
+      "title": "Texas DPS Computerized Criminal History (CCH) Arrests & Convictions by Statute — Cameron County (2023–2025)"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-dps-cameron-crime-by-agency/collection.json",
+      "type": "application/json",
+      "title": "Texas DPS 'Crime in Texas' Annual Crime by Agency — Cameron County (2019–2025)"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-oag-cameron-custodial-deaths/collection.json",
+      "type": "application/json",
+      "title": "Texas OAG Custodial Deaths Report — Cameron County (2005–2025)"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-oag-cameron-officer-shootings/collection.json",
+      "type": "application/json",
+      "title": "Texas OAG Officer-Involved Shootings — Cameron County (2015–2024)"
+    },
+    {
+      "rel": "child",
+      "href": "./tx-oca-cameron-criminal-caseloads/collection.json",
+      "type": "application/json",
+      "title": "Texas OCA District & County Criminal Court Caseloads — Cameron County (2018–2026)"
+    }
+  ],
+  "updated": "2026-12-07T18:25:16Z"
+}
