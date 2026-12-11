@@ -12,6 +12,7 @@
 - `cameron-early-voting-locations` — Cameron County Early Voting Polling Places (`https://data.source.coop/isaaccorley/956maps/civic-and-boundaries/cameron-early-voting-locations/collection.json`)
 - `cameron-elections-2024-precincts` — Cameron County 2024 General Election Precinct Results (Spatial Choropleth) (`https://data.source.coop/isaaccorley/956maps/civic-and-boundaries/cameron-elections-2024-precincts/collection.json`)
 - `cameron-etj` — Cameron County Municipal Extraterritorial Jurisdictions (ETJs) (`https://data.source.coop/isaaccorley/956maps/civic-and-boundaries/cameron-etj/collection.json`)
+- `cameron-gazetteer` — Cameron County Cloud-Native Gazetteer & Address Index (`https://data.source.coop/isaaccorley/956maps/civic-and-boundaries/cameron-gazetteer/collection.json`)
 - `cameron-higher-education` — Higher Education & Technical Campuses (UTRGV, TSC, TSTC Harlingen, OLLU — Cameron County) (`https://data.source.coop/isaaccorley/956maps/civic-and-boundaries/cameron-higher-education/collection.json`)
 - `cameron-jp-constable-precincts` — Cameron County Justice of the Peace & Constable Precincts (`https://data.source.coop/isaaccorley/956maps/civic-and-boundaries/cameron-jp-constable-precincts/collection.json`)
 - `cameron-school-districts` — Cameron County Independent School District (ISD) Boundaries (`https://data.source.coop/isaaccorley/956maps/civic-and-boundaries/cameron-school-districts/collection.json`)
